@@ -1,3 +1,4 @@
+import { cdn } from "./cdn";
 import { SEASON_PALETTES } from "./color-palette-data";
 import { LOOKBOOK_DRIP_PAGE_LIMIT, getDripItems } from "./lookbook-drip";
 
@@ -21,8 +22,9 @@ export interface LookbookEntry {
   sections: LookbookSection[];
 }
 
+/** 该季型 Lookbook 图片所在目录（CDN 绝对地址；文件在 OSS 的 images/lookbook/<季型>/ 下） */
 function seasonImages(slug: string): string {
-  return `/images/lookbook/${slug}`;
+  return cdn(`/images/lookbook/${slug}`);
 }
 
 function buildLookbook(slug: string): LookbookEntry {

@@ -1,4 +1,5 @@
 import { SITE_URL } from "@/lib/constants";
+import { cdn } from "@/lib/cdn";
 import { canonicalUrl } from "@/lib/seo";
 
 /**
@@ -32,7 +33,7 @@ export interface AuthorProfile {
    */
   socials: Record<SocialPlatform, string>;
   /**
-   * 头像，放在 public/ 下，比如 /images/authors/lydia-he.webp。
+   * 头像，写逻辑路径（比如 cdn("/images/authors/lydia-he.webp")，图片在 OSS 上，上传见 scripts/upload-oss.py）。
    * 留空时：页面上用名字首字母占位，JSON-LD 不输出 image。
    */
   image: string;
@@ -53,7 +54,7 @@ export const AUTHOR: AuthorProfile = {
     pinterest: "",
     facebook: "",
   },
-  image: "/images/authors/lydia-he.webp",
+  image: cdn("/images/authors/lydia-he.webp"),
   knowsAbout: ["Product management", "Beauty editorial", "Personal color analysis"],
 };
 

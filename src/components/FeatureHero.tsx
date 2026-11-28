@@ -1,9 +1,10 @@
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import type { ReactNode } from "react";
 import { PageHero } from "@/components/PageHero";
+import { cdn } from "@/lib/cdn";
 
 /**
- * 功能介绍页的首屏：左边是标题和按钮，右边是这个功能真实生成的示例报告（来自 public/images/examples）。
+ * 功能介绍页的首屏：左边是标题和按钮，右边是这个功能真实生成的示例报告（OSS 上 images/examples 下的图，调用方传 /images/… 逻辑路径）。
  * 以前这类页面首屏只有一行字，访客要往下滚才能看到产品长什么样。
  * 没有副标题：标题 + 一段说明已经够了，副标题只是把标题再说一遍。
  */
@@ -31,7 +32,7 @@ export function FeatureHero({
       title={title}
       description={description}
       actions={actions}
-      visual={<ReportPreview src={image} alt={`${title} — ${sampleLabel}`} label={sampleLabel} />}
+      visual={<ReportPreview src={cdn(image)} alt={`${title} — ${sampleLabel}`} label={sampleLabel} />}
     />
   );
 }

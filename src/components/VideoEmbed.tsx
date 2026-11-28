@@ -1,5 +1,6 @@
 import { useLocale, useTranslations } from "next-intl";
 import { YouTubeEmbed } from "@/components/YouTubeEmbed";
+import { cdn } from "@/lib/cdn";
 import { videoJsonLd, videoMinutes, youtubeWatchUrl, type VideoEntry } from "@/lib/videos";
 
 /**
@@ -29,7 +30,7 @@ export function VideoCard({
       <YouTubeEmbed
         videoId={video.youtubeId}
         title={video.title}
-        thumbnail={video.thumbnail}
+        thumbnail={cdn(video.thumbnail)}
         durationLabel={t("minutes", { n: videoMinutes(video) })}
         page={page}
         playLabel={t("playLabel", { title: video.title })}

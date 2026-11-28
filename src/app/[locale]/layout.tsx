@@ -44,6 +44,12 @@ export const viewport: Viewport = {
 // 2300+ 个静态页面的构建产物膨胀到近 3GB，Vercel 部署时间主要耗在处理和上传这些产物上。
 // 新增或修改客户端组件时，如果 useTranslations("xxx") 用了新的命名空间，必须同步加到这里，
 // 否则该组件在客户端会取不到文案。
+//
+// 这里只放「全站每个页面都会渲染的客户端组件」要用的命名空间。只有个别页面才用的大命名空间不要放这里，
+// 由那个页面用 ExtraMessages 注入（它会覆盖这里同名的命名空间）：
+// - colorQuiz / faceQuiz / undertoneTest：只在 /tools/* 三个测验页（以及自带 provider 的 /embed）
+// - tryPage 的完整版（268 个 key，约 17KB）：只在 /try、/scan、/handoff
+// 这几份在 3570 个静态页面里每页重复 4 份（html / .rsc / layout 分段 / _full 分段），合计曾占构建产物的 40%。
 const CLIENT_NAMESPACES = [
   "nav",
   "footer",
@@ -52,14 +58,15 @@ const CLIENT_NAMESPACES = [
   "blog",
   "features",
   "pricing",
-  "tryPage",
   "quiz",
-  "colorQuiz",
-  "faceQuiz",
-  "undertoneTest",
   // QuizCta 在站内也会渲染（只是不取 embed 的文案），命名空间很小，放进来免得客户端报缺失
   "embed",
 ] as const;
+
+// tryPage 里全站组件用到的 key：Header（taskGetCredits）、BlogCtaBanner（close）。
+// 完整的 tryPage 只在 /try、/scan、/handoff 通过 ExtraMessages 注入；
+// 如果别的全站客户端组件开始用 useTranslations("tryPage")，要把它用到的 key 加到这里。
+const GLOBAL_TRY_PAGE_KEYS = ["taskGetCredits", "close"] as const;
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
@@ -130,9 +137,17 @@ export default async function LocaleLayout({
 
   const messages = await getMessages();
   const meta = (messages as Record<string, Record<string, string>>).meta;
-  const clientMessages = Object.fromEntries(
-    CLIENT_NAMESPACES.filter((ns) => ns in messages).map((ns) => [ns, messages[ns]])
-  );
+  const tryPageMessages = (messages as Record<string, Record<string, unknown> | undefined>).tryPage;
+  const clientMessages = {
+    ...Object.fromEntries(CLIENT_NAMESPACES.filter((ns) => ns in messages).map((ns) => [ns, messages[ns]])),
+    ...(tryPageMessages
+      ? {
+          tryPage: Object.fromEntries(
+            GLOBAL_TRY_PAGE_KEYS.filter((key) => key in tryPageMessages).map((key) => [key, tryPageMessages[key]])
+          ),
+        }
+      : {}),
+  };
 
   const websiteJsonLd = {
     "@context": "https://schema.org",

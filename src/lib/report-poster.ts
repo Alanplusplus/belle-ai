@@ -4,6 +4,7 @@
  * - 文字用报告当前语言；CJK 走系统自带的衬线字体（和页面一致），拉丁字母用站点的 Playfair。
  * - 用户照片经 /api/photo 转成同源地址再画，否则 OSS 没有 CORS 头，画布会被污染导致导出失败。
  */
+import { IMAGE_CDN_HOST, IMAGE_CDN_PATH_PREFIX } from "./cdn";
 import { SITE_URL } from "./constants";
 import { faceCrop, isSeasonSlug, localeOfReportLang, proseFor, seasonPalette, signatureOrder, type ColorReportData } from "./color-report";
 import type { ReportMessages } from "./report-messages";
@@ -35,7 +36,9 @@ function serifStack(locale: string): string {
 function photoSource(url: string): string {
   try {
     const parsed = new URL(url, window.location.href);
-    if (parsed.hostname === UPLOAD_HOST) return `/api/photo?u=${encodeURIComponent(parsed.toString())}`;
+    // 用户上传的照片，以及示例人物的自拍（在 CDN 上，同样没有 CORS 头）
+    const onCdn = parsed.hostname === IMAGE_CDN_HOST && parsed.pathname.startsWith(IMAGE_CDN_PATH_PREFIX);
+    if (parsed.hostname === UPLOAD_HOST || onCdn) return `/api/photo?u=${encodeURIComponent(parsed.toString())}`;
   } catch {
     /* 不是合法 URL 就原样加载 */
   }

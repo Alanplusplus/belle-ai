@@ -12,8 +12,8 @@ import { loadReportMessages } from "@/lib/report-messages";
 import { renderReportPoster } from "@/lib/report-poster";
 import { SHARE_BUTTONS_ENABLED } from "@/lib/shareLink";
 import { REPORT_EMAIL_ENABLED, SINGLE_BONUS_CREDITS, SINGLE_UNLOCK_ENABLED } from "@/lib/constants";
-import { MY_SEASON_KEY, isSeasonSlug, localeOfReportLang, type ColorReportData } from "@/lib/color-report";
-import { personaBase, personaForSeason, type DemoPersonaId } from "@/lib/demo-personas";
+import { MY_SEASON_KEY, isSeasonSlug, localeOfReportLang, type ColorReportData, type SeasonSlug } from "@/lib/color-report";
+import { personaForSeason, personaImage, type DemoPersonaId } from "@/lib/demo-personas";
 
 export interface ReportPanelProps {
   /** 后端任务 ID；示例报告为 null（不能翻译 / 分享） */
@@ -107,10 +107,18 @@ export function ReportPanel({
     if (posterUrlRef.current) URL.revokeObjectURL(posterUrlRef.current);
   }, []);
 
-  // 记住季型，扫一扫页要用
+  // 记住季型，扫一扫页要用；写入之前先读出上一次的季型，不同的话报告里提示一句（只在刚打开时比较一次）
+  const [previousSeason, setPreviousSeason] = useState<SeasonSlug | null>(null);
+  const comparedRef = useRef(false);
   useEffect(() => {
     if (demo || !isSeasonSlug(data.season)) return;
     try {
+      if (!comparedRef.current) {
+        comparedRef.current = true;
+        const stored = localStorage.getItem(MY_SEASON_KEY);
+        // eslint-disable-next-line react-hooks/set-state-in-effect -- 只能在客户端挂载后读 localStorage
+        if (isSeasonSlug(stored) && stored !== data.season) setPreviousSeason(stored);
+      }
       localStorage.setItem(MY_SEASON_KEY, data.season);
     } catch {
       /* 隐私模式不可写，忽略 */
@@ -241,7 +249,7 @@ export function ReportPanel({
                 [0, 1, 2, 3].map((i) => (
                   <img
                     key={i}
-                    src={`${personaBase(personaForSeason(data.season))}/tiles/drape_${i}.webp`}
+                    src={personaImage(personaForSeason(data.season), `tiles/drape_${i}.webp`)}
                     alt=""
                     loading="lazy"
                     className="h-full w-full object-cover object-top"
@@ -372,6 +380,23 @@ export function ReportPanel({
           </span>
         </Link>
       )}
+
+      {/* 图片取色：在任意照片上点一下取色，和自己的色板对照；不上传照片、不扣积分 */}
+      {season && (
+        <Link
+          href={`/tools/image-color-picker?season=${season}`}
+          onClick={() => trackEvent("report_picker_clicked", { season })}
+          className="flex w-full items-center gap-3 rounded-xl border border-gold/50 bg-gradient-to-r from-white to-muted/60 px-4 py-3 transition hover:border-primary/40"
+        >
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary" aria-hidden="true">
+            <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.6}><path strokeLinecap="round" strokeLinejoin="round" d="M15 11.25l1.5 1.5.75-.75V8.758l2.276-.61a3 3 0 10-3.675-3.675l-.61 2.277H12l-.75.75 1.5 1.5M15 11.25l-8.47 8.47c-.34.34-.8.53-1.28.53s-.94.19-1.28.53l-.97.97-.75-.75.97-.97c.34-.34.53-.8.53-1.28s.19-.94.53-1.28L12.75 9M15 11.25L12.75 9" /></svg>
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-sm font-semibold text-foreground">{t("actPicker")}</span>
+            <span className="block text-xs text-muted-foreground">{t("actPickerHint")}</span>
+          </span>
+        </Link>
+      )}
     </div>
   );
 
@@ -396,6 +421,7 @@ export function ReportPanel({
         createdAt={createdAt}
         footer={footer}
         nextStep={nextStep}
+        previousSeason={previousSeason}
       />
       {children}
     </div>

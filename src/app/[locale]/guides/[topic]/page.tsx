@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import { PageHero } from "@/components/PageHero";
 import { SectionNav } from "@/components/SectionNav";
 import { Link } from "@/i18n/navigation";

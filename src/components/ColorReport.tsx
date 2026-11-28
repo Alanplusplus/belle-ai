@@ -62,7 +62,15 @@ export interface ColorReportProps {
   footer?: ReactNode;
   /** 「下一步」建议：放在最佳颜色之后、同季名人之前（用户读完结论、也看到解锁入口的那一刻），不进 PDF */
   nextStep?: ReactNode;
+  /** 用户上一次看到的季型（和这份不同才传）：用来解释「为什么这次和上次不一样」，只在拥有者自己的报告里传 */
+  previousSeason?: SeasonSlug | null;
 }
+
+/** 季型的冷暖：春、秋偏暖，夏、冬偏冷 */
+const isWarmSeason = (slug: SeasonSlug) => {
+  const parent = seasonPalette(slug)?.parentSeason;
+  return parent === "spring" || parent === "autumn";
+};
 
 /** 拉丁字母语言的段落首字下沉；中日韩的首字下沉不好看，不用 */
 const DROP_CAP_LANGS = new Set(["en", "es", "fr", "de", "it", "tr", "ru"]);
@@ -86,7 +94,7 @@ export function ReportSkeleton() {
   );
 }
 
-function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceImageUrl, onUnlock, unlockLabel, unlockBusy, onUpgrade, upgradeLabel, onLookbookPreview, lockedExtra, lookbookTaskId, lookbookDemo, lookbookDemoPersona, lookbookShared, demoBadge, createdAt, footer, nextStep, messages }: ColorReportProps & { messages: ReportMessages }) {
+function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceImageUrl, onUnlock, unlockLabel, unlockBusy, onUpgrade, upgradeLabel, onLookbookPreview, lockedExtra, lookbookTaskId, lookbookDemo, lookbookDemoPersona, lookbookShared, demoBadge, createdAt, footer, nextStep, previousSeason, messages }: ColorReportProps & { messages: ReportMessages }) {
   const slug: SeasonSlug = isSeasonSlug(report.season) ? report.season : "soft-summer";
   const palette = seasonPalette(slug);
   const sd = messages.seasons[slug] ?? {};
@@ -123,6 +131,11 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
   const avoid = (palette?.avoidColors ?? []).map((c, i) => ({ hex: c.hex, label: sd[`ac${i}`] ?? c.name }));
   const tips = [0, 1, 2, 3, 4].map((i) => sd[`ft${i}`]).filter(Boolean);
   const runnerUp = report.runner_up && isSeasonSlug(report.runner_up) && report.runner_up !== slug ? report.runner_up : null;
+  const seasonName = (s: SeasonSlug) => messages.seasons[s]?.name ?? s;
+  // 后端现算 borderline 并随报告下发；老后端 / 预置的示例报告没有这个字段，按同样的规则（第二选择跨冷暖）自己判断
+  const borderline = !!runnerUp && (report.borderline ?? isWarmSeason(slug) !== isWarmSeason(runnerUp));
+  const previous = previousSeason && previousSeason !== slug ? previousSeason : null;
+  const previousCross = previous ? isWarmSeason(previous) !== isWarmSeason(slug) : false;
   // 专属代表色：按这个人的评分排好序（锁定与否都有）；没有排序数据（老数据）就用色板原有顺序
   const order = signatureOrder(report.signature, best.length);
   const signature = order
@@ -191,6 +204,28 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
         {sd.tagline && <span className="report-serif text-sm italic text-muted-foreground">{sd.tagline}</span>}
       </div>
 
+      {/* 结果可信度的说明：落在冷暖交界 / 和上一次不同。冷暖交界的人换一张照片容易翻到另一边，如实说，别让用户以为分析不稳定 */}
+      {(borderline || previous) && (
+        <div className="space-y-2.5 px-5 pt-4">
+          {borderline && runnerUp && (
+            <div data-report-borderline="" className="rounded-xl border border-gold/40 bg-white/70 px-4 py-3">
+              <p className="rp-label">{ui("borderlineTitle", { season: name, other: seasonName(runnerUp) })}</p>
+              <p className="report-serif mt-1.5 text-sm leading-relaxed">{ui("borderlineBody")}</p>
+            </div>
+          )}
+          {previous && (
+            <div data-report-previous="" className="rounded-xl bg-muted/60 px-4 py-3">
+              <p className="rp-label">{ui("prevDiffersTitle", { previous: seasonName(previous) })}</p>
+              <p className="report-serif mt-1.5 text-sm leading-relaxed">
+                {previousCross
+                  ? ui("prevDiffersCross")
+                  : ui("prevDiffersSame", { temperature: ui(isWarmSeason(slug) ? "tempWarm" : "tempCool") })}
+              </p>
+            </div>
+          )}
+        </div>
+      )}
+
       {/* 01 观察到的特征（免费） */}
       {prose && prose.traits.length > 0 && (
         <section className="px-5 pt-7">
@@ -236,10 +271,10 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
                 ))}
               </div>
             )}
-            {runnerUp && (
+            {runnerUp && !borderline && (
               <p className="report-serif rounded-xl bg-muted/60 px-4 py-3 text-sm leading-relaxed">
                 <span className="rp-label mr-2">{ui("neighbor")}</span>
-                {ui("neighborNote", { season: messages.seasons[runnerUp]?.name ?? runnerUp })}
+                {ui("neighborNote", { season: seasonName(runnerUp) })}
               </p>
             )}
           </div>

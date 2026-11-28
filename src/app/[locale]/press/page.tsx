@@ -1,7 +1,7 @@
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -17,13 +17,17 @@ import { EXTERNAL_PAGES } from "@/lib/external-pages";
 
 const CONTACT_EMAIL = "support@aicoloranalysis.io";
 
-/** 可下载素材：文件都在 public/ 下，下载链接直接指向静态资源 */
+/**
+ * 可下载素材：文件都在 public/ 下，下载链接直接指向静态资源。
+ * 必须是同源文件：<a download> 对跨域地址无效（浏览器会直接打开图片而不是下载），所以报告示例图在 public/press/ 留了一份副本，
+ * 不用 /images/examples/ 下的 CDN 版本。
+ */
 const ASSETS = [
   { key: "assetLogo", href: "/logo-full.webp", width: 1024, height: 1024, square: true },
   { key: "assetIcon", href: "/icon-512.png", width: 512, height: 512, square: true },
-  { key: "assetReportColor", href: "/images/examples/report_color_analysis.webp", width: 600, height: 800, square: false },
-  { key: "assetReportMakeup", href: "/images/examples/report_makeup.webp", width: 600, height: 800, square: false },
-  { key: "assetReportFace", href: "/images/examples/report_face_shape.webp", width: 600, height: 800, square: false },
+  { key: "assetReportColor", href: "/press/report_color_analysis.webp", width: 600, height: 800, square: false },
+  { key: "assetReportMakeup", href: "/press/report_makeup.webp", width: 600, height: 800, square: false },
+  { key: "assetReportFace", href: "/press/report_face_shape.webp", width: 600, height: 800, square: false },
 ] as const;
 
 export async function generateMetadata({

@@ -72,6 +72,7 @@ export function GET() {
   lines.push("");
   lines.push(`- [Color season quiz](${SITE_URL}/tools/color-quiz): find your seasonal color type by answering questions`);
   lines.push(`- [Undertone test](${SITE_URL}/tools/undertone-test): warm, cool, neutral or olive undertone`);
+  lines.push(`- [Image color picker](${SITE_URL}/tools/image-color-picker): pick colors from any photo and check each one against your 12-season palette, in the browser with no upload`);
   lines.push(`- [Face shape quiz](${SITE_URL}/tools/face-shape-quiz)`);
   lines.push(`- [Embed the quizzes on your site](${SITE_URL}/tools/embed): free iframe embeds of the three quizzes in 9 languages, no signup`);
   lines.push("");

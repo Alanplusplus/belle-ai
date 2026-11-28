@@ -48,6 +48,7 @@ import { HistoryReportCard } from "@/components/ColorReport";
 import { LensPanel } from "@/components/LensPanel";
 import { NextStepCards, type NextStepItem } from "@/components/NextStepCards";
 import { isToolType, type ToolType } from "@/lib/blogTools";
+import { cdn } from "@/lib/cdn";
 import type { FeatureWhyTool } from "@/components/FeatureWhy";
 import { lensOf, refreshLookbook, waitForLensText, type LookbookSheetKey } from "@/lib/lookbook";
 import { DevUnlockToggle } from "@/components/DevUnlockToggle";
@@ -59,7 +60,7 @@ import { SamplePersonaPicker } from "@/components/SamplePersonaPicker";
 import { WebcamCaptureModal } from "@/components/WebcamCaptureModal";
 import { PhoneHandoff } from "@/components/PhoneHandoff";
 import { useDesktopTools } from "@/lib/useDesktopTools";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 
 /**
  * 桌面端上传卡里「你的报告长这样」的缩略图。右栏只有 ~215px 宽：三张比四张大一圈，
@@ -67,9 +68,9 @@ import Image from "next/image";
  * 和首页是同一份真实报告里的页面。
  */
 const REPORT_PREVIEW_IMAGES = [
-  "/images/examples/color_thumb_season.webp",
-  "/images/examples/color_palette.webp",
-  "/images/examples/color_lookbook.webp",
+  cdn("/images/examples/color_thumb_season.webp"),
+  cdn("/images/examples/color_palette.webp"),
+  cdn("/images/examples/color_lookbook.webp"),
 ] as const;
 
 const MAX_PHOTO_BYTES = 25 * 1024 * 1024;
@@ -296,19 +297,19 @@ function rankNextTypes(focus: string | null, doneTypes: string[], pinned: Readon
 // 「推荐其他功能」卡片（生成等待区 / 出结果后 / 任务列表缩略图）用的图。
 // 和首页「全部分析类型」同一批 explore_*.webp：每张都直接画出该功能的结果，且图里不带文字（9 种语言通用）
 const CARD_IMAGES: Record<AnalysisType, string> = {
-  makeup: "/images/explore_makeup.webp",
-  color_analysis: "/images/explore_color.webp",
-  face_shape: "/images/explore_face.webp",
-  hair_preview: "/images/explore_hair.webp",
-  outfit_color: "/images/explore_outfit.webp",
-  glasses_match: "/images/explore_glasses.webp",
-  occasion_makeup: "/images/explore_occasion.webp",
-  jewelry_guide: "/images/explore_jewelry.webp",
-  glow_up_report: "/images/explore_glowup.webp",
-  style_personality: "/images/explore_style.webp",
-  palette_scan: "/images/explore_color.webp",
-  celebrity_match: "/images/explore_celeb.webp",
-  scan_tryon: "/images/explore_outfit.webp",
+  makeup: cdn("/images/explore_makeup.webp"),
+  color_analysis: cdn("/images/explore_color.webp"),
+  face_shape: cdn("/images/explore_face.webp"),
+  hair_preview: cdn("/images/explore_hair.webp"),
+  outfit_color: cdn("/images/explore_outfit.webp"),
+  glasses_match: cdn("/images/explore_glasses.webp"),
+  occasion_makeup: cdn("/images/explore_occasion.webp"),
+  jewelry_guide: cdn("/images/explore_jewelry.webp"),
+  glow_up_report: cdn("/images/explore_glowup.webp"),
+  style_personality: cdn("/images/explore_style.webp"),
+  palette_scan: cdn("/images/explore_color.webp"),
+  celebrity_match: cdn("/images/explore_celeb.webp"),
+  scan_tryon: cdn("/images/explore_outfit.webp"),
 };
 
 
@@ -3555,7 +3556,7 @@ function QuotaStatus({
 /** 虚拟试穿的示例：选一件单品，左右对比「试穿前 / 试穿后」，单品缩略图叠在前图一角 */
 function TryOnExample({ t }: { t: (key: string, values?: Record<string, string | number>) => string }) {
   const [active, setActive] = useState<(typeof TRYON_EXAMPLES)[number]>(TRYON_EXAMPLES[0]);
-  const src = (kind: "before" | "after" | "item") => `/demo/tryon/${active}-${kind}.webp`;
+  const src = (kind: "before" | "after" | "item") => cdn(`/demo/tryon/${active}-${kind}.webp`);
   const category = t(`tryonCat_${active}`);
   return (
     <section className="rounded-2xl border border-gold/40 bg-gradient-to-br from-white to-muted/50 p-4 shadow-sm">

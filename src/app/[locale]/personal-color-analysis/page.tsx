@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { FeatureCta, FeatureHeroActions, getFeatureCtaCopy } from "@/components/FeatureCta";
 import { FeatureHero } from "@/components/FeatureHero";
+import { cdn } from "@/lib/cdn";
 import { FeatureWhy } from "@/components/FeatureWhy";
 import { ToolFaq } from "@/components/ToolPageSections";
 import {
@@ -11,7 +12,7 @@ import {
   OG_IMAGES,
   TWITTER_IMAGES,
 } from "@/lib/seo";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import { LocalPrice } from "@/components/LocalPrice";
 import { KIT_PERK_VALUES } from "@/lib/kit";
 import { KIT_RETEST_DAYS } from "@/lib/constants";
@@ -128,7 +129,7 @@ export default async function PersonalColorAnalysisPage({
                 <div className={i % 2 === 1 ? "md:order-2" : ""}>
                   <div className="mx-auto aspect-[3/4] w-full overflow-hidden rounded-2xl border border-border bg-card shadow-md shadow-black/5 md:aspect-auto md:max-w-[340px] md:shadow-lg">
                     <Image
-                      src={row.image}
+                      src={cdn(row.image)}
                       alt={cp(`${row.key}t`)}
                       width={row.width}
                       height={row.height}

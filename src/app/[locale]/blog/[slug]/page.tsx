@@ -23,7 +23,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import ReactMarkdown from "react-markdown";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import remarkGfm from "remark-gfm";
 import { StickyBottomCta, TopCta, BottomCta } from "@/components/BlogCtaBanner";
 import { ResultCta } from "@/components/ResultCta";

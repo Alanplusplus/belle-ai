@@ -1,5 +1,6 @@
 import { getAllSlugs, getPostBySlug } from "@/lib/blog";
 import { SITE_URL } from "@/lib/constants";
+import { cdn } from "@/lib/cdn";
 import { routing } from "@/i18n/routing";
 import { SEASON_PALETTES, SEASON_SLUGS } from "@/lib/color-palette-data";
 import { FACE_SHAPE_SLUGS } from "@/lib/face-shape-data";
@@ -30,10 +31,12 @@ function esc(value: string): string {
 }
 
 function absUrl(imagePath: string): string {
-  if (imagePath.startsWith("http://") || imagePath.startsWith("https://")) {
-    return imagePath;
+  // /images/…、/demo/… 逻辑路径先映射到 CDN（图片在 OSS 上）；已经是绝对地址的原样返回
+  const mapped = cdn(imagePath);
+  if (mapped.startsWith("http://") || mapped.startsWith("https://")) {
+    return mapped;
   }
-  return `${SITE_URL}${imagePath.startsWith("/") ? imagePath : `/${imagePath}`}`;
+  return `${SITE_URL}${mapped.startsWith("/") ? mapped : `/${mapped}`}`;
 }
 
 function ogImageUrl(locale: string, path: string): string {

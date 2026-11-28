@@ -1,5 +1,6 @@
 import { setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
+import { ExtraMessages } from "@/components/ExtraMessages";
 import { HandoffClient } from "./HandoffClient";
 
 // 令牌页：每个令牌都是一次性的动态页面，不静态化
@@ -39,5 +40,11 @@ export default async function HandoffPage({
 }) {
   const { locale, token } = await params;
   setRequestLocale(locale);
-  return <HandoffClient token={token} kind={await kindFrom(searchParams)} />;
+  const messages = (await import(`@/messages/${locale}.json`)).default;
+  // tryPage：HandoffClient 用的完整版（layout 里只放了 Header / BlogCtaBanner 用的几个 key）
+  return (
+    <ExtraMessages messages={{ tryPage: messages.tryPage }}>
+      <HandoffClient token={token} kind={await kindFrom(searchParams)} />
+    </ExtraMessages>
+  );
 }

@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { FeatureCta, FeatureHeroActions, getFeatureCtaCopy } from "@/components/FeatureCta";
 import { FeatureHero } from "@/components/FeatureHero";
+import { cdn } from "@/lib/cdn";
 import { FeatureWhy } from "@/components/FeatureWhy";
 import { ToolFaq } from "@/components/ToolPageSections";
 import {
@@ -11,7 +12,7 @@ import {
   OG_IMAGES,
   TWITTER_IMAGES,
 } from "@/lib/seo";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import type { Metadata } from "next";
 
 export async function generateMetadata({
@@ -112,7 +113,7 @@ export default async function FaceShapeAnalysisPage({
         <h2 className="mb-4 text-center text-xl font-bold">{t("shapesTitle")}</h2>
         <div className="overflow-hidden rounded-2xl border border-border bg-white shadow-sm">
           <Image
-            src="/images/face_shapes_nolabel.webp"
+            src={cdn("/images/face_shapes_nolabel.webp")}
             alt={t("shapesAlt")}
             width={1672}
             height={520}

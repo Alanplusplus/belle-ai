@@ -1,3 +1,5 @@
+import { cdn } from "@/lib/cdn";
+
 export interface GuideSection {
   title: string;
   description: string;
@@ -16,7 +18,7 @@ export interface GuideTopic {
   relatedBlogSlugs: string[];
 }
 
-export const GUIDE_TOPICS: GuideTopic[] = [
+const RAW_GUIDE_TOPICS: GuideTopic[] = [
   {
     slug: "12-season-color-cheat-sheet",
     i18nKey: "cheat-sheet",
@@ -207,5 +209,11 @@ export const GUIDE_TOPICS: GuideTopic[] = [
     ],
   },
 ];
+
+/** 对外导出的指南：章节配图已映射到 CDN 地址（上面数据里仍写 /images/… 逻辑路径，图片在 OSS 上） */
+export const GUIDE_TOPICS: GuideTopic[] = RAW_GUIDE_TOPICS.map((guide) => ({
+  ...guide,
+  sections: guide.sections.map((section) => (section.image ? { ...section, image: cdn(section.image) } : section)),
+}));
 
 export const GUIDE_SLUGS = GUIDE_TOPICS.map((g) => g.slug);

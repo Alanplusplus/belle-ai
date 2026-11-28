@@ -45,6 +45,7 @@ export async function ScanContent({ locale }: { locale: string }) {
     { href: "/outfit-color-analysis", label: nav("outfitColor") },
     { href: "/makeup-analysis", label: nav("makeupAnalysis") },
     { href: "/tools/color-quiz", label: nav("colorQuiz") },
+    { href: "/tools/image-color-picker", label: nav("imageColorPicker") },
     { href: "/tools/undertone-test", label: nav("undertoneTest") },
     { href: "/lookbook", label: nav("lookbook") },
   ];

@@ -1,8 +1,19 @@
 import { BrandLogo } from "@/components/BrandLogo";
 import { FooterLanguage } from "@/components/LanguageSwitcher";
+import type { ComponentProps } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { SUBSCRIPTION_PORTAL_PATH } from "@/lib/constants";
+
+/**
+ * 页脚链接不预取。
+ * 页脚每个页面都有，约 30 个指向静态页面的链接；静态路由的预取是「整页」预取，链接一进视口就发请求，
+ * 页脚在短页面里首屏就可见，长页面滚到底也会触发 —— 每次都是 30 个预取请求（每个都先过 proxy 函数，再读 ISR 缓存）。
+ * 页脚链接被点的概率很低，点了再取（静态页，走 CDN）慢不了多少。
+ */
+function FooterLink(props: ComponentProps<typeof Link>) {
+  return <Link prefetch={false} {...props} />;
+}
 
 const socialLinks = [
   {
@@ -87,20 +98,20 @@ export function Footer() {
           <div>
             <h3 className="mb-3 text-sm font-semibold">{ft("product")}</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/personal-color-analysis" className="text-muted-foreground hover:text-foreground">{nav("colorAnalysis")}</Link></li>
-              <li><Link href="/makeup-analysis" className="text-muted-foreground hover:text-foreground">{nav("makeupAnalysis")}</Link></li>
-              <li><Link href="/face-shape-analysis" className="text-muted-foreground hover:text-foreground">{nav("faceAnalysis")}</Link></li>
-              <li><Link href="/hair-color-analysis" className="text-muted-foreground hover:text-foreground">{ft("hairPreview")}</Link></li>
-              <li><Link href="/outfit-color-analysis" className="text-muted-foreground hover:text-foreground">{ft("outfitColor")}</Link></li>
-              <li><Link href="/glasses-analysis" className="text-muted-foreground hover:text-foreground">{ft("glassesMatch")}</Link></li>
-              <li><Link href="/occasion-makeup" className="text-muted-foreground hover:text-foreground">{ft("occasionMakeup")}</Link></li>
-              <li><Link href="/glow-up-report" className="text-muted-foreground hover:text-foreground">{ft("glowUpReport")}</Link></li>
-              <li><Link href="/style-personality" className="text-muted-foreground hover:text-foreground">{ft("stylePersonality")}</Link></li>
-              <li><Link href="/celebrity-match" className="text-muted-foreground hover:text-foreground">{ft("celebrityMatch")}</Link></li>
-              <li><Link href="/jewelry-analysis" className="text-muted-foreground hover:text-foreground">{ft("jewelryGuide")}</Link></li>
-              <li><Link href="/scan" className="text-muted-foreground hover:text-foreground">{nav("scan")}</Link></li>
-              <li><Link href="/try" className="text-muted-foreground hover:text-foreground">{nav("tryNow")}</Link></li>
-              <li><Link href="/pricing" className="text-muted-foreground hover:text-foreground">{nav("pricing")}</Link></li>
+              <li><FooterLink href="/personal-color-analysis" className="text-muted-foreground hover:text-foreground">{nav("colorAnalysis")}</FooterLink></li>
+              <li><FooterLink href="/makeup-analysis" className="text-muted-foreground hover:text-foreground">{nav("makeupAnalysis")}</FooterLink></li>
+              <li><FooterLink href="/face-shape-analysis" className="text-muted-foreground hover:text-foreground">{nav("faceAnalysis")}</FooterLink></li>
+              <li><FooterLink href="/hair-color-analysis" className="text-muted-foreground hover:text-foreground">{ft("hairPreview")}</FooterLink></li>
+              <li><FooterLink href="/outfit-color-analysis" className="text-muted-foreground hover:text-foreground">{ft("outfitColor")}</FooterLink></li>
+              <li><FooterLink href="/glasses-analysis" className="text-muted-foreground hover:text-foreground">{ft("glassesMatch")}</FooterLink></li>
+              <li><FooterLink href="/occasion-makeup" className="text-muted-foreground hover:text-foreground">{ft("occasionMakeup")}</FooterLink></li>
+              <li><FooterLink href="/glow-up-report" className="text-muted-foreground hover:text-foreground">{ft("glowUpReport")}</FooterLink></li>
+              <li><FooterLink href="/style-personality" className="text-muted-foreground hover:text-foreground">{ft("stylePersonality")}</FooterLink></li>
+              <li><FooterLink href="/celebrity-match" className="text-muted-foreground hover:text-foreground">{ft("celebrityMatch")}</FooterLink></li>
+              <li><FooterLink href="/jewelry-analysis" className="text-muted-foreground hover:text-foreground">{ft("jewelryGuide")}</FooterLink></li>
+              <li><FooterLink href="/scan" className="text-muted-foreground hover:text-foreground">{nav("scan")}</FooterLink></li>
+              <li><FooterLink href="/try" className="text-muted-foreground hover:text-foreground">{nav("tryNow")}</FooterLink></li>
+              <li><FooterLink href="/pricing" className="text-muted-foreground hover:text-foreground">{nav("pricing")}</FooterLink></li>
             </ul>
           </div>
 
@@ -109,108 +120,116 @@ export function Footer() {
             <h3 className="mb-3 text-sm font-semibold">{ft("resources")}</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link
+                <FooterLink
                   href="/color-analysis"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {nav("colorAnalysisGuide")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/blog"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {nav("blog")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/tools/color-quiz"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {nav("colorQuiz")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/tools/face-shape-quiz"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {nav("faceQuiz")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/tools/undertone-test"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {nav("undertoneTest")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
+                  href="/tools/image-color-picker"
+                  className="text-muted-foreground hover:text-foreground"
+                >
+                  {nav("imageColorPicker")}
+                </FooterLink>
+              </li>
+              <li>
+                <FooterLink
                   href="/color-palette"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("colorPalettes")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/tools/embed"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("embedQuizzes")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/vs/dressika"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("vsDressika")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/vs/colorwise"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("vsColorwise")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/vs"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("vsAll")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/lookbook"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("lookbook")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/transformations"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("transformations")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/guides"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("guides")}
-                </Link>
+                </FooterLink>
               </li>
             </ul>
           </div>
@@ -220,44 +239,44 @@ export function Footer() {
             <h3 className="mb-3 text-sm font-semibold">{ft("company")}</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link
+                <FooterLink
                   href="/about"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("about")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/ai-color-analysis-accuracy"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("aiAccuracy")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/press"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("press")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/privacy"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("privacy")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/terms"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("terms")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
                 {/* 普通 <a>：点击时服务端才生成 Waffo 门户链接，next/link 的预取会白白生成 */}
@@ -270,12 +289,12 @@ export function Footer() {
                 </a>
               </li>
               <li>
-                <Link
+                <FooterLink
                   href="/acceptable-use"
                   className="text-muted-foreground hover:text-foreground"
                 >
                   {ft("acceptableUse")}
-                </Link>
+                </FooterLink>
               </li>
               <li>
                 <a

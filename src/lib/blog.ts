@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
 import readingTime from "reading-time";
+import { cdn } from "./cdn";
 
 const CONTENT_DIR = path.join(process.cwd(), "src/content/blog");
 
@@ -64,7 +65,8 @@ function readAllPosts(locale: string): BlogPost[] {
         date: data.date || "",
         updated: data.updated || data.date || "",
         tags: data.tags || [],
-        image: data.image || "",
+        // frontmatter 里仍写 /images/blog/<slug>.webp，这里映射到 CDN（见 lib/cdn.ts）
+        image: cdn(data.image || ""),
         readingTime: Math.ceil(stats.minutes).toString(),
         content,
         locale,
@@ -93,7 +95,7 @@ export function getPostBySlug(
     date: data.date || "",
     updated: data.updated || data.date || "",
     tags: data.tags || [],
-    image: data.image || "",
+    image: cdn(data.image || ""),
     readingTime: Math.ceil(stats.minutes).toString(),
     content,
     locale,

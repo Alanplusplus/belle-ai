@@ -1,4 +1,4 @@
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import { useLocale, useTranslations } from "next-intl";
 import { CopyCreditButton } from "@/components/CopyCreditButton";
 import { Link } from "@/i18n/navigation";

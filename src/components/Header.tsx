@@ -151,6 +151,7 @@ export function Header() {
     { href: "/tools/color-quiz", label: t("colorQuiz") },
     { href: "/tools/face-shape-quiz", label: t("faceQuiz") },
     { href: "/tools/undertone-test", label: t("undertoneTest") },
+    { href: "/tools/image-color-picker", label: t("imageColorPicker") },
     { href: "/lookbook", label: t("lookbook") },
     { href: "/transformations", label: t("transformations") },
     { href: "/guides", label: t("guides") },

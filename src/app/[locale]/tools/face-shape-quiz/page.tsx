@@ -8,6 +8,7 @@ import {
 import type { Metadata } from "next";
 import { FaceShapeQuizClient } from "./FaceShapeQuizClient";
 import { ClampedIntro } from "@/components/ClampedIntro";
+import { ExtraMessages } from "@/components/ExtraMessages";
 import { ToolFaq, ToolGuide, ToolRelated, type GuideBlock } from "@/components/ToolPageSections";
 import { FACE_SHAPES, FACE_SHAPE_SLUGS } from "@/lib/face-shape-data";
 import { getTranslations } from "next-intl/server";
@@ -47,6 +48,7 @@ export default async function FaceShapeQuizPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  const messages = (await import(`@/messages/${locale}.json`)).default;
   const t = await getTranslations({ locale, namespace: "faceQuiz" });
   const nav = await getTranslations({ locale, namespace: "nav" });
   const quiz = await getTranslations({ locale, namespace: "quiz" });
@@ -120,7 +122,10 @@ export default async function FaceShapeQuizPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
-      <FaceShapeQuizClient />
+      {/* faceQuiz 命名空间只在这个页面的客户端组件里用，不放进 layout 的全站语言包（见 layout.tsx 的 CLIENT_NAMESPACES） */}
+      <ExtraMessages messages={{ faceQuiz: messages.faceQuiz }}>
+        <FaceShapeQuizClient />
+      </ExtraMessages>
 
       <ClampedIntro text={t("seoIntro")} moreLabel={bt("readMore")} />
       <ToolGuide sections={guideSections} />

@@ -2,7 +2,7 @@ import { notFound } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import type { Metadata } from "next";
 import { routing } from "@/i18n/routing";
 import {

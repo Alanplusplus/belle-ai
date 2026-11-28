@@ -5,7 +5,12 @@
  * <语言>.json（完整 Lookbook）、tiles/*.webp（39 张小图）。
  *
  * 这个文件服务端、客户端都能用（不含 hooks）；读取数据的 hooks 在 demo-report.ts / demo-lookbook.ts。
+ *
+ * 图片（selfie / avatar / tiles 下的 webp）在 OSS 上，经 cdn() 映射成 CDN 地址；
+ * JSON 数据（report.json、<语言>.json）由浏览器 fetch 读取，CDN 域名没有 CORS 头，所以仍是本站同源的 public/demo/ 文件。
  */
+import { cdn } from "./cdn";
+
 export const DEMO_PERSONAS = [
   { id: "p1", season: "soft-autumn" }, // 东亚，暖调
   { id: "p2", season: "soft-summer" }, // 北欧，冷柔
@@ -64,14 +69,20 @@ export function personaSeason(id: DemoPersonaId): string {
   return DEMO_PERSONAS.find((p) => p.id === id)?.season ?? DEMO_PERSONAS[0].season;
 }
 
+/** 人物素材的逻辑路径前缀（本站同源）：直接拿来 fetch JSON 可以；图片要经 personaImage / cdn() 取 CDN 地址 */
 export function personaBase(id: DemoPersonaId): string {
   return `/demo/personas/${id}`;
 }
 
+/** 人物目录下某张图片的 CDN 地址，如 personaImage("p1", "tiles/drape_0.webp") */
+export function personaImage(id: DemoPersonaId, file: string): string {
+  return cdn(`${personaBase(id)}/${file}`);
+}
+
 export function personaPhoto(id: DemoPersonaId): string {
-  return `${personaBase(id)}/selfie.webp`;
+  return personaImage(id, "selfie.webp");
 }
 
 export function personaAvatar(id: DemoPersonaId): string {
-  return `${personaBase(id)}/avatar.webp`;
+  return personaImage(id, "avatar.webp");
 }

@@ -2,7 +2,8 @@ import { getTranslations } from "next-intl/server";
 import { FeatureCta, FeatureHeroActions, getFeatureCtaCopy } from "@/components/FeatureCta";
 import { FeatureHero } from "@/components/FeatureHero";
 import { FeatureWhy } from "@/components/FeatureWhy";
-import Image from "next/image";
+import { cdn } from "@/lib/cdn";
+import Image from "@/components/SiteImage";
 import { ClampedIntro } from "@/components/ClampedIntro";
 import { ToolFaq } from "@/components/ToolPageSections";
 import {
@@ -106,7 +107,7 @@ export default async function StylePersonalityPage({
               <div key={p.key} className="group overflow-hidden rounded-xl border border-border bg-card transition hover:border-primary/40 hover:shadow-lg">
                 <div className="relative aspect-square w-full overflow-hidden">
                   <Image
-                    src={p.image}
+                    src={cdn(p.image)}
                     alt={t(`style${p.key}`)}
                     fill
                     className="object-cover transition duration-300 group-hover:scale-105"

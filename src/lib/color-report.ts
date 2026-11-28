@@ -54,8 +54,11 @@ export interface ColorReportData {
   /** 后端标记：未解锁，个性化字段已被剔除 */
   locked?: boolean;
   prose: Record<string, ReportProse>;
-  /** 以下字段仅解锁后才有 */
+  /** 冷暖交界：第二选择和第一选择分属冷暖两边，换一张照片容易翻到另一边。后端现算，锁定与否都带 */
+  borderline?: boolean;
+  /** 第二选择：解锁后才有；锁定时只有 borderline 为真才带（「介于 A 与 B 之间」要说出 B） */
   runner_up?: SeasonSlug;
+  /** 以下字段仅解锁后才有 */
   scores?: ReportScores;
   hair_looks_dyed?: boolean;
   /** 专属代表色：后端用这个人的评分给本季型 10 个推荐色排的顺序（解锁后才有） */

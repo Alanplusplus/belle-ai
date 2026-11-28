@@ -72,6 +72,7 @@ const STATIC_PAGE_SOURCE: Record<string, string> = {
   "/tools/color-quiz": "src/app/[locale]/tools/color-quiz/page.tsx",
   "/tools/face-shape-quiz": "src/app/[locale]/tools/face-shape-quiz/page.tsx",
   "/tools/undertone-test": "src/app/[locale]/tools/undertone-test/page.tsx",
+  "/tools/image-color-picker": "src/app/[locale]/tools/image-color-picker/page.tsx",
   "/tools/embed": "src/app/[locale]/tools/embed/page.tsx",
   "/color-palette": "src/app/[locale]/color-palette/page.tsx",
   "/ai-color-analysis-accuracy":

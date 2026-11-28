@@ -3,6 +3,7 @@
  * 之前所有文章的 CTA 都指向 /try（默认工具），读「眼镜选择」的人落地后看到的却是通用色彩分析，转化链路断了一环。
  * 这里按文章 slug（各语种相同）判断主题，CTA 直接带 ?type= 预选对应工具。
  */
+import { cdn } from "./cdn";
 import { personaForSeason } from "./demo-personas";
 
 export type ToolType =
@@ -108,7 +109,7 @@ const EXAMPLE_REPORT_FILE: Record<ToolType, string> = {
   celebrity_match: "report_celebrity_season",
 };
 
-/** 该工具的示例报告缩略图（public/images/examples 下，每个 ToolType 一张） */
+/** 该工具的示例报告缩略图（OSS 上 images/examples 下，每个 ToolType 一张）；返回 CDN 绝对地址 */
 export function exampleReportImage(type: ToolType): string {
-  return `/images/examples/${EXAMPLE_REPORT_FILE[type]}.webp`;
+  return cdn(`/images/examples/${EXAMPLE_REPORT_FILE[type]}.webp`);
 }

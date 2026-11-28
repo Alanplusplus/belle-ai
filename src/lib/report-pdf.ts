@@ -12,12 +12,14 @@
  *   横滑卡片展开成多行，前后对比的滑块改成左右并排；按钮、生成进度、占位这些交互元素不进 PDF。
  */
 
+import { IMAGE_CDN_HOST, IMAGE_CDN_PATH_PREFIX } from "./cdn";
 import { isMobileDevice } from "./device";
 
 /** 经 /api/photo 代理的图片：主机 + 路径前缀，要和 api/photo/route.ts 的放行范围一致 */
 const PROXIED_PHOTOS: { host: string; prefix: string }[] = [
   { host: "pic.chibistyle.app", prefix: "/image/upload/" },
   { host: "static.picraft.ai", prefix: "/lookbook/" },
+  { host: IMAGE_CDN_HOST, prefix: IMAGE_CDN_PATH_PREFIX },
 ];
 const PAPER = "#FFFCF8";
 

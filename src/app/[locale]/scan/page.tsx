@@ -72,7 +72,8 @@ export default async function ScanPage({
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(appJsonLd) }} />
-      <ExtraMessages messages={{ scan: messages.scan }}>
+      {/* tryPage：PhoneHandoff / TryOnPanel 用的完整版（layout 里只放了 Header / BlogCtaBanner 用的几个 key） */}
+      <ExtraMessages messages={{ scan: messages.scan, tryPage: messages.tryPage }}>
         <ScanClient locale={locale} />
       </ExtraMessages>
       <ScanContent locale={locale} />

@@ -9,6 +9,7 @@ import {
 import type { Metadata } from "next";
 import { UndertoneTestClient } from "./UndertoneTestClient";
 import { ClampedIntro } from "@/components/ClampedIntro";
+import { ExtraMessages } from "@/components/ExtraMessages";
 import { ToolFaq, ToolGuide, ToolRelated, type GuideBlock } from "@/components/ToolPageSections";
 import { VideoSection } from "@/components/VideoEmbed";
 import { getVideoForTool } from "@/lib/videos";
@@ -50,6 +51,7 @@ export default async function UndertoneTestPage({
 }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const messages = (await import(`@/messages/${locale}.json`)).default;
   const t = await getTranslations({ locale, namespace: "undertoneTest" });
   const nav = await getTranslations({ locale, namespace: "nav" });
   const cq = await getTranslations({ locale, namespace: "colorQuiz" });
@@ -142,6 +144,7 @@ export default async function UndertoneTestPage({
 
   const related = [
     { href: "/tools/color-quiz", label: nav("colorQuiz") },
+    { href: "/tools/image-color-picker", label: nav("imageColorPicker") },
     { href: "/color-analysis", label: nav("colorAnalysisGuide") },
     { href: "/personal-color-analysis", label: nav("colorAnalysis") },
     { href: "/try?type=color_analysis", label: bt("cta.color_analysis.button") },
@@ -154,7 +157,10 @@ export default async function UndertoneTestPage({
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(appJsonLd) }} />
 
-      <UndertoneTestClient />
+      {/* 题干复用 colorQuiz 里的 4 道底调题，所以两个命名空间都要；它们只在这个页面的客户端组件里用，不放进 layout 的全站语言包（见 layout.tsx 的 CLIENT_NAMESPACES） */}
+      <ExtraMessages messages={{ colorQuiz: messages.colorQuiz, undertoneTest: messages.undertoneTest }}>
+        <UndertoneTestClient />
+      </ExtraMessages>
 
       <ClampedIntro text={t("seoIntro")} moreLabel={bt("readMore")} />
       {video && <VideoSection video={video} page="tool:undertone-test" contained />}

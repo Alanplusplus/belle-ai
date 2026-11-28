@@ -1,4 +1,5 @@
 import type { ToolType } from "@/lib/blogTools";
+import { cdn } from "@/lib/cdn";
 
 export interface TransformationExample {
   label: string;
@@ -22,7 +23,7 @@ export interface TransformationType {
   examples: TransformationExample[];
 }
 
-export const TRANSFORMATION_TYPES: TransformationType[] = [
+const RAW_TRANSFORMATION_TYPES: TransformationType[] = [
   {
     slug: "color-analysis",
     name: "Color Analysis",
@@ -423,6 +424,15 @@ export const TRANSFORMATION_TYPES: TransformationType[] = [
     ],
   },
 ];
+
+/**
+ * 对外导出的变身案例：前后对比图已映射到 CDN 地址（上面数据里仍写 /images/transformations/… 逻辑路径，图片在 OSS 上）。
+ * originalBefore / originalAfter 本来就是 pic.chibistyle.app 的永久地址（RSS 用），不用动。
+ */
+export const TRANSFORMATION_TYPES: TransformationType[] = RAW_TRANSFORMATION_TYPES.map((type) => ({
+  ...type,
+  examples: type.examples.map((example) => ({ ...example, before: cdn(example.before), after: cdn(example.after) })),
+}));
 
 export const TRANSFORMATION_SLUGS = TRANSFORMATION_TYPES.map((t) => t.slug);
 

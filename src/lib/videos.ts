@@ -1,4 +1,5 @@
 import { SITE_URL } from "@/lib/constants";
+import { cdn } from "@/lib/cdn";
 
 /**
  * 站内可嵌入的 YouTube 视频注册表。
@@ -154,12 +155,14 @@ export function youtubeWatchUrl(youtubeId: string): string {
 /** schema.org VideoObject；只在视频已发布时调用 */
 export function videoJsonLd(video: VideoEntry) {
   const id = video.youtubeId!;
+  // thumbnail 是逻辑路径（/images/videos/…），实际图片在 CDN 上：已经是绝对地址就不能再拼站点域名
+  const thumbnail = cdn(video.thumbnail);
   return {
     "@context": "https://schema.org",
     "@type": "VideoObject",
     name: video.title,
     description: video.description,
-    thumbnailUrl: [`${SITE_URL}${video.thumbnail}`],
+    thumbnailUrl: [thumbnail.startsWith("http") ? thumbnail : `${SITE_URL}${thumbnail}`],
     uploadDate: `${video.uploadDate}T00:00:00+00:00`,
     duration: isoDuration(video.durationSeconds),
     contentUrl: youtubeWatchUrl(id),

@@ -3,7 +3,7 @@ import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import type { Metadata } from "next";
 import { buildAlternates } from "@/lib/seo";
 import { SINGLE_UNLOCK_ENABLED, SITE_URL } from "@/lib/constants";
@@ -13,6 +13,7 @@ import { VideoCard } from "@/components/VideoEmbed";
 import { getPublishedVideos } from "@/lib/videos";
 import { FunnelLink } from "@/components/FunnelLink";
 import { sampleHref } from "@/lib/blogTools";
+import { cdn } from "@/lib/cdn";
 import { PricedFill } from "@/components/PricedFill";
 
 export async function generateMetadata({
@@ -204,7 +205,7 @@ function HomeContent() {
               >
                 <div className="relative aspect-[3/4] overflow-hidden rounded-2xl border border-border bg-card shadow-md shadow-black/5 transition group-hover:-translate-y-1 group-hover:shadow-xl group-hover:shadow-primary/15">
                   <Image
-                    src={page.image}
+                    src={cdn(page.image)}
                     alt={cp(`${page.key}t`)}
                     fill
                     className="object-cover object-top"
@@ -297,7 +298,7 @@ function HomeContent() {
                 <div className="h-full overflow-hidden rounded-2xl border border-border bg-card transition hover:border-primary/40 hover:shadow-lg">
                   <div className="relative aspect-[4/3]">
                     <Image
-                      src={f.image}
+                      src={cdn(f.image)}
                       alt={t(f.titleKey)}
                       fill
                       className="object-cover transition duration-300 group-hover:scale-105"
@@ -472,7 +473,7 @@ function HeroPreview({
       <div className="absolute bottom-0 left-0 w-[47%] -rotate-[3deg]">
         <div className="relative aspect-[3/4] overflow-hidden rounded-t-full rounded-b-2xl border-[5px] border-white bg-card shadow-xl shadow-primary/20">
           <Image
-            src="/images/showcase/before-color.webp"
+            src={cdn("/images/showcase/before-color.webp")}
             alt={selfieAlt}
             fill
             className="object-cover"

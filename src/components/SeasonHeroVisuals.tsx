@@ -1,8 +1,9 @@
-import Image from "next/image";
+import Image from "@/components/SiteImage";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
+import { cdn } from "@/lib/cdn";
 
-const LOOKBOOK = "/images/lookbook";
+const LOOKBOOK = cdn("/images/lookbook");
 
 /**
  * 子季型页英雄区右侧：一张面料色板平铺照（主图，微微右倾）+ 一张该季型的妆容特写（拱形框，压在左下角）。
