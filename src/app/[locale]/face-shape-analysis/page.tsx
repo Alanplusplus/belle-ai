@@ -4,7 +4,7 @@ import { FeatureCta, FeatureHeroActions, getFeatureCtaCopy } from "@/components/
 import { FeatureHero } from "@/components/FeatureHero";
 import { cdn } from "@/lib/cdn";
 import { FeatureWhy } from "@/components/FeatureWhy";
-import { ToolFaq } from "@/components/ToolPageSections";
+import { ToolFaq, ToolGuide, type GuideBlock } from "@/components/ToolPageSections";
 import {
   buildAlternates,
   buildBreadcrumbJsonLd,
@@ -58,11 +58,42 @@ export default async function FaceShapeAnalysisPage({
   const nt = await getTranslations({ locale, namespace: "nav" });
   const w = await getTranslations({ locale, namespace: "featureWhy" });
 
-  // 页面卖的是发型：先答「脸型会影响发型吗 / 怎么判断 / 准不准」，「哪种脸型最常见」放最后
-  const faqs = [3, 1, 4, 2].map((n) => ({
-    q: t(`faq${n}Q`),
-    a: t(`faq${n}A`),
-  }));
+  // 页面卖的是发型：先答「脸型会影响发型吗 / 怎么判断 / 准不准」，「哪种脸型最常见」放最后；第 5 条起是按搜索问句补的，哪个语种写了就显示
+  const faqs = [3, 1, 4, 2, 5, 6]
+    .filter((n) => t.has(`faq${n}Q`))
+    .map((n) => ({
+      q: t(`faq${n}Q`),
+      a: t(`faq${n}A`),
+    }));
+
+  // 答案块（4 步判断 + 七种脸型特征表）：哪个语种写了就显示；特征描述复用 face.shape<Key>Desc，名称和入口与下方七种脸型一致
+  const guideSections: { title: string; blocks: GuideBlock[] }[] = [];
+  if (t.has("guideStepsTitle")) {
+    guideSections.push({
+      title: t("guideStepsTitle"),
+      blocks: [
+        { type: "steps", items: [1, 2, 3, 4].map((n) => t(`guideStep${n}`)) },
+        {
+          type: "text",
+          paragraphs: [t("guideCompareText")],
+          link: { href: "/tools/face-shape-quiz", label: t("guideQuizLink") },
+        },
+      ],
+    });
+    guideSections.push({
+      title: t("guideShapesTitle"),
+      blocks: [
+        {
+          type: "table",
+          head: [t("guideShapesColShape"), t("guideShapesColLook")],
+          rows: FACE_SHAPES.map((shape) => ({
+            cells: [t(`shape${shape.key}`), t(`shape${shape.key}Desc`)],
+            href: `/face-shape/${shape.key.toLowerCase()}`,
+          })),
+        },
+      ],
+    });
+  }
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -103,6 +134,8 @@ export default async function FaceShapeAnalysisPage({
           <FeatureCta tool="face_shape" copy={cta} from="feature_mid" />
         </div>
       </section>
+
+      <ToolGuide sections={guideSections} />
 
       <ToolFaq title={t("faqTitle")} faqs={faqs} />
 
