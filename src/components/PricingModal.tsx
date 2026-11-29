@@ -229,10 +229,7 @@ export function PricingModal({
   const title = upgradeScene
     ? t("upgradeTitle")
     : creditsScene
-      ? starterOffer
-        ? // 两档并排时标题讲「起步价」（入门包的总价），不再讲每个造型约多少钱：每档的每造型单价在各自卡片里
-          t(creditsForItem ? "ladderTitleItem" : "ladderTitle", { price: starterPrice })
-        : t(creditsForItem ? "creditsTitleItem" : "creditsTitle", creditsText)
+      ? t(creditsForItem ? "creditsTitleItem" : "creditsTitle", creditsText)
       : buyerScene
         ? t("buyerTitle")
         : lockScene
@@ -243,9 +240,7 @@ export function PricingModal({
   const subtitle = upgradeScene
     ? t("upgradeSubtitle")
     : creditsScene
-      ? starterOffer
-        ? t("ladderSubtitle")
-        : t(creditsForItem ? "creditsSubtitleItem" : "creditsSubtitle", creditsText)
+      ? t(creditsForItem ? "creditsSubtitleItem" : "creditsSubtitle", creditsText)
       : buyerScene
         ? t("buyerSubtitle")
         : lockScene
@@ -419,7 +414,8 @@ export function PricingModal({
   );
 
   // 买积分的两档并排：入门包（总价最低，接住「$4.99 觉得贵」的人）+ 加购包（每个造型更便宜，打「更划算」标）。
-  // 两张卡都把「整包总价」写成大字、写在按钮上，每个造型的单价是小字：和只有一档时的写法不同——两档比较时，人先比的是要付多少钱
+  // 写法和只有一档时完全一致：大字讲「每个造型约多少钱」（一个造型 = 1 积分），整包总价写在按钮上、
+  // 按钮下再用正常颜色的一行字说清「一次性付多少、得到多少」，不藏。观察期里弹窗只多了一档，其余呈现方式不变
   const ladderCard = (product: "starter" | "addon") => {
     const starter = product === "starter";
     const credits = starter ? STARTER_CREDITS : ADDON_CREDITS;
@@ -436,29 +432,34 @@ export function PricingModal({
             {t("ladderBadge")}
           </span>
         )}
-        <div className="flex items-baseline justify-between gap-3">
-          <h3 className="text-base font-bold">{t("ladderName", { credits })}</h3>
-          <p className="text-2xl font-bold text-primary">{price}</p>
+        <div className="flex items-start justify-between gap-3">
+          <div className="min-w-0">
+            <h3 className="text-base font-bold">{t("ladderName", { credits })}</h3>
+            <p className="mt-0.5 text-xs text-muted-foreground">{t("creditsLookName")}</p>
+          </div>
+          <p className="whitespace-nowrap text-primary">
+            <span className="mr-1 text-xs font-medium text-muted-foreground">{t("creditsAbout")}</span>
+            <span className="text-3xl font-bold">{per}</span>
+          </p>
         </div>
-        <p className="mt-1 text-xs text-muted-foreground">{t("ladderPer", { perCredit: per })}</p>
         <button
           onClick={() => handleCheckout(product)}
           disabled={loading !== null}
-          className="mt-auto min-h-12 w-full rounded-full bg-primary py-2.5 text-sm font-semibold text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark disabled:opacity-50"
+          className="mt-4 min-h-12 w-full rounded-full bg-primary py-2.5 text-sm font-semibold text-white transition hover:bg-primary-dark disabled:opacity-50"
         >
           {loading === product ? <LoadingDots /> : t("addonCta", { credits, price })}
         </button>
+        <p className="mt-2 text-center text-xs leading-snug text-foreground/80">
+          {t("creditsChargeNote", { perCredit: per, price, credits })}
+        </p>
       </div>
     );
   };
+  // gap-y-5：加购包卡片顶上的「更划算」小标签悬在卡片外，给它留出空间，不贴着上一张卡
   const creditsLadder = (
-    <div>
-      {/* gap-y-5：加购包卡片顶上的「更划算」小标签悬在卡片外，给它留出空间，不贴着上一张卡 */}
-      <div className="grid gap-y-5 sm:grid-cols-2 sm:gap-x-4">
-        {ladderCard("starter")}
-        {ladderCard("addon")}
-      </div>
-      <p className="mt-3 text-center text-xs leading-snug text-foreground/80">{t("ladderNote")}</p>
+    <div className="grid gap-y-5 sm:grid-cols-2 sm:gap-x-4">
+      {ladderCard("starter")}
+      {ladderCard("addon")}
     </div>
   );
 
