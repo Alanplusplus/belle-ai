@@ -3,6 +3,11 @@ import { KIT_RETEST_DAYS, KIT_SPARE_CREDITS } from "./constants";
 
 /** 套装包含的内容（kit 文案里的 key）。价格弹窗和 /pricing 页共用，保证两处说的一样 */
 export const KIT_PERKS = ["perk1", "perk2", "perk3", "perk4", "perk5", "perk6", "perk7"] as const;
+/**
+ * 折叠展示时的顺序：先放和单份报告「拉开差距」的（完整报告、效果挑选、每个造型上脸、10 积分），
+ * PDF / 免费重测 / 扫一扫放后面。价格页和价格弹窗按这个顺序只露出前几条，其余折叠起来，/pricing 的指南和问答里仍有完整说明。
+ */
+export const KIT_PERKS_BY_PRIORITY = ["perk1", "perk2", "perk4", "perk5", "perk3", "perk6", "perk7"] as const;
 /** 文案里的占位符：credits 是买完解锁报告后还能自由使用的积分，days 是免费重测的天数 */
 export const KIT_PERK_VALUES = { credits: KIT_SPARE_CREDITS, days: KIT_RETEST_DAYS } as const;
 

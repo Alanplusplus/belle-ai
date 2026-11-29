@@ -10,9 +10,10 @@ import {
 import { ADDON_CREDITS, CREDIT_PACKS, KIT_CREDITS, KIT_RETEST_DAYS } from "@/lib/constants";
 import { fillTemplate } from "@/lib/fill-template";
 import { resolvePrice } from "@/lib/currency";
-import { KIT_PERKS, KIT_PERK_VALUES } from "@/lib/kit";
+import { KIT_PERKS_BY_PRIORITY, KIT_PERK_VALUES } from "@/lib/kit";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import { PerkList } from "./PerkList";
 import { PricingButtons, PricingViewTracker } from "./PricingButtons";
 import { ExtraMessages } from "@/components/ExtraMessages";
 import { InAppBrowserNotice } from "@/components/InAppBrowserNotice";
@@ -156,8 +157,9 @@ export default async function PricingPage({
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideFaqJsonLd).replace(/</g, "\\u003c") }} />
-      <section className="py-10 sm:py-20">
-        <div className="mx-auto max-w-5xl px-4">
+      <section className="py-8 sm:py-12">
+        {/* 容器放宽到 6xl、套装卡略宽：每条权益少折一行，价格和购买按钮才进得了桌面首屏 */}
+        <div className="mx-auto max-w-6xl px-4">
           <div className="text-center">
             <h1 className="font-serif text-3xl font-bold sm:text-4xl">{t("pageTitle")}</h1>
           </div>
@@ -165,7 +167,7 @@ export default async function PricingPage({
           {/* 内置浏览器里购买记录不会跟随到系统浏览器：提前提示用系统浏览器打开再付款 */}
           <InAppBrowserNotice className="mx-auto mt-6 max-w-xl" />
 
-          <div className="mx-auto mt-10 grid gap-6 pt-3 md:grid-cols-3">
+          <div className="mx-auto mt-8 grid gap-5 pt-3 md:grid-cols-[1fr_1.2fr_1fr] md:gap-6">
             {/* 免费部分：手机上排在最后，不抢首屏；桌面在最左 */}
             <div className="flex flex-col rounded-2xl border border-border bg-card p-6 max-md:order-3 md:order-1">
               <h3 className="text-xl font-bold">{t("freeName")}</h3>
@@ -196,11 +198,13 @@ export default async function PricingPage({
               <div className="mt-4">
                 <span className="text-4xl font-bold text-primary"><LocalPrice spec="kit" /></span>
               </div>
-              <ul className="mt-5 flex-1 space-y-3">
-                {KIT_PERKS.map((key) => (
-                  <Feature key={key} text={t(key, KIT_PERK_VALUES)} />
-                ))}
-              </ul>
+              {/* 桌面露出 4 条、手机 3 条，其余点「+N」展开（完整权益在页面下方的指南和问答里也有） */}
+              <PerkList
+                className="mt-5 flex-1"
+                desktopVisible={4}
+                mobileVisible={3}
+                items={KIT_PERKS_BY_PRIORITY.map((key) => t(key, KIT_PERK_VALUES))}
+              />
               <PricingButtons product="kit" label={<PricedText k="cta" prices={{ price: "kit" }} />} />
               <Link href="/color-analysis" className="mt-3 block text-center text-xs font-medium text-primary hover:underline">
                 {t("kitSeeExample")}
@@ -213,13 +217,20 @@ export default async function PricingPage({
               <p className="mt-1 text-sm text-muted-foreground">{t("addonCardSub")}</p>
               <div className="mt-4">
                 <span className="text-4xl font-bold"><LocalPrice spec="addon" /></span>
+                {/* 整包价格仍是大字；下面一行说清折合每个积分多少钱（一个造型 = 1 积分），按访客币种折算 */}
+                <p className="mt-1 text-sm font-medium text-muted-foreground">
+                  <PricedText k="addonPerCredit" prices={{ perCredit: "addon:perCredit" }} />
+                </p>
               </div>
-              <ul className="mt-5 flex-1 space-y-3">
-                <Feature text={t("addonItem1", { credits: ADDON_CREDITS })} />
-                <Feature text={t("addonItem2")} />
-                <Feature text={t("addonItem3")} />
-              </ul>
-              <p className="mt-5 rounded-lg bg-muted/50 px-3 py-2 text-xs leading-relaxed text-muted-foreground">{t("addonNote")}</p>
+              {/* 桌面三条都显示，手机只留前两条 */}
+              <PerkList
+                className="mt-5 flex-1"
+                desktopVisible={3}
+                mobileVisible={2}
+                items={[t("addonItem1", { credits: ADDON_CREDITS }), t("addonItem2"), t("addonItem3")]}
+              />
+              {/* 「不含完整色彩报告」要让人看见（免得买错），但不必再套一个带底色的框 */}
+              <p className="mt-4 text-xs leading-snug text-muted-foreground">{t("addonNote")}</p>
               <PricingButtons
                 product="addon"
                 variant="outline"

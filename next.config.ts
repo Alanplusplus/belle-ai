@@ -19,6 +19,8 @@ const AUTH_SESSION_COOKIES = [
 ];
 
 const nextConfig: NextConfig = {
+  // 不让 `next dev` 在检测到 AI 编码工具时自动生成 / 改写 AGENTS.md（每次启动都会产生一份无关的 git 改动）
+  agentRules: false,
   images: {
     // 手机流量为主：优先给支持的浏览器 AVIF / WebP，比 JPEG/PNG 小很多
     formats: ["image/avif", "image/webp"],

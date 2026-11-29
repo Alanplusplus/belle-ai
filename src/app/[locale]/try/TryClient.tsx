@@ -29,11 +29,12 @@ import {
   SHARE_BUTTONS_ENABLED,
   tagShareLink,
 } from "@/lib/shareLink";
-import { SITE_URL, ADDON_CREDITS, SINGLE_UNLOCK_ENABLED, UPGRADE_TOPUP_ENABLED, packCreditsFor } from "@/lib/constants";
+import { SITE_URL, ADDON_CREDITS, SINGLE_UNLOCK_ENABLED, UPGRADE_TOPUP_ENABLED, packCreditsFor, type ProductKey } from "@/lib/constants";
 import { formatRetestDate, isCreditsOnlyType, isKitHeroType, remainingFor } from "@/lib/kit";
 import { usePrices } from "@/lib/usePrices";
 import { trackEvent, trackCheckoutEvent, trackFeedbackSubmitted, saveReportFeedback } from "@/lib/analytics";
-import { consumeCheckoutContext } from "@/lib/checkout";
+import { consumeCheckoutContext, startCheckout } from "@/lib/checkout";
+import { detectInAppBrowser } from "@/lib/inAppBrowser";
 import { prepareImageForUpload, snapshotFile, IMAGE_TOO_LARGE, IMAGE_UNREADABLE, IMAGE_UNSUPPORTED } from "@/lib/imageUpload";
 import { isMobileDevice, copyText, nativeShare, openShareWindow } from "@/lib/device";
 import { RESULT_READY_EVENT } from "@/lib/google-signin";
@@ -2906,6 +2907,9 @@ export function TryClient({
                   tKit={tKit}
                   type={analysisType}
                   hasPurchased={userCredits?.hasPurchased ?? false}
+                  source="no_quota_generate"
+                  packCredits={userCredits?.pack ?? 0}
+                  reportCredits={userCredits?.report ?? 0}
                   onViewPlans={() => openPricing("no_quota_generate", null, null, { intent: analysisType === "color_analysis" ? "report" : "credits" })}
                 />
               </div>
@@ -3055,6 +3059,9 @@ export function TryClient({
                 tKit={tKit}
                 type={analysisType}
                 hasPurchased={userCredits?.hasPurchased ?? false}
+                source="no_quota_result"
+                packCredits={userCredits?.pack ?? 0}
+                reportCredits={userCredits?.report ?? 0}
                 onViewPlans={() => openPricing("no_quota_result", null, null, { intent: analysisType === "color_analysis" ? "report" : "credits" })}
               />
             </div>
@@ -3604,6 +3611,9 @@ function NoQuotaCard({
   tKit,
   type,
   hasPurchased = false,
+  source,
+  packCredits = 0,
+  reportCredits = 0,
   onViewPlans,
 }: {
   t: (key: string, values?: Record<string, string | number>) => string;
@@ -3612,52 +3622,112 @@ function NoQuotaCard({
   /** 当前分析类型：色彩分析用的是报告额度，不是积分，老顾客也要重新买套装，文案要分开说 */
   type: string;
   hasPurchased?: boolean;
+  /** 卡片出现的位置（no_quota_generate / no_quota_result），用于结算归因 */
+  source: string;
+  /** 当前积分余额 / 报告额度：直接结算时带上，支付返回后据此判断是否到账 */
+  packCredits?: number;
+  reportCredits?: number;
+  /** 打开付费弹窗（没买过的人在这里选方案；买过的人直达结算失败时也回到这里） */
   onViewPlans: () => void;
 }) {
   const { money } = usePrices();
+  const locale = useLocale();
+  const tPricing = useTranslations("pricing");
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState(false);
+  // 直达结算失败过一次：之后再点就打开弹窗，让用户看到完整的方案和提示，而不是反复撞同一个错误
+  const [directFailed, setDirectFailed] = useState(false);
   useEffect(() => {
     // 只在卡片出现时上报一次
     trackEvent("quota_wall_shown");
   }, []);
 
+  // 色彩分析用报告额度（只能买套装 / 单份），其余类型用积分（买加购包）；按钮和弹窗首屏必须是同一个商品，
+  // 这个判断要和调用方传给 openPricing 的 intent 保持一致
+  const creditsIntent = type !== "color_analysis";
   // 买过的人：色彩分析要再买套装（积分不能做色彩分析），其余类型再买加购包
-  const buyerNeedsKit = hasPurchased && type === "color_analysis";
-  const buyerNeedsCredits = hasPurchased && !buyerNeedsKit;
+  const buyerNeedsKit = hasPurchased && !creditsIntent;
+  const buyerNeedsCredits = hasPurchased && creditsIntent;
   // 虚拟试穿从来没有免费次数：没买过的人看到的不是「额度用完了」，而是「试穿要用积分」
-  const tryOnNeedsKit = !hasPurchased && type === "scan_tryon";
+  const tryOnNeedsCredits = !hasPurchased && type === "scan_tryon";
+  // 没买过、其他工具的免费次数用完：同样是花积分继续（弹窗首屏就是加购包），文案和按钮跟着讲积分
+  const otherNeedsCredits = !hasPurchased && creditsIntent && type !== "scan_tryon";
   // 还没付过费、要继续做色彩分析：主按钮标低价的单份报告，套装只在下面提一句（点开弹窗两个都能选）
   const singleOffer = SINGLE_UNLOCK_ENABLED && !hasPurchased && type === "color_analysis";
+  const creditsValues = { perCredit: money("addon:perCredit"), credits: ADDON_CREDITS, price: money("addon") };
+
+  // 买过的人要买什么没有悬念（点哪里都是同一件商品），不用再进弹窗选一次：直接去结算页。
+  // 没买过的人要在单份 / 套装 / 积分之间做选择，弹窗是真正在说服，保留
+  const directProduct: ProductKey | null = hasPurchased ? (creditsIntent ? "addon" : "kit") : null;
+
+  const handlePay = async () => {
+    trackEvent("quota_wall_option_click", { option: "pay" });
+    // 内置浏览器要先走「保存购买」填邮箱那一步，这一步在弹窗里：交给弹窗
+    if (!directProduct || directFailed || detectInAppBrowser()) {
+      onViewPlans();
+      return;
+    }
+    trackEvent("pricing_modal_cta_clicked", { product: directProduct, source, placement: "quota_card" });
+    setLoading(true);
+    setError(false);
+    try {
+      await startCheckout({
+        product: directProduct,
+        source: `quota_card:${source}`,
+        locale,
+        packBefore: packCredits,
+        reportBefore: reportCredits,
+        onRestore: () => setLoading(false),
+      });
+      // 成功后页面会整页跳转到支付页，保持 loading 状态
+    } catch {
+      setError(true);
+      setDirectFailed(true);
+      setLoading(false);
+    }
+  };
 
   return (
     <div className="rounded-2xl border border-amber-200 bg-gradient-to-br from-amber-50 to-orange-50 p-6 text-center">
       <p className="text-lg font-semibold text-amber-900">
-        {buyerNeedsKit ? tKit("noQuotaReportTitle") : buyerNeedsCredits ? tKit("noQuotaBuyerTitle") : tryOnNeedsKit ? tKit("noQuotaTryOnTitle") : t("noQuotaTitle")}
+        {buyerNeedsKit ? tKit("noQuotaReportTitle") : buyerNeedsCredits ? tKit("noQuotaBuyerTitle") : tryOnNeedsCredits ? tKit("noQuotaTryOnTitle") : t("noQuotaTitle")}
       </p>
       <p className="mt-1 text-sm text-amber-700">
         {buyerNeedsKit
           ? tKit("noQuotaReportDesc")
           : buyerNeedsCredits
             ? tKit("noQuotaBuyerDesc")
-            : tryOnNeedsKit
-              ? tKit("noQuotaTryOnDesc")
-              : singleOffer
-                ? tKit("noQuotaSingleDesc", { price: money("single") })
-                : tKit("noQuotaDesc")}
+            : tryOnNeedsCredits
+              ? tKit("noQuotaTryOnDesc", creditsValues)
+              : otherNeedsCredits
+                ? tKit("noQuotaCreditsDesc", creditsValues)
+                : singleOffer
+                  ? tKit("noQuotaSingleDesc", { price: money("single") })
+                  : tKit("noQuotaDesc")}
       </p>
       <div className="mx-auto mt-4 flex max-w-sm flex-col gap-2.5">
         <button
-          onClick={() => {
-            trackEvent("quota_wall_option_click", { option: "pay" });
-            onViewPlans();
-          }}
-          className="inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-primary to-primary-dark px-6 py-2.5 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:shadow-xl"
+          type="button"
+          onClick={handlePay}
+          disabled={loading}
+          className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-gradient-to-r from-primary to-primary-dark px-6 py-2.5 text-sm font-semibold text-white shadow-lg shadow-primary/30 transition hover:shadow-xl disabled:opacity-60"
         >
-          {buyerNeedsCredits
-            ? tKit("addonCta", { credits: ADDON_CREDITS, price: money("addon") })
-            : singleOffer
-              ? tKit("singleCta", { price: money("single") })
-              : tKit("cta", { price: money("kit") })}
+          {loading ? (
+            <Spinner />
+          ) : creditsIntent ? (
+            tKit("addonCta", { credits: ADDON_CREDITS, price: money("addon") })
+          ) : singleOffer ? (
+            tKit("singleCta", { price: money("single") })
+          ) : (
+            tKit("cta", { price: money("kit") })
+          )}
         </button>
+        {directProduct && <p className="text-xs text-amber-700">{tKit("quotaCardAssure")}</p>}
+        {error && (
+          <p role="alert" className="text-xs text-red-600">
+            {tPricing("checkoutError")}
+          </p>
+        )}
         {singleOffer && <p className="text-xs text-amber-700">{tKit("noQuotaKitHint", { price: money("kit") })}</p>}
       </div>
     </div>
