@@ -64,9 +64,12 @@ export default async function GlassesAnalysisPage({
     .map((n) => ({ q: t(`faq${n}Q`), a: t(`faq${n}A`) }));
 
   // 答案块（按脸型选镜框对照表）：哪个语种写了就显示；内容读 face-shape-data 里的 glassesFrames，和 /face-shape/* 页面一致
+  // 镜框描述优先用 messages 里 fs.<slug>.glassBest*/glassAvoid*（与 /face-shape/* 同一份译文），缺了才退回英文
   const guideSections: { title: string; blocks: GuideBlock[] }[] = [];
   if (t.has("guideTitle")) {
     const fc = await getTranslations({ locale, namespace: "face" });
+    const fsAll = await getTranslations({ locale, namespace: "fs" });
+    const pick = (key: string, fallback: string) => (fsAll.has(key) ? fsAll(key) : fallback);
     guideSections.push({
       title: t("guideTitle"),
       blocks: [
@@ -80,8 +83,11 @@ export default async function GlassesAnalysisPage({
             return {
               cells: [
                 fc.has(key) ? fc(key) : data.name,
-                data.glassesFrames.best.slice(0, 2).join(" · "),
-                data.glassesFrames.avoid[0],
+                data.glassesFrames.best
+                  .slice(0, 2)
+                  .map((f, i) => pick(`${slug}.glassBest${i}`, f))
+                  .join(" · "),
+                pick(`${slug}.glassAvoid0`, data.glassesFrames.avoid[0]),
               ],
               href: `/face-shape/${slug}`,
             };
