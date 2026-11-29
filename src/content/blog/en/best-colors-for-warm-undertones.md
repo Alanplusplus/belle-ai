@@ -2,7 +2,7 @@
 title: "15 Best Colors for Warm Undertones (2026)"
 description: "The best shades for warm undertones in clothing, makeup & hair. Curated picks for golden, peachy and olive skin. Free AI color tool included."
 date: "2026-07-28"
-updated: "2026-11-12"
+updated: "2026-11-29"
 tags: ["warm undertone", "warm skin tone", "color palette", "style guide", "fashion"]
 image: "/images/blog/best-colors-for-warm-undertones.webp"
 ---
@@ -34,6 +34,23 @@ Wear a cool blue-based color instead, and the opposite occurs. The blue light re
 - You tan easily and rarely burn bright red
 - The warm side of a white vs. cream drape looks better on you
 - People describe your complexion as "golden," "honey," or "peachy"
+
+---
+
+## Warm Undertone Colors at a Glance
+
+**Warm undertone colors** are shades built on a yellow, golden, orange or red base. This table sums up what suits warm undertones and what to skip or soften; the sections below go through each category in detail. Not sure you are warm? Take the [free undertone test](/tools/undertone-test) first.
+
+| Category | Colors that suit warm undertones | Skip or soften |
+|---|---|---|
+| Neutrals | Cream, ivory, camel, chocolate brown, warm taupe | Bright white, cool gray |
+| Reds & oranges | Coral, tomato red, terracotta, rust, burnt orange | Blue-red, wine, fuchsia, berry |
+| Yellows & golds | Mustard, honey, saffron, marigold, golden yellow | Rarely a problem; favor golden over icy shades |
+| Greens | Olive, moss, warm sage, khaki, forest green | Mint, emerald, icy green |
+| Blues | Teal, turquoise, warm navy, peacock blue, petrol blue | Icy blue, powder blue, cobalt, periwinkle |
+| Pinks | Peach, salmon, coral pink, apricot, warm rose | Fuchsia, hot pink, mauve, dusty rose |
+| Purples | Warm plum, eggplant, red-violet, warm orchid | Cool, blue-based violets; keep purple as an accent |
+| Metals | Yellow gold, rose gold, brass, copper, bronze | Silver, platinum |
 
 ---
 

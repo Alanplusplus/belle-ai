@@ -2,6 +2,7 @@
 title: "Die besten Farben für warme Untertöne: Ihr kompletter Styling-Ratgeber (2026)"
 description: "Die 15 besten Farben für warme Untertöne — Kleidung, Make-up & Haarfarbe. Empfehlungen für goldene, pfirsich- und olivfarbene Hauttöne. Kostenloses KI-Tool."
 date: "2026-07-28"
+updated: "2026-11-29"
 tags: ["warmer Unterton", "warme Haut", "Farbpalette", "Styling-Ratgeber", "Mode"]
 image: "/images/blog/best-colors-for-warm-undertones.webp"
 ---
@@ -31,6 +32,23 @@ Tragen Sie stattdessen eine kühle, blau-basierte Farbe, tritt das Gegenteil ein
 - Sie sich leicht bräunen und selten knallrot verbrennen
 - Die warme Seite eines Weiß- vs. Creme-Drapierens besser zu Ihnen passt
 - Menschen Ihren Teint als „golden“, „honigfarben“ oder „pfirsichfarben“ beschreiben
+
+---
+
+## Farben für warme Untertöne auf einen Blick
+
+**Die passenden Farben für warme Untertöne** basieren auf einem gelben, goldenen, orangen oder roten Grundton. Die Tabelle fasst zusammen, was zu warmen Untertönen passt und was Sie meiden oder abmildern sollten; die Abschnitte danach gehen jede Kategorie im Detail durch. Unsicher, ob Sie warm sind? Machen Sie zuerst den [kostenlosen Unterton-Test](/tools/undertone-test).
+
+| Kategorie | Passende Farben für warme Untertöne | Meiden oder abmildern |
+|---|---|---|
+| Neutraltöne | Creme, Elfenbein, Kamel, Schokoladenbraun, warmes Taupe | Knalliges Weiß, kühles Grau |
+| Rot & Orange | Koralle, Tomatenrot, Terracotta, Rost, gebranntes Orange | Blau-Rot, Weinrot, Fuchsia, Beere |
+| Gelb & Gold | Senf, Honig, Safran, Ringelblume, Goldgelb | Selten ein Problem; lieber goldene als eisige Töne |
+| Grün | Olivgrün, Moos, warmes Salbeigrün, Khaki, Waldgrün | Minze, Smaragd, eisiges Grün |
+| Blau | Petrol, Türkis, warmes Marineblau, Pfauenblau | Eisblau, Puderblau, Kobalt, Flieder |
+| Rosa | Pfirsich, Lachs, Korallenrosa, Aprikose, warmes Rose | Fuchsia, Knallrosa, Mauve, staubiges Rosa |
+| Lila | Warme Pflaume, Aubergine, Rot-Violett, warme Orchidee | Kühle Violetttöne mit Blauanteil; Lila nur als Akzent |
+| Metalle | Gelbgold, Roségold, Messing, Kupfer, Bronze | Silber, Platin |
 
 ---
 

@@ -2,6 +2,7 @@
 title: "Les meilleures couleurs pour les sous-tons chauds : votre guide de style complet (2026)"
 description: "Les 15 meilleures teintes pour les sous-tons chauds — vêtements, maquillage et cheveux. Sélection pour peaux dorées, pêche et olive. Outil IA gratuit inclus."
 date: "2026-07-28"
+updated: "2026-11-29"
 tags: ["sous-ton chaud", "peau chaude", "palette de couleurs", "guide de style", "mode"]
 image: "/images/blog/best-colors-for-warm-undertones.webp"
 ---
@@ -31,6 +32,23 @@ Portez plutôt une couleur à base bleue froide, et l'inverse se produit. La lum
 - Vous bronzez facilement et brûlez rarement en rouge vif
 - Le côté chaud d'un test blanc vs. crème vous va mieux
 - Les gens décrivent votre teint comme « doré », « miel » ou « pêche »
+
+---
+
+## Les couleurs pour sous-tons chauds en un coup d'œil
+
+**Les couleurs pour sous-tons chauds** reposent sur une base jaune, dorée, orangée ou rouge. Ce tableau résume ce qui vous va et ce qu'il vaut mieux éviter ou adoucir ; les sections suivantes détaillent chaque catégorie. Pas sûre d'avoir un sous-ton chaud ? Faites d'abord le [test de sous-ton gratuit](/tools/undertone-test).
+
+| Catégorie | Couleurs qui vont aux sous-tons chauds | À éviter ou adoucir |
+|---|---|---|
+| Neutres | Crème, ivoire, camel, marron chocolat, taupe chaud | Blanc éclatant, gris froid |
+| Rouges et oranges | Corail, rouge tomate, terre cuite, rouille, orange brûlé | Rouge bleuté, bordeaux, fuchsia, baie |
+| Jaunes et ors | Moutarde, miel, safran, souci, jaune doré | Rarement un souci ; préférez les tons dorés aux tons glacés |
+| Verts | Vert olive, mousse, sauge chaude, kaki, vert forêt | Menthe, émeraude, vert glacé |
+| Bleus | Bleu-vert, turquoise, bleu marine chaud, bleu paon, bleu pétrole | Bleu glacé, bleu poudre, cobalt, pervenche |
+| Roses | Pêche, saumon, rose corail, abricot, rose chaud | Fuchsia, rose vif, mauve, rose poussiéreux |
+| Violets | Prune chaud, aubergine, rouge-violet, orchidée chaude | Violets froids à base bleue ; le violet en simple accent |
+| Métaux | Or jaune, or rose, laiton, cuivre, bronze | Argent, platine |
 
 ---
 

@@ -2,6 +2,7 @@
 title: "Sıcak Alt Tonlar İçin En İyi Renkler: Kapsamlı Stil Rehberiniz (2026)"
 description: "Sıcak alt ton için en iyi 15 renk — giyim, makyaj ve saç rengi. Altın, şeftali ve zeytin tonlu ciltler için özel seçim. Ücretsiz AI renk aracı."
 date: "2026-07-28"
+updated: "2026-11-29"
 tags: ["sıcak alt ton", "sıcak cilt", "renk paleti", "stil rehberi", "moda"]
 image: "/images/blog/best-colors-for-warm-undertones.webp"
 ---
@@ -31,6 +32,23 @@ Bunun yerine mavi bazlı soğuk bir renk giyerseniz tersi olur. Kumaştan yansı
 - Kolay bronzlaşıyor ve nadiren kıpkırmızı yanıyorsanız
 - Beyaz ve krem arasındaki sıcak taraf size daha iyi yakışıyorsa
 - Teniniz "altın", "bal" veya "şeftali" olarak tanımlanıyorsa
+
+---
+
+## Sıcak Alt Ton Renkleri Bir Bakışta
+
+**Sıcak alt ton renkleri**, sarı, altın, turuncu veya kırmızı bir tabana dayanan tonlardır. Aşağıdaki tablo sıcak alt tonlara neyin yakıştığını, neyden kaçınmanız veya neyi yumuşatmanız gerektiğini özetler; sonraki bölümler her kategoriyi ayrıntılı işler. Sıcak olup olmadığınızdan emin değilseniz önce [ücretsiz alt ton testini](/tools/undertone-test) yapın.
+
+| Kategori | Sıcak alt tonlara yakışan renkler | Kaçının veya yumuşatın |
+|---|---|---|
+| Nötrler | Krem, fildişi, deve tüyü, çikolata kahverengisi, sıcak taupe | Parlak beyaz, soğuk gri |
+| Kırmızılar ve turuncular | Mercan, domates kırmızısı, terracotta, pas, yanık turuncu | Mavi-kırmızı, şarap, fuşya, böğürtlen |
+| Sarılar ve altınlar | Hardal, bal, safran, kadife çiçeği, altın sarısı | Nadiren sorun olur; buz tonları yerine altın tonları seçin |
+| Yeşiller | Zeytin yeşili, yosun, sıcak adaçayı, haki, orman yeşili | Nane, zümrüt, buz yeşili |
+| Maviler | Teal, turkuaz, sıcak lacivert, tavus mavisi, petrol mavisi | Buz mavisi, pudra mavisi, kobalt, çalar çiçeği |
+| Pembeler | Şeftali, somon, mercan pembe, kayısı, sıcak gül | Fuşya, hot pink, mauve, tozlu gül |
+| Morlar | Sıcak erik, patlıcan, kırmızı-mor, sıcak orkide | Mavi bazlı soğuk morlar; mor yalnızca vurgu olarak |
+| Metaller | Sarı altın, rose gold, pirinç, bakır, bronz | Gümüş, platin |
 
 ---
 

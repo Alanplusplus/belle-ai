@@ -2,6 +2,7 @@
 title: "Los mejores colores para subtonos cálidos: tu guía de estilo completa (2026)"
 description: "Los 15 mejores tonos para subtonos cálidos: ropa, maquillaje y cabello. Pieles doradas y oliva. Herramienta de color con IA gratis."
 date: "2026-07-28"
+updated: "2026-11-29"
 tags: ["subtono cálido", "piel cálida", "paleta de colores", "guía de estilo", "moda"]
 image: "/images/blog/best-colors-for-warm-undertones.webp"
 ---
@@ -31,6 +32,23 @@ Si llevas un color con base azul fría, ocurre lo contrario. La luz azul que ref
 - Te bronceas fácilmente y rara vez te quemas en rojo intenso
 - El lado cálido de una prueba blanco vs. crema te queda mejor
 - La gente describe tu tez como "dorada", "miel" o "melocotón"
+
+---
+
+## Colores para subtonos cálidos de un vistazo
+
+**Los colores para subtonos cálidos** son los que tienen una base amarilla, dorada, anaranjada o roja. Esta tabla resume qué te favorece y qué conviene evitar o suavizar; las secciones siguientes recorren cada categoría con detalle. Si dudas de que tu subtono sea cálido, haz primero el [test gratuito de subtono](/tools/undertone-test).
+
+| Categoría | Colores que favorecen a los subtonos cálidos | Evitar o suavizar |
+|---|---|---|
+| Neutros | Crema, marfil, camel, marrón chocolate, topo cálido | Blanco brillante, gris frío |
+| Rojos y naranjas | Coral, rojo tomate, terracota, óxido, naranja quemado | Rojo azulado, vino, fucsia, baya |
+| Amarillos y dorados | Mostaza, miel, azafrán, caléndula, amarillo dorado | Rara vez dan problemas; mejor dorados que helados |
+| Verdes | Verde oliva, musgo, salvia cálida, caqui, verde bosque | Menta, esmeralda, verde helado |
+| Azules | Verde azulado, turquesa, azul marino cálido, azul pavo real, azul petróleo | Azul helado, azul polvo, cobalto, lila |
+| Rosas | Melocotón, salmón, rosa coral, albaricoque, rosa cálido | Fucsia, rosa intenso, malva, rosa empolvado |
+| Morados | Ciruela cálida, berenjena, rojo-violeta, orquídea cálida | Violetas fríos de base azul; el morado, solo como acento |
+| Metales | Oro amarillo, oro rosa, latón, cobre, bronce | Plata, platino |
 
 ---
 
