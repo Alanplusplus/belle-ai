@@ -249,7 +249,7 @@ export function ReportPanel({
                 [0, 1, 2, 3].map((i) => (
                   <img
                     key={i}
-                    src={personaImage(personaForSeason(data.season), `tiles/drape_${i}.webp`)}
+                    src={personaImage(personaForSeason(data.season), `tiles/drape_v2_${i}.webp`)}
                     alt=""
                     loading="lazy"
                     className="h-full w-full object-cover object-top"

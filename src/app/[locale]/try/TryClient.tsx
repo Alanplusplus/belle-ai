@@ -29,7 +29,16 @@ import {
   SHARE_BUTTONS_ENABLED,
   tagShareLink,
 } from "@/lib/shareLink";
-import { SITE_URL, ADDON_CREDITS, SINGLE_UNLOCK_ENABLED, UPGRADE_TOPUP_ENABLED, packCreditsFor, type ProductKey } from "@/lib/constants";
+import {
+  SITE_URL,
+  ADDON_CREDITS,
+  SINGLE_UNLOCK_ENABLED,
+  STARTER_CREDITS,
+  STARTER_PACK_ENABLED,
+  UPGRADE_TOPUP_ENABLED,
+  packCreditsFor,
+  type ProductKey,
+} from "@/lib/constants";
 import { formatRetestDate, isCreditsOnlyType, isKitHeroType, remainingFor } from "@/lib/kit";
 import { usePrices } from "@/lib/usePrices";
 import { trackEvent, trackCheckoutEvent, trackFeedbackSubmitted, saveReportFeedback } from "@/lib/analytics";
@@ -3654,7 +3663,11 @@ function NoQuotaCard({
   const otherNeedsCredits = !hasPurchased && creditsIntent && type !== "scan_tryon";
   // 还没付过费、要继续做色彩分析：主按钮标低价的单份报告，套装只在下面提一句（点开弹窗两个都能选）
   const singleOffer = SINGLE_UNLOCK_ENABLED && !hasPurchased && type === "color_analysis";
-  const creditsValues = { perCredit: money("addon:perCredit"), credits: ADDON_CREDITS, price: money("addon") };
+  // 没买过的人点这张卡是进弹窗（里面入门包 + 加购包两档并排），卡片上写起步价（入门包）；买过的人直接去买加购包，价格口径不变
+  const starterFirst = STARTER_PACK_ENABLED && creditsIntent && !hasPurchased;
+  const creditsValues = starterFirst
+    ? { perCredit: money("starter:perCredit"), credits: STARTER_CREDITS, price: money("starter") }
+    : { perCredit: money("addon:perCredit"), credits: ADDON_CREDITS, price: money("addon") };
 
   // 买过的人要买什么没有悬念（点哪里都是同一件商品），不用再进弹窗选一次：直接去结算页。
   // 没买过的人要在单份 / 套装 / 积分之间做选择，弹窗是真正在说服，保留
@@ -3715,7 +3728,7 @@ function NoQuotaCard({
           {loading ? (
             <Spinner />
           ) : creditsIntent ? (
-            tKit("addonCta", { credits: ADDON_CREDITS, price: money("addon") })
+            tKit("addonCta", { credits: creditsValues.credits, price: creditsValues.price })
           ) : singleOffer ? (
             tKit("singleCta", { price: money("single") })
           ) : (

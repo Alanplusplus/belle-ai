@@ -57,6 +57,8 @@ export interface LookbookItem {
   note?: string;
   verdict?: LookbookVerdict;
   hex?: string;
+  /** 色彩试穿的对比主图：title / hex 是左边最适合的颜色（verdict 为 best），vs 是右边要避开的颜色 */
+  vs?: { title: string; hex: string };
   chips?: LookbookChip[];
   occasion?: string;
   group?: "metal" | "earring";
@@ -71,6 +73,8 @@ export interface LookbookItem {
 export interface LookbookTile {
   url: string | null;
   locked: boolean;
+  /** 色彩试穿对比主图左右画反了（左边是避开色）：「最佳 / 避开」标签左右互换 */
+  flip?: boolean;
 }
 
 export type LookbookSheetStatus = "success" | "processing" | "pending" | "failed" | "locked" | "skipped";
@@ -85,6 +89,8 @@ export interface LookbookSheet {
   regen?: "processing" | "failed" | null;
   /** 这张图还能重新生成几次 */
   rerolls_left?: number;
+  /** 色彩试穿新版：tiles[0] / items[0] 是对比主图（最适合 | 要避开，在 6 格网格上方全宽展示），tiles[1..6] 才是网格里的 6 张单色；旧版和示例没有这个字段 */
+  hero?: boolean;
   /** 独立工具、账号第一次体验：免费送的第 1 张（ready 已出 / processing 还在出）。其余格子仍是付费占位，status 保持 locked */
   free?: "ready" | "processing";
 }

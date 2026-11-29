@@ -4,7 +4,15 @@ import { useEffect, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { trackEvent } from "@/lib/analytics";
 import { startCheckout } from "@/lib/checkout";
-import { ADDON_CREDITS, SINGLE_BONUS_CREDITS, SINGLE_UNLOCK_ENABLED, UPGRADE_TOPUP_ENABLED, type ProductKey } from "@/lib/constants";
+import {
+  ADDON_CREDITS,
+  SINGLE_BONUS_CREDITS,
+  SINGLE_UNLOCK_ENABLED,
+  STARTER_CREDITS,
+  STARTER_PACK_ENABLED,
+  UPGRADE_TOPUP_ENABLED,
+  type ProductKey,
+} from "@/lib/constants";
 import { KIT_PERKS_BY_PRIORITY, KIT_PERK_VALUES } from "@/lib/kit";
 import {
   FREE_COLOR_COUNT,
@@ -53,13 +61,14 @@ interface Props {
 
 /**
  * 弹窗首屏主推的方案，给埋点和退出调查的 offer 字段用：
- * 买积分的场景（试戴 / 积分角标 / 老顾客的额度墙）首屏是加购包 addon；升级场景是升级包或套装；
+ * 买积分的场景（试戴 / 积分角标 / 老顾客的额度墙）首屏是加购包 addon；明确要买积分（intent = credits）且打开了入门包时
+ * 是入门包 + 加购包两档并排（starter+addon），退出调查里据此区分「有入门包之前 / 之后」的价格抱怨；升级场景是升级包或套装；
  * 其余看单份入口是否真的展示（和下面的 singleOffer 同一套条件）。
  */
 function offerLabelFor(source: string, intent: Props["intent"], hasPurchased: boolean, upgradeTopup: boolean): string {
   if (source === "lookbook_upgrade") return UPGRADE_TOPUP_ENABLED && upgradeTopup ? "upgrade" : "kit";
   const creditsFirst = intent ? intent === "credits" : hasPurchased;
-  if (creditsFirst) return "addon";
+  if (creditsFirst) return STARTER_PACK_ENABLED && intent === "credits" ? "starter+addon" : "addon";
   return SINGLE_UNLOCK_ENABLED && !hasPurchased ? "single+kit" : "kit";
 }
 
@@ -208,6 +217,9 @@ export function PricingModal({
   const kitPrice = money("kit");
   const addonPrice = money("addon");
   const singlePrice = money("single");
+  // 入门包：只在明确要买积分的场景（试戴 / 积分角标）和加购包并排；买色彩报告的弹窗不出现，也不影响老顾客买报告
+  const starterOffer = STARTER_PACK_ENABLED && creditsScene && buyerFirst;
+  const starterPrice = money("starter");
   // 积分弹窗：每个造型只花 1 积分，折算下来约 4.99 / 10 ≈ 0.5。大字讲「这一个」的单价，
   // 但扣款的总价（整包 10 积分）始终写在按钮、按钮下的说明和副标题里，不藏。
   const perCredit = money("addon:perCredit");
@@ -217,7 +229,10 @@ export function PricingModal({
   const title = upgradeScene
     ? t("upgradeTitle")
     : creditsScene
-      ? t(creditsForItem ? "creditsTitleItem" : "creditsTitle", creditsText)
+      ? starterOffer
+        ? // 两档并排时标题讲「起步价」（入门包的总价），不再讲每个造型约多少钱：每档的每造型单价在各自卡片里
+          t(creditsForItem ? "ladderTitleItem" : "ladderTitle", { price: starterPrice })
+        : t(creditsForItem ? "creditsTitleItem" : "creditsTitle", creditsText)
       : buyerScene
         ? t("buyerTitle")
         : lockScene
@@ -228,7 +243,9 @@ export function PricingModal({
   const subtitle = upgradeScene
     ? t("upgradeSubtitle")
     : creditsScene
-      ? t(creditsForItem ? "creditsSubtitleItem" : "creditsSubtitle", creditsText)
+      ? starterOffer
+        ? t("ladderSubtitle")
+        : t(creditsForItem ? "creditsSubtitleItem" : "creditsSubtitle", creditsText)
       : buyerScene
         ? t("buyerSubtitle")
         : lockScene
@@ -401,6 +418,50 @@ export function PricingModal({
     </div>
   );
 
+  // 买积分的两档并排：入门包（总价最低，接住「$4.99 觉得贵」的人）+ 加购包（每个造型更便宜，打「更划算」标）。
+  // 两张卡都把「整包总价」写成大字、写在按钮上，每个造型的单价是小字：和只有一档时的写法不同——两档比较时，人先比的是要付多少钱
+  const ladderCard = (product: "starter" | "addon") => {
+    const starter = product === "starter";
+    const credits = starter ? STARTER_CREDITS : ADDON_CREDITS;
+    const price = starter ? starterPrice : addonPrice;
+    const per = starter ? money("starter:perCredit") : perCredit;
+    return (
+      <div
+        className={`relative flex h-full flex-col rounded-xl bg-card p-4 ${
+          starter ? "border border-primary/40 shadow-sm" : "border-2 border-primary shadow-md"
+        }`}
+      >
+        {!starter && (
+          <span className="absolute -top-3 left-4 whitespace-nowrap rounded-full bg-primary px-3 py-0.5 text-xs font-bold text-white">
+            {t("ladderBadge")}
+          </span>
+        )}
+        <div className="flex items-baseline justify-between gap-3">
+          <h3 className="text-base font-bold">{t("ladderName", { credits })}</h3>
+          <p className="text-2xl font-bold text-primary">{price}</p>
+        </div>
+        <p className="mt-1 text-xs text-muted-foreground">{t("ladderPer", { perCredit: per })}</p>
+        <button
+          onClick={() => handleCheckout(product)}
+          disabled={loading !== null}
+          className="mt-auto min-h-12 w-full rounded-full bg-primary py-2.5 text-sm font-semibold text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark disabled:opacity-50"
+        >
+          {loading === product ? <LoadingDots /> : t("addonCta", { credits, price })}
+        </button>
+      </div>
+    );
+  };
+  const creditsLadder = (
+    <div>
+      {/* gap-y-5：加购包卡片顶上的「更划算」小标签悬在卡片外，给它留出空间，不贴着上一张卡 */}
+      <div className="grid gap-y-5 sm:grid-cols-2 sm:gap-x-4">
+        {ladderCard("starter")}
+        {ladderCard("addon")}
+      </div>
+      <p className="mt-3 text-center text-xs leading-snug text-foreground/80">{t("ladderNote")}</p>
+    </div>
+  );
+
   return (
     <div
       ref={dialogRef}
@@ -475,7 +536,7 @@ export function PricingModal({
 
           {/* 商品卡紧跟在标题 / 季型预览后面：价格和购买按钮先进首屏，「还有什么」的清单放在它们下面 */}
           <div className="mt-5">
-            {buyerFirst ? addonCard : singleOffer ? (
+            {buyerFirst ? (starterOffer ? creditsLadder : addonCard) : singleOffer ? (
               <div className="grid gap-y-5 sm:grid-cols-2 sm:gap-x-4">
                 {singleCard}
                 {kitCard}

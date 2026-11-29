@@ -97,6 +97,45 @@ function VerdictBadge({ verdict, ui, large }: { verdict: LookbookVerdict; ui: Ui
   );
 }
 
+/** 色彩试穿对比主图的标签名：「最适合的颜色 · 要避开的颜色」；普通小图就是它自己的标题 */
+function itemName(title?: string, vsTitle?: string): string | undefined {
+  return vsTitle ? `${title ?? ""} · ${vsTitle}` : title;
+}
+
+/** 一块布上的标签：色点 + 「✓ 最佳 / ✕ 避开」+ 颜色名，贴在图片底部左 / 右两侧各自那块布上 */
+function PairChip({ verdict, title, hex, side, ui, large }: { verdict: "best" | "avoid"; title?: string; hex: string; side: "left" | "right"; ui: Ui; large?: boolean }) {
+  return (
+    <span
+      className={`absolute z-[2] flex max-w-[47%] items-center rounded-full font-bold text-white shadow ${VERDICT_STYLE[verdict]} ${side === "left" ? "left-2" : "right-2"} ${
+        large ? "bottom-3 gap-2 px-3.5 py-1.5 text-sm shadow-lg ring-1 ring-white/40" : "bottom-2 gap-1.5 px-2.5 py-1 text-[11px]"
+      }`}
+    >
+      <i className="h-2.5 w-2.5 shrink-0 rounded-full ring-[1.5px] ring-white" style={{ background: hex }} aria-hidden="true" />
+      <span className="shrink-0">
+        {verdict === "best" ? "✓ " : "✕ "}
+        {ui(verdict === "best" ? "lbBest" : "lbAvoid")}
+      </span>
+      {title && <span className="min-w-0 truncate font-medium opacity-95">{title}</span>}
+    </span>
+  );
+}
+
+/**
+ * 对比主图的两个标签：左边是最适合的颜色、右边是要避开的颜色，各贴在自己那块布上（图里不画字，标签按用户的语言叠加）。
+ * flip：模型把左右两块布画反了（服务端检测出来的），标签跟着互换，保证「最佳」永远贴在最适合的颜色那块布上。
+ */
+function PairBadges({ title, hex, vsTitle, vsHex, flip, ui, large }: { title?: string; hex: string; vsTitle?: string; vsHex: string; flip?: boolean; ui: Ui; large?: boolean }) {
+  const best = { verdict: "best" as const, title, hex };
+  const avoid = { verdict: "avoid" as const, title: vsTitle, hex: vsHex };
+  const [left, right] = flip ? [avoid, best] : [best, avoid];
+  return (
+    <>
+      <PairChip {...left} side="left" ui={ui} large={large} />
+      <PairChip {...right} side="right" ui={ui} large={large} />
+    </>
+  );
+}
+
 const LOCK_ICON = (
   <svg className="h-5 w-5 drop-shadow" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8} aria-hidden="true">
     <path strokeLinecap="round" strokeLinejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />
@@ -182,11 +221,14 @@ export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, so
   const body = (key: LookbookSheetKey): ReactNode => {
     const sheet = sheets.get(key);
     // 只有第一章（免费预览，用户正盯着等）显示完整骨架；其余还没出的章节只占一行，见 isPending
-    if (!sheet) return isShared ? null : lens ? <SkeletonGrid cols={2} count={4} label={ui("lbStyling")} /> : key === "drape" ? <SkeletonGrid cols={3} count={6} label={ui("lbStyling")} /> : null;
+    // 色彩试穿还没有数据时按新版画骨架（主图 + 6 格）：新生成的都是新版
+    if (!sheet) return isShared ? null : lens ? <SkeletonGrid cols={2} count={4} label={ui("lbStyling")} /> : key === "drape" ? <DrapeSkeleton layout={{ cols: 3, rows: 2, ratio: "3:2" }} label={ui("lbStyling")} /> : null;
     // 每张小图单独生成：已解锁时章节一出第一张就开始显示，没出的格子是骨架（见 LookTile）
     const inProgress = sheet.status === "processing" || sheet.status === "pending";
     if (inProgress && !hasImage(sheet)) {
-      return isShared ? null : <SkeletonGrid cols={sheet.layout.cols} count={sheet.layout.cols * sheet.layout.rows} aspect={tileAspect(sheet.layout)} label={ui("lbStyling")} rail={isRail(key)} />;
+      if (isShared) return null;
+      if (key === "drape" && sheet.hero) return <DrapeSkeleton layout={sheet.layout} label={ui("lbStyling")} />;
+      return <SkeletonGrid cols={sheet.layout.cols} count={sheet.layout.cols * sheet.layout.rows} aspect={tileAspect(sheet.layout)} label={ui("lbStyling")} rail={isRail(key)} />;
     }
     if (sheet.status === "failed") {
       if (isShared) return null;
@@ -199,6 +241,8 @@ export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, so
     const ctx: SheetCtx = { sheet, ui, locked: !unlocked, analysis: !!lens, open: (index) => open(key, index), onUnlock: unlockTile, copyColor };
     switch (key) {
       case "drape":
+        // 新版：对比主图 + 6 格网格；旧版和示例（没有 hero 标记）仍是 6 格网格
+        return sheet.hero ? <DrapeBlock {...ctx} /> : <TileGrid {...ctx} />;
       case "hair":
       case "glasses":
       case "cuts":
@@ -305,7 +349,8 @@ export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, so
           const regenerating = unlocked && sheet?.regen === "processing";
           return (
             <div key={s.key} data-lookbook-sheet={s.key} className={lens ? "pt-4" : "pt-10"}>
-              <LookHead title={ui(s.title)} desc={ui(s.desc)} />
+              {/* 色彩试穿新版的说明多一句主图（还没有数据时也按新版）；旧版和示例仍用原来的说明 */}
+              <LookHead title={ui(s.title)} desc={ui(s.key === "drape" && (sheet ? sheet.hero : !demo) ? "lbDrapeHeroD" : s.desc)} />
               {s.key === "cuts" && faceShape && (
                 <p className="report-serif mt-3 inline-block rounded-full border border-gold/40 bg-white px-3.5 py-1 text-[0.85rem] font-medium">{ui("lbFaceShapeIs", { shape: faceShape })}</p>
               )}
@@ -714,7 +759,7 @@ function LookTile({
 }: {
   url: string | null;
   aspect: number;
-  tile: { locked: boolean };
+  tile: { locked: boolean; flip?: boolean };
   item?: LookbookItem;
   ui: Ui;
   index: number;
@@ -726,14 +771,18 @@ function LookTile({
 }) {
   const style: CSSProperties = { aspectRatio: String(aspect) };
   const verdict = item?.verdict;
+  // 色彩试穿的对比主图（左边最适合的颜色 | 右边要避开的颜色）：用左右两个标签，不用单个角标 / 底部标题
+  const pair = !!item?.vs && !!item.hex;
 
   if (tile.locked) {
     const tint = item?.hex;
+    const background = pair
+      ? `linear-gradient(90deg, ${tint} 50%, ${item?.vs?.hex} 50%)`
+      : tint
+        ? `linear-gradient(160deg, ${tint}, ${tint}b3)`
+        : "linear-gradient(135deg, #EFE3D3, #E3D2BD)";
     return (
-      <figure
-        className="relative overflow-hidden rounded-xl"
-        style={{ ...style, background: tint ? `linear-gradient(160deg, ${tint}, ${tint}b3)` : "linear-gradient(135deg, #EFE3D3, #E3D2BD)" }}
-      >
+      <figure className="relative overflow-hidden rounded-xl" style={{ ...style, background }}>
         <button
           type="button"
           onClick={onUnlock}
@@ -747,8 +796,8 @@ function LookTile({
         {/* 服务端只会在文字分析可看时下发标题 / 结论（独立工具）；其余没付费的格子这里是空的 */}
         {(verdict || (overlayTitle && item?.title)) && (
           <div className="pointer-events-none absolute inset-0 z-[4]">
-            {verdict && <VerdictBadge verdict={verdict} ui={ui} />}
-            {overlayTitle && item?.title && (
+            {pair ? <PairBadges title={item?.title} hex={item?.hex ?? ""} vsTitle={item?.vs?.title} vsHex={item?.vs?.hex ?? ""} flip={tile.flip} ui={ui} /> : verdict && <VerdictBadge verdict={verdict} ui={ui} />}
+            {overlayTitle && !pair && item?.title && (
               <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-2 pb-1.5 pt-6 text-[11px] leading-tight text-white">
                 {item.title}
               </figcaption>
@@ -777,11 +826,11 @@ function LookTile({
   }
   const img = (
     // eslint-disable-next-line @next/next/no-img-element
-    <img src={url} alt={item?.title ?? ""} loading="lazy" draggable={false} className="h-full w-full select-none object-cover" style={{ objectPosition: "center 28%" }} />
+    <img src={url} alt={itemName(item?.title, item?.vs?.title) ?? ""} loading="lazy" draggable={false} className="h-full w-full select-none object-cover" style={{ objectPosition: "center 28%" }} />
   );
-  const badge = verdict ? <VerdictBadge verdict={verdict} ui={ui} /> : null;
+  const badge = pair ? <PairBadges title={item?.title} hex={item?.hex ?? ""} vsTitle={item?.vs?.title} vsHex={item?.vs?.hex ?? ""} flip={tile.flip} ui={ui} /> : verdict ? <VerdictBadge verdict={verdict} ui={ui} /> : null;
   const caption =
-    overlayTitle && item?.title ? (
+    overlayTitle && !pair && item?.title ? (
       <figcaption className="absolute inset-x-0 bottom-0 z-[1] bg-gradient-to-t from-black/65 to-transparent px-2 pb-1.5 pt-6 text-[11px] leading-tight text-white">
         {item.hex && <i className="mr-1.5 inline-block h-2.5 w-2.5 rounded-full align-[-1px] ring-[1.5px] ring-white" style={{ background: item.hex }} />}
         {item.title}
@@ -790,7 +839,7 @@ function LookTile({
 
   return (
     <figure className="relative overflow-hidden rounded-xl bg-muted" style={style}>
-      <button type="button" onClick={() => onOpen(index)} className="absolute inset-0 z-[1] cursor-zoom-in" aria-label={item?.title ?? ui("lbDrape")} />
+      <button type="button" onClick={() => onOpen(index)} className="absolute inset-0 z-[1] cursor-zoom-in" aria-label={itemName(item?.title, item?.vs?.title) ?? ui("lbDrape")} />
       {img}
       {badge}
       {freeLabel && <span className="pointer-events-none absolute right-1.5 top-1.5 z-[2] rounded-full bg-white/90 px-2 py-0.5 text-[10px] font-bold text-gold-deep shadow">{freeLabel}</span>}
@@ -831,6 +880,48 @@ function TileGrid({ sheet, ui, analysis, open, onUnlock, notes }: SheetCtx & { n
           {notes && (analysis || !tile.locked) && sheet.items[i]?.note && <p className="report-serif mt-1.5 text-[0.78rem] leading-snug text-muted-foreground">{sheet.items[i].note}</p>}
         </div>
       ))}
+    </div>
+  );
+}
+
+/**
+ * 色彩试穿（新版）：tiles[0] 是对比主图（左边最适合的颜色 | 右边要避开的颜色），全宽放在最上面；
+ * tiles[1..6] 是 6 张单色，排在下面的 3×2 网格里（上排最适合、下排要避开，每张有自己的「最佳 / 避开」角标）。
+ * 免费预览只有主图是清晰的，网格里 6 格都是按色值染色的未解锁占位块。
+ */
+function DrapeBlock({ sheet, ui, open, onUnlock }: SheetCtx) {
+  const aspect = tileAspect(sheet.layout);
+  const [heroTile, ...gridTiles] = sheet.tiles;
+  return (
+    <div className="mt-4">
+      {heroTile && (
+        <LookTile url={heroTile.url} aspect={1} tile={heroTile} item={sheet.items[0]} ui={ui} index={0} onOpen={open} onUnlock={onUnlock} freeLabel={freeLabelFor(sheet, 0, ui)} />
+      )}
+      <div className="mt-2 grid gap-2" style={{ gridTemplateColumns: `repeat(${sheet.layout.cols}, minmax(0, 1fr))` }}>
+        {gridTiles.map((tile, i) => (
+          <LookTile key={i + 1} url={tile.url} aspect={aspect} tile={tile} item={sheet.items[i + 1]} ui={ui} index={i + 1} onOpen={open} onUnlock={onUnlock} freeLabel={freeLabelFor(sheet, i + 1, ui)} />
+        ))}
+      </div>
+    </div>
+  );
+}
+
+/** 色彩试穿新版出图前的骨架：一张全宽主图 + 6 格网格（和 DrapeBlock 的版式一致，出图时不跳版） */
+function DrapeSkeleton({ layout, label }: { layout: { cols: number; rows: number; ratio: string }; label: string }) {
+  const cell = "relative flex animate-pulse flex-col items-center justify-center gap-1.5 overflow-hidden rounded-xl bg-gradient-to-br from-[#EFE3D3] to-[#E3D2BD]";
+  return (
+    <div data-export-hide="" data-lookbook-pending="" className="mt-4" role="status" aria-label={label}>
+      <div className={cell} style={{ aspectRatio: "1" }}>
+        <TileSpinner />
+        <span className="px-1 text-center text-[11px] font-medium text-gold-deep">{label}</span>
+      </div>
+      <div className="mt-2 grid gap-2" style={{ gridTemplateColumns: `repeat(${layout.cols}, minmax(0, 1fr))` }}>
+        {Array.from({ length: layout.cols * layout.rows }, (_, i) => (
+          <div key={i} className={cell} style={{ aspectRatio: String(tileAspect(layout)) }}>
+            <TileSpinner />
+          </div>
+        ))}
+      </div>
     </div>
   );
 }
@@ -1035,6 +1126,8 @@ function Viewer({ data, viewer, ui, onChange, onClose, onSave }: { data: Lookboo
 
   if (!current || typeof document === "undefined") return null;
   const item = sheet?.items[current.index];
+  // 对比主图的标题是「最适合的颜色 · 要避开的颜色」（内联而不调用 itemName：函数调用会让 React Compiler 放弃优化上面的 step）
+  const name = item?.vs ? `${item.title ?? ""} · ${item.vs.title}` : item?.title;
 
   // 灯箱是报告弹层（z-100）的 React 子树，点击会沿着 React 树冒泡到报告弹层的「点遮罩关闭」，所以这里统一截断
   const stop = (handler: () => void) => (e: { stopPropagation: () => void }) => {
@@ -1047,7 +1140,7 @@ function Viewer({ data, viewer, ui, onChange, onClose, onSave }: { data: Lookboo
       ref={dialogRef}
       role="dialog"
       aria-modal="true"
-      aria-label={item?.title ?? ui("lbTitle")}
+      aria-label={name ?? ui("lbTitle")}
       tabIndex={-1}
       className="fixed inset-0 z-[190] flex flex-col items-center justify-center bg-black/90 px-4 outline-none"
       onClick={stop(onClose)}
@@ -1061,11 +1154,11 @@ function Viewer({ data, viewer, ui, onChange, onClose, onSave }: { data: Lookboo
       {/* 全屏看图时也要一眼看出这张是「最佳 / 不错 / 避开」：标签贴在图上，和小图上的一致，只是更大 */}
       <div className="relative flex max-w-full" onClick={(e) => e.stopPropagation()}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={current.tile.url} alt={item?.title ?? ""} draggable={false} className="max-h-[72vh] max-w-full rounded-xl object-contain" />
-        {item?.verdict && <VerdictBadge verdict={item.verdict} ui={ui} large />}
+        <img src={current.tile.url} alt={name ?? ""} draggable={false} className="max-h-[72vh] max-w-full rounded-xl object-contain" />
+        {item?.vs && item.hex ? <PairBadges title={item.title} hex={item.hex} vsTitle={item.vs.title} vsHex={item.vs.hex} flip={current.tile.flip} ui={ui} large /> : item?.verdict && <VerdictBadge verdict={item.verdict} ui={ui} large />}
       </div>
       <div className="mt-4 max-w-md text-center text-white" onClick={(e) => e.stopPropagation()}>
-        {item?.title && <p className="report-serif text-lg font-semibold">{item.title}</p>}
+        {item?.title && <p className="report-serif text-lg font-semibold">{name}</p>}
         {item?.note && <p className="mt-1 text-sm leading-snug text-white/75">{item.note}</p>}
         {clear.length > 1 && <p className="mt-2 text-xs text-white/50">{position + 1} / {clear.length}</p>}
         {onSave && (

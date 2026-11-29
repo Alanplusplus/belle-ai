@@ -2,7 +2,9 @@
  * 示例人物：示例报告 / 示例 Lookbook 用的 AI 生成模特（不是真人）。
  * 每位人物都是「真实跑完整套流程」得到的结果：色彩分析季型是模型实测的，不是手填的。
  * 素材在 public/demo/personas/<id>/：selfie.webp（示例自拍）、avatar.webp（选择条头像）、report.json（色彩报告，9 种语言文案）、
- * <语言>.json（完整 Lookbook）、tiles/*.webp（39 张小图）。
+ * <语言>.json（完整 Lookbook）、tiles/*.webp（40 张小图；色彩试穿 7 张是 drape_v2_0..6：0 是对比主图，旧的 drape_0..5 已弃用；
+ * 首饰的金属色 3 张是 jewelry_v2_0..2（夸张款项圈 + 大圈耳环），旧的 jewelry_0..2 已弃用，耳环款式仍是 jewelry_3..5；
+ * 换新文件名是因为 CDN 缓存 7 天，覆盖同名文件会让用户一周内还看到旧图）。
  *
  * 这个文件服务端、客户端都能用（不含 hooks）；读取数据的 hooks 在 demo-report.ts / demo-lookbook.ts。
  *
@@ -74,7 +76,7 @@ export function personaBase(id: DemoPersonaId): string {
   return `/demo/personas/${id}`;
 }
 
-/** 人物目录下某张图片的 CDN 地址，如 personaImage("p1", "tiles/drape_0.webp") */
+/** 人物目录下某张图片的 CDN 地址，如 personaImage("p1", "tiles/drape_v2_0.webp") */
 export function personaImage(id: DemoPersonaId, file: string): string {
   return cdn(`${personaBase(id)}/${file}`);
 }

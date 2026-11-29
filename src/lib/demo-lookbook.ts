@@ -6,7 +6,7 @@ import { cdnDeep } from "./cdn";
 import { personaBase, personaImage, type DemoPersonaId } from "./demo-personas";
 
 /**
- * 示例页用的完整 Lookbook：用示例人物的自拍真实生成好的一整套（10 章 39 张小图 + 风格档案），
+ * 示例页用的完整 Lookbook：用示例人物的自拍真实生成好的一整套（10 章 40 张小图 + 风格档案），
  * 小图放在 /demo/personas/<id>/，每种语言一份 JSON（文字档案已经译好）。示例不请求后端、不扣额度，所以什么都是解锁的。
  * JSON 里的小图地址是 /demo/… 逻辑路径，读回来后统一映射到 CDN（JSON 本身是本站同源文件，CDN 没有 CORS 头没法 fetch）。
  */

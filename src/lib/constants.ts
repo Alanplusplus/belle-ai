@@ -21,9 +21,22 @@ export const WAFFO_PRODUCTS = {
    * 商品 ID 取自 WAFFO_PRODUCT_UPGRADE；没配好商品、也没打开 NEXT_PUBLIC_UPGRADE_TOPUP 之前，升级入口仍然卖套装全价。
    */
   upgrade: { id: process.env.WAFFO_PRODUCT_UPGRADE!, type: "onetime" as const },
+  /**
+   * 入门积分包（5 积分 / $2.99）：只在「买积分」的场景（试戴 / 积分角标 / 老顾客额度墙）和 10 积分加购包并排出现，
+   * 买色彩报告的弹窗里不出现。后端把订单记成 plan = 'starter'（不能留空：空 plan 会被当成套装订单，见 lookbook_job._unlock_tier）。
+   * 商品 ID 取自 WAFFO_PRODUCT_STARTER；没在 Waffo 后台建好商品、也没打开 NEXT_PUBLIC_STARTER_PACK 之前，页面上不会出现这个入口。
+   */
+  starter: { id: process.env.WAFFO_PRODUCT_STARTER!, type: "onetime" as const },
 } as const;
 
 export type ProductKey = keyof typeof WAFFO_PRODUCTS;
+
+/**
+ * 是否在「买积分」的场景展示 5 积分 / $2.99 的入门包（NEXT_PUBLIC_STARTER_PACK=1）。
+ * 默认关闭：先在 Waffo 后台建好入门包商品（价格见 CREDIT_PACKS.starter，各币种见 currency.ts）并配好 WAFFO_PRODUCT_STARTER，
+ * 后端也要先部署（认得 starter 这个商品名），再打开。
+ */
+export const STARTER_PACK_ENABLED = process.env.NEXT_PUBLIC_STARTER_PACK === "1";
 
 /**
  * 是否展示「只解锁这一份报告」的低价入口（NEXT_PUBLIC_SINGLE_UNLOCK=1）。
@@ -71,7 +84,7 @@ export const CREDIT_PACKS = {
   addon: { credits: 10, reports: 0, price: "4.99" },
   /**
    * 单份报告：1 份报告额度 + 2 个赠送积分。Waffo 到手 = 2.99 × 0.961 − 0.50 ≈ $2.37。
-   * 后端只给它出文字报告全开 + 色彩试穿一章（6 张图），完整 Lookbook（39 张图）是套装的内容，成本和定价才对得上。
+   * 后端只给它出文字报告全开 + 色彩试穿一章（7 张图：对比主图 + 6 张单色），完整 Lookbook（40 张图）是套装的内容，成本和定价才对得上。
    * 赠送 2 个积分：付过费的人马上去用别的工具时不用再撞一堵付费墙。
    * 一个积分 = 一章效果图（平均 3.9 张，¥0.2–0.5 一张 ≈ $0.11–0.27），2 个按 60–80% 使用率约 $0.15–0.45，占单份毛利的 7–22%；
    * 上限 $0.54。积分只能用在各工具的效果图上，解锁不了单份被锁住的其余 Lookbook 章节，不影响升级。
@@ -84,6 +97,13 @@ export const CREDIT_PACKS = {
    * 单份 + 升级包的总价正好等于直接买套装。Waffo 到手 = 17.00 × 0.961 − 0.50 ≈ $15.84。
    */
   upgrade: { credits: 10, reports: 1, price: "17.00" },
+  /**
+   * 入门积分包：$2.99 / 5 积分，只在买积分的场景出现，用来接住「$4.99 / 10 积分觉得贵」的人（退出调查里 tryon_credits 场景 13 条价格原因）。
+   * Waffo 到手 = 2.99 × 0.961 − 0.50 ≈ $2.37；5 积分按一章约 $0.2 全部用完是 ≈ $1.0 成本，毛利约 $1.4（加购包约 $2.3）。
+   * 单个积分 $0.60，比加购包的 $0.50 贵 20%，让 10 积分那档显得更划算；观察指标：买积分场景「打开弹窗 → 付款」转化率
+   * （加购包基线约 14%，入门包要超过约 23% 才抵得上加购包的利润）和退出调查里「价格」占比。
+   */
+  starter: { credits: 5, reports: 0, price: "2.99" },
 } as const;
 
 /**
@@ -101,6 +121,8 @@ export function packCreditsFor(product: string | null | undefined): number | nul
       return CREDIT_PACKS.addon.credits;
     case "single":
       return CREDIT_PACKS.single.credits;
+    case "starter":
+      return CREDIT_PACKS.starter.credits;
     case "pack":
       return 10;
     case "pack30":
@@ -128,6 +150,7 @@ export const KIT_CREDITS = CREDIT_PACKS.kit.credits;
 /** 套装里的积分全部可以自由使用：报告是单独的报告额度，不占积分 */
 export const KIT_SPARE_CREDITS = KIT_CREDITS;
 export const ADDON_CREDITS = CREDIT_PACKS.addon.credits;
+export const STARTER_CREDITS = CREDIT_PACKS.starter.credits;
 /** 单份报告随单赠送的积分（文案里的 {bonus} 占位符） */
 export const SINGLE_BONUS_CREDITS = CREDIT_PACKS.single.credits;
 /** 解锁后多少天内可以免费重测色彩分析（后端 kit_mode.RETEST_DAYS 要保持一致） */

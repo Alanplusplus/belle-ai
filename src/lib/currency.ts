@@ -21,12 +21,18 @@ export function isCurrencyCode(value: unknown): value is CurrencyCode {
 export type PriceKey = ProductKey;
 
 export const PRICE_TABLE: Record<CurrencyCode, Record<PriceKey, string>> = {
-  USD: { kit: CREDIT_PACKS.kit.price, addon: CREDIT_PACKS.addon.price, single: CREDIT_PACKS.single.price, upgrade: CREDIT_PACKS.upgrade.price },
-  // upgrade = kit − single（单份 + 升级包的总价和直接买套装一致）
-  EUR: { kit: "17.99", addon: "4.49", single: "2.69", upgrade: "15.30" },
-  GBP: { kit: "14.99", addon: "3.79", single: "2.29", upgrade: "12.70" },
-  JPY: { kit: "3180", addon: "790", single: "480", upgrade: "2700" },
-  HKD: { kit: "158", addon: "39", single: "24", upgrade: "134" },
+  USD: {
+    kit: CREDIT_PACKS.kit.price,
+    addon: CREDIT_PACKS.addon.price,
+    single: CREDIT_PACKS.single.price,
+    upgrade: CREDIT_PACKS.upgrade.price,
+    starter: CREDIT_PACKS.starter.price,
+  },
+  // upgrade = kit − single（单份 + 升级包的总价和直接买套装一致）；starter 和 single 同价（都是 $2.99 档），各币种沿用单份的本地价
+  EUR: { kit: "17.99", addon: "4.49", single: "2.69", upgrade: "15.30", starter: "2.69" },
+  GBP: { kit: "14.99", addon: "3.79", single: "2.29", upgrade: "12.70", starter: "2.29" },
+  JPY: { kit: "3180", addon: "790", single: "480", upgrade: "2700", starter: "480" },
+  HKD: { kit: "158", addon: "39", single: "24", upgrade: "134", starter: "24" },
 };
 
 const SYMBOL: Record<CurrencyCode, string> = { USD: "$", EUR: "€", GBP: "£", JPY: "¥", HKD: "HK$" };
@@ -69,7 +75,7 @@ export function priceAmount(currency: CurrencyCode, key: PriceKey): number {
  * 文案里可以引用的价格：标价，以及折算到每个积分的价格。
  * 值都已经是格式化好的字符串，直接塞进 next-intl 的 {price} 占位符。
  */
-export type PriceSpec = PriceKey | "free" | "kit:perCredit" | "addon:perCredit";
+export type PriceSpec = PriceKey | "free" | "kit:perCredit" | "addon:perCredit" | "starter:perCredit";
 
 export function resolvePrice(currency: CurrencyCode, spec: PriceSpec, locale?: string): string {
   switch (spec) {
@@ -79,6 +85,8 @@ export function resolvePrice(currency: CurrencyCode, spec: PriceSpec, locale?: s
       return formatMoney(currency, priceAmount(currency, "kit") / CREDIT_PACKS.kit.credits, UNIT_DECIMALS[currency], locale);
     case "addon:perCredit":
       return formatMoney(currency, priceAmount(currency, "addon") / CREDIT_PACKS.addon.credits, UNIT_DECIMALS[currency], locale);
+    case "starter:perCredit":
+      return formatMoney(currency, priceAmount(currency, "starter") / CREDIT_PACKS.starter.credits, UNIT_DECIMALS[currency], locale);
     default:
       return formatMoney(currency, priceAmount(currency, spec), PRICE_DECIMALS[currency], locale);
   }
