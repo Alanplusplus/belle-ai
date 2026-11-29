@@ -16,6 +16,7 @@ export const OLIVE_CLUSTER_SLUGS = [
   "olive-skin-foundation-guide",
   "olive-skin-jewelry-metals",
   "olive-skin-lip-color-guide",
+  "olive-skin-tone-chart",
 ] as const;
 
 export function isOliveClusterPost(slug: string): boolean {
