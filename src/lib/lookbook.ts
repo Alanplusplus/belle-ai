@@ -77,6 +77,18 @@ export interface LookbookTile {
   flip?: boolean;
 }
 
+/**
+ * 色彩试穿对比主图的一对颜色（最适合 | 要避开）和左右是否画反：报告封面用这张图当封面时，
+ * 要在图上贴和 Lookbook 里一样的「最佳 / 避开」标签，否则看不出哪块布是她的颜色。
+ */
+export interface CoverPair {
+  title?: string;
+  hex: string;
+  vsTitle?: string;
+  vsHex: string;
+  flip?: boolean;
+}
+
 export type LookbookSheetStatus = "success" | "processing" | "pending" | "failed" | "locked" | "skipped";
 
 export interface LookbookSheet {

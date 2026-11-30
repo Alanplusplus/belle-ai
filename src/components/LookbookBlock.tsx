@@ -6,6 +6,7 @@ import {
   LAST_PHOTO_KEY,
   tileAspect,
   useLookbook,
+  type CoverPair,
   type LookbookChip,
   type LookbookData,
   type LookbookItem,
@@ -42,7 +43,7 @@ export interface LookbookBlockProps {
   onUpgrade?: () => void;
   upgradeLabel?: string;
   /** 用户自己的免费预览图（色彩试穿的第 1 张）出来或消失时通知页面，页面用它做「解锁后还有什么」的预览 */
-  onPreviewTile?: (url: string | null) => void;
+  onPreviewTile?: (url: string | null, pair?: CoverPair | null) => void;
   /**
    * 独立工具（脸型 / 发型 / 眼镜 …）的结果页：只展示这一章。文字分析（标题 / 结论 / 色块）免费，
    * 试戴图按章节付费：没付费的格子是占位块，点格子或下面的按钮花额度生成。
@@ -124,7 +125,7 @@ function PairChip({ verdict, title, hex, side, ui, large }: { verdict: "best" | 
  * 对比主图的两个标签：左边是最适合的颜色、右边是要避开的颜色，各贴在自己那块布上（图里不画字，标签按用户的语言叠加）。
  * flip：模型把左右两块布画反了（服务端检测出来的），标签跟着互换，保证「最佳」永远贴在最适合的颜色那块布上。
  */
-function PairBadges({ title, hex, vsTitle, vsHex, flip, ui, large }: { title?: string; hex: string; vsTitle?: string; vsHex: string; flip?: boolean; ui: Ui; large?: boolean }) {
+export function PairBadges({ title, hex, vsTitle, vsHex, flip, ui, large }: { title?: string; hex: string; vsTitle?: string; vsHex: string; flip?: boolean; ui: Ui; large?: boolean }) {
   const best = { verdict: "best" as const, title, hex };
   const avoid = { verdict: "avoid" as const, title: vsTitle, hex: vsHex };
   const [left, right] = flip ? [avoid, best] : [best, avoid];
@@ -165,11 +166,25 @@ export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, so
 
   useEffect(() => () => window.clearTimeout(copyTimer.current), []);
 
-  // 把用户自己的免费预览图交给页面（锁定报告底部的预览卡用它，而不是别人的示例图）
-  const previewTile = data?.sheets.find((sheet) => sheet.key === "drape")?.tiles.find((tile) => !!tile.url && !tile.locked)?.url ?? null;
+  // 把用户自己的免费预览图交给页面（报告封面和锁定报告底部的预览卡用它，而不是别人的示例图）。
+  // 色彩试穿新版的第 1 张是「最适合 | 要避开」的对比主图：这一对颜色和左右是否画反一起交出去，封面才能贴同样的「最佳 / 避开」标签
+  const drapeSheet = data?.sheets.find((sheet) => sheet.key === "drape");
+  const previewIndex = drapeSheet ? drapeSheet.tiles.findIndex((tile) => !!tile.url && !tile.locked) : -1;
+  const previewTile = previewIndex >= 0 ? (drapeSheet?.tiles[previewIndex]?.url ?? null) : null;
+  const previewItem = previewIndex >= 0 ? drapeSheet?.items[previewIndex] : undefined;
+  const previewTitle = previewItem?.title;
+  const previewHex = previewItem?.vs ? previewItem.hex : undefined;
+  const previewVsTitle = previewItem?.vs?.title;
+  const previewVsHex = previewItem?.vs?.hex;
+  const previewFlip = previewIndex >= 0 ? drapeSheet?.tiles[previewIndex]?.flip : undefined;
+  // 用基本类型做依赖：对象每次渲染都是新的，直接放进 effect 会让页面不停地重渲染
+  const previewPair = useMemo<CoverPair | null>(
+    () => (previewHex && previewVsHex ? { title: previewTitle, hex: previewHex, vsTitle: previewVsTitle, vsHex: previewVsHex, flip: previewFlip } : null),
+    [previewTitle, previewHex, previewVsTitle, previewVsHex, previewFlip],
+  );
   useEffect(() => {
-    if (!readOnly && !lens) onPreviewTile?.(previewTile);
-  }, [readOnly, lens, onPreviewTile, previewTile]);
+    if (!readOnly && !lens) onPreviewTile?.(previewTile, previewPair);
+  }, [readOnly, lens, onPreviewTile, previewTile, previewPair]);
 
   /** 底部的一行小提示（复制色号、保存失败等） */
   const flash = useCallback((message: string) => {

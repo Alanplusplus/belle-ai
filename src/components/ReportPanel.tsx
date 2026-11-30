@@ -12,7 +12,7 @@ import { loadReportMessages } from "@/lib/report-messages";
 import { renderReportPoster } from "@/lib/report-poster";
 import { SHARE_BUTTONS_ENABLED } from "@/lib/shareLink";
 import { REPORT_EMAIL_ENABLED, SINGLE_BONUS_CREDITS, SINGLE_UNLOCK_ENABLED } from "@/lib/constants";
-import { MY_SEASON_KEY, isSeasonSlug, localeOfReportLang, type ColorReportData, type SeasonSlug } from "@/lib/color-report";
+import { MY_COLORS_KEY, MY_SEASON_KEY, isSeasonSlug, localeOfReportLang, revealedColorIndexes, seasonPalette, type ColorReportData, type SeasonSlug } from "@/lib/color-report";
 import { personaForSeason, personaImage, type DemoPersonaId } from "@/lib/demo-personas";
 
 export interface ReportPanelProps {
@@ -120,10 +120,13 @@ export function ReportPanel({
         if (isSeasonSlug(stored) && stored !== data.season) setPreviousSeason(stored);
       }
       localStorage.setItem(MY_SEASON_KEY, data.season);
+      // 同时记下这份报告免费露出的 3 个推荐色，额度用完的弹窗展示「上次结果」时用
+      const total = seasonPalette(data.season)?.bestColors.length ?? 0;
+      if (total > 0) localStorage.setItem(MY_COLORS_KEY, JSON.stringify({ season: data.season, idx: revealedColorIndexes(data, total) }));
     } catch {
       /* 隐私模式不可写，忽略 */
     }
-  }, [demo, data.season]);
+  }, [demo, data]);
 
   const handleLangChange = useCallback(
     async (code: string) => {

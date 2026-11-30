@@ -16,9 +16,11 @@ import {
 import { KIT_PERKS_BY_PRIORITY, KIT_PERK_VALUES } from "@/lib/kit";
 import {
   FREE_COLOR_COUNT,
+  MY_COLORS_KEY,
   MY_SEASON_KEY,
   isSeasonSlug,
   proseFor,
+  revealedColorIndexes,
   seasonPalette,
   type ColorReportData,
   type SeasonSlug,
@@ -79,6 +81,16 @@ function readStoredSeason(): SeasonSlug | null {
     return isSeasonSlug(stored) ? stored : null;
   } catch {
     return null;
+  }
+}
+
+/** 上次那份报告免费露出的 3 个推荐色（色板下标）：只在记着的季型和这次要展示的一致时才用，否则 undefined（调用方退回色板前 3 个） */
+function readStoredColors(season: SeasonSlug): number[] | undefined {
+  try {
+    const stored = JSON.parse(localStorage.getItem(MY_COLORS_KEY) ?? "null") as { season?: unknown; idx?: unknown } | null;
+    return stored?.season === season && Array.isArray(stored.idx) ? (stored.idx as number[]) : undefined;
+  } catch {
+    return undefined;
   }
 }
 
@@ -267,8 +279,12 @@ export function PricingModal({
       ? {
           name: teaserName,
           headline: lockScene && unlockReport ? proseFor(unlockReport, reportLang)?.headline : undefined,
-          // 锁定的报告只免费露出前 3 个推荐色（和后端 LOCKED_FREE_COLORS 一致）；额度用完那一档展示的是上次结果，沿用同样的 3 个
-          revealed: teaserPalette.bestColors.slice(0, FREE_COLOR_COUNT).map((c) => c.hex),
+          // 锁定的报告只免费露出 3 个推荐色（按这个人的评分排好的前 3 个，和后端 LOCKED_FREE_COLORS、色彩试穿一致）；
+          // 额度用完那一档展示的是上次结果，用报告页记下的那 3 个，和用户当时看到的是同一批
+          revealed: revealedColorIndexes(
+            lockScene && unlockReport ? unlockReport : { free_colors: teaserSlug ? readStoredColors(teaserSlug) : undefined },
+            teaserPalette.bestColors.length,
+          ).map((index) => teaserPalette.bestColors[index].hex),
           // 还没揭晓的推荐色个数：和报告里「锁定色点」同一个画法，让人一眼看到「还有这么多在等我」
           hiddenCount: Math.max(0, teaserPalette.bestColors.length - FREE_COLOR_COUNT),
         }

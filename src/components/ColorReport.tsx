@@ -10,19 +10,20 @@ import {
   localeOfReportLang,
   proseFor,
   seasonPalette,
+  revealedColorIndexes,
   signatureOrder,
   type ColorReportData,
   type SeasonSlug,
 } from "@/lib/color-report";
 import type { CelebrityData } from "@/lib/celebrity-data";
 import type { DemoPersonaId } from "@/lib/demo-personas";
-import type { LookbookData } from "@/lib/lookbook";
+import type { CoverPair, LookbookData } from "@/lib/lookbook";
 import { Link } from "@/i18n/navigation";
 import type { LensProfile, LensVerdictItem } from "@/lib/api";
 import { SEASON_SWATCHES, type SwatchGroup } from "@/lib/season-swatches";
 import { fmt, splitItems, useReportMessages, type ReportMessages } from "@/lib/report-messages";
 import { trackEvent } from "@/lib/analytics";
-import { LookbookBlock } from "./LookbookBlock";
+import { LookbookBlock, PairBadges } from "./LookbookBlock";
 
 export interface ColorReportProps {
   report: ColorReportData;
@@ -103,15 +104,18 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
   const locked = !!report.locked;
   const locale = localeOfReportLang(lang);
 
-  // 用户自己的「色彩试穿」免费预览图：Lookbook 在报告中段，不往下滑就看不到，所以拿一份放到封面右上角做小图
-  const [ownTile, setOwnTile] = useState<string | null>(null);
+  // 用户自己的「色彩试穿」免费预览图（对比主图）：Lookbook 在报告中段，不往下滑就看不到，所以有预览图时直接拿它当封面。
+  // 图是异步生成的，出来之前（也可能额度用完 / 生成失败，那就一直不会出来）封面还是用户自己的照片
+  const [ownTile, setOwnTile] = useState<{ url: string; pair: CoverPair | null } | null>(null);
   const handlePreviewTile = useCallback(
-    (url: string | null) => {
-      setOwnTile(url);
+    (url: string | null, pair?: CoverPair | null) => {
+      setOwnTile(url ? { url, pair: pair ?? null } : null);
       onLookbookPreview?.(url);
     },
     [onLookbookPreview],
   );
+  // 图片加载完才换封面（不会先露出一半 / 空白）；加载失败就一直是照片封面；换了新图时保持旧的，直到新的加载好
+  const previewCover = useLoadedTile(ownTile);
   const openLookbook = () => {
     trackEvent("report_cover_tile_clicked", { locked });
     document.getElementById("report-lookbook")?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -168,7 +172,7 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
   if (report.hair_looks_dyed) photoNotes.push(ui("noteDyed"));
 
   const dropCap = DROP_CAP_LANGS.has(locale);
-  // 锁定时只免费露出前 FREE_COLOR_COUNT 个推荐色；其余推荐色、基础色和避雷色在解锁后才出现
+  // 锁定时只免费露出 FREE_COLOR_COUNT 个推荐色（按这个人的评分排好的前 3 个，和色彩试穿同一批）；其余推荐色、基础色和避雷色在解锁后才出现
   const lockedColorCount = Math.max(0, best.length - FREE_COLOR_COUNT);
 
   return (
@@ -186,16 +190,21 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
 
       {/* 封面 */}
       <section data-report-cover="" className="relative mt-3">
-        <FaceCover imageUrl={sourceImageUrl} box={report.face_box} fallbackColors={[best[0]?.hex, best[3]?.hex, best[6]?.hex]} />
-        {demoBadge && (
-          <span className="absolute left-3 top-3 rounded-full bg-black/60 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-sm">{demoBadge}</span>
+        {previewCover ? (
+          <PreviewCover tile={previewCover} name={name} headline={prose?.headline} ui={ui} onOpen={openLookbook} />
+        ) : (
+          <>
+            <FaceCover imageUrl={sourceImageUrl} box={report.face_box} fallbackColors={[best[0]?.hex, best[3]?.hex, best[6]?.hex]} />
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 via-black/35 to-transparent px-5 pb-5 pt-16 text-white">
+              <p className="rp-label !text-[#F1DDB8]">{ui("yourSeason")}</p>
+              <h2 className="report-serif mt-1.5 text-[2.6rem] font-semibold italic leading-[1.05] sm:text-5xl">{name}</h2>
+              {prose?.headline && <p className="report-serif mt-2 text-base italic leading-snug text-white/90 sm:text-lg">{prose.headline}</p>}
+            </div>
+          </>
         )}
-        {ownTile && <CoverTile url={ownTile} label={ui("coverTile")} alt={ui("coverTileAlt")} onOpen={openLookbook} />}
-        <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 via-black/35 to-transparent px-5 pb-5 pt-16 text-white">
-          <p className="rp-label !text-[#F1DDB8]">{ui("yourSeason")}</p>
-          <h2 className="report-serif mt-1.5 text-[2.6rem] font-semibold italic leading-[1.05] sm:text-5xl">{name}</h2>
-          {prose?.headline && <p className="report-serif mt-2 text-base italic leading-snug text-white/90 sm:text-lg">{prose.headline}</p>}
-        </div>
+        {demoBadge && (
+          <span className="absolute left-3 top-3 z-[3] rounded-full bg-black/60 px-2.5 py-1 text-[11px] font-medium text-white backdrop-blur-sm">{demoBadge}</span>
+        )}
       </section>
 
       <div className="flex flex-wrap items-center gap-2 px-5 pt-4">
@@ -294,7 +303,7 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
         <SeasonPlate slug={slug} caption={sd.tagline ? `${name} — ${sd.tagline}` : name} />
         {locked ? (
           <LockedPalette
-            first={best.slice(0, FREE_COLOR_COUNT)}
+            first={revealedColorIndexes(report, best.length).map((index) => best[index])}
             lockedCount={lockedColorCount}
             text={ui("lockedPaletteMore", { count: lockedColorCount })}
             onUnlock={onUnlock}
@@ -929,34 +938,72 @@ function FaceCover({ imageUrl, box, fallbackColors, aspect = 0.8 }: { imageUrl?:
 }
 
 /**
- * 封面右上角的小图：用户自己的色彩试穿预览（Lookbook 的第 1 张）。
- * 报告里这张图在第 03 / 04 节之后，不往下滑就看不到；放到封面让它一打开就被看见，点一下滚到 Lookbook。
- * 图是异步生成的：出来之前不占位（也可能额度用完 / 生成失败，那就根本不会出现），出来后淡入。不进 PDF（Lookbook 里本来就有）。
+ * 有免费预览图时的封面：用户自己的「色彩试穿」对比主图（最适合 | 要避开的颜色）原样当封面。
+ * 季型名放在图下方，不压在图上：对比图的看点就是布的颜色，盖上黑色渐变和大字会把它染暗、挡住。
+ * 图上贴和 Lookbook 里一样的「最佳 / 避开」标签（模型偶尔把左右画反，按服务端检测的 flip 互换），否则第一眼会把右边要避开的颜色也当成她的颜色。
+ * 点图滚到 Lookbook（那里有这张图的大图和另外 6 种颜色）。图加载好才会换上来，换上来时淡入。
  */
-function CoverTile({ url, label, alt, onOpen }: { url: string; label: string; alt: string; onOpen: () => void }) {
+function PreviewCover({
+  tile,
+  name,
+  headline,
+  ui,
+  onOpen,
+}: {
+  tile: { url: string; pair: CoverPair | null };
+  name: string;
+  headline?: string;
+  ui: (key: string, vars?: Record<string, string | number>) => string;
+  onOpen: () => void;
+}) {
   const [shown, setShown] = useState(false);
-  const [failedUrl, setFailedUrl] = useState<string | null>(null);
-
   useEffect(() => {
     const frame = requestAnimationFrame(() => setShown(true));
     return () => cancelAnimationFrame(frame);
   }, []);
+  const { pair } = tile;
 
-  if (failedUrl === url) return null;
   return (
-    <button
-      type="button"
-      data-export-hide=""
-      onClick={onOpen}
-      aria-label={alt}
-      title={alt}
-      className={`absolute right-3 top-3 z-[1] block w-[4.25rem] overflow-hidden rounded-xl border-2 border-white/90 bg-muted shadow-lg ring-1 ring-black/10 transition duration-500 hover:scale-105 motion-reduce:transition-none sm:w-20 ${shown ? "scale-100 opacity-100" : "scale-90 opacity-0"}`}
-    >
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={url} alt="" draggable={false} onError={() => setFailedUrl(url)} className="block aspect-[3/4] w-full object-cover object-top" />
-      <span className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent whitespace-nowrap px-0.5 pb-1 pt-5 text-center text-[10px] font-semibold leading-none text-white">{label} ↓</span>
-    </button>
+    <div className={`transition-opacity duration-500 motion-reduce:transition-none ${shown ? "opacity-100" : "opacity-0"}`}>
+      <div className="relative aspect-square w-full overflow-hidden bg-muted">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={tile.url} alt="" draggable={false} className="h-full w-full select-none object-cover" style={{ objectPosition: "center 28%" }} />
+        {pair && <PairBadges title={pair.title} hex={pair.hex} vsTitle={pair.vsTitle} vsHex={pair.vsHex} flip={pair.flip} ui={ui} />}
+        <button
+          type="button"
+          data-export-hide=""
+          onClick={onOpen}
+          aria-label={ui("coverTileAlt")}
+          title={ui("coverTileAlt")}
+          className="absolute inset-0 z-[1] cursor-pointer"
+        />
+      </div>
+      <div className="px-5 pt-4">
+        <p className="rp-label">{ui("yourSeason")}</p>
+        <h2 className="report-serif mt-1.5 text-[2.25rem] font-semibold italic leading-[1.05] sm:text-5xl">{name}</h2>
+        {headline && <p className="report-serif mt-2 text-base italic leading-snug text-muted-foreground sm:text-lg">{headline}</p>}
+      </div>
+    </div>
   );
+}
+
+/**
+ * 预览图预加载：图片加载完才返回它（封面据此决定要不要换），加载失败就一直返回旧值 / null；
+ * 预览图换了新的（比如重新生成）时，旧的继续显示到新的加载好为止。
+ */
+function useLoadedTile<T extends { url: string }>(tile: T | null): T | null {
+  const [loaded, setLoaded] = useState<T | null>(null);
+  useEffect(() => {
+    if (!tile) return;
+    let cancelled = false;
+    const img = new Image();
+    img.onload = () => !cancelled && setLoaded(tile);
+    img.src = tile.url;
+    return () => {
+      cancelled = true;
+    };
+  }, [tile]);
+  return tile ? loaded : null;
 }
 
 /**

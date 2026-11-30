@@ -63,6 +63,8 @@ export interface ColorReportData {
   hair_looks_dyed?: boolean;
   /** 专属代表色：后端用这个人的评分给本季型 10 个推荐色排的顺序（解锁后才有） */
   signature?: ReportSignature;
+  /** 锁定时免费露出的 3 个推荐色（色板下标）：就是专属代表色的前 3 个，和色彩试穿用的是同一批；完整排序仍然只有解锁后才有 */
+  free_colors?: number[];
 }
 
 export interface ReportSignature {
@@ -82,13 +84,36 @@ export function signatureOrder(signature: ReportSignature | undefined, count: nu
 }
 
 /**
- * 锁定的报告免费露出前几个推荐色（和后端 color_report.LOCKED_FREE_COLORS 一致）。
+ * 锁定的报告免费露出几个推荐色（和后端 color_report.LOCKED_FREE_COLORS 一致）。
  * 本季型色板是公开数据，所以「只露 3 个」是页面层面的悬念；真正被后端剔除的是个性化字段。
  */
 export const FREE_COLOR_COUNT = 3;
 
+/**
+ * 这份报告免费露出的推荐色（色板下标，FREE_COLOR_COUNT 个）。
+ * 锁定的报告取后端下发的 free_colors，已解锁的取专属代表色的前 3 个——都是「按这个人的评分排好的前 3 个」，
+ * 和色彩试穿（后端按同一个排序取最适合的前 3 个）是同一批颜色；老数据 / 示例报告没有这两个字段，退回色板前 3 个。
+ * 不要再直接 bestColors.slice(0, FREE_COLOR_COUNT)：那样露出的颜色会和色彩试穿里披的布对不上。
+ */
+export function revealedColorIndexes(report: Pick<ColorReportData, "free_colors" | "signature"> | null | undefined, count: number): number[] {
+  const free = report?.free_colors;
+  if (
+    Array.isArray(free) &&
+    free.length === FREE_COLOR_COUNT &&
+    new Set(free).size === FREE_COLOR_COUNT &&
+    free.every((i) => Number.isInteger(i) && i >= 0 && i < count)
+  ) {
+    return free;
+  }
+  const order = signatureOrder(report?.signature, count);
+  if (order) return order.slice(0, FREE_COLOR_COUNT);
+  return Array.from({ length: Math.min(FREE_COLOR_COUNT, count) }, (_, i) => i);
+}
+
 /** 浏览器里记住用户的季型（报告页写入，买前扫一扫读取） */
 export const MY_SEASON_KEY = "belle_my_season";
+/** 浏览器里记住用户那份报告免费露出的 3 个推荐色（{ season, idx }）：额度用完的弹窗展示「上次结果」时和报告里看到的是同一批 */
+export const MY_COLORS_KEY = "belle_my_colors";
 
 export function isSeasonSlug(value: unknown): value is SeasonSlug {
   return typeof value === "string" && (SEASON_SLUGS as readonly string[]).includes(value);

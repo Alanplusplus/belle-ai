@@ -1923,7 +1923,7 @@ export function TryClient({
    * focusType：此刻在看哪个类型的结果（不传 = 当前选中的工具；null = 没有正在看的结果，如历史页底部，只按她的历史来排）。
    * placement：in_report / after_result（结果页）、history_top（历史页顶部）、lightbox（历史里查看大图）。
    */
-  const renderNextSteps = (o: { placement: string; focusType?: string | null; season?: string | null; photoUrl?: string | null; faceBox?: ColorReportData["face_box"]; tone?: "report" | "page"; compact?: boolean }) => {
+  const renderNextSteps = (o: { placement: string; focusType?: string | null; season?: string | null; photoUrl?: string | null; faceBox?: ColorReportData["face_box"]; report?: ColorReportData | null; tone?: "report" | "page"; compact?: boolean }) => {
     const focus = o.focusType === undefined ? analysisType : o.focusType;
     // 历史页 / 大图里的是她真实的结果；还停在示例模式时（示例里点推荐只是切换示例）不显示，免得点了没反应
     if (demoMode && (o.placement === "history_top" || o.placement === "lightbox")) return null;
@@ -1936,6 +1936,7 @@ export function TryClient({
         lang={LOCALE_TO_REPORT_LANG[locale] ?? "en"}
         photoUrl={o.photoUrl}
         faceBox={o.faceBox}
+        report={o.report}
         heading={(season) => t("nextForSeason", { season })}
         fallbackHeading={t("tryAnother")}
         subheading={t("tryAnotherDesc")}
@@ -2273,7 +2274,7 @@ export function TryClient({
             onSavePoster={() => {}}
             onShare={() => {}}
             onNotice={showToast}
-            nextStep={nextStepInReport ? renderNextSteps({ placement: "in_report", season: demoData.report.season, photoUrl: samplePhoto, faceBox: demoData.report.face_box }) : undefined}
+            nextStep={nextStepInReport ? renderNextSteps({ placement: "in_report", season: demoData.report.season, photoUrl: samplePhoto, faceBox: demoData.report.face_box, report: demoData.report }) : undefined}
           />
         ) : null;
 
@@ -2771,7 +2772,7 @@ export function TryClient({
                 kitRetest={kitRetest}
                 onNotice={showToast}
                 onReportUpdated={(report) => setResultReport((prev) => (prev ? { ...prev, report } : prev))}
-                nextStep={nextStepInReport ? renderNextSteps({ placement: "in_report", season: resultReport.report.season, photoUrl: resultReport.sourceUrl ?? sourceImageUrl, faceBox: resultReport.report.face_box }) : undefined}
+                nextStep={nextStepInReport ? renderNextSteps({ placement: "in_report", season: resultReport.report.season, photoUrl: resultReport.sourceUrl ?? sourceImageUrl, faceBox: resultReport.report.face_box, report: resultReport.report }) : undefined}
               >
                 {demoMode ? null : <ResultFeedback key={resultTaskId ?? "current"} taskId={resultTaskId} type={analysisType} />}
               </ReportPanel>
@@ -3048,6 +3049,7 @@ export function TryClient({
               season: demoMode ? demoData?.report.season : resultReport?.report.season,
               photoUrl: demoMode ? samplePhoto : resultReport?.sourceUrl ?? sourceImageUrl ?? lastUploadedPhotoUrl,
               faceBox: demoMode ? demoData?.report.face_box : resultReport?.report.face_box,
+              report: demoMode ? demoData?.report : resultReport?.report,
               tone: "page",
             })}
 
@@ -3133,6 +3135,7 @@ export function TryClient({
                 season: withSeason?.report?.season,
                 photoUrl: withPhoto?.source_image_url,
                 faceBox: withPhoto?.report?.face_box,
+                report: withPhoto?.report,
                 tone: "page",
                 compact: true,
               });
@@ -3217,6 +3220,7 @@ export function TryClient({
             season: lightbox.entry.report.season,
             photoUrl: lightbox.entry.source_image_url,
             faceBox: lightbox.entry.report.face_box,
+            report: lightbox.entry.report,
             tone: "page",
           })}
           t={t}
@@ -3244,6 +3248,7 @@ export function TryClient({
             season: lightbox.entry.report?.season,
             photoUrl: lightbox.entry.source_image_url,
             faceBox: lightbox.entry.report?.face_box,
+            report: lightbox.entry.report,
           })}
           t={t}
         />

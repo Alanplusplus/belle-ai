@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import { useReportMessages } from "@/lib/report-messages";
-import { FREE_COLOR_COUNT, isSeasonSlug, seasonPalette } from "@/lib/color-report";
+import { isSeasonSlug, revealedColorIndexes, seasonPalette, type ColorReportData } from "@/lib/color-report";
 
 export interface NextStepItem {
   type: string;
@@ -26,6 +26,8 @@ export interface NextStepCardsProps {
   photoUrl?: string | null;
   /** 脸框 [ymin, xmin, ymax, xmax]（0-1000）：照片以脸为中心 */
   faceBox?: [number, number, number, number] | null;
+  /** 这份结果的报告：照片上的色点用它免费露出的那 3 个推荐色（和报告里、色彩试穿是同一批）；没有就用色板前 3 个 */
+  report?: Pick<ColorReportData, "free_colors" | "signature"> | null;
   /** 带季型名的标题（参数是报告语言下的季型名）；没有季型时用 fallbackHeading */
   heading: (seasonName: string) => string;
   fallbackHeading: string;
@@ -65,6 +67,7 @@ export function NextStepCards({
   lang,
   photoUrl,
   faceBox,
+  report,
   heading,
   fallbackHeading,
   subheading,
@@ -108,8 +111,9 @@ export function NextStepCards({
   // 语言包没加载好之前先用通用标题，免得季型名先闪一下英文再换成报告语言
   const seasonName = slug && messages ? messages.seasons[slug]?.name ?? seasonPalette(slug)?.name ?? null : null;
   const title = seasonName ? heading(seasonName) : fallbackHeading;
-  // 色板是公开数据；和锁定报告里「免费露出的颜色」保持一致，只用前几个
-  const dots = slug ? (seasonPalette(slug)?.bestColors ?? []).slice(0, FREE_COLOR_COUNT).map((c) => c.hex) : [];
+  // 色板是公开数据；和报告里「免费露出的颜色」保持一致（按这个人的评分排好的前 3 个），不是色板的前 3 个
+  const bestColors = slug ? (seasonPalette(slug)?.bestColors ?? []) : [];
+  const dots = revealedColorIndexes(report, bestColors.length).map((index) => bestColors[index].hex);
   const focusX = faceBox ? (faceBox[1] + faceBox[3]) / 20 : 50;
   const focusY = faceBox ? (faceBox[0] + faceBox[2]) / 20 : 22;
   const hasPhoto = !!photoUrl || dots.length > 0;
