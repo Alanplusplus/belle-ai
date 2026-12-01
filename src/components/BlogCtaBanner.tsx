@@ -1,10 +1,11 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import Image from "@/components/SiteImage";
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { trackEvent } from "@/lib/analytics";
+import { UNDERTONE_TEST_HREF } from "@/lib/blogTools";
 
 /**
  * 博客里的 CTA 统一带上「文章 slug + 目标工具」：
@@ -130,6 +131,128 @@ export function BottomCta({
       </div>
       <p className="mt-1 text-[11px] text-muted-foreground">{note}</p>
     </div>
+  );
+}
+
+/**
+ * 「答案刚给完」的入口：插在 Quick answer 之后（没有就在第一节之后）。
+ *
+ * 取代以前放在第三节前的整张「成品示例卡」：那张卡全站只有约 1% 的会话点过，而且只有约 15% 的读者会滚到 90%，
+ * 位置太靠后、文案又和顶部 CTA 一模一样。读者拿到答案、还没离开的这一刻才是最该给入口的时候，
+ * 所以这里换成一张紧凑的文字卡：一句「这跟你有什么关系」+ 自拍主按钮 + 不用上传的低门槛入口（示例 / 底调测试）。
+ *
+ * 事件仍是 blog_cta_click，cta_location 区分 after_answer / after_answer_sample / after_answer_quiz。
+ * quizLabel 只在底调 / 肤色类文章传（见 blogTools.hasUndertoneQuiz）；olive 簇文章用 OliveHub，不用这个。
+ */
+export function AnswerCta({
+  title,
+  desc,
+  button,
+  sampleLabel,
+  quizLabel,
+  target,
+}: {
+  title: string;
+  desc: string;
+  button: string;
+  sampleLabel: string;
+  quizLabel?: string;
+  target: CtaTarget;
+}) {
+  const track = (location: string) => () =>
+    trackEvent("blog_cta_click", { cta_location: location, post: target.postSlug, tool: target.toolType });
+  const subLink = "font-medium text-primary underline-offset-4 hover:underline";
+
+  return (
+    <aside aria-label={title} className="not-prose my-10 rounded-2xl border border-primary/25 bg-primary/5 p-5 sm:p-6">
+      <p className="text-base font-bold leading-snug sm:text-lg">{title}</p>
+      <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{desc}</p>
+      <div className="mt-4 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-5">
+        <Link
+          href={target.href}
+          onClick={track("after_answer")}
+          className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-2.5 text-center text-sm font-semibold leading-tight text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark sm:whitespace-nowrap"
+        >
+          {button} →
+        </Link>
+        <div className="flex flex-col gap-1.5 text-center text-sm sm:text-left">
+          <Link href={target.sampleHref} onClick={track("after_answer_sample")} className={subLink}>
+            {sampleLabel}
+          </Link>
+          {quizLabel && (
+            <Link href={UNDERTONE_TEST_HREF} onClick={track("after_answer_quiz")} className={subLink}>
+              {quizLabel} →
+            </Link>
+          )}
+        </div>
+      </div>
+    </aside>
+  );
+}
+
+/**
+ * 相关文章列表里夹的一张工具卡：Organic 博客读者离开文章后，约 40% 的跳转是去另一篇博客文章，只有约 41% 去 /try，
+ * 所以在读者浏览「相关文章」的地方放一个和卡片同等大小的工具入口。放在列表中间（第二篇之后），不是列表上方的标题旁边。
+ */
+export function RelatedToolCard({
+  title,
+  button,
+  image,
+  target,
+}: {
+  title: string;
+  button: string;
+  image: string;
+  target: CtaTarget;
+}) {
+  const track = () => trackEvent("blog_cta_click", { cta_location: "related", post: target.postSlug, tool: target.toolType });
+  return (
+    <div className="flex items-center gap-3 rounded-xl border border-primary/30 bg-primary/5 p-3 sm:gap-4 sm:p-4">
+      <Link href={target.href} onClick={track} tabIndex={-1} aria-hidden="true" className="shrink-0">
+        <Image
+          src={image}
+          alt=""
+          width={240}
+          height={320}
+          sizes="56px"
+          className="h-[4.5rem] w-14 rounded-md border border-border/60 object-cover object-top shadow-sm"
+        />
+      </Link>
+      <div className="flex min-w-0 flex-1 flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
+        <p className="text-sm font-semibold leading-snug sm:flex-1">{title}</p>
+        <Link
+          href={target.href}
+          onClick={track}
+          className="inline-flex min-h-10 shrink-0 items-center justify-center rounded-full bg-primary px-5 py-2 text-center text-sm font-semibold leading-tight text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark"
+        >
+          {button} →
+        </Link>
+      </div>
+    </div>
+  );
+}
+
+/**
+ * 相关文章卡片的链接：只比普通链接多记一条 blog_related_click（来源文章 + 目标文章）。
+ * 之前博客 → 博客的跳转无法拆开看是来自相关文章、正文内链还是 OliveHub，加上这条之后才能算出相关文章模块到底分走了多少流量。
+ */
+export function RelatedPostLink({
+  href,
+  from,
+  to,
+  className,
+  children,
+}: {
+  href: string;
+  from: string;
+  to: string;
+  className?: string;
+  children: ReactNode;
+}) {
+  return (
+    <Link href={href} className={className} onClick={() => trackEvent("blog_related_click", { post: from, target: to })}>
+      {children}
+    </Link>
   );
 }
 

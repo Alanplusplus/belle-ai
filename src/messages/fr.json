@@ -760,6 +760,11 @@
     "sidebarCtaFree": "Gratuit · Sans inscription",
     "relatedTools": "Plus d'outils IA gratuits",
     "updatedOn": "Mis à jour",
+    "answerCta": {
+      "title": "Envie de savoir ce que cela donne pour vous ?",
+      "desc": "Obtenez votre propre résultat avec un seul selfie, pas seulement la réponse générale.",
+      "quiz": "Pas de photo sous la main ? Faites le test de sous-ton gratuit"
+    },
     "oliveHub": {
       "title": "Vous ne savez pas si votre sous-ton est olive ?",
       "desc": "Un teint olive est souvent pris pour un sous-ton neutre. Commencez par notre test gratuit de sous-ton en 4 questions (environ une minute). Si le résultat est neutre mais que votre fond de teint ne convient toujours pas, l'olive est peut-être la pièce manquante.",

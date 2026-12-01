@@ -813,6 +813,11 @@
     "sidebarCtaFree": "Kostenlos · Keine Registrierung",
     "relatedTools": "Weitere kostenlose KI-Tools",
     "updatedOn": "Aktualisiert",
+    "answerCta": {
+      "title": "Neugierig, was das für dich bedeutet?",
+      "desc": "Hol dir mit einem Selfie dein eigenes Ergebnis – nicht nur die allgemeine Antwort.",
+      "quiz": "Kein Foto zur Hand? Mach den kostenlosen Unterton-Test"
+    },
     "oliveHub": {
       "title": "Nicht sicher, ob dein Unterton oliv ist?",
       "desc": "Olivfarbene Haut wird oft für einen neutralen Unterton gehalten. Starte mit unserem kostenlosen Unterton-Test mit 4 Fragen (ca. eine Minute). Kommt „neutral“ heraus und die Foundation passt trotzdem nicht, steckt vielleicht ein Oliv-Unterton dahinter.",

@@ -79,6 +79,18 @@ export function getComplementaryTools(type: ToolType): ToolType[] {
   return COMPLEMENTS[type];
 }
 
+/** 免费的肤色底调测试（网页工具，不用上传照片） */
+export const UNDERTONE_TEST_HREF = "/tools/undertone-test";
+
+/**
+ * 这类文章的读者多半是来查一个答案（「哪个民族是橄榄肤色」「亚洲肤色色卡」），还没打算上传自拍；
+ * 这时给一条不用照片的低门槛路（底调测试）。GA4 里 olive 簇通过底调测试进 /try 的比例约 25%，比文章里直接点 CTA 的 11% 还高。
+ * 只在底调 / 肤色相关的主题上推荐，别的主题（发色、穿搭、眼镜…）推底调测试是文不对题。
+ */
+export function hasUndertoneQuiz(slug: string): boolean {
+  return /undertone|skin-tone|cool-tone|warm-tone|olive|ethnicity|foundation|lip-color/.test(slug.toLowerCase());
+}
+
 /** 站内路径（交给 next-intl 的 Link 处理语言前缀）。站内链接不加 UTM，否则会覆盖 GA 里的真实来源。 */
 export function toolHref(type: ToolType): string {
   return `/try?type=${type}`;

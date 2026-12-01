@@ -2298,7 +2298,8 @@ export function TryClient({
                       ? "border-primary bg-primary/10 ring-4 ring-primary/25"
                       : previewUrl
                         ? "border-primary/40 bg-primary/5"
-                        : "border-border hover:border-primary/40 hover:bg-muted/30"
+                        // 还没选照片：用品牌色淡淡着色，让它成为页面上最先被看到的入口（以前是灰色虚线框，视觉上比旁边的「用示例照片试试」按钮还弱）
+                        : "border-primary/30 bg-primary/[0.03] hover:border-primary/60 hover:bg-primary/5"
                   }`}
                 >
                   {previewUrl ? (
@@ -2337,18 +2338,19 @@ export function TryClient({
                 )}
                 {/* 桌面端专属：网页摄像头自拍 + 「用手机继续」二维码。手机上有「拍一张自拍」按钮，这里不显示 */}
                 {!previewUrl && desktopTools && (
-                  <div className="mt-2 flex flex-col items-stretch gap-1">
+                  <div className="mt-3 flex flex-col items-stretch gap-2">
+                    {/* 两个入口和手机上「拍自拍 / 从相册选」同等分量：手机上相机入口占了选图的约四分之一，桌面端以前只是一个小胶囊 + 一行小字链接（摄像头约 4%、手机接力约 1% 的用户用过） */}
                     {desktopTools.webcam && (
                       <button
                         type="button"
                         onClick={handleWebcamOpen}
-                        className="inline-flex min-h-10 items-center justify-center gap-2 rounded-full border border-primary/40 bg-primary/5 px-4 text-sm font-medium text-primary transition hover:bg-primary/10"
+                        className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full border border-primary bg-primary/5 px-4 text-sm font-semibold text-primary transition hover:bg-primary/10"
                       >
                         <svg className="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8} aria-hidden="true"><path strokeLinecap="round" strokeLinejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z" /><path strokeLinecap="round" strokeLinejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z" /></svg>
                         {t("webcamOpen")}
                       </button>
                     )}
-                    <PhoneHandoff analysisType={analysisType} onPhotoReceived={handleHandoffPhoto} />
+                    <PhoneHandoff analysisType={analysisType} variant="button" onPhotoReceived={handleHandoffPhoto} />
                   </div>
                 )}
               </div>
@@ -2498,8 +2500,17 @@ export function TryClient({
                     <p className="mb-2 text-center text-xs text-muted-foreground">{t("tryonNeedItem")}</p>
                   )}
                   <button
-                    onClick={handleGenerate}
-                    disabled={!previewUrl || busy || !tryOnReady}
+                    onClick={() => {
+                      // 还没选照片就点了这个最醒目的主按钮：直接替他打开选文件，而不是一个灰掉、点了没反应的按钮
+                      // （桌面端它正好在「用示例照片试试」上面，是右栏最显眼的东西，点了没反应等于把人劝退）
+                      if (!previewUrl) {
+                        trackEvent("start_without_photo_clicked", { type: analysisType });
+                        fileRef.current?.click();
+                        return;
+                      }
+                      handleGenerate();
+                    }}
+                    disabled={busy || (!!previewUrl && !tryOnReady)}
                     className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-gradient-to-r from-primary to-primary-dark px-8 py-3 font-semibold text-white shadow-lg shadow-primary/30 transition hover:shadow-xl disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     {busy && <Spinner />}

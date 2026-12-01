@@ -760,6 +760,11 @@
     "sidebarCtaFree": "Ücretsiz · Kayıt gerekmez",
     "relatedTools": "Daha fazla ücretsiz yapay zeka aracı",
     "updatedOn": "Güncellendi",
+    "answerCta": {
+      "title": "Bunun sizin için ne anlama geldiğini merak ediyor musunuz?",
+      "desc": "Tek bir selfie ile genel cevabı değil, size özel sonucunuzu alın.",
+      "quiz": "Elinizde fotoğraf yok mu? Ücretsiz alt ton testini çözün"
+    },
     "oliveHub": {
       "title": "Alt tonunun zeytin olup olmadığından emin değil misin?",
       "desc": "Zeytin ten çoğu zaman nötr alt ton sanılır. Önce 4 soruluk ücretsiz alt ton testiyle başla (yaklaşık bir dakika). Sonuç nötr çıkıyor ama fondöten hâlâ uymuyorsa, eksik parça zeytin alt tonu olabilir.",

@@ -780,6 +780,11 @@
     "sidebarCtaFree": "Gratis · Sin registro",
     "relatedTools": "Más herramientas de IA gratis",
     "updatedOn": "Actualizado",
+    "answerCta": {
+      "title": "¿Quieres saber cómo se aplica a ti?",
+      "desc": "Con un selfie obtén tu propio resultado, no solo la respuesta general.",
+      "quiz": "¿Sin foto a mano? Haz el test gratuito de subtono"
+    },
     "oliveHub": {
       "title": "¿No sabes si tu subtono es oliva?",
       "desc": "La piel oliva se confunde a menudo con un subtono neutro. Empieza con nuestro test gratuito de subtono de 4 preguntas (un minuto aproximadamente). Si te sale neutro pero la base sigue sin favorecerte, puede que sea oliva.",

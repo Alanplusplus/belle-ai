@@ -56,11 +56,18 @@ function buildHandoffUrl(token: string, kind: "selfie" | "item"): string {
 export function PhoneHandoff({
   analysisType,
   kind = "selfie",
+  variant = "link",
   onPhotoReceived,
 }: {
   analysisType: string;
   /** selfie：手机上自拍（/try）；item：手机上拍一件单品（/scan） */
   kind?: "selfie" | "item";
+  /**
+   * link：一行小字链接（/scan 用）；
+   * button：和「网页摄像头」同样分量的描边按钮（/try 用）——
+   * GA4 里桌面端 /try 只有约 1% 的用户点过这个小链接，而手机上「拍自拍」按钮有 23% 的用户用，所以桌面端要把它摆到和上传同等显眼。
+   */
+  variant?: "link" | "button";
   /** 手机传完照片后调用，参数是服务器上的图片地址（和电脑上自己选的照片走同一条后续流程） */
   onPhotoReceived: (url: string) => void;
 }) {
@@ -217,9 +224,20 @@ export function PhoneHandoff({
         type="button"
         onClick={handleToggle}
         aria-expanded={open}
-        className="inline-flex min-h-9 items-start gap-1.5 text-left text-xs font-medium text-primary underline-offset-2 hover:underline"
+        className={
+          variant === "button"
+            ? "flex min-h-11 w-full items-center justify-center gap-2 rounded-full border border-border bg-background px-4 py-2 text-center text-sm font-medium leading-tight text-foreground transition hover:border-primary/40"
+            : "inline-flex min-h-9 items-start gap-1.5 text-left text-xs font-medium text-primary underline-offset-2 hover:underline"
+        }
       >
-        <svg className="mt-0.5 h-3.5 w-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8} aria-hidden="true">
+        <svg
+          className={variant === "button" ? "h-4 w-4 shrink-0 text-primary" : "mt-0.5 h-3.5 w-3.5 shrink-0"}
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          strokeWidth={1.8}
+          aria-hidden="true"
+        >
           <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" />
         </svg>
         <span>{t("handoffLink")}</span>

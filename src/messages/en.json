@@ -808,6 +808,11 @@
     "sidebarCtaFree": "Free · No signup needed",
     "relatedTools": "More free AI tools",
     "updatedOn": "Updated",
+    "answerCta": {
+      "title": "Curious how this applies to you?",
+      "desc": "Get your own result from one selfie, not just the general answer.",
+      "quiz": "No photo handy? Take the free undertone test"
+    },
     "oliveHub": {
       "title": "Not sure if your undertone is olive?",
       "desc": "Olive skin is often mistaken for neutral. Start with our free 4-question undertone test (about a minute). If it says neutral but foundation still looks off, olive may be the missing piece.",

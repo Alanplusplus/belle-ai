@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import { notFound } from "next/navigation";
 import {
   getPostBySlug,
@@ -7,7 +8,7 @@ import {
   getAvailableLocales,
   type BlogPost,
 } from "@/lib/blog";
-import { detectToolType, exampleReportImage, getComplementaryTools, sampleHref, toolHref } from "@/lib/blogTools";
+import { detectToolType, exampleReportImage, getComplementaryTools, hasUndertoneQuiz, sampleHref, toolHref } from "@/lib/blogTools";
 import { Link } from "@/i18n/navigation";
 import { SITE_URL } from "@/lib/constants";
 import {
@@ -25,8 +26,7 @@ import type { Metadata } from "next";
 import ReactMarkdown from "react-markdown";
 import Image from "@/components/SiteImage";
 import remarkGfm from "remark-gfm";
-import { StickyBottomCta, TopCta, BottomCta } from "@/components/BlogCtaBanner";
-import { ResultCta } from "@/components/ResultCta";
+import { AnswerCta, BottomCta, RelatedPostLink, RelatedToolCard, StickyBottomCta, TopCta } from "@/components/BlogCtaBanner";
 import { AuthorAvatar } from "@/components/AuthorAvatar";
 import { AUTHOR, AUTHOR_PATH, authorArticleJsonLd } from "@/lib/author";
 import { VideoSection } from "@/components/VideoEmbed";
@@ -191,20 +191,22 @@ function BlogPostContent({
   const complementaryTools = getComplementaryTools(toolType);
   const headings = extractH2Headings(post.content);
   const video = getVideoForBlog(slug);
-  // olive 主题簇：插入「底调测试 + 相关页面」模块，把读完开头的读者接到转化更高的页面。
+  // 所有文章都在「答案刚给完」的位置放一个入口：olive 主题簇放「底调测试 + 相关页面」模块（OliveHub），其余放 AnswerCta。
   // 这类读者多半是带着一个具体问题来的（"亚洲人算不算橄榄肤色"），拿到答案就走：GA4 里 olive-skin-by-ethnicity
-  // 只有 14% 的人滚动过页面。所以文章有「Quick answer」时，模块直接放在它后面（答案刚给完、还没离开的时候）；
-  // 没有 Quick answer 的文章仍然放在第一节之后。
+  // 只有 14% 的人滚动过页面。所以文章有「Quick answer」时，入口直接放在它后面（答案刚给完、还没离开的时候）；
+  // 没有 Quick answer 的文章放在第一节之后。
+  // 以前非 olive 的长文是在第三节前放一张整页「成品示例」卡：全站只有约 1% 的会话点过，位置太靠后，现在统一提前。
+  // 二级标题少于 4 个的短文不插，免得入口比正文还显眼（olive 簇照旧一定插）。
   const oliveHub = isOliveClusterPost(slug);
-  const quickAnswerSplit = oliveHub ? splitAfterQuickAnswer(post.content) : null;
-  // 非 olive 的长文：读完前两节（读者已经确认「这篇有用」）之后插一张「成品示例」卡，直接给出试一试 / 先看示例的入口。
-  // 二级标题少于 5 个的短文不插，免得卡片比正文还显眼
-  const midCta = !oliveHub && headings.length >= 5;
-  const splitAt = oliveHub ? 2 : midCta ? 3 : 0;
-  const [bodyBefore, bodyAfter] =
-    quickAnswerSplit ?? (splitAt ? splitBeforeNthH2(post.content, splitAt) : [post.content, ""]);
-  // 前半段已经渲染过的二级标题数：Quick answer 切法只含第一个 H2，按节切法含 splitAt - 1 个
-  const bodyAfterStartH2 = quickAnswerSplit ? 1 : splitAt - 1;
+  const hasAnswerSlot = oliveHub || headings.length >= 4;
+  const quickAnswerSplit = hasAnswerSlot ? splitAfterQuickAnswer(post.content) : null;
+  const [bodyBefore, bodyAfter] = hasAnswerSlot
+    ? (quickAnswerSplit ?? splitBeforeNthH2(post.content, 2))
+    : [post.content, ""];
+  // 前半段已经渲染过的二级标题数：两种切法前半段都只含第一个 H2
+  const bodyAfterStartH2 = 1;
+  // 底调 / 肤色类文章多给一条不用照片的低门槛入口（免费底调测试）
+  const answerQuizLabel = hasUndertoneQuiz(slug) ? t("answerCta.quiz") : undefined;
 
   return (
     <article className="py-10 pb-28 sm:py-16 sm:pb-16">
@@ -318,8 +320,23 @@ function BlogPostContent({
 
         <div className="prose prose-neutral mt-10 max-w-none break-words prose-headings:font-bold prose-a:text-primary prose-img:h-auto prose-img:max-w-full">
           <MarkdownContent content={bodyBefore} toolType={toolType} locale={locale} />
-          {oliveHub && <OliveHub slug={slug} placement={quickAnswerSplit ? "after_quick_answer" : "after_first_section"} />}
-          {midCta && bodyAfter && <ResultCta type={toolType} from="blog" copy={cta} className="not-prose my-10" />}
+          {oliveHub && (
+            <OliveHub
+              slug={slug}
+              placement={quickAnswerSplit ? "after_quick_answer" : "after_first_section"}
+              selfie={{ label: cta.button, href: target.href, tool: toolType }}
+            />
+          )}
+          {!oliveHub && bodyAfter && (
+            <AnswerCta
+              title={t("answerCta.title")}
+              desc={t("answerCta.desc")}
+              button={cta.button}
+              sampleLabel={tt("trySample")}
+              quizLabel={answerQuizLabel}
+              target={target}
+            />
+          )}
           {bodyAfter && (
             // 前半部分已经渲染过的二级标题数（bodyAfterStartH2），后半部分的标题序号接着往下排，目录锚点才对得上
             <MarkdownContent content={bodyAfter} toolType={toolType} locale={locale} startH2Index={bodyAfterStartH2} />
@@ -340,16 +357,31 @@ function BlogPostContent({
           <section className="mt-14">
             <h2 className="text-lg font-bold">{t("relatedPosts")}</h2>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-              {related.map((item) => (
-                <li key={item.slug}>
-                  <Link
-                    href={`/blog/${item.slug}`}
-                    className="block h-full rounded-xl border border-border bg-card p-4 transition hover:border-primary/40 hover:shadow-sm"
-                  >
-                    <p className="text-sm font-semibold leading-snug">{item.title}</p>
-                    <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">{item.description}</p>
-                  </Link>
-                </li>
+              {related.map((item, index) => (
+                <Fragment key={item.slug}>
+                  <li>
+                    <RelatedPostLink
+                      href={`/blog/${item.slug}`}
+                      from={slug}
+                      to={item.slug}
+                      className="block h-full rounded-xl border border-border bg-card p-4 transition hover:border-primary/40 hover:shadow-sm"
+                    >
+                      <p className="text-sm font-semibold leading-snug">{item.title}</p>
+                      <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">{item.description}</p>
+                    </RelatedPostLink>
+                  </li>
+                  {/* 在读者浏览相关文章的地方夹一张整行的工具卡（第二篇之后）；相关文章不足两篇时放在列表末尾 */}
+                  {(index === 1 || (index === related.length - 1 && related.length < 2)) && (
+                    <li className="sm:col-span-2">
+                      <RelatedToolCard
+                        title={cta.title}
+                        button={cta.button}
+                        image={exampleReportImage(toolType)}
+                        target={target}
+                      />
+                    </li>
+                  )}
+                </Fragment>
               ))}
             </ul>
           </section>
