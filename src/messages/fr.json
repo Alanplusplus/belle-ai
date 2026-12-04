@@ -710,6 +710,10 @@
     "backToBlog": "Retour au blog",
     "toc": "Dans cet article",
     "cta": {
+      "skin": {
+        "title": "Envoyez un selfie pour découvrir votre propre teint, votre sous-ton et les couleurs qui vous vont",
+        "button": "Voir mon teint et mon sous-ton"
+      },
       "color_analysis": {
         "title": "Envoyez un selfie pour découvrir votre saison de couleur et vos meilleures couleurs",
         "button": "Trouver mes couleurs"
@@ -760,7 +764,12 @@
     "sidebarCtaFree": "Gratuit · Sans inscription",
     "relatedTools": "Plus d'outils IA gratuits",
     "updatedOn": "Mis à jour",
+    "phoneQr": "Scannez pour essayer sur votre téléphone",
     "answerCta": {
+      "chart": {
+        "title": "Vous ne savez pas où vous situer dans le nuancier ?",
+        "desc": "Un nuancier ne fait que s'en approcher. Avec un selfie, vous obtenez une lecture de votre propre teint et sous-ton, plus les couleurs qui vous vont."
+      },
       "title": "Envie de savoir ce que cela donne pour vous ?",
       "desc": "Obtenez votre propre résultat avec un seul selfie, pas seulement la réponse générale.",
       "quiz": "Pas de photo sous la main ? Faites le test de sous-ton gratuit"

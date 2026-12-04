@@ -4,7 +4,7 @@
  * 这里按文章 slug（各语种相同）判断主题，CTA 直接带 ?type= 预选对应工具。
  */
 import { cdn } from "./cdn";
-import { personaForSeason } from "./demo-personas";
+import { personaForSeason, type DemoPersonaId } from "./demo-personas";
 
 export type ToolType =
   | "color_analysis"
@@ -100,15 +100,65 @@ export function toolHref(type: ToolType): string {
  * 「先看示例」入口：落地 /try 后直接展示该工具的完整示例（用示例照片，不用上传、不扣额度）。
  * 内容页（对比 / 季型 / 名人 / 脸型 / 博客）用它给「还没想好要不要传照片」的访客一条一步到位的路。
  */
-export function sampleHref(type: ToolType, season?: string | null): string {
+export function sampleHref(type: ToolType, season?: string | null, persona?: DemoPersonaId | null): string {
   const base = `/try?type=${type}&sample=1`;
+  // 文章讲的是某类人群 / 肤色（见 BLOG_CTA_VARIANTS）：直接指定示例人物
+  if (persona) return `${base}&persona=${persona}`;
   // 页面讲的是哪个季型，示例就挑同一个色彩家族的示例人物：访客点进去先看到「和这页说的是同一类人」
   return season ? `${base}&persona=${personaForSeason(season)}` : base;
 }
 
+/**
+ * 个别文章的 CTA 变体：读者带着具体问题来（「亚洲肤色色卡」「哪个民族是橄榄肤色」），
+ * 通用的「Find my color season」和他的问题对不上，示例报告默认又是按语种挑的人物（英文默认 p3，一位草莓金发的白人模特）。
+ * 变体做两件事：① 标题 / 按钮换成和肤色问题相连的一句（messages 的 blog.cta.<copy>；报告里确实有 skin_tone 和 undertone 两项结论）；
+ * ② 示例报告换成和文章讲的人群对得上的示例人物。
+ * 只对数据里证明「CTA 与问题不连」的文章开，别的文章不动；要扩到别的文章在这里加一行即可。
+ */
+export interface BlogCtaVariant {
+  /** 文案：blog.cta.<copy>.title / .button */
+  copy: "skin";
+  /** 示例报告里用哪位示例人物 */
+  persona: DemoPersonaId;
+  /** CTA 缩略图（OSS 上 images/examples 下的文件名，不带扩展名）；不写就用全站通用的示例报告图（东亚人物 p1） */
+  thumb?: string;
+}
+
+export const BLOG_CTA_VARIANTS: Record<string, BlogCtaVariant> = {
+  // 亚洲肤色色卡：示例用东亚人物 p1（暖调），缩略图本来就是 p1 的封面
+  "asian-skin-tone-chart": { copy: "skin", persona: "p1" },
+  // 各民族的橄榄肤色：示例用 p6（中东 / 南亚，报告里写着 golden-olive undertone）；缩略图是 p6 的封面（深森林绿 vs 浅粉的披布对比）
+  "olive-skin-by-ethnicity": { copy: "skin", persona: "p6", thumb: "color_thumb_p6_v2" },
+};
+
+export function blogCtaVariant(slug: string): BlogCtaVariant | null {
+  return BLOG_CTA_VARIANTS[slug] ?? null;
+}
+
+/**
+ * 「答案刚给完」的卡片默认插在 Quick answer 之后。但读者是来看表的文章（色卡 / 色值），
+ * 在表之前插一张卡片正好挡在他要看的东西前面——这种文章把卡片放到表之后（第 beforeH2 个二级标题之前），
+ * 并换成和表相连的文案（messages 的 blog.answerCta.<copy>）。
+ * 各语种译文的二级标题个数一致（asian-skin-tone-chart 的 10 个语种都是 10 个），按序号切是稳的；加减章节时记得同步这里。
+ */
+export interface BlogAnswerSlot {
+  beforeH2: number;
+  copy: "chart";
+}
+
+export const BLOG_ANSWER_SLOTS: Record<string, BlogAnswerSlot> = {
+  // 第 3 节是 12 色色卡表，第 4 节「How to Find Your Depth」之前就是表刚看完的地方
+  "asian-skin-tone-chart": { beforeH2: 4, copy: "chart" },
+};
+
+export function blogAnswerSlot(slug: string): BlogAnswerSlot | null {
+  return BLOG_ANSWER_SLOTS[slug] ?? null;
+}
+
 /** 名人匹配已并入色彩报告的「同季名人」一章，所以示例图是那一章的截图；其余工具是 report_<type>.webp */
 const EXAMPLE_REPORT_FILE: Record<ToolType, string> = {
-  color_analysis: "report_color_analysis",
+  // _v2：报告封面换成披布对比图后重截的（CDN 缓存 7 天，换文件名才能立刻生效）；其余工具的示例图还是旧文件名
+  color_analysis: "report_color_analysis_v2",
   makeup: "report_makeup",
   face_shape: "report_face_shape",
   hair_preview: "report_hair_preview",
@@ -122,6 +172,6 @@ const EXAMPLE_REPORT_FILE: Record<ToolType, string> = {
 };
 
 /** 该工具的示例报告缩略图（OSS 上 images/examples 下，每个 ToolType 一张）；返回 CDN 绝对地址 */
-export function exampleReportImage(type: ToolType): string {
-  return cdn(`/images/examples/${EXAMPLE_REPORT_FILE[type]}.webp`);
+export function exampleReportImage(type: ToolType, variant?: BlogCtaVariant | null): string {
+  return cdn(`/images/examples/${variant?.thumb ?? EXAMPLE_REPORT_FILE[type]}.webp`);
 }

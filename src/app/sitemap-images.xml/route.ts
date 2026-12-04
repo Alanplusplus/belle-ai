@@ -50,7 +50,7 @@ interface ImageEntry {
 
 const REPORT_IMAGES: Record<string, { image: string; title: string; caption: string }> = {
   "/personal-color-analysis": {
-    image: "/images/examples/report_color_analysis.webp",
+    image: "/images/examples/report_color_analysis_v2.webp",
     title: "AI Color Analysis Report",
     caption: "Personalized seasonal color analysis report showing your best color palette, undertone, and styling recommendations",
   },
@@ -109,7 +109,7 @@ const REPORT_IMAGES: Record<string, { image: string; title: string; caption: str
 // 首页「查看效果」里的三张成品：同一张自拍生成的色彩报告海报、彩妆结果页、脸型发型结果页
 const SHOWCASE_IMAGES = [
   { url: "/images/showcase/before-color.webp", title: "Sample selfie", caption: "The sample selfie used for the example results on this page" },
-  { url: "/images/examples/report_color_analysis.webp", title: "Color Analysis — Sample Report", caption: "Sample personal color analysis report: color season, best colors, neutrals and colors to avoid" },
+  { url: "/images/examples/report_color_analysis_v2.webp", title: "Color Analysis — Sample Report", caption: "Sample personal color analysis report: color season, best colors, neutrals and colors to avoid" },
   { url: "/images/examples/report_makeup.webp", title: "Makeup — Sample Result", caption: "Sample makeup result: three complete looks with exact lip, cheek and eye shades shown on the sample selfie" },
   { url: "/images/examples/report_face_shape.webp", title: "Face Shape & Hair — Sample Result", caption: "Sample face shape result: haircuts matched to the face shape, shown on the sample selfie" },
 ];

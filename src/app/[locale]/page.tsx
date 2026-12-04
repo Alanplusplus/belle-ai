@@ -533,10 +533,11 @@ function StepCard({
 }
 
 // 首页展示的四页真实报告截图（public/images/examples/color_*.webp），key 对应 messages.colorPage.r<N>t。
-// 选图标准：缩略尺寸下一眼能看懂、而且不能把人脸裁掉——第一张用完整的 hero（整脸 + 季型标题），
-// 不用整页都是文字胶囊的妆容页；color_thumb_* 是专为缩略图重裁的文件（personal-color-analysis 页的整页长图仍用 color_season / color_avoid）
+// 选图标准：缩略尺寸下一眼能看懂、而且不能把人脸裁掉——第一张用报告封面（披布对比图 + 季型标题），
+// 不用整页都是文字胶囊的妆容页；color_thumb_* 是专为缩略图重裁的文件（personal-color-analysis 页的整页长图仍用 color_season_v2 / color_avoid）。
+// 封面图换版时（披布对比图）重截的 _v2 文件，换文件名是因为 CDN 缓存 7 天
 const HOME_REPORT_PAGES = [
-  { key: "r1", image: "/images/examples/color_thumb_season.webp" },
+  { key: "r1", image: "/images/examples/color_thumb_season_v2.webp" },
   { key: "r3", image: "/images/examples/color_palette.webp" },
   { key: "r4", image: "/images/examples/color_thumb_avoid.webp" },
   { key: "r7", image: "/images/examples/color_lookbook.webp" },

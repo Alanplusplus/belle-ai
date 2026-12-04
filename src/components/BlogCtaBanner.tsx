@@ -6,6 +6,13 @@ import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { trackEvent } from "@/lib/analytics";
 import { UNDERTONE_TEST_HREF } from "@/lib/blogTools";
+import { PhoneQr } from "@/components/PhoneQr";
+
+/** 桌面读者的「用手机试」二维码（见 PhoneQr）：path 是带语种前缀和 utm 的站内路径，label 是二维码下方的说明 */
+export interface PhoneQrTarget {
+  path: string;
+  label: string;
+}
 
 /**
  * 博客里的 CTA 统一带上「文章 slug + 目标工具」：
@@ -38,6 +45,7 @@ export function TopCta({
   sampleLabel,
   image,
   target,
+  phoneQr,
 }: {
   title: string;
   button: string;
@@ -45,6 +53,7 @@ export function TopCta({
   sampleLabel: string;
   image: string;
   target: CtaTarget;
+  phoneQr?: PhoneQrTarget;
 }) {
   const track = () =>
     trackEvent("blog_cta_click", { cta_location: "top", post: target.postSlug, tool: target.toolType });
@@ -68,9 +77,19 @@ export function TopCta({
           className="h-[10.5rem] w-32 rounded-lg border border-border/60 object-cover object-top shadow-sm sm:h-24 sm:w-[72px]"
         />
       </Link>
-      <div className="flex min-w-0 flex-1 flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
-        <p className="text-[15px] font-bold leading-snug sm:flex-1 sm:text-lg">{title}</p>
-        <div className="flex flex-col items-center gap-1.5 sm:shrink-0 sm:gap-1">
+      {/* 桌面鼠标设备上多了右边的二维码列（sm:pointer-fine），标题会被挤成四行：这时改成「标题一行 / 下面按钮 + 示例链接一行」；
+          手机、平板（触屏）不显示二维码，布局保持不变 */}
+      <div
+        className={`flex min-w-0 flex-1 flex-col gap-3 sm:flex-row sm:items-center sm:gap-4 ${
+          phoneQr ? "sm:pointer-fine:flex-col sm:pointer-fine:items-start sm:pointer-fine:gap-3" : ""
+        }`}
+      >
+        <p className={`text-[15px] font-bold leading-snug sm:flex-1 sm:text-lg ${phoneQr ? "sm:pointer-fine:flex-none" : ""}`}>{title}</p>
+        <div
+          className={`flex flex-col items-center gap-1.5 sm:shrink-0 sm:gap-1 ${
+            phoneQr ? "sm:pointer-fine:flex-row sm:pointer-fine:gap-4" : ""
+          }`}
+        >
           <Link
             href={target.href}
             onClick={track}
@@ -78,16 +97,29 @@ export function TopCta({
           >
             {button} →
           </Link>
-          <Link
-            href={target.sampleHref}
-            onClick={trackSample}
-            className="text-xs font-medium text-primary underline-offset-4 hover:underline"
-          >
-            {sampleLabel}
-          </Link>
-          <span className="text-center text-[11px] text-muted-foreground">{note}</span>
+          <div className={`flex flex-col items-center gap-1.5 sm:gap-1 ${phoneQr ? "sm:pointer-fine:items-start" : ""}`}>
+            <Link
+              href={target.sampleHref}
+              onClick={trackSample}
+              className="text-xs font-medium text-primary underline-offset-4 hover:underline"
+            >
+              {sampleLabel}
+            </Link>
+            <span className="text-center text-[11px] text-muted-foreground">{note}</span>
+          </div>
         </div>
       </div>
+      {/* 桌面（鼠标设备）才有：电脑里没有自拍的读者，扫一下就在手机上做 */}
+      {phoneQr && (
+        <PhoneQr
+          path={phoneQr.path}
+          label={phoneQr.label}
+          post={target.postSlug}
+          tool={target.toolType}
+          location="top"
+          className="border-l border-primary/15 pl-4"
+        />
+      )}
     </div>
   );
 }
@@ -151,6 +183,8 @@ export function AnswerCta({
   sampleLabel,
   quizLabel,
   target,
+  phoneQr,
+  placement = "after_answer",
 }: {
   title: string;
   desc: string;
@@ -158,34 +192,55 @@ export function AnswerCta({
   sampleLabel: string;
   quizLabel?: string;
   target: CtaTarget;
+  phoneQr?: PhoneQrTarget;
+  /**
+   * 卡片在文章里的位置，也是 cta_location 的前缀：after_answer（Quick answer 之后，默认）/ after_chart（读者是来看表的文章，放在表之后，
+   * 见 blogTools.BLOG_ANSWER_SLOTS）。点击事件是 <placement> / <placement>_sample / <placement>_quiz。
+   */
+  placement?: "after_answer" | "after_chart";
 }) {
   const track = (location: string) => () =>
     trackEvent("blog_cta_click", { cta_location: location, post: target.postSlug, tool: target.toolType });
   const subLink = "font-medium text-primary underline-offset-4 hover:underline";
 
   return (
-    <aside aria-label={title} className="not-prose my-10 rounded-2xl border border-primary/25 bg-primary/5 p-5 sm:p-6">
-      <p className="text-base font-bold leading-snug sm:text-lg">{title}</p>
-      <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{desc}</p>
-      <div className="mt-4 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-5">
-        <Link
-          href={target.href}
-          onClick={track("after_answer")}
-          className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-2.5 text-center text-sm font-semibold leading-tight text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark sm:whitespace-nowrap"
-        >
-          {button} →
-        </Link>
-        <div className="flex flex-col gap-1.5 text-center text-sm sm:text-left">
-          <Link href={target.sampleHref} onClick={track("after_answer_sample")} className={subLink}>
-            {sampleLabel}
+    <aside
+      aria-label={title}
+      className="not-prose my-10 rounded-2xl border border-primary/25 bg-primary/5 p-5 sm:flex sm:items-center sm:gap-6 sm:p-6"
+    >
+      <div className="min-w-0 flex-1">
+        <p className="text-base font-bold leading-snug sm:text-lg">{title}</p>
+        <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">{desc}</p>
+        <div className="mt-4 flex flex-col items-stretch gap-3 sm:flex-row sm:items-center sm:gap-5">
+          <Link
+            href={target.href}
+            onClick={track(placement)}
+            className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-2.5 text-center text-sm font-semibold leading-tight text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark sm:whitespace-nowrap"
+          >
+            {button} →
           </Link>
-          {quizLabel && (
-            <Link href={UNDERTONE_TEST_HREF} onClick={track("after_answer_quiz")} className={subLink}>
-              {quizLabel} →
+          <div className="flex flex-col gap-1.5 text-center text-sm sm:text-left">
+            <Link href={target.sampleHref} onClick={track(`${placement}_sample`)} className={subLink}>
+              {sampleLabel}
             </Link>
-          )}
+            {quizLabel && (
+              <Link href={UNDERTONE_TEST_HREF} onClick={track(`${placement}_quiz`)} className={subLink}>
+                {quizLabel} →
+              </Link>
+            )}
+          </div>
         </div>
       </div>
+      {phoneQr && (
+        <PhoneQr
+          path={phoneQr.path}
+          label={phoneQr.label}
+          post={target.postSlug}
+          tool={target.toolType}
+          location={placement}
+          className="border-l border-primary/15 pl-4"
+        />
+      )}
     </aside>
   );
 }

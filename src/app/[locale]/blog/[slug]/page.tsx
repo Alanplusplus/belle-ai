@@ -8,8 +8,17 @@ import {
   getAvailableLocales,
   type BlogPost,
 } from "@/lib/blog";
-import { detectToolType, exampleReportImage, getComplementaryTools, hasUndertoneQuiz, sampleHref, toolHref } from "@/lib/blogTools";
-import { Link } from "@/i18n/navigation";
+import {
+  blogAnswerSlot,
+  blogCtaVariant,
+  detectToolType,
+  exampleReportImage,
+  getComplementaryTools,
+  hasUndertoneQuiz,
+  sampleHref,
+  toolHref,
+} from "@/lib/blogTools";
+import { Link, getPathname } from "@/i18n/navigation";
 import { SITE_URL } from "@/lib/constants";
 import {
   canonicalUrl,
@@ -184,10 +193,26 @@ function BlogPostContent({
 
   // CTA 按文章主题直达对应工具（/try?type=...），而不是一律落到默认工具
   const toolType = detectToolType(slug);
-  const target = { href: toolHref(toolType), sampleHref: sampleHref(toolType), postSlug: slug, toolType };
+  // 个别文章（色卡 / 各民族橄榄肤色）读者的问题和通用文案对不上：换成肤色相关的一句，示例报告也换成对得上的示例人物
+  const ctaVariant = blogCtaVariant(slug);
+  const target = {
+    href: toolHref(toolType),
+    sampleHref: sampleHref(toolType, null, ctaVariant?.persona),
+    postSlug: slug,
+    toolType,
+  };
   // 顶部 / 中部 / 底部 / 吸底条共用同一套文案：一句话讲清「点进去做什么」+ 带结果的按钮（按工具各写一套）。
   // 读者不熟悉这个网站，所以不放「类型标签」和副标题。
-  const cta = { title: t(`cta.${toolType}.title`), button: t(`cta.${toolType}.button`) };
+  const ctaKey = ctaVariant ? ctaVariant.copy : toolType;
+  const cta = { title: t(`cta.${ctaKey}.title`), button: t(`cta.${ctaKey}.button`) };
+  // 桌面读者的「用手机试」二维码（只在鼠标设备上显示，见 PhoneQr）：扫码是手机上的新会话，带 utm_source=blog_qr 才能在 GA4 里拆出来
+  const phoneQr = {
+    path: getPathname({
+      locale,
+      href: { pathname: "/try", query: { type: toolType, utm_source: "blog_qr", utm_medium: "qr", utm_campaign: slug } },
+    }),
+    label: t("phoneQr"),
+  };
   const complementaryTools = getComplementaryTools(toolType);
   const headings = extractH2Headings(post.content);
   const video = getVideoForBlog(slug);
@@ -199,12 +224,16 @@ function BlogPostContent({
   // 二级标题少于 4 个的短文不插，免得入口比正文还显眼（olive 簇照旧一定插）。
   const oliveHub = isOliveClusterPost(slug);
   const hasAnswerSlot = oliveHub || headings.length >= 4;
-  const quickAnswerSplit = hasAnswerSlot ? splitAfterQuickAnswer(post.content) : null;
-  const [bodyBefore, bodyAfter] = hasAnswerSlot
-    ? (quickAnswerSplit ?? splitBeforeNthH2(post.content, 2))
-    : [post.content, ""];
-  // 前半段已经渲染过的二级标题数：两种切法前半段都只含第一个 H2
-  const bodyAfterStartH2 = 1;
+  // 读者是来看表的文章（色卡 / 色值）：卡片放在表之后，别挡在表之前（见 blogTools.BLOG_ANSWER_SLOTS）
+  const answerSlot = !oliveHub && hasAnswerSlot ? blogAnswerSlot(slug) : null;
+  const quickAnswerSplit = hasAnswerSlot && !answerSlot ? splitAfterQuickAnswer(post.content) : null;
+  const [bodyBefore, bodyAfter] = !hasAnswerSlot
+    ? [post.content, ""]
+    : answerSlot
+      ? splitBeforeNthH2(post.content, answerSlot.beforeH2)
+      : (quickAnswerSplit ?? splitBeforeNthH2(post.content, 2));
+  // 前半段已经渲染过的二级标题数：Quick answer / 第一节之后的切法前半段只含第一个 H2；按序号切（第 n 个标题之前）则是 n - 1 个
+  const bodyAfterStartH2 = answerSlot ? answerSlot.beforeH2 - 1 : 1;
   // 底调 / 肤色类文章多给一条不用照片的低门槛入口（免费底调测试）
   const answerQuizLabel = hasUndertoneQuiz(slug) ? t("answerCta.quiz") : undefined;
 
@@ -252,8 +281,9 @@ function BlogPostContent({
             button={cta.button}
             note={t("sidebarCtaFree")}
             sampleLabel={tt("trySample")}
-            image={exampleReportImage(toolType)}
+            image={exampleReportImage(toolType, ctaVariant)}
             target={target}
+            phoneQr={phoneQr}
           />
           {post.tags.length > 0 && (
             <div className="mt-4 flex flex-wrap gap-2">
@@ -325,16 +355,19 @@ function BlogPostContent({
               slug={slug}
               placement={quickAnswerSplit ? "after_quick_answer" : "after_first_section"}
               selfie={{ label: cta.button, href: target.href, tool: toolType }}
+              phoneQr={phoneQr}
             />
           )}
           {!oliveHub && bodyAfter && (
             <AnswerCta
-              title={t("answerCta.title")}
-              desc={t("answerCta.desc")}
+              title={answerSlot ? t(`answerCta.${answerSlot.copy}.title`) : t("answerCta.title")}
+              desc={answerSlot ? t(`answerCta.${answerSlot.copy}.desc`) : t("answerCta.desc")}
               button={cta.button}
               sampleLabel={tt("trySample")}
               quizLabel={answerQuizLabel}
               target={target}
+              phoneQr={phoneQr}
+              placement={answerSlot ? "after_chart" : "after_answer"}
             />
           )}
           {bodyAfter && (
@@ -376,7 +409,7 @@ function BlogPostContent({
                       <RelatedToolCard
                         title={cta.title}
                         button={cta.button}
-                        image={exampleReportImage(toolType)}
+                        image={exampleReportImage(toolType, ctaVariant)}
                         target={target}
                       />
                     </li>

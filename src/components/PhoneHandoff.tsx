@@ -29,7 +29,7 @@ const MAX_POLL_FAILURES = 8;
 const REUSE_MIN_REMAINING_MS = 30 * 1000;
 
 /** 把布尔矩阵画成一条 SVG path：每个深色格子一个 1×1 的方块 */
-function matrixToPath(matrix: boolean[][]): string {
+export function matrixToPath(matrix: boolean[][]): string {
   let d = "";
   for (let y = 0; y < matrix.length; y++) {
     const row = matrix[y];

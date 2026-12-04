@@ -42,7 +42,7 @@ export interface LookbookBlockProps {
   /** 单份报告（只开放了色彩试穿）：升级成完整 Lookbook 的入口和按钮文案 */
   onUpgrade?: () => void;
   upgradeLabel?: string;
-  /** 用户自己的免费预览图（色彩试穿的第 1 张）出来或消失时通知页面，页面用它做「解锁后还有什么」的预览 */
+  /** 用户自己的免费预览图（色彩试穿的第 1 张，示例报告里是示例人物的那一张）出来或消失时通知页面：页面用它换报告封面、做「解锁后还有什么」的预览 */
   onPreviewTile?: (url: string | null, pair?: CoverPair | null) => void;
   /**
    * 独立工具（脸型 / 发型 / 眼镜 …）的结果页：只展示这一章。文字分析（标题 / 结论 / 色块）免费，
@@ -182,9 +182,11 @@ export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, so
     () => (previewHex && previewVsHex ? { title: previewTitle, hex: previewHex, vsTitle: previewVsTitle, vsHex: previewVsHex, flip: previewFlip } : null),
     [previewTitle, previewHex, previewVsTitle, previewVsHex, previewFlip],
   );
+  // 示例报告也要交：它的 Lookbook 是示例人物预先生成好的，对比主图和「最佳 / 避开」那一对颜色都在 JSON 里，
+  // 封面和真实报告保持一样的披布图。只有分享页（别人的数据）不交，封面维持照片。
   useEffect(() => {
-    if (!readOnly && !lens) onPreviewTile?.(previewTile, previewPair);
-  }, [readOnly, lens, onPreviewTile, previewTile, previewPair]);
+    if (!isShared && !lens) onPreviewTile?.(previewTile, previewPair);
+  }, [isShared, lens, onPreviewTile, previewTile, previewPair]);
 
   /** 底部的一行小提示（复制色号、保存失败等） */
   const flash = useCallback((message: string) => {

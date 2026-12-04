@@ -758,6 +758,10 @@
     "backToBlog": "Back to Blog",
     "toc": "In this article",
     "cta": {
+      "skin": {
+        "title": "Upload a selfie to see your own skin tone and undertone, plus the colors that suit you",
+        "button": "See my skin tone & undertone"
+      },
       "color_analysis": {
         "title": "Upload a selfie to find your color season and the colors that suit you",
         "button": "Find my color season"
@@ -808,7 +812,12 @@
     "sidebarCtaFree": "Free · No signup needed",
     "relatedTools": "More free AI tools",
     "updatedOn": "Updated",
+    "phoneQr": "Scan to try it on your phone",
     "answerCta": {
+      "chart": {
+        "title": "Not sure where you land on the chart?",
+        "desc": "A chart only gets you close. One selfie gives you a read on your own skin tone and undertone, plus the colors that suit you."
+      },
       "title": "Curious how this applies to you?",
       "desc": "Get your own result from one selfie, not just the general answer.",
       "quiz": "No photo handy? Take the free undertone test"

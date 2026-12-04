@@ -710,6 +710,10 @@
     "backToBlog": "Bloga Dön",
     "toc": "Bu yazıda",
     "cta": {
+      "skin": {
+        "title": "Bir selfie yükleyin, kendi cilt tonunuzu, alt tonunuzu ve size yakışan renkleri görün",
+        "button": "Cilt ve alt tonumu gör"
+      },
       "color_analysis": {
         "title": "Bir selfie yükleyin, renk mevsiminizi ve size en çok yakışan renkleri öğrenin",
         "button": "Renk mevsimimi öğren"
@@ -760,7 +764,12 @@
     "sidebarCtaFree": "Ücretsiz · Kayıt gerekmez",
     "relatedTools": "Daha fazla ücretsiz yapay zeka aracı",
     "updatedOn": "Güncellendi",
+    "phoneQr": "Telefonunuzda denemek için tarayın",
     "answerCta": {
+      "chart": {
+        "title": "Tabloda nerede olduğunuzdan emin değil misiniz?",
+        "desc": "Tablo yalnızca yaklaşık bir fikir verir. Tek bir selfie ile kendi cilt tonunuz ve alt tonunuz hakkında bir değerlendirme ve size yakışan renkleri alırsınız."
+      },
       "title": "Bunun sizin için ne anlama geldiğini merak ediyor musunuz?",
       "desc": "Tek bir selfie ile genel cevabı değil, size özel sonucunuzu alın.",
       "quiz": "Elinizde fotoğraf yok mu? Ücretsiz alt ton testini çözün"

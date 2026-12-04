@@ -69,7 +69,7 @@ import Image from "@/components/SiteImage";
  * 和首页是同一份真实报告里的页面。
  */
 const REPORT_PREVIEW_IMAGES = [
-  cdn("/images/examples/color_thumb_season.webp"),
+  cdn("/images/examples/color_thumb_season_v2.webp"),
   cdn("/images/examples/color_palette.webp"),
   cdn("/images/examples/color_lookbook.webp"),
 ] as const;

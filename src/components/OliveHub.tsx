@@ -3,6 +3,7 @@
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { trackEvent } from "@/lib/analytics";
+import { PhoneQr } from "@/components/PhoneQr";
 
 /**
  * olive 主题簇文章（见 src/lib/oliveCluster.ts）里的"下一步"模块（Quick answer 之后，没有则在第一节之后）：
@@ -41,34 +42,51 @@ export function OliveHub({
   slug,
   placement,
   selfie,
+  phoneQr,
 }: {
   slug: string;
   placement: "after_quick_answer" | "after_first_section";
   selfie?: { label: string; href: string; tool: string };
+  /** 桌面（鼠标设备）读者的「用手机试」二维码，见 PhoneQr */
+  phoneQr?: { path: string; label: string };
 }) {
   const t = useTranslations("blog.oliveHub");
   const links = HUB_LINKS.filter((link) => link.postSlug !== slug).slice(0, MAX_LINKS);
 
   return (
     <aside aria-label={t("title")} className="not-prose card-tint my-10 p-5 sm:p-6">
-      <p className="text-base font-bold leading-snug sm:text-lg">{t("title")}</p>
-      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t("desc")}</p>
-      <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:items-center">
-        <Link
-          href={UNDERTONE_TEST_HREF}
-          onClick={() => trackEvent("olive_hub_click", { post: slug, target: "undertone_test", placement })}
-          className="inline-flex min-h-11 items-center justify-center rounded-full border border-primary bg-white px-6 py-2.5 text-center text-sm font-semibold leading-tight text-primary transition hover:bg-primary/5"
-        >
-          {t("cta")} →
-        </Link>
-        {selfie && (
-          <Link
-            href={selfie.href}
-            onClick={() => trackEvent("blog_cta_click", { cta_location: "olive_hub", post: slug, tool: selfie.tool })}
-            className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-2.5 text-center text-sm font-semibold leading-tight text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark"
-          >
-            {selfie.label} →
-          </Link>
+      <div className="sm:flex sm:items-center sm:gap-6">
+        <div className="min-w-0 flex-1">
+          <p className="text-base font-bold leading-snug sm:text-lg">{t("title")}</p>
+          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t("desc")}</p>
+          <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+            <Link
+              href={UNDERTONE_TEST_HREF}
+              onClick={() => trackEvent("olive_hub_click", { post: slug, target: "undertone_test", placement })}
+              className="inline-flex min-h-11 items-center justify-center rounded-full border border-primary bg-white px-6 py-2.5 text-center text-sm font-semibold leading-tight text-primary transition hover:bg-primary/5 sm:whitespace-nowrap"
+            >
+              {t("cta")} →
+            </Link>
+            {selfie && (
+              <Link
+                href={selfie.href}
+                onClick={() => trackEvent("blog_cta_click", { cta_location: "olive_hub", post: slug, tool: selfie.tool })}
+                className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-2.5 text-center text-sm font-semibold leading-tight text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark sm:whitespace-nowrap"
+              >
+                {selfie.label} →
+              </Link>
+            )}
+          </div>
+        </div>
+        {selfie && phoneQr && (
+          <PhoneQr
+            path={phoneQr.path}
+            label={phoneQr.label}
+            post={slug}
+            tool={selfie.tool}
+            location="olive_hub"
+            className="border-l border-primary/15 pl-4"
+          />
         )}
       </div>
 

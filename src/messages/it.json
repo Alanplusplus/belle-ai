@@ -758,6 +758,10 @@
     "backToBlog": "Torna al blog",
     "toc": "In questo articolo",
     "cta": {
+      "skin": {
+        "title": "Carica un selfie per vedere il tuo tono di pelle, il tuo sottotono e i colori che ti stanno bene",
+        "button": "Scopri tono e sottotono"
+      },
       "color_analysis": {
         "title": "Carica un selfie per scoprire la tua stagione cromatica e i colori che ti stanno bene",
         "button": "Scopri la mia stagione"
@@ -808,7 +812,12 @@
     "sidebarCtaFree": "Gratis · Nessuna registrazione",
     "relatedTools": "Altri strumenti AI gratuiti",
     "updatedOn": "Aggiornato il",
+    "phoneQr": "Inquadra per provare dal telefono",
     "answerCta": {
+      "chart": {
+        "title": "Non sai dove ti collochi nella tabella?",
+        "desc": "Una tabella ti avvicina soltanto. Con un selfie ottieni una lettura del tuo tono di pelle e del tuo sottotono, più i colori che ti stanno bene."
+      },
       "title": "Vuoi scoprire cosa significa per te?",
       "desc": "Con un selfie ottieni il tuo risultato personale, non solo la risposta generica.",
       "quiz": "Nessuna foto a portata di mano? Fai il test gratuito del sottotono"

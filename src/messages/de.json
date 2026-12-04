@@ -763,6 +763,10 @@
     "backToBlog": "Zurück zum Blog",
     "toc": "In diesem Artikel",
     "cta": {
+      "skin": {
+        "title": "Lade ein Selfie hoch und sieh deinen eigenen Hautton, deinen Unterton und die Farben, die zu dir passen",
+        "button": "Meinen Hautton & Unterton sehen"
+      },
       "color_analysis": {
         "title": "Lade ein Selfie hoch und finde deinen Farbtyp und deine besten Farben",
         "button": "Meinen Farbtyp finden"
@@ -813,7 +817,12 @@
     "sidebarCtaFree": "Kostenlos · Keine Registrierung",
     "relatedTools": "Weitere kostenlose KI-Tools",
     "updatedOn": "Aktualisiert",
+    "phoneQr": "Scannen und am Handy ausprobieren",
     "answerCta": {
+      "chart": {
+        "title": "Unsicher, wo du in der Tabelle landest?",
+        "desc": "Eine Tabelle bringt dich nur in die Nähe. Mit einem Selfie bekommst du eine Einschätzung deines eigenen Hauttons und Untertons – plus die Farben, die zu dir passen."
+      },
       "title": "Neugierig, was das für dich bedeutet?",
       "desc": "Hol dir mit einem Selfie dein eigenes Ergebnis – nicht nur die allgemeine Antwort.",
       "quiz": "Kein Foto zur Hand? Mach den kostenlosen Unterton-Test"

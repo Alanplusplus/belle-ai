@@ -730,6 +730,10 @@
     "backToBlog": "Volver al blog",
     "toc": "En este artículo",
     "cta": {
+      "skin": {
+        "title": "Sube un selfie y descubre tu propio tono de piel, tu subtono y los colores que te favorecen",
+        "button": "Ver mi tono y subtono"
+      },
       "color_analysis": {
         "title": "Sube un selfie y descubre tu estación de color y tus mejores colores",
         "button": "Descubrir mis colores"
@@ -780,7 +784,12 @@
     "sidebarCtaFree": "Gratis · Sin registro",
     "relatedTools": "Más herramientas de IA gratis",
     "updatedOn": "Actualizado",
+    "phoneQr": "Escanea para probarlo en tu móvil",
     "answerCta": {
+      "chart": {
+        "title": "¿No sabes en qué punto de la tabla estás?",
+        "desc": "Una tabla solo te acerca. Con un selfie obtienes una lectura de tu propio tono de piel y subtono, además de los colores que te favorecen."
+      },
       "title": "¿Quieres saber cómo se aplica a ti?",
       "desc": "Con un selfie obtén tu propio resultado, no solo la respuesta general.",
       "quiz": "¿Sin foto a mano? Haz el test gratuito de subtono"

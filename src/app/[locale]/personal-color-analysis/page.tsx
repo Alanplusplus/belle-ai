@@ -104,7 +104,7 @@ export default async function PersonalColorAnalysisPage({
       <FeatureHero
         title={t("title")}
         description={w("color.hero")}
-        image="/images/examples/report_color_analysis.webp"
+        image="/images/examples/report_color_analysis_v2.webp"
         sampleLabel={tp("demoBadge")}
         actions={<FeatureHeroActions tool="color_analysis" copy={cta} />}
       />
@@ -293,7 +293,8 @@ const RELATED_POST_SLUGS = [
 
 // 真实报告里每一页的截图（见 public/images/examples/color_*.webp），key 对应 messages.colorPage.r<N>t / r<N>d
 const REPORT_ROWS = [
-  { key: "r1", image: "/images/examples/color_season.webp", width: 800, height: 1066 },
+  // r1 是新封面（披布对比图 + 季型名）+ 第一条观察到的特征，所以比其他页高
+  { key: "r1", image: "/images/examples/color_season_v2.webp", width: 800, height: 1636 },
   { key: "r2", image: "/images/examples/color_why.webp", width: 800, height: 1066 },
   { key: "r3", image: "/images/examples/color_palette.webp", width: 800, height: 1066 },
   { key: "r4", image: "/images/examples/color_avoid.webp", width: 800, height: 1314 },

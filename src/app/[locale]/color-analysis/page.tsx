@@ -195,7 +195,7 @@ export default async function ColorAnalysisPillarPage({
       {/* Hero：左文右图（真实示例报告），按钮和以前一致 */}
       <FeatureHero
         title={t("heroTitle")}
-        image="/images/examples/report_color_analysis.webp"
+        image="/images/examples/report_color_analysis_v2.webp"
         sampleLabel={tp("demoBadge")}
         actions={<FeatureHeroActions tool="color_analysis" copy={cta} />}
       />
