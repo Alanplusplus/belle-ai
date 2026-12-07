@@ -78,6 +78,16 @@ const SECTIONS: { key: LookbookSheetKey; title: string; desc: string }[] = [
   { key: "glasses", title: "lbGlasses", desc: "lbGlassesD" },
 ];
 
+/**
+ * 只有独立工具才有的章节（四季穿搭 / 节日造型 / 风格美学）：不在整套 Lookbook 里，所以不放进 SECTIONS
+ * （整套的章节列表、进度、锁定清单、文案里的章数都按 SECTIONS 走）。要并入整套时：移进 SECTIONS，并同步后端 SHEET_ORDER 和各语言文案里的章数 / 张数。
+ */
+const LENS_ONLY_SECTIONS: typeof SECTIONS = [
+  { key: "seasonal", title: "lbSeasonal", desc: "lbSeasonalD" },
+  { key: "holiday", title: "lbHoliday", desc: "lbHolidayD" },
+  { key: "aesthetic", title: "lbAesthetic", desc: "lbAestheticD" },
+];
+
 const VERDICT_STYLE: Record<LookbookVerdict, string> = {
   best: "bg-[#6F8A5B]",
   good: "bg-[#B48B4E]",
@@ -269,7 +279,17 @@ export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, so
       case "makeup":
       case "outfit":
       case "occasion":
+      case "holiday":
+      case "aesthetic":
         return <CardRail {...ctx} kind={key} />;
+      case "seasonal":
+        // 四季穿搭顺带送一份胶囊衣橱清单（纯文字，随免费分析下发，没付费试戴也能看到）
+        return (
+          <>
+            <CardRail {...ctx} kind={key} />
+            {data?.capsule && data.capsule.length > 0 && <CapsuleList ui={ui} pieces={data.capsule} copyColor={copyColor} />}
+          </>
+        );
       case "persona":
         return <PersonaBlock {...ctx} persona={data?.persona} />;
       case "glow":
@@ -281,7 +301,7 @@ export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, so
   // 免费预览整图：额度用完（skipped）或生成失败时，对没付费的人直接不展示这一节，不暴露失败，也没有重试入口
   // 单份报告买了就该有这一章：失败要让她看到并能重试，不能像免费预览那样悄悄藏起来
   const previewUnavailable = !unlocked && !lite && !!drape && (drape.status === "skipped" || drape.status === "failed");
-  const baseVisible = lens ? SECTIONS.filter((s) => s.key === lens) : SECTIONS.filter((s) => (unlocked || s.key === "drape") && !(previewUnavailable && s.key === "drape"));
+  const baseVisible = lens ? [...SECTIONS, ...LENS_ONLY_SECTIONS].filter((s) => s.key === lens) : SECTIONS.filter((s) => (unlocked || s.key === "drape") && !(previewUnavailable && s.key === "drape"));
   // 分享页：访客看不到「生成中 / 失败」，只展示已经有图的章节（独立工具还要加上分析好了、试戴没买的那一章：文字分析本身是公开内容）
   const visible = isShared
     ? baseVisible.filter((s) => {
@@ -516,7 +536,7 @@ export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, so
 }
 
 function isRail(key: LookbookSheetKey): boolean {
-  return key === "makeup" || key === "outfit" || key === "occasion" || key === "persona";
+  return key === "makeup" || key === "outfit" || key === "occasion" || key === "persona" || key === "seasonal" || key === "holiday" || key === "aesthetic";
 }
 
 /** 这一章已经有清晰小图出来了 */
@@ -979,8 +999,8 @@ function ShadeRow({ chip, label, onCopy, copyHint }: { chip: LookbookChip; label
   );
 }
 
-/** 横滑卡片：彩妆（带可复制的色号）、穿搭（带色块）、场合造型 */
-function CardRail({ sheet, ui, locked, open, onUnlock, copyColor, kind }: SheetCtx & { kind: "makeup" | "outfit" | "occasion" }) {
+/** 横滑卡片：彩妆（带可复制的色号）、穿搭（带色块）、场合造型、四季穿搭、节日造型、风格美学 */
+function CardRail({ sheet, ui, locked, open, onUnlock, copyColor, kind }: SheetCtx & { kind: "makeup" | "outfit" | "occasion" | "seasonal" | "holiday" | "aesthetic" }) {
   const aspect = tileAspect(sheet.layout);
   return (
     <div data-pdf-wrap="" className="-mx-5 mt-4 flex snap-x snap-mandatory scroll-pl-5 gap-3 overflow-x-auto px-5 pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
@@ -992,12 +1012,14 @@ function CardRail({ sheet, ui, locked, open, onUnlock, copyColor, kind }: SheetC
             {!locked && item && (
               <div className="px-3.5 pb-3.5 pt-3">
                 {item.occasion && <p className="rp-label !text-[0.62rem]">{ui(`lbOcc_${item.occasion}`)}</p>}
+                {item.weather && <p className="rp-label !text-[0.62rem]">{ui(`lbWeather_${item.weather}`)}</p>}
+                {item.holiday && <p className="rp-label !text-[0.62rem]">{ui(`lbHoliday_${item.holiday}`)}</p>}
                 <h5 className="report-serif mt-0.5 text-[1.02rem] font-semibold leading-snug">{item.title}</h5>
                 {item.note && <p className="report-serif mt-1 text-[0.8rem] leading-snug text-muted-foreground">{item.note}</p>}
                 {kind === "makeup" && item.chips?.map((chip) => (
                   <ShadeRow key={chip.kind} chip={chip} label={ui(`lb${chip.kind[0].toUpperCase()}${chip.kind.slice(1)}`)} onCopy={copyColor} copyHint={ui("lbCopy")} />
                 ))}
-                {kind === "outfit" && item.chips && item.chips.length > 0 && (
+                {(kind === "outfit" || kind === "seasonal" || kind === "aesthetic") && item.chips && item.chips.length > 0 && (
                   <ul className="mt-2 flex flex-wrap gap-1.5">
                     {item.chips.map((chip) => (
                       <li key={chip.hex + chip.name} className="report-serif inline-flex items-center gap-1.5 rounded-full border border-gold/40 bg-white py-0.5 pl-1 pr-2 text-[0.72rem]">
@@ -1012,6 +1034,26 @@ function CardRail({ sheet, ui, locked, open, onUnlock, copyColor, kind }: SheetC
           </article>
         );
       })}
+    </div>
+  );
+}
+
+/** 胶囊衣橱清单：纯文字，跟着四季穿搭的免费分析一起给；点一件复制它的色号 */
+function CapsuleList({ ui, pieces, copyColor }: { ui: Ui; pieces: NonNullable<LookbookData["capsule"]>; copyColor: (hex: string) => void }) {
+  return (
+    <div data-pdf-wrap="" className="mt-5 rounded-2xl border border-gold/40 bg-gradient-to-br from-[#F6E9E1] to-white px-5 py-5">
+      <h5 className="report-serif text-[1.25rem] font-semibold italic leading-tight">{ui("lbCapsule")}</h5>
+      <p className="report-serif mt-1.5 text-sm italic leading-relaxed text-muted-foreground">{ui("lbCapsuleD", { count: pieces.length })}</p>
+      <ul className="mt-3 grid gap-x-4 gap-y-2.5 sm:grid-cols-2">
+        {pieces.map((piece, i) => (
+          <li key={`${piece.name}-${i}`}>
+            <button type="button" onClick={() => copyColor(piece.color.hex)} title={ui("lbCopy")} className="flex w-full items-center gap-2.5 text-left">
+              <i className="h-5 w-5 shrink-0 rounded-full shadow-[inset_0_0_0_1px_rgba(0,0,0,0.12)]" style={{ background: piece.color.hex }} />
+              <span className="report-serif min-w-0 flex-1 text-[0.9rem] leading-tight">{piece.name}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
     </div>
   );
 }

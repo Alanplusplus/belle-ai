@@ -311,10 +311,10 @@ function HomeContent() {
                 </div>
               </Link>
             ))}
-            {/* 第 12 格：色彩分析指南入口。11 张卡片在两列 / 四列下都会留空位，补上这一格正好排满（手机 6 行、桌面 3 行） */}
+            {/* 最后一格：色彩分析指南入口。14 张卡片 + 这一格占两列 = 16 格，两列 / 四列下都正好排满（手机 8 行、桌面 4 行） */}
             <Link
               href="/color-analysis"
-              className="group flex h-full min-h-32 flex-col items-center justify-center gap-2 rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/5 to-gold/10 p-4 text-center transition hover:border-primary/40 hover:shadow-lg"
+              className="group col-span-2 flex h-full min-h-32 flex-col items-center justify-center gap-2 rounded-2xl border border-primary/20 bg-gradient-to-br from-primary/5 to-gold/10 p-4 text-center transition hover:border-primary/40 hover:shadow-lg"
             >
               <h3 className="font-serif text-base font-bold group-hover:text-primary sm:text-lg">
                 {cg("homeBannerTitle")}
@@ -556,6 +556,9 @@ const ANALYSIS_TYPES = [
   { titleKey: "glassesTitle", href: "/glasses-analysis" as const, image: "/images/explore_glasses.webp" },
   { titleKey: "occasionTitle", href: "/occasion-makeup" as const, image: "/images/explore_occasion.webp" },
   { titleKey: "jewelryTitle", href: "/jewelry-analysis" as const, image: "/images/explore_jewelry.webp" },
+  { titleKey: "seasonalTitle", href: "/seasonal-outfits" as const, image: "/images/explore_seasonal.webp" },
+  { titleKey: "holidayTitle", href: "/holiday-outfits" as const, image: "/images/explore_holiday.webp" },
+  { titleKey: "aestheticTitle", href: "/aesthetic-quiz" as const, image: "/images/explore_aesthetic.webp" },
   { titleKey: "glowUpTitle", href: "/glow-up-report" as const, image: "/images/explore_glowup.webp" },
   { titleKey: "styleTitle", href: "/style-personality" as const, image: "/images/explore_style.webp" },
   { titleKey: "celebTitle", href: "/celebrity-match" as const, image: "/images/explore_celeb.webp" },

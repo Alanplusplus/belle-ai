@@ -1021,6 +1021,9 @@ const TOOL_TINT: Record<string, [string, string]> = {
   jewelry_guide: ["#E6DDB5", "#B39A3E"],
   glow_up_report: ["#F5CEC4", "#DE8A78"],
   outfit_color: ["#DAD0BE", "#9C8466"],
+  seasonal_outfit: ["#D9E3C8", "#7E9A5B"],
+  holiday_look: ["#F0CFCB", "#B5594F"],
+  aesthetic_style: ["#D4D6E8", "#7479A8"],
 };
 
 type CardUi = (key: string, vars?: Record<string, string | number>) => string;
@@ -1182,6 +1185,66 @@ function summarizeLens(type: string, p: LensProfile, ui: CardUi): CardSummary | 
               <li key={i} className="rounded-full bg-muted px-2.5 py-0.5 text-[11px] text-foreground/80">{k}</li>
             ))}
           </ul>
+        ),
+      };
+    }
+    case "seasonal_outfit": {
+      // 四个日历季节各一套：卡片把每个季节的穿搭名摆出来（色点是这一套的主色）
+      const looks = p.seasonal ?? [];
+      if (looks.length === 0) return null;
+      return {
+        body: (
+          <ul className="grid grid-cols-[auto_1fr] items-center gap-x-3 gap-y-2 text-[13px] leading-snug">
+            {looks.map((s, i) => (
+              <li key={i} className="contents">
+                <span className="rp-label !text-[0.62rem]">{ui(`lbWeather_${s.weather}`)}</span>
+                <span className="flex min-w-0 items-center gap-1.5">
+                  {s.colors[0] && <Dot hex={s.colors[0].hex} />}
+                  <span className="min-w-0 truncate">{s.name}</span>
+                </span>
+              </li>
+            ))}
+          </ul>
+        ),
+      };
+    }
+    case "holiday_look": {
+      const looks = p.holidays ?? [];
+      if (looks.length === 0) return null;
+      return {
+        body: (
+          <ul className="grid grid-cols-[auto_1fr] items-baseline gap-x-3 gap-y-2 text-[13px] leading-snug">
+            {looks.map((h, i) => (
+              <li key={i} className="contents">
+                <span className="rp-label !text-[0.62rem]">{ui(`lbHoliday_${h.holiday}`)}</span>
+                <span className="min-w-0 truncate">{h.name}</span>
+              </li>
+            ))}
+          </ul>
+        ),
+      };
+    }
+    case "aesthetic_style": {
+      // 推荐度最高的风格做标题，其余三个列在下面
+      const looks = p.aesthetics ?? [];
+      if (looks.length === 0) return null;
+      return {
+        tag: ui("lbBest"),
+        title: looks[0].name,
+        body: (
+          <>
+            {looks[0].colors.length > 0 && (
+              <ul className="flex flex-wrap gap-x-3 gap-y-1.5">
+                {looks[0].colors.map((c, i) => (
+                  <li key={i} className="flex min-w-0 items-center gap-1.5 text-[13px]">
+                    <Dot hex={c.hex} />
+                    <span className="truncate">{c.name}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
+            <MoreLine names={looks.slice(1).map((a) => a.name)} />
+          </>
         ),
       };
     }

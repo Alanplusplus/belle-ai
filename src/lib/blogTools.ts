@@ -17,7 +17,10 @@ export type ToolType =
   | "jewelry_guide"
   | "glow_up_report"
   | "style_personality"
-  | "celebrity_match";
+  | "celebrity_match"
+  | "seasonal_outfit"
+  | "holiday_look"
+  | "aesthetic_style";
 
 const TOOL_TYPES: readonly string[] = [
   "color_analysis",
@@ -31,15 +34,32 @@ const TOOL_TYPES: readonly string[] = [
   "glow_up_report",
   "style_personality",
   "celebrity_match",
+  "seasonal_outfit",
+  "holiday_look",
+  "aesthetic_style",
 ];
 
-/** 分享页等处拿到的是后端返回的字符串类型，先判断是不是这 11 个工具之一再去取对应文案 */
+/** 分享页等处拿到的是后端返回的字符串类型，先判断是不是这 14 个工具之一再去取对应文案 */
 export function isToolType(value: string): value is ToolType {
   return TOOL_TYPES.includes(value);
 }
 
+/**
+ * 专为某个工具写的文章：CTA 必须指向它自己的工具，不依赖下面的正则（slug 里带 outfit 的文章很容易被通用的穿搭配色规则抢走）。
+ * 以后给新工具写专题文章，先在这里登记一行。
+ */
+const BLOG_TOOL_OVERRIDES: Record<string, ToolType> = {
+  "seasonal-outfit-ideas-color-season": "seasonal_outfit",
+  "holiday-outfit-colors-color-season": "holiday_look",
+  "what-fashion-aesthetic-am-i": "aesthetic_style",
+};
+
 /** 顺序即优先级：越具体的越靠前（例如 occasion-makeup 要先于 makeup，face-shape-hairstyle 要先于 hair） */
 const SLUG_RULES: Array<[RegExp, ToolType]> = [
+  // 新的三个工具的主题最具体，放在最前面：节日穿搭不能被下面的 outfit 规则抢走，胶囊衣橱 / 四季穿搭也一样
+  [/holiday|christmas|new-years?-eve|valentine|lunar-new-year/, "holiday_look"],
+  [/aesthetic/, "aesthetic_style"],
+  [/seasonal-outfit|four-season|year-round|capsule/, "seasonal_outfit"],
   [/glasses|sunglasses|frames/, "glasses_match"],
   [/jewelry|earring|accessor|necklace|metals/, "jewelry_guide"],
   [/celebrity/, "celebrity_match"],
@@ -54,6 +74,8 @@ const SLUG_RULES: Array<[RegExp, ToolType]> = [
 
 export function detectToolType(slug: string): ToolType {
   const s = slug.toLowerCase();
+  const pinned = BLOG_TOOL_OVERRIDES[s];
+  if (pinned) return pinned;
   for (const [pattern, type] of SLUG_RULES) {
     if (pattern.test(s)) return type;
   }
@@ -66,13 +88,16 @@ const COMPLEMENTS: Record<ToolType, ToolType[]> = {
   makeup: ["color_analysis", "face_shape", "occasion_makeup"],
   face_shape: ["hair_preview", "glasses_match", "color_analysis"],
   hair_preview: ["color_analysis", "face_shape", "makeup"],
-  outfit_color: ["color_analysis", "jewelry_guide", "style_personality"],
+  outfit_color: ["color_analysis", "seasonal_outfit", "style_personality"],
   glasses_match: ["face_shape", "color_analysis", "jewelry_guide"],
-  occasion_makeup: ["makeup", "outfit_color", "color_analysis"],
+  occasion_makeup: ["makeup", "holiday_look", "color_analysis"],
   jewelry_guide: ["color_analysis", "outfit_color", "makeup"],
   glow_up_report: ["color_analysis", "makeup", "hair_preview"],
-  style_personality: ["outfit_color", "color_analysis", "jewelry_guide"],
+  style_personality: ["aesthetic_style", "outfit_color", "color_analysis"],
   celebrity_match: ["color_analysis", "makeup", "hair_preview"],
+  seasonal_outfit: ["color_analysis", "outfit_color", "holiday_look"],
+  holiday_look: ["color_analysis", "makeup", "seasonal_outfit"],
+  aesthetic_style: ["style_personality", "seasonal_outfit", "color_analysis"],
 };
 
 export function getComplementaryTools(type: ToolType): ToolType[] {
@@ -169,6 +194,9 @@ const EXAMPLE_REPORT_FILE: Record<ToolType, string> = {
   glow_up_report: "report_glow_up_report",
   style_personality: "report_style_personality",
   celebrity_match: "report_celebrity_season",
+  seasonal_outfit: "report_seasonal_outfit",
+  holiday_look: "report_holiday_look",
+  aesthetic_style: "report_aesthetic_style",
 };
 
 /** 该工具的示例报告缩略图（OSS 上 images/examples 下，每个 ToolType 一张）；返回 CDN 绝对地址 */

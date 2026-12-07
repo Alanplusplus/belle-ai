@@ -13,7 +13,10 @@ export type FeatureWhyTool =
   | "glow"
   | "persona"
   | "celebrity"
-  | "scan";
+  | "scan"
+  | "seasonal"
+  | "holiday"
+  | "aesthetic";
 
 /**
  * 功能页的「为什么值得试」：访客多半是从搜索进来、第一次看到这个页面，先要被说服，而不是先被告知功能清单。

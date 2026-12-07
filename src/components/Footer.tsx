@@ -109,6 +109,9 @@ export function Footer() {
               <li><FooterLink href="/style-personality" className="text-muted-foreground hover:text-foreground">{ft("stylePersonality")}</FooterLink></li>
               <li><FooterLink href="/celebrity-match" className="text-muted-foreground hover:text-foreground">{ft("celebrityMatch")}</FooterLink></li>
               <li><FooterLink href="/jewelry-analysis" className="text-muted-foreground hover:text-foreground">{ft("jewelryGuide")}</FooterLink></li>
+              <li><FooterLink href="/seasonal-outfits" className="text-muted-foreground hover:text-foreground">{nav("seasonalOutfits")}</FooterLink></li>
+              <li><FooterLink href="/holiday-outfits" className="text-muted-foreground hover:text-foreground">{nav("holidayLooks")}</FooterLink></li>
+              <li><FooterLink href="/aesthetic-quiz" className="text-muted-foreground hover:text-foreground">{nav("aestheticStyle")}</FooterLink></li>
               <li><FooterLink href="/scan" className="text-muted-foreground hover:text-foreground">{nav("scan")}</FooterLink></li>
               <li><FooterLink href="/try" className="text-muted-foreground hover:text-foreground">{nav("tryNow")}</FooterLink></li>
               <li><FooterLink href="/pricing" className="text-muted-foreground hover:text-foreground">{nav("pricing")}</FooterLink></li>

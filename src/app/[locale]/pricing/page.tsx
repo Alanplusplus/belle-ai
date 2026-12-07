@@ -66,6 +66,9 @@ const CREDIT_TOOLS = [
   { href: "/glasses-analysis", key: "glassesMatch" },
   { href: "/occasion-makeup", key: "occasionMakeup" },
   { href: "/jewelry-analysis", key: "jewelryGuide" },
+  { href: "/seasonal-outfits", key: "seasonalOutfits" },
+  { href: "/holiday-outfits", key: "holidayLooks" },
+  { href: "/aesthetic-quiz", key: "aestheticStyle" },
   { href: "/glow-up-report", key: "glowUpReport" },
   { href: "/style-personality", key: "stylePersonality" },
 ] as const;

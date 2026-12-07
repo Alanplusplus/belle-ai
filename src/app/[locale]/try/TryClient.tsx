@@ -95,7 +95,7 @@ type Phase =
 const PICKABLE_TYPES: AnalysisType[] = [
   "makeup", "color_analysis", "face_shape", "hair_preview", "outfit_color",
   "glasses_match", "occasion_makeup", "jewelry_guide", "glow_up_report",
-  "style_personality", "palette_scan", "scan_tryon",
+  "style_personality", "seasonal_outfit", "holiday_look", "aesthetic_style", "palette_scan", "scan_tryon",
 ];
 
 /**
@@ -121,6 +121,9 @@ const FEATURE_WHY_KEY: Record<ToolType, FeatureWhyTool> = {
   glow_up_report: "glow",
   style_personality: "persona",
   celebrity_match: "celebrity",
+  seasonal_outfit: "seasonal",
+  holiday_look: "holiday",
+  aesthetic_style: "aesthetic",
 };
 
 /** 试穿可以选的单品类别（与后端 tryon_prompts.TRYON_MODES 保持一致），按「穿的 / 戴的 / 妆发」排好 */
@@ -151,6 +154,9 @@ function IconGem() { return <svg className="h-4 w-4" fill="none" viewBox="0 0 24
 function IconCompare() { return <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" /></svg>; }
 function IconTryOn() { return <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M7.5 3.75H6A2.25 2.25 0 003.75 6v1.5M16.5 3.75H18A2.25 2.25 0 0120.25 6v1.5m0 9V18A2.25 2.25 0 0118 20.25h-1.5m-9 0H6A2.25 2.25 0 013.75 18v-1.5M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg>; }
 function IconMirror() { return <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><circle cx="12" cy="10" r="6" /><path strokeLinecap="round" d="M12 16v5M9 21h6" /></svg>; }
+function IconSun() { return <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" /></svg>; }
+function IconGift() { return <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M21 11.25v8.25a1.5 1.5 0 01-1.5 1.5H5.25a1.5 1.5 0 01-1.5-1.5v-8.25M12 4.875A2.625 2.625 0 109.375 7.5H12m0-2.625V7.5m0-2.625A2.625 2.625 0 1114.625 7.5H12m0 0V21m-8.625-9.75h18c.621 0 1.125-.504 1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125h-18c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125z" /></svg>; }
+function IconStar() { return <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}><path strokeLinecap="round" strokeLinejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z" /></svg>; }
 
 interface AnalysisTypeGroup {
   category: string;
@@ -163,6 +169,7 @@ const ANALYSIS_TYPE_GROUPS: AnalysisTypeGroup[] = [
     items: [
       { value: "color_analysis", icon: <IconPalette /> },
       { value: "outfit_color", icon: <IconShirt /> },
+      { value: "seasonal_outfit", icon: <IconSun /> },
       // 真人试穿：持续服务的核心功能，独立成工具，没有免费次数，只用积分
       { value: "scan_tryon", icon: <IconTryOn /> },
     ],
@@ -174,6 +181,7 @@ const ANALYSIS_TYPE_GROUPS: AnalysisTypeGroup[] = [
       { value: "hair_preview", icon: <IconScissors /> },
       { value: "glasses_match", icon: <IconGlasses /> },
       { value: "style_personality", icon: <IconMirror /> },
+      { value: "aesthetic_style", icon: <IconStar /> },
     ],
   },
   {
@@ -182,6 +190,7 @@ const ANALYSIS_TYPE_GROUPS: AnalysisTypeGroup[] = [
     items: [
       { value: "makeup", icon: <IconLipstick /> },
       { value: "occasion_makeup", icon: <IconSparkle /> },
+      { value: "holiday_look", icon: <IconGift /> },
       { value: "jewelry_guide", icon: <IconGem /> },
       { value: "glow_up_report", icon: <IconCompare /> },
     ],
@@ -260,6 +269,9 @@ const RECOMMENDED_TYPES: Record<AnalysisType, AnalysisType[]> = {
   jewelry_guide: ["outfit_color", "color_analysis", "glow_up_report"],
   glow_up_report: ["style_personality", "occasion_makeup", "outfit_color"],
   style_personality: ["outfit_color", "glow_up_report", "makeup"],
+  seasonal_outfit: ["outfit_color", "aesthetic_style", "holiday_look"],
+  holiday_look: ["occasion_makeup", "seasonal_outfit", "makeup"],
+  aesthetic_style: ["seasonal_outfit", "style_personality", "outfit_color"],
   palette_scan: ["color_analysis", "outfit_color", "makeup"],
   celebrity_match: ["style_personality", "makeup", "hair_preview"],
   scan_tryon: ["outfit_color", "color_analysis", "hair_preview"],
@@ -269,6 +281,7 @@ const RECOMMENDED_TYPES: Record<AnalysisType, AnalysisType[]> = {
 const NEXT_STEP_FALLBACK: AnalysisType[] = [
   "color_analysis", "outfit_color", "hair_preview", "makeup", "glasses_match",
   "face_shape", "jewelry_guide", "style_personality", "glow_up_report", "occasion_makeup",
+  "seasonal_outfit", "aesthetic_style", "holiday_look",
 ];
 
 /**
@@ -308,6 +321,10 @@ const CARD_IMAGES: Record<AnalysisType, string> = {
   jewelry_guide: cdn("/images/explore_jewelry.webp"),
   glow_up_report: cdn("/images/explore_glowup.webp"),
   style_personality: cdn("/images/explore_style.webp"),
+  // 新的三个工具的卡片图：示例人物的两张效果图并排拼成 4:3（和其余 explore_*.webp 同一个比例，不会被卡片裁掉；图里不带文字）
+  seasonal_outfit: cdn("/images/explore_seasonal.webp"),
+  holiday_look: cdn("/images/explore_holiday.webp"),
+  aesthetic_style: cdn("/images/explore_aesthetic.webp"),
   palette_scan: cdn("/images/explore_color.webp"),
   celebrity_match: cdn("/images/explore_celeb.webp"),
   scan_tryon: cdn("/images/explore_outfit.webp"),
@@ -2034,7 +2051,11 @@ export function TryClient({
     : isTryOn
       ? { title: t("heroTitle_scan_tryon"), sub: t("heroSub_scan_tryon") }
       : { title: t("title"), sub: null };
-  const startLabel = isToolType(analysisType) ? tBlog(`cta.${analysisType}.button`) : isTryOn ? t("tryonBtn") : t("generate");
+  const startLabel = isToolType(analysisType)
+    ? tBlog(`cta.${analysisType}.button`)
+    : isTryOn
+      ? t("tryonBtn")
+      : t("generate");
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-5 sm:py-12">
@@ -2955,22 +2976,26 @@ export function TryClient({
             <h3 className="font-serif text-base font-bold">{t("tryMore")}</h3>
           </div>
           <p className="mb-4 text-xs text-muted-foreground">{t("tryMoreDesc")}</p>
-          <div className="flex gap-3 overflow-x-auto pb-2 -mx-1 px-1">
+          {/* 最多 3 张：手机上三张等分整行（以前固定 160px 宽、横向滚动，第三张被切掉一截），桌面最宽 200px */}
+          <div className="flex gap-3">
             {recommendedTypes.map((type) => (
               <button
                 key={type}
                 onClick={() => startRecommendedAnalysis(type, { placement: "waiting" })}
-                className="group flex-shrink-0 w-[160px] overflow-hidden rounded-xl border border-border bg-card transition hover:border-primary/40 hover:shadow-md"
+                className="group min-w-0 flex-1 overflow-hidden rounded-xl border border-border bg-card transition hover:border-primary/40 hover:shadow-md sm:max-w-[200px]"
               >
-                <div className="relative h-[100px] overflow-hidden">
+                {/* 卡片图都是 4:3：框也用 4:3，整张图完整显示（以前固定 160×100，上下各被裁掉一截，人脸被切） */}
+                <div className="relative aspect-[4/3] overflow-hidden bg-muted">
                   <img
                     src={CARD_IMAGES[type]}
                     alt={t(`type_${type}`)}
+                    loading="lazy"
                     className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
                   />
                 </div>
                 <div className="p-2.5">
-                  <p className="text-xs font-semibold truncate">{t(`type_${type}`)}</p>
+                  {/* 手机上每张卡只有约 100px 宽：名字允许折成两行，不再被截成「Seasonal ...」 */}
+                  <p className="line-clamp-2 text-xs font-semibold leading-snug sm:truncate">{t(`type_${type}`)}</p>
                   <div className="mt-1.5 flex items-center gap-1 text-primary">
                     <svg className="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
                     <span className="text-xs font-medium">{t("startNow")}</span>

@@ -228,6 +228,10 @@ export type AnalysisType =
   | "jewelry_guide"
   | "glow_up_report"
   | "style_personality"
+  /** 四季穿搭 / 节日造型 / 风格美学：只有独立工具，没有整套 Lookbook 里的对应章节 */
+  | "seasonal_outfit"
+  | "holiday_look"
+  | "aesthetic_style"
   | "palette_scan"
   | "celebrity_match"
   /** 买前扫一扫里的真人试穿：image_url_list = [本人照片, 单品照片] */
@@ -425,6 +429,10 @@ export interface LensProfile {
   outfits?: { occasion: string; name: string; colors: LensShade[] }[];
   occasions?: { occasion: string; name: string }[];
   glow_up?: { changes: string[]; summary: string };
+  seasonal?: { weather: string; name: string; colors: LensShade[] }[];
+  capsule?: { name: string; color: LensShade }[];
+  holidays?: { holiday: string; name: string }[];
+  aesthetics?: { aesthetic: string; name: string; colors: LensShade[] }[];
 }
 export interface LensShade { name: string; hex: string }
 export interface LensVerdictItem { name: string; verdict: "best" | "good" | "avoid" }

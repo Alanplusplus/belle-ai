@@ -13,7 +13,11 @@ export type LookbookSheetKey =
   | "cuts"
   | "occasion"
   | "persona"
-  | "glow";
+  | "glow"
+  // 只有独立工具才有的三章（不在整套 Lookbook 里，和后端 lookbook_prompts.LENS_ONLY_SHEETS 一致）
+  | "seasonal"
+  | "holiday"
+  | "aesthetic";
 
 /**
  * 独立工具 → Lookbook 里对应的章节（和后端 kit_mode.LENS_SHEETS 保持一致）。
@@ -29,7 +33,13 @@ export const LENS_SHEETS: Record<string, LookbookSheetKey> = {
   outfit_color: "outfit",
   style_personality: "persona",
   glow_up_report: "glow",
+  seasonal_outfit: "seasonal",
+  holiday_look: "holiday",
+  aesthetic_style: "aesthetic",
 };
+
+/** 只有独立工具才有的章节：整套 Lookbook（SECTIONS）里没有它们 */
+export const LENS_ONLY_SHEETS: LookbookSheetKey[] = ["seasonal", "holiday", "aesthetic"];
 
 export function lensOf(analysisType: string | null | undefined): LookbookSheetKey | null {
   return (analysisType && LENS_SHEETS[analysisType]) || null;
@@ -61,6 +71,12 @@ export interface LookbookItem {
   vs?: { title: string; hex: string };
   chips?: LookbookChip[];
   occasion?: string;
+  /** 四季穿搭：这张图是哪个日历季节（spring / summer / autumn / winter）。注意不是个人色彩季型 */
+  weather?: string;
+  /** 节日造型：christmas / new_year / lunar_new_year / valentines */
+  holiday?: string;
+  /** 风格美学：old_money / quiet_luxury / … */
+  aesthetic?: string;
   group?: "metal" | "earring";
 }
 
@@ -136,6 +152,8 @@ export interface LookbookData {
   sheets: LookbookSheet[];
   persona?: LookbookPersona;
   glow_up?: { changes: string[]; summary: string };
+  /** 四季穿搭顺带送的胶囊衣橱清单（纯文字，不出图，随免费分析一起下发） */
+  capsule?: { name: string; color: { name: string; hex: string } }[];
   /** 脸型（oval / round / square / heart / oblong / diamond）：免费分析的结论，脸型 / 发型章节顶部展示 */
   face_shape?: string;
   /** 重新生成一张整图要花几个额度、账号现在还有几个可用（只有已解锁的报告才有） */

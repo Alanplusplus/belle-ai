@@ -60,6 +60,9 @@ export function GET() {
   lines.push(`- [Glasses recommendation](${SITE_URL}/glasses-analysis): frame shapes and sunglasses styles for your face shape`);
   lines.push(`- [Occasion makeup](${SITE_URL}/occasion-makeup): makeup looks for date night, interviews, weddings and other events`);
   lines.push(`- [Jewelry and accessory guide](${SITE_URL}/jewelry-analysis): metals, gemstones and earring styles for your skin tone and face shape`);
+  lines.push(`- [Seasonal outfits](${SITE_URL}/seasonal-outfits): four outfits, one per season, in the colors that suit you, plus an 8-piece capsule wardrobe list`);
+  lines.push(`- [Holiday looks](${SITE_URL}/holiday-outfits): Christmas, New Year's Eve, Lunar New Year and Valentine's outfit, hair and makeup in shades that suit your undertone`);
+  lines.push(`- [Fashion aesthetic quiz](${SITE_URL}/aesthetic-quiz): the four fashion aesthetics that suit you most, styled on your own selfie`);
   lines.push(`- [Glow-up report](${SITE_URL}/glow-up-report): a before-and-after on your own photo with changes to hair color, makeup, top and accessory`);
   lines.push(`- [Style personality](${SITE_URL}/style-personality): your style archetype with personalized recommendations`);
   lines.push(`- [Celebrity match](${SITE_URL}/celebrity-match): celebrities who share your color season`);

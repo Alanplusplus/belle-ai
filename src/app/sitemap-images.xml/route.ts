@@ -89,6 +89,21 @@ const REPORT_IMAGES: Record<string, { image: string; title: string; caption: str
     title: "AI Jewelry Guide Report",
     caption: "Jewelry match: the metals that flatter you and the earring shapes that suit your face, shown on the sample selfie",
   },
+  "/seasonal-outfits": {
+    image: "/images/examples/report_seasonal_outfit.webp",
+    title: "AI Seasonal Outfits Report",
+    caption: "Four outfits, one for each season, built from the shades that suit you and shown on the sample selfie, with an 8-piece capsule wardrobe list",
+  },
+  "/holiday-outfits": {
+    image: "/images/examples/report_holiday_look.webp",
+    title: "AI Holiday Looks Report",
+    caption: "Christmas, New Year's Eve, Lunar New Year and Valentine's looks with outfit, hair and makeup, shown on the sample selfie",
+  },
+  "/aesthetic-quiz": {
+    image: "/images/examples/report_aesthetic_style.webp",
+    title: "AI Fashion Aesthetic Report",
+    caption: "The four fashion aesthetics that suit you most, each styled as a full outfit on the sample selfie",
+  },
   "/glow-up-report": {
     image: "/images/examples/report_glow_up_report.webp",
     title: "AI Glow-Up Report",
