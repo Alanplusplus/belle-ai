@@ -1,5 +1,6 @@
 import { BrandLogo } from "@/components/BrandLogo";
 import { FooterLanguage } from "@/components/LanguageSwitcher";
+import { CookieSettingsButton } from "@/components/ConsentBanner";
 import type { ComponentProps } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
@@ -272,6 +273,17 @@ export function Footer() {
                 >
                   {ft("privacy")}
                 </FooterLink>
+              </li>
+              <li>
+                <FooterLink
+                  href="/data-controls"
+                  className="text-muted-foreground hover:text-foreground"
+                >
+                  {ft("dataControls")}
+                </FooterLink>
+              </li>
+              <li>
+                <CookieSettingsButton className="text-left text-muted-foreground hover:text-foreground" />
               </li>
               <li>
                 <FooterLink

@@ -3,6 +3,7 @@
 import { Suspense, useEffect, useRef } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 import { captureAttribution } from "@/lib/attribution";
+import { effectiveConsent } from "@/lib/consent";
 
 function PageViewTrackerInner() {
   const pathname = usePathname();
@@ -10,7 +11,8 @@ function PageViewTrackerInner() {
   const isFirstRender = useRef(true);
 
   useEffect(() => {
-    captureAttribution();
+    // 来源归因属于统计用途：欧盟 / 英国 / 瑞士的访客同意之前、以及任何拒绝统计的访客，都不记录
+    if (effectiveConsent() === "granted") captureAttribution();
   }, [pathname, searchParams]);
 
   useEffect(() => {

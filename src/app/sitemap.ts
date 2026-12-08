@@ -84,6 +84,7 @@ const STATIC_PAGE_SOURCE: Record<string, string> = {
   "/author/lydia-he": "src/app/[locale]/author/lydia-he/page.tsx",
   "/press": "src/app/[locale]/press/page.tsx",
   "/privacy": "src/app/[locale]/privacy/page.tsx",
+  "/data-controls": "src/app/[locale]/data-controls/page.tsx",
   "/terms": "src/app/[locale]/terms/page.tsx",
   "/acceptable-use": "src/app/[locale]/acceptable-use/page.tsx",
   "/transformations": "src/app/[locale]/transformations/page.tsx",

@@ -238,6 +238,32 @@ export async function POST(req: NextRequest) {
         return NextResponse.json(data);
       }
 
+      case "share-revoke": {
+        const data = await proxyPost("/common/v1/web/share-revoke", {
+          ...(googleId ? { google_user_id: googleId } : { fingerprint }),
+          task_id: params.task_id,
+        });
+        return NextResponse.json(data);
+      }
+
+      case "history-delete": {
+        // 只收字符串数组，其它一律当空：后端对 task_ids 有长度校验，这里不替它放宽
+        const taskIds = Array.isArray(params.task_ids) ? params.task_ids.filter((id: unknown) => typeof id === "string") : [];
+        const data = await proxyPost("/common/v1/web/history-delete", {
+          ...(googleId ? { google_user_id: googleId } : { fingerprint }),
+          task_ids: taskIds,
+        });
+        return NextResponse.json(data);
+      }
+
+      case "data-delete-all": {
+        const data = await proxyPost("/common/v1/web/data-delete-all", {
+          ...(googleId ? { google_user_id: googleId } : { fingerprint }),
+          confirm: params.confirm === true,
+        });
+        return NextResponse.json(data);
+      }
+
       case "unlock-report": {
         const data = await proxyPost("/common/v1/web/unlock-report", {
           ...(googleId ? { google_user_id: googleId } : { fingerprint }),

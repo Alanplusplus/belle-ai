@@ -586,3 +586,30 @@ export async function createShare(taskId: string) {
     task_id: taskId,
   });
 }
+
+/** 停止分享：让这次分析的公开分享链接失效（再次点分享会重新启用同一个链接）。 */
+export async function revokeShare(taskId: string) {
+  return belleApi<Record<string, never>>({
+    action: "share-revoke",
+    task_id: taskId,
+  });
+}
+
+export interface DeleteResult {
+  /** 已清除的分析（照片 + 报告内容）；前端据此从历史里移除 */
+  deleted_task_ids: string[];
+  /** 还在生成中、这次没删的分析：稍后再删 */
+  busy_task_ids: string[];
+  /** false = 有文件没删干净，让用户再点一次 */
+  complete: boolean;
+}
+
+/** 删除历史记录里的几条分析：照片和报告内容都会被清除，对应的分享链接也会失效。 */
+export async function deleteHistoryItems(taskIds: string[]) {
+  return belleApi<DeleteResult>({ action: "history-delete", task_ids: taskIds });
+}
+
+/** 删除当前账号的全部分析数据（照片、报告、Lookbook、分享链接）；账号、积分和购买记录不受影响。 */
+export async function deleteAllMyData() {
+  return belleApi<DeleteResult>({ action: "data-delete-all", confirm: true });
+}

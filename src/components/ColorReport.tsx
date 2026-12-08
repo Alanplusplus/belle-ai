@@ -1277,7 +1277,7 @@ function summarizeLens(type: string, p: LensProfile, ui: CardUi): CardSummary | 
  * 没有效果图的只留一个小头像用来认出是哪张照片。色彩分析顶部是本人的专属色带，独立工具用工具自己的识别色。
  */
 export function HistoryReportCard({
-  report, profile, coverUrl, sourceImageUrl, lang, type, label, icon, dateText, lockedLabel,
+  report, profile, coverUrl, sourceImageUrl, lang, type, label, icon, dateText, lockedLabel, onDelete, deleteLabel,
 }: {
   report: ColorReportData;
   /** 独立工具的文字分析（免费内容）；还没生成好 / 色彩分析时不传 */
@@ -1294,6 +1294,9 @@ export function HistoryReportCard({
   dateText: string;
   /** 有值时在底部显示「锁定」徽标（未解锁的色彩报告） */
   lockedLabel?: string;
+  /** 传了就在底部右侧显示删除按钮（点击不会触发整张卡片的点击） */
+  onDelete?: () => void;
+  deleteLabel?: string;
 }) {
   const messages = useReportMessages(lang);
   const ui = useMemo<CardUi>(() => (key, vars) => fmt(messages?.ui[key], vars), [messages]);
@@ -1396,8 +1399,29 @@ export function HistoryReportCard({
             {lockedLabel}
           </span>
         )}
+        {onDelete && <HistoryDeleteButton onDelete={onDelete} label={deleteLabel} />}
       </div>
     </div>
+  );
+}
+
+/** 历史卡片右下角的删除按钮：点击区域比图标大（手机上好点），用负边距抵消，不撑高卡片 */
+export function HistoryDeleteButton({ onDelete, label }: { onDelete: () => void; label?: string }) {
+  return (
+    <button
+      type="button"
+      aria-label={label}
+      title={label}
+      onClick={(e) => {
+        e.stopPropagation();
+        onDelete();
+      }}
+      className="-my-2 -mr-2 grid h-9 w-9 shrink-0 place-items-center rounded-full text-muted-foreground transition hover:bg-red-50 hover:text-red-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-red-500"
+    >
+      <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8} aria-hidden="true">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M14.74 9l-.346 9m-4.788 0L9.26 9m9.968-3.21c.342.052.682.107 1.022.166m-1.022-.165L18.16 19.673a2.25 2.25 0 01-2.244 2.077H8.084a2.25 2.25 0 01-2.244-2.077L4.772 5.79m14.456 0a48.108 48.108 0 00-3.478-.397m-12 .562c.34-.059.68-.114 1.022-.165m0 0a48.11 48.11 0 013.478-.397m7.5 0v-.916c0-1.18-.91-2.164-2.09-2.201a51.964 51.964 0 00-3.32 0c-1.18.037-2.09 1.022-2.09 2.201v.916m7.5 0a48.667 48.667 0 00-7.5 0" />
+      </svg>
+    </button>
   );
 }
 

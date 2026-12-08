@@ -8,11 +8,12 @@ import { Footer } from "@/components/Footer";
 import { AuthProvider } from "@/components/AuthProvider";
 import { GoogleOneTap } from "@/components/GoogleOneTap";
 import { PageViewTracker } from "@/components/PageViewTracker";
+import { Analytics } from "@/components/Analytics";
+import { ConsentBanner } from "@/components/ConsentBanner";
 import { PurchaseRestoredToast } from "@/components/PurchaseRestoredToast";
 import { buildAlternates, ogLocale } from "@/lib/seo";
 import { authorFounderJsonLd } from "@/lib/author";
 import { SITE_URL, GA_MEASUREMENT_ID } from "@/lib/constants";
-import Script from "next/script";
 import type { Metadata, Viewport } from "next";
 
 // 字体自托管（latin 子集的可变字体，来自 Google Fonts）：
@@ -53,6 +54,8 @@ export const viewport: Viewport = {
 const CLIENT_NAMESPACES = [
   "nav",
   "footer",
+  // 统计授权询问条（每个页面都会渲染）和页脚的「Cookie 设置」按钮
+  "consent",
   "inApp",
   "signIn",
   "blog",
@@ -193,23 +196,14 @@ export default async function LocaleLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
         />
       </head>
-      <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
-        strategy="afterInteractive"
-      />
-      <Script id="google-analytics" strategy="afterInteractive">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', '${GA_MEASUREMENT_ID}');
-        `}
-      </Script>
       <body className="min-h-full flex flex-col font-sans">
         <AuthProvider>
           <GoogleOneTap />
+          {/* Google Analytics 不再无条件加载：欧盟 / EEA / 英国 / 瑞士的访客同意之后才加载，见 lib/consent.ts */}
+          <Analytics gaId={GA_MEASUREMENT_ID} />
           <PageViewTracker />
           <NextIntlClientProvider messages={clientMessages}>
+            <ConsentBanner />
             <PurchaseRestoredToast />
             <Header />
             <main className="flex-1">{children}</main>

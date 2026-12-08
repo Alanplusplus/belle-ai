@@ -1,6 +1,7 @@
 import { getCachedEmail, getCachedUserId, webInit } from "./api";
 import { trackEvent, trackCheckoutEvent } from "./analytics";
 import { getAttribution, getGaClientId, getGaSessionId } from "./attribution";
+import { effectiveConsent } from "./consent";
 import { GA_MEASUREMENT_ID, type ProductKey } from "./constants";
 import { priceAmount } from "./currency";
 import { getCurrentCurrency } from "./usePrices";
@@ -134,6 +135,7 @@ export async function startCheckout(params: {
         attribution: getAttribution(),
         gaClientId: getGaClientId(),
         gaSessionId: getGaSessionId(GA_MEASUREMENT_ID),
+        gaConsent: effectiveConsent() === "granted",
         ...(email ? { email } : {}),
       }),
     });

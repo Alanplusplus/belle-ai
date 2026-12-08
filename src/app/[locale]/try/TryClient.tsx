@@ -14,6 +14,9 @@ import {
   fetchProcessingTask,
   getCachedUserId,
   createShare,
+  revokeShare,
+  deleteHistoryItems,
+  deleteAllMyData,
   unlockReport,
   DEFAULT_LOCK_START,
   type HistoryEntry,
@@ -40,12 +43,14 @@ import { isMobileDevice, copyText, nativeShare, openShareWindow } from "@/lib/de
 import { RESULT_READY_EVENT } from "@/lib/google-signin";
 import { useSignIn } from "@/lib/useSignIn";
 import { useDialogA11y } from "@/lib/useDialogA11y";
+import { clearLocalPersonalData, dropLastPhotoIfGone, forgetLastPhotoIfDeleted } from "@/lib/localData";
+import { ConfirmDialog } from "@/components/ConfirmDialog";
 import { PricingModal } from "@/components/PricingModal";
 import { PaywallExitSurvey } from "@/components/PaywallExitSurvey";
 import { InAppBrowserNotice } from "@/components/InAppBrowserNotice";
 import { SignInSheet } from "@/components/SignInSheet";
 import { ReportPanel } from "@/components/ReportPanel";
-import { HistoryReportCard } from "@/components/ColorReport";
+import { HistoryReportCard, HistoryDeleteButton } from "@/components/ColorReport";
 import { LensPanel } from "@/components/LensPanel";
 import { NextStepCards, type NextStepItem } from "@/components/NextStepCards";
 import { isToolType, type ToolType } from "@/lib/blogTools";
@@ -568,7 +573,10 @@ export function TryClient({
   const [lightbox, setLightbox] = useState<LightboxState | null>(null);
   const [shareToast, setShareToast] = useState(false);
   const [correctionModal, setCorrectionModal] = useState<HistoryEntry | null>(null);
-  const [shareModal, setShareModal] = useState<{ imageUrl: string; link: string; report?: boolean } | null>(null);
+  const [shareModal, setShareModal] = useState<{ imageUrl: string; link: string; report?: boolean; taskId?: string | null } | null>(null);
+  // 历史页的删除确认：ids = 删这几条；all = 删除全部
+  const [deleteTarget, setDeleteTarget] = useState<{ ids: string[] } | { all: true } | null>(null);
+  const [deleting, setDeleting] = useState(false);
   // 当前结果页对应的任务 ID：创建公开分享链接时需要
   const [resultTaskId, setResultTaskId] = useState<string | null>(null);
   // 当前结果是用哪种报告语言生成的：独立工具的结果页固定用它展示。
@@ -706,7 +714,14 @@ export function TryClient({
   }, [phase, scrollToElement]);
 
   useEffect(() => {
-    setLastUploadedPhotoUrl(loadLastPhotoUrl());
+    const storedPhoto = loadLastPhotoUrl();
+    setLastUploadedPhotoUrl(storedPhoto);
+    // 服务端把这张照片删了（比如按邮箱请求删除）时，浏览器里的缓存还在：确认打不开就别再提示「使用上次照片」
+    if (storedPhoto) {
+      void dropLastPhotoIfGone(storedPhoto).then((gone) => {
+        if (gone) setLastUploadedPhotoUrl((prev) => (prev === storedPhoto ? null : prev));
+      });
+    }
     const prefs = loadPrefs();
     if (prefs.reportLang && REPORT_LANGUAGES.some((l) => l.code === prefs.reportLang)) setReportLang(prefs.reportLang);
     if (prefs.resolution) setResolution(prefs.resolution);
@@ -1196,10 +1211,10 @@ export function TryClient({
         }
         const status = await nativeShare({ title: t("shareTitle"), text: t("shareText"), url: nativeLink });
         // 系统分享面板失败（部分内置浏览器声明支持但调用报错）：退回自带的分享面板，保证点了有反应
-        if (status === "failed") setShareModal({ imageUrl: url ?? "", link, report });
+        if (status === "failed") setShareModal({ imageUrl: url ?? "", link, report, taskId: taskId ?? resultTaskId });
       } else {
         trackEvent("result_share", { method: "panel", type: analysisType });
-        setShareModal({ imageUrl: url ?? "", link, report });
+        setShareModal({ imageUrl: url ?? "", link, report, taskId: taskId ?? resultTaskId });
       }
     } finally {
       shareBusyRef.current = false;
@@ -1231,6 +1246,77 @@ export function TryClient({
 
   // 卸载时清掉演示计时器
   useEffect(() => clearDemoTimer, [clearDemoTimer]);
+
+  /**
+   * 历史页的删除：单条（垃圾桶）或全部。服务端会清掉照片和报告内容（分享链接一并失效）；
+   * 这里同步清掉列表、已打开的大图、正在看的结果、选好的照片和浏览器里的本地缓存，
+   * 免得下一次分析还拿一张已经不存在的图去生成。
+   */
+  const handleConfirmDelete = useCallback(async () => {
+    if (!deleteTarget || deleting) return;
+    const deletingAll = "all" in deleteTarget;
+    setDeleting(true);
+    try {
+      const res = deletingAll ? await deleteAllMyData() : await deleteHistoryItems(deleteTarget.ids);
+      setDeleteTarget(null);
+      if (res.code !== 200 || !res.data) {
+        showToast(t("deleteFailed"));
+        return;
+      }
+      const removed = new Set(res.data.deleted_task_ids);
+      const stillBusy = res.data.busy_task_ids.length > 0;
+      const photos = history.filter((e) => removed.has(e.id)).map((e) => e.source_image_url);
+
+      setHistory((prev) => prev.filter((e) => !removed.has(e.id)));
+      setLightbox((prev) => (prev && removed.has(prev.entry.id) ? null : prev));
+      setBackgroundTasks((prev) => prev.filter((bt) => !(bt.taskId && removed.has(bt.taskId))));
+      if (resultTaskId && removed.has(resultTaskId)) {
+        setResultUrls([]);
+        setResultReport(null);
+        setResultLock(NO_LOCK);
+        setResultTaskId(null);
+        setPhase("idle");
+      }
+      if ((sourceImageUrl && photos.includes(sourceImageUrl)) || (lastUploadedPhotoUrl && photos.includes(lastUploadedPhotoUrl))) {
+        setSourceImageUrl(null);
+        setPreviewUrl(null);
+        setLastUploadedPhotoUrl(null);
+        clearSelectedFile();
+      }
+      if (deletingAll && !stillBusy) clearLocalPersonalData();
+      else forgetLastPhotoIfDeleted(photos);
+
+      trackEvent(deletingAll ? "history_deleted_all" : "history_item_deleted", { count: removed.size, complete: res.data.complete ? 1 : 0 });
+      // 在途任务会被后端跳过：一条都没删成时不能说「已删除」
+      showToast(
+        !res.data.complete
+          ? t("deletePartial")
+          : stillBusy
+            ? t(removed.size === 0 ? "deleteAllBusy" : "deleteSomeBusy")
+            : t(deletingAll ? "deletedAll" : "deletedOne"),
+      );
+    } catch {
+      setDeleteTarget(null);
+      showToast(t("deleteFailed"));
+    } finally {
+      setDeleting(false);
+    }
+  }, [deleteTarget, deleting, history, resultTaskId, sourceImageUrl, lastUploadedPhotoUrl, showToast, clearSelectedFile, t]);
+
+  /** 停止分享：让当前这条分析的公开分享链接失效（再点分享会重新启用同一个链接） */
+  const handleStopSharing = useCallback(async () => {
+    const taskId = shareModal?.taskId;
+    if (!taskId) return;
+    try {
+      const res = await revokeShare(taskId);
+      if (res.code !== 200) throw new Error("revoke failed");
+      trackEvent("share_stopped");
+      setShareModal(null);
+      showToast(t("shareStopped"));
+    } catch {
+      showToast(t("shareStopFailed"));
+    }
+  }, [shareModal, showToast, t]);
 
   /** 直接展示某个类型预先生成好的完整示例；该类型没有示例时返回 false */
   const showDemoResult = useCallback((type: AnalysisType) => {
@@ -3177,6 +3263,25 @@ export function TryClient({
               });
               return block ? <div className="mb-4">{block}</div> : null;
             })()}
+            {/* 隐私说明 + 一键删除：欧美用户很在意照片去哪了，所以在记录页直接说清楚、并给出自助清理入口 */}
+            <div className="mb-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
+              <p className="min-w-0 flex-1 basis-60 text-xs leading-relaxed text-muted-foreground">
+                {t("historyPrivacyNote")}{" "}
+                <Link href="/data-controls" className="font-medium text-foreground underline underline-offset-2 hover:text-primary">
+                  {t("historyPrivacyLink")}
+                </Link>
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  trackEvent("history_delete_all_clicked", { count: shownHistory.length });
+                  setDeleteTarget({ all: true });
+                }}
+                className="min-h-9 shrink-0 rounded-full px-3 text-xs font-medium text-red-600 transition hover:bg-red-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-red-500"
+              >
+                {t("historyDeleteAll")}
+              </button>
+            </div>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
               {shownHistory.map((entry) => {
                 const typeKey = entry.type || "color_analysis";
@@ -3203,6 +3308,11 @@ export function TryClient({
                         icon={TYPE_ICONS[typeKey]}
                         dateText={dateText}
                         lockedLabel={entry.locked && !lensOf(entry.type) ? t("lockedBadge") : undefined}
+                        onDelete={() => {
+                          trackEvent("history_delete_clicked", { type: typeKey });
+                          setDeleteTarget({ ids: [entry.id] });
+                        }}
+                        deleteLabel={t("historyDeleteItem")}
                       />
                     ) : (
                       <>
@@ -3226,9 +3336,18 @@ export function TryClient({
                             <p className="text-sm font-semibold leading-snug text-foreground">{label}</p>
                             <p className="mt-0.5 text-xs text-muted-foreground">{dateText}</p>
                           </div>
-                          {entry.image_urls.length > 1 && (
-                            <span className="text-xs text-muted-foreground">+{entry.image_urls.length - 1}</span>
-                          )}
+                          <div className="flex items-center gap-2">
+                            {entry.image_urls.length > 1 && (
+                              <span className="text-xs text-muted-foreground">+{entry.image_urls.length - 1}</span>
+                            )}
+                            <HistoryDeleteButton
+                              label={t("historyDeleteItem")}
+                              onDelete={() => {
+                                trackEvent("history_delete_clicked", { type: typeKey });
+                                setDeleteTarget({ ids: [entry.id] });
+                              }}
+                            />
+                          </div>
                         </div>
                       </>
                     )}
@@ -3329,7 +3448,22 @@ export function TryClient({
           report={shareModal.report}
           onClose={() => setShareModal(null)}
           onCopied={() => { setShareToast(true); setTimeout(() => setShareToast(false), 2000); }}
+          onStopSharing={shareModal.taskId ? handleStopSharing : undefined}
           t={t}
+        />
+      )}
+
+      {/* 删除确认（历史页单条 / 全部） */}
+      {deleteTarget && (
+        <ConfirmDialog
+          title={t("all" in deleteTarget ? "deleteAllTitle" : "deleteOneTitle")}
+          body={t("all" in deleteTarget ? "deleteAllBody" : "deleteOneBody")}
+          confirmLabel={t("deleteConfirm")}
+          busyLabel={t("deleteBusy")}
+          cancelLabel={t("deleteCancel")}
+          busy={deleting}
+          onConfirm={handleConfirmDelete}
+          onCancel={() => setDeleteTarget(null)}
         />
       )}
 
@@ -4439,6 +4573,7 @@ function SharePanel({
   report,
   onClose,
   onCopied,
+  onStopSharing,
   t,
 }: {
   url: string;
@@ -4447,6 +4582,8 @@ function SharePanel({
   report?: boolean;
   onClose: () => void;
   onCopied: () => void;
+  /** 有任务 ID 才能停止分享；没传就不显示按钮 */
+  onStopSharing?: () => void;
   t: (key: string) => string;
 }) {
   const [caption, setCaption] = useState(t("shareText"));
@@ -4546,6 +4683,16 @@ function SharePanel({
           </svg>
           {t("copyLink")}
         </button>
+        {/* 只有真的创建了公开分享页（链接里有 /share/）才有东西可停；退回的工具页链接不涉及任何个人内容 */}
+        {onStopSharing && shareLink.includes("/share/") && (
+          <button
+            type="button"
+            onClick={onStopSharing}
+            className="mt-2 min-h-10 w-full rounded-full text-xs font-medium text-muted-foreground underline-offset-2 transition hover:text-red-600 hover:underline"
+          >
+            {t("shareStop")}
+          </button>
+        )}
       </div>
     </div>
   );

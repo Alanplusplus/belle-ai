@@ -76,6 +76,15 @@ export function captureAttribution(): void {
   }
 }
 
+/** 访客拒绝 / 撤回统计授权时删掉已存的来源信息 */
+export function clearAttribution(): void {
+  try {
+    localStorage.removeItem(ATTR_KEY);
+  } catch {
+    /* 存储不可用时没有东西可删 */
+  }
+}
+
 export function getAttribution(): Attribution {
   if (typeof window === "undefined") return {};
   return readStored() ?? {};

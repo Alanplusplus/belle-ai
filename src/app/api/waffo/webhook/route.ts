@@ -70,6 +70,12 @@ async function sendGaPurchase(
     return;
   }
 
+  // 访客在结算时拒绝了统计（欧盟 / 英国 / 瑞士默认拒绝）：不往 GA 发这笔订单，购买记录本身不受影响
+  if (metadata.ga_consent === "0") {
+    console.log("GA purchase skipped: visitor declined analytics", eventKey);
+    return;
+  }
+
   const apiSecret = process.env.GA_API_SECRET;
   if (!apiSecret) {
     console.warn("GA_API_SECRET is not configured: purchase NOT reported to GA", eventKey);

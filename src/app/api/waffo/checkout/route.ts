@@ -119,6 +119,8 @@ function buildMetadata(input: {
   attribution?: Record<string, unknown>;
   gaClientId?: string;
   gaSessionId?: string;
+  /** 访客明确拒绝了统计：webhook 据此不再往 GA 补发这笔订单的 purchase（没传时按旧行为） */
+  gaConsent?: boolean;
 }): Record<string, string> {
   // locale：webhook 把它转给后端，用来决定付款后邮件的语言
   const metadata: Record<string, string> = { userId: input.userId, product: input.product, locale: input.locale };
@@ -133,6 +135,7 @@ function buildMetadata(input: {
     // GA4 client_id 形如 1234567890.1700000000
     ga_cid: typeof input.gaClientId === "string" && /^\d{4,12}\.\d{4,12}$/.test(input.gaClientId) ? input.gaClientId : undefined,
     ga_sid: typeof input.gaSessionId === "string" && /^\d{6,12}$/.test(input.gaSessionId) ? input.gaSessionId : undefined,
+    ga_consent: input.gaConsent === false ? "0" : undefined,
   };
   for (const [key, value] of Object.entries(optional)) {
     if (value) metadata[key] = value;
@@ -142,7 +145,7 @@ function buildMetadata(input: {
 
 export async function POST(req: NextRequest) {
   try {
-    const { product, userId, email, locale, source, attribution, gaClientId, gaSessionId } = (await req.json()) as {
+    const { product, userId, email, locale, source, attribution, gaClientId, gaSessionId, gaConsent } = (await req.json()) as {
       product: ProductKey;
       userId?: string;
       email?: string;
@@ -151,6 +154,7 @@ export async function POST(req: NextRequest) {
       attribution?: Record<string, unknown>;
       gaClientId?: string;
       gaSessionId?: string;
+      gaConsent?: boolean;
     };
 
     if (!userId) {
@@ -184,7 +188,7 @@ export async function POST(req: NextRequest) {
       successUrl: `${canonicalUrl(safeLocale, "/try")}?checkout=success`,
       // metadata 会原样出现在 webhook 的 orderMetadata 里：除了 userId / product，
       // 还带上来源归因，webhook 据此给 GA4 补发带来源的服务端 purchase 事件
-      metadata: buildMetadata({ userId, product, locale: safeLocale, source, attribution, gaClientId, gaSessionId }),
+      metadata: buildMetadata({ userId, product, locale: safeLocale, source, attribution, gaClientId, gaSessionId, gaConsent }),
     };
 
     // 创建会话的尝试顺序（失败就试下一个，宁可降级也不能让用户付不了款）：

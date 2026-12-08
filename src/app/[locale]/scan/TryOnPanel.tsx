@@ -6,6 +6,7 @@ import { Link, useRouter } from "@/i18n/navigation";
 import { createTask, uploadImage, type ScanResult } from "@/lib/api";
 import { trackEvent } from "@/lib/analytics";
 import { IMAGE_TOO_LARGE, prepareImageForUpload } from "@/lib/imageUpload";
+import { dropLastPhotoIfGone } from "@/lib/localData";
 
 /** 与 /try 页共用同一个键：在那边传过自拍，这里直接复用，不用再传一次 */
 const LAST_PHOTO_KEY = "belle_last_photo_url";
@@ -81,8 +82,15 @@ export function TryOnPanel({
 
   useEffect(() => {
     // localStorage 只能在水合之后读
+    const stored = loadLastPhoto();
     // eslint-disable-next-line react-hooks/set-state-in-effect
-    setPhotoUrl(loadLastPhoto());
+    setPhotoUrl(stored);
+    // 照片已被服务端删除（打不开）时，不再拿它去做试穿
+    if (stored) {
+      void dropLastPhotoIfGone(stored).then((gone) => {
+        if (gone) setPhotoUrl((prev) => (prev === stored ? null : prev));
+      });
+    }
   }, []);
 
   const category = result.item.category;
