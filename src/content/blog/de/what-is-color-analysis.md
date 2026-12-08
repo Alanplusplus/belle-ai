@@ -1,159 +1,181 @@
 ---
-title: "Was ist Farbanalyse? Der komplette Anfänger-Guide (2026)"
-description: "Was ist Farbanalyse? 4- und 12-Saisons-Systeme, Unterton und beste Farben – plus kostenloses KI-Tool als Ausgangspunkt."
+title: "Was ist eine Farbanalyse? Farbtypen, Ablauf & Kosten erklärt (2026)"
+seoTitle: "Was ist eine Farbanalyse? Ablauf, Farbtypen & Kosten"
+description: "Was ist eine Farbanalyse und wie läuft sie ab? Unterton, 4 und 12 Farbtypen, Kosten einer Farbberatung und die kostenlose KI-Option im Überblick."
 date: "2026-07-24"
-tags: ["Farbanalyse", "was ist Farbanalyse", "saisonale Farbanalyse", "Anfänger-Guide", "Farbtheorie"]
+updated: "2026-12-08"
+tags: ["Farbanalyse", "was ist Farbanalyse", "Farbberatung", "Farbtypen", "Farbtheorie"]
 image: "/images/blog/what-is-color-analysis.webp"
+faq:
+  - q: "Was ist eine Farbanalyse?"
+    a: "Eine Farbanalyse bestimmt, welche Farben dir am besten stehen. Dafür werden Unterton, Helligkeit, Intensität und Kontrast deiner natürlichen Färbung aus Haut, Haaren und Augen beurteilt. Das Ergebnis ist ein Farbtyp mit passender Farbpalette für Kleidung, Make-up, Haare und Schmuck."
+  - q: "Was ist der Unterschied zwischen Farbanalyse und Farbberatung?"
+    a: "Im Alltag werden beide Begriffe meist gleich verwendet. Die Farbanalyse ist der Teil, in dem dein Farbtyp bestimmt wird. Eine Farbberatung (oder Typberatung) geht oft darüber hinaus und umfasst zusätzlich Tipps zu Kleidung, Make-up, Haaren und manchmal auch Stil und Figur."
+  - q: "Wie viel kostet eine Farbberatung?"
+    a: "Eine persönliche Farbberatung vor Ort kostet je nach Stadt und Umfang meist etwa 150 bis 400 Euro. Video-Beratungen liegen oft bei 50 bis 150 Euro. Kostenlose Alternativen sind ein Quiz, ein Selbsttest mit Farbtüchern und eine KI-Analyse per Selfie."
+  - q: "Wie funktioniert eine Farbanalyse?"
+    a: "Beurteilt werden vier Dimensionen: der Unterton (warm, kühl oder neutral), die Helligkeit (hell oder tief), die Intensität (klar oder gedämpft) und der Kontrast zwischen Haut, Haaren und Augen. Zusammen ergeben sie einen der vier Farbtypen Frühling, Sommer, Herbst oder Winter und feiner einen von 12 Subtypen."
+  - q: "Kann ich eine Farbanalyse zu Hause machen?"
+    a: "Ja. Du kannst bei Tageslicht und ohne Make-up Unterton und Kontrast prüfen, farbige Tücher an dein Gesicht halten, ein Online-Quiz machen oder ein Selfie von einer KI einschätzen lassen. Wie das Schritt für Schritt geht, erklärt unsere Anleitung zur Farbanalyse zu Hause."
+  - q: "Lohnt sich eine Farbanalyse?"
+    a: "Wer seine besten Farben kennt, kauft gezielter ein, kombiniert Kleidung leichter und vermeidet Fehlkäufe bei Make-up und Haarfarbe. Das Ergebnis ist eine Orientierung und keine feste Regel: Auch Lieblingsfarben außerhalb deiner Palette darfst du tragen, zum Beispiel weiter weg vom Gesicht."
 ---
 
-## Was ist Farbanalyse?
+**Kurz erklärt:** Eine Farbanalyse (auch Farbberatung, Farbtypberatung oder persönliche Farbanalyse genannt) findet heraus, welche Farben zu deiner natürlichen Färbung passen. Sie bewertet Unterton, Helligkeit, Intensität und Kontrast von Haut, Haaren und Augen und ordnet dich einem von vier Farbtypen zu: Frühlings-, Sommer-, Herbst- oder Wintertyp. Feiner unterscheidet das 12-Typen-System drei Subtypen pro Farbtyp.
 
-Farbanalyse ist ein System, das bestimmt, welche Farben dir am besten stehen – basierend auf deiner natürlichen Färbung. Dabei werden drei Schlüsselfaktoren berücksichtigt: der Unterton deiner Haut, die Tiefe deiner Haare und die Farbe deiner Augen. Wenn du Farben trägst, die mit deiner natürlichen Pigmentierung harmonieren, wirkt deine Haut klarer, deine Augen leuchtender und dein Gesamtauftritt lebendiger.
+## Was ist eine Farbanalyse?
 
-Die Methode geht auf den Künstler Johannes Itten in den 1920er-Jahren zurück, der bemerkte, dass seine Schüler zu Paletten hingezogen wurden, die ihrer natürlichen Färbung entsprachen. In den 1980er-Jahren popularisierte Carole Jacksons *Color Me Beautiful* das System, das sich seither zu einem ausgefeilten Werkzeug entwickelt hat, das Stylisten, Make-up-Artists und Imageberater weltweit nutzen.
+Eine Farbanalyse bestimmt, welche Farben dir am besten stehen. Wenn du Farben trägst, die zu deiner natürlichen Pigmentierung passen, wirkt deine Haut ebenmäßiger, deine Augen strahlen mehr und dein Gesamteindruck frischer.
 
-Heute erlebt die Farbanalyse dank Social Media (besonders TikTok und K-Beauty-Kultur) und KI-Technologie ein massives Comeback – professionelle Analysen sind für alle zugänglich.
+Die Idee geht auf den Künstler Johannes Itten und seine Farblehre in den 1920er-Jahren zurück. In den 1980er-Jahren machte Carole Jacksons Buch *Color Me Beautiful* das Jahreszeiten-System weltbekannt. Im deutschsprachigen Raum kennt man es als Farbtypberatung nach Jahreszeiten. Heute erlebt die Farbanalyse durch Social Media und KI ein Comeback, weil sie sich ohne Termin ausprobieren lässt.
 
-## Wie Farbanalyse funktioniert
+### Farbanalyse, Farbberatung, Typberatung: Wo liegt der Unterschied?
 
-Die Farbanalyse bewertet vier Dimensionen deiner natürlichen Färbung:
+Die Begriffe überschneiden sich stark:
 
-### 1. Unterton (warm vs. kühl vs. neutral)
+- **Farbanalyse:** die Bestimmung deines Farbtyps und deiner Farbpalette.
+- **Farbberatung / Farbtypberatung:** meist dasselbe, oft inklusive Tipps für Kleidung, Make-up und Haare. Häufig bekommst du dabei einen **Farbpass**, also einen Fächer oder ein Heft mit den Farbmustern deines Typs.
+- **Typberatung / Stilberatung:** geht oft weiter und bezieht zusätzlich Stil, Figur und Garderobe ein.
 
-Der Unterton ist der zugrundeliegende Farbton unter deiner Hautoberfläche. Er ändert sich nie – weder durch Bräune noch durch Alterung.
+Wenn du in diesem Artikel „Farbanalyse“ liest, meinen wir die Farbtyp-Bestimmung. Praktisch ist sie der Einstieg in jede Farb- oder Stilberatung.
 
-- **Warmer Unterton:** Gelblicher, goldener oder pfirsichfarbener Schimmer. Venen wirken grünlich. Goldschmuck steht dir besser.
-- **Kühler Unterton:** Rosiger, rötlicher oder bläulicher Schimmer. Venen wirken blau oder violett. Silberschmuck steht dir besser.
-- **Neutraler Unterton:** Mischung aus warm und kühl. Gold und Silber passen beide.
+## Wie funktioniert eine Farbanalyse?
 
-### 2. Wert/Tiefe (hell vs. tief)
+Bewertet werden vier Dimensionen deiner natürlichen Färbung:
 
-Misst, wie hell oder dunkel deine Gesamtfärbung ist – Haut, Haare und Augen zusammen betrachtet.
+### 1. Unterton (warm, kühl oder neutral)
 
-- **Hell:** Helle Haut, blondes oder hellbraunes Haar, helle Augen
-- **Tief:** Dunkle Haut, dunkles Haar, dunkle Augen
-- **Mittel:** Dazwischenliegend
+Der Unterton ist der Farbton unter der Hautoberfläche. Er bleibt im Kern gleich, auch wenn Bräune oder Alter den Eindruck verschieben können.
 
-### 3. Chroma (leuchtend/klar vs. gedämpft/weich)
+- **Warmer Unterton:** gelblicher, goldener oder pfirsichfarbener Schimmer. Venen wirken eher grünlich, Goldschmuck steht dir besser.
+- **Kühler Unterton:** rosiger, rötlicher oder bläulicher Schimmer. Venen wirken eher blau oder violett, Silberschmuck steht dir besser.
+- **Neutraler Unterton:** eine Mischung aus beidem. Gold und Silber funktionieren.
 
-Chroma misst die Sättigung oder Intensität deiner Färbung.
+Wie du ihn selbst bestimmst, erklärt der Artikel [Hautunterton bestimmen](/de/blog/how-to-determine-skin-undertone).
 
-- **Leuchtend/klar:** Hoher Kontrast zwischen Gesichtszügen, lebendige Augenfarbe, klare Haut
-- **Gedämpft/weich:** Niedriger Kontrast, verschmolzene Merkmale, sanfte Färbung
+### 2. Helligkeit (hell oder tief)
 
-### 4. Kontrastniveau
+Sie beschreibt, wie hell oder dunkel deine Gesamtfärbung ist, also Haut, Haare und Augen zusammen betrachtet.
 
-Der Unterschied zwischen deinen hellsten und dunkelsten Merkmalen. Wer sehr dunkles Haar und sehr helle Haut hat, hat hohen Kontrast; wer Haar, Haut und Augen in ähnlicher Tiefe hat, niedrigen Kontrast.
+- **Hell:** helle Haut, blondes oder hellbraunes Haar, helle Augen
+- **Tief:** dunklere Haut, dunkles Haar, dunkle Augen
+- **Mittel:** dazwischen
 
-## Das 4-Saisons-System
+### 3. Intensität (klar oder gedämpft)
 
-Die einfachste Form der Farbanalyse teilt Menschen in vier Kategorien nach den Jahreszeiten ein:
+Die Intensität (in der Fachsprache auch Chroma) beschreibt die Sättigung deiner Färbung.
 
-### Frühling (warm + hell + klar)
+- **Klar:** hoher Kontrast zwischen den Gesichtsmerkmalen, lebendige Augenfarbe
+- **Gedämpft:** niedriger Kontrast, die Merkmale gehen weich ineinander über
 
-- **Merkmale:** Warmer Unterton, helle bis mittlere Tiefe, klare und leuchtende Färbung
-- **Beste Farben:** Koralle, Pfirsich, warmes Grün, goldgelb, Türkis
-- **Vermeiden:** Schwarz, dunkles Marineblau, Grau, Burgunder
+### 4. Kontrast
 
-### Sommer (kühl + hell + weich)
+Der Unterschied zwischen deinen hellsten und dunkelsten Merkmalen. Wer sehr dunkles Haar und sehr helle Haut hat, hat hohen Kontrast. Wer Haar, Haut und Augen in ähnlicher Tiefe hat, niedrigen Kontrast.
 
-- **Merkmale:** Kühler Unterton, helle bis mittlere Tiefe, weiche und gedämpfte Färbung
-- **Beste Farben:** Lavendel, staubiges Rosa, Himmelblau, sanftes Blaugrün, Salbeigrün
-- **Vermeiden:** Orange, knalliges Gelb, Schwarz, warme Brauntöne
+## Die vier Farbtypen im Überblick
 
-### Herbst (warm + tief + weich)
+Die einfachste Form der Farbanalyse teilt Menschen nach den Jahreszeiten in vier Farbtypen ein:
 
-- **Merkmale:** Warmer Unterton, mittlere bis tiefe Färbung, gedämpfte und erdige Töne
-- **Beste Farben:** Olive, Rost, verbranntes Orange, Senf, Schokoladenbraun, Blaugrün
-- **Vermeiden:** Neonfarben, eisige Pastelltöne, kühles Rosa, Schwarz
+### Frühlingstyp (warm, hell, klar)
 
-### Winter (kühl + tief + klar)
+- **Beste Farben:** Koralle, Pfirsich, warmes Grün, Goldgelb, Türkis
+- **Eher meiden:** Schwarz, dunkles Marineblau, kühles Grau, Burgunder
+- Mehr dazu: [Frühlingstyp: Farben, Subtypen und Styling](/de/blog/spring-color-palettes-decoded)
 
-- **Merkmale:** Kühler Unterton, mittlere bis tiefe Färbung, hoher Kontrast und lebendige Farben
-- **Beste Farben:** Reines Rot, Schwarz, Weiß, Königsblau, Smaragd, Magenta
-- **Vermeiden:** Gedämpfte Töne, erdige Farben, warme Pastelltöne
+### Sommertyp (kühl, hell, gedämpft)
 
-## Das 12-Saisons-System
+- **Beste Farben:** Lavendel, Staubrosa, Himmelblau, sanftes Blaugrün, Salbeigrün
+- **Eher meiden:** Orange, knalliges Gelb, Schwarz, warme Brauntöne
+- Mehr dazu: [Sommertyp: Farben, Subtypen und Styling](/de/blog/summer-color-palettes-decoded)
 
-Das 12-Saisons-System bietet deutlich mehr Präzision, indem innerhalb jeder Saison drei Untertypen gebildet werden. Jeder Untertyp betont ein dominantes Merkmal:
+### Herbsttyp (warm, tief, gedämpft)
 
-| Saison | Untertypen | Dominantes Merkmal |
-|--------|------------|-------------------|
-| Frühling | Light Spring, Warm Spring, Bright Spring | Hell, warm oder leuchtend |
-| Sommer | Light Summer, Cool Summer, Soft Summer | Hell, kühl oder weich |
-| Herbst | Soft Autumn, Warm Autumn, Deep Autumn | Weich, warm oder tief |
-| Winter | Deep Winter, Cool Winter, Bright Winter | Tief, kühl oder leuchtend |
+- **Beste Farben:** Olive, Rost, verbranntes Orange, Senf, Schokoladenbraun, Petrol
+- **Eher meiden:** Neonfarben, eisige Pastelltöne, kühles Rosa, reines Schwarz
+- Mehr dazu: [Herbsttyp: Farben, Subtypen und Styling](/de/blog/autumn-color-palettes-decoded)
 
-Dieses System nutzen die meisten professionellen Coloristen heute – und darauf basiert unsere KI-Analyse.
+### Wintertyp (kühl, tief, klar)
 
-## So findest du deine Farbsaison
+- **Beste Farben:** reines Rot, Schwarz, Weiß, Königsblau, Smaragd, Magenta
+- **Eher meiden:** gedämpfte Töne, erdige Farben, warme Pastelltöne
+- Mehr dazu: [Wintertyp: Farben, Subtypen und Styling](/de/blog/winter-color-palettes-decoded)
 
-Es gibt mehrere Wege, deine Farbsaison zu bestimmen:
+## Das 12-Typen-System
 
-### Methode 1: Professionelles Draping vor Ort
+Das 12-Typen-System ist genauer, weil es jeden der vier Farbtypen in drei Subtypen teilt. Jeder Subtyp betont ein dominantes Merkmal:
 
-Ein ausgebildeter Colorist hält Stoffmuster an dein Gesicht und beobachtet, wie jede Farbe mit deiner Haut interagiert. Das ist der Goldstandard, kostet aber 200–500 € und erfordert einen Termin.
+| Farbtyp | Subtypen | Dominantes Merkmal |
+|---------|----------|--------------------|
+| Frühling | Light Spring, Warm Spring, Bright Spring | hell, warm oder leuchtend |
+| Sommer | Light Summer, Cool Summer, Soft Summer | hell, kühl oder weich |
+| Herbst | Soft Autumn, Warm Autumn, Deep Autumn | weich, warm oder tief |
+| Winter | Deep Winter, Cool Winter, Bright Winter | tief, kühl oder leuchtend |
 
-### Methode 2: KI-Fotoanalyse
+Dieses System nutzen heute die meisten professionellen Beraterinnen, und darauf basiert auch unsere KI-Analyse. Alle zwölf Paletten findest du in der [Farbpaletten-Übersicht](/de/color-palette). Den Unterschied zwischen 4 und 12 Typen erklärt der Artikel [Farbtyp bestimmen: Welcher Farbtyp bin ich?](/de/blog/what-color-season-am-i).
 
-Lade ein klares Selfie bei natürlichem Licht hoch – die KI analysiert Unterton, Kontrast und Tiefe und schlägt deine Saison vor. Schnell (etwa 60 Sekunden), kostengünstig und zunehmend treffsicher, bleibt aber ein Ausgangspunkt und kein endgültiges Urteil. [Kostenlose KI-Farbanalyse testen →](/try)
+## So findest du deinen Farbtyp
 
-### Methode 3: Selbsttest-Quiz
+Es gibt drei Wege, die sich in Genauigkeit, Kosten und Aufwand unterscheiden:
 
-Beantworte Fragen zu deinen Merkmalen (Venentfarbe, Bräunungsverhalten, passende Metalle), um deine Saison einzugrenzen. Weniger genau als KI oder Profi-Analyse, aber ohne Foto. [Kostenloses Farbquiz machen →](/tools/color-quiz)
+### Methode 1: Beratung vor Ort (Draping)
 
-## Warum Farbanalyse wichtig ist
+Eine ausgebildete Beraterin hält Farbtücher an dein Gesicht und beobachtet, wie jede Farbe auf deine Haut wirkt. Das ist die genaueste Methode, kostet aber meist etwa 150 bis 400 Euro und braucht einen Termin.
 
-### Für deine Garderobe
+### Methode 2: KI-Analyse per Selfie
 
-Deine Farbsaison zu kennen beseitigt die Unsicherheit „Steht mir das?“. Du kannst eine stimmige Garderobe aufbauen, in der alles harmoniert, weil alle Teile aus derselben Palette stammen.
+Du lädst ein klares Selfie bei Tageslicht hoch, die KI schätzt Unterton, Kontrast und Helligkeit und schlägt einen Farbtyp vor. Das geht schnell (etwa 60 Sekunden) und ist günstig, bleibt aber eine Einschätzung und kein endgültiges Urteil. [Kostenlose KI-Farbanalyse testen →](/try)
 
-### Für Make-up
+### Methode 3: Quiz und Selbsttest
 
-Deine Farbsaison bestimmt dein Ideal bei:
-- Foundation-Unterton
-- Lippenfarben (warme Rottöne vs. kühle Beerentöne)
-- Lidschatten-Paletten
-- Rouge-Töne
-- Bronzer-Farbe
+Du beantwortest Fragen zu Venenfarbe, Schmuck und Sonnenverhalten oder probierst Tücher bei Tageslicht aus. Das ist weniger genau, braucht aber kein Foto. [Kostenloses Farbtyp-Quiz machen →](/tools/color-quiz)
 
-### Für Haarfarbe
+Eine ausführliche Anleitung findest du hier: [Farbanalyse zu Hause machen](/de/blog/how-to-do-color-analysis-at-home). Wie sich KI und Beratung vor Ort vergleichen, erklärt [KI vs. professionelle Farbberatung](/de/blog/ai-vs-professional-color-analysis).
 
-Farbanalyse verhindert teure Colorierungsfehler. Sie zeigt, ob du warm (goldblond, Kupfer) oder kühl (aschblond, blauschwarz) gehen solltest und wie hell oder dunkel.
+## Wofür eine Farbanalyse nützlich ist
 
-### Für Schmuck und Accessoires
+- **Garderobe:** Du weißt, welche Farben dir stehen, und baust Outfits aus Teilen, die zusammenpassen.
+- **Make-up:** Foundation-Unterton, Lippen- und Rougefarben, Lidschattenpaletten.
+- **Haarfarbe:** Sie zeigt, ob eher warme (goldblond, Kupfer) oder kühle Töne (aschblond, kühles Braun) zu dir passen, und wie hell oder dunkel.
+- **Schmuck:** Gold oder Silber, Roségold oder Platin: Dein Farbtyp erleichtert die Entscheidung.
 
-Gold vs. Silber, Roségold vs. Platin – deine Saison macht diese Entscheidung einfach.
+## KI-Farbanalyse: Wie genau ist sie?
 
-## KI-Farbanalyse: Der moderne Ansatz
+Eine KI-Farbanalyse liefert aus einem einzigen Foto einen brauchbaren Ausgangspunkt, ersetzt aber keine persönliche Beratung. Besonders zuverlässig ist sie bei Unterton, Kontrast und Helligkeit. Weniger sicher sind Ergebnisse bei Personen, deren Färbung genau zwischen zwei Farbtypen liegt, bei Fotos mit schlechtem Licht oder starken Filtern und bei sehr ungewöhnlichen Farbkombinationen.
 
-Traditionelle Farbanalyse erforderte einen teuren Termin vor Ort. Heute liefert KI aus einem einzigen Foto einen brauchbaren Ausgangspunkt.
+Für das beste Ergebnis machst du das Foto bei natürlichem Tageslicht, ohne Make-up, mit Blick direkt in die Kamera. Die Regeln dafür stehen im Artikel [Farbtyp per Foto bestimmen](/de/blog/color-season-from-photo-guide).
 
-### Wie KI-Farbanalyse funktioniert
+## Häufige Fragen zur Farbanalyse
 
-1. **Selfie hochladen** – bei natürlichem Tageslicht, ohne Make-up oder Filter
-2. **Computer Vision** extrahiert Farbdaten von Haut, Haaren und Augen auf Pixelebene
-3. **Machine Learning** vergleicht dein Farbprofil mit dem 12-Saisons-Rahmen
-4. **Sofortige Ergebnisse** – Saison, Palette und Styling-Empfehlungen in unter 60 Sekunden
+### Was ist eine Farbanalyse?
 
-### Ist KI genau?
+Eine Farbanalyse bestimmt, welche Farben dir am besten stehen. Dafür werden Unterton, Helligkeit, Intensität und Kontrast deiner natürlichen Färbung aus Haut, Haaren und Augen beurteilt. Das Ergebnis ist ein Farbtyp mit passender Farbpalette für Kleidung, Make-up, Haare und Schmuck.
 
-KI-Farbanalyse ist ein brauchbarer Ausgangspunkt, die Ergebnisse können aber von einer persönlichen Beratung abweichen. Besonders stark bei:
-- Unterton-Bestimmung (warm vs. kühl)
-- Kontrastmessung
-- Tiefe/Wert-Bestimmung
+### Was ist der Unterschied zwischen Farbanalyse und Farbberatung?
 
-Weniger präzise kann sie sein bei:
-- Personen, deren Färbung genau zwischen zwei Saisons liegt
-- Fotos mit schlechter Beleuchtung oder starken Filtern
-- Sehr ungewöhnlichen Farbkombinationen
+Im Alltag werden beide Begriffe meist gleich verwendet. Die Farbanalyse ist der Teil, in dem dein Farbtyp bestimmt wird. Eine Farbberatung (oder Typberatung) geht oft darüber hinaus und umfasst zusätzlich Tipps zu Kleidung, Make-up, Haaren und manchmal auch Stil und Figur.
 
-Für beste Ergebnisse: klares Foto bei natürlichem Tageslicht, ohne Make-up, direkt in die Kamera schauen.
+### Wie viel kostet eine Farbberatung?
 
-## Hol dir deine kostenlose Farbanalyse
+Eine persönliche Farbberatung vor Ort kostet je nach Stadt und Umfang meist etwa 150 bis 400 Euro. Video-Beratungen liegen oft bei 50 bis 150 Euro. Kostenlose Alternativen sind ein Quiz, ein Selbsttest mit Farbtüchern und eine KI-Analyse per Selfie.
 
-Bereit, deinen saisonalen Farbtyp zu entdecken? Unser KI-Tool analysiert dein Foto und zeigt dir in 60 Sekunden eine Vorschau deines Farbprofils – kostenlos testen, ohne Anmeldung. Die kostenlose Version zeigt schon deinen Farbtyp und deine komplette Palette; die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF-Bericht schaltest du mit einem Einmalkauf frei.
+### Wie funktioniert eine Farbanalyse?
+
+Beurteilt werden vier Dimensionen: der Unterton (warm, kühl oder neutral), die Helligkeit (hell oder tief), die Intensität (klar oder gedämpft) und der Kontrast zwischen Haut, Haaren und Augen. Zusammen ergeben sie einen der vier Farbtypen Frühling, Sommer, Herbst oder Winter und feiner einen von 12 Subtypen.
+
+### Kann ich eine Farbanalyse zu Hause machen?
+
+Ja. Du kannst bei Tageslicht und ohne Make-up Unterton und Kontrast prüfen, farbige Tücher an dein Gesicht halten, ein Online-Quiz machen oder ein Selfie von einer KI einschätzen lassen. Wie das Schritt für Schritt geht, erklärt unsere [Anleitung zur Farbanalyse zu Hause](/de/blog/how-to-do-color-analysis-at-home).
+
+### Lohnt sich eine Farbanalyse?
+
+Wer seine besten Farben kennt, kauft gezielter ein, kombiniert Kleidung leichter und vermeidet Fehlkäufe bei Make-up und Haarfarbe. Das Ergebnis ist eine Orientierung und keine feste Regel: Auch Lieblingsfarben außerhalb deiner Palette darfst du tragen, zum Beispiel weiter weg vom Gesicht.
+
+## Deine kostenlose Farbanalyse
+
+Bereit, deinen Farbtyp zu entdecken? Unser KI-Tool analysiert dein Foto und zeigt dir in 60 Sekunden eine Vorschau deines Farbprofils, ohne Anmeldung. Die kostenlose Version zeigt schon deinen Farbtyp und deine komplette Palette. Die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF-Bericht schaltest du mit einem Einmalkauf frei.
 
 [Kostenlose KI-Farbanalyse starten →](/try)
 
-Kein Foto? [Kostenloses Farbquiz machen →](/tools/color-quiz)
+Kein Foto? [Kostenloses Farbtyp-Quiz machen →](/tools/color-quiz)
+
+Der vollständige Überblick zum Thema: [Farbanalyse: Der komplette Leitfaden](/de/color-analysis).

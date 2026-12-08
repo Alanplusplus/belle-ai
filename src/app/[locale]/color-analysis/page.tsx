@@ -30,6 +30,11 @@ import { FeatureCta, FeatureHeroActions, getFeatureCtaCopy } from "@/components/
  */
 const LAST_UPDATED = "2026-10-17";
 
+/** 个别语种的文案单独改过时，在这里登记它自己的更新日期；没登记的语种沿用 LAST_UPDATED */
+const LAST_UPDATED_BY_LOCALE: Record<string, string> = {
+  de: "2026-12-08",
+};
+
 /** 12 季型对比表的单元格只取「—」/「:」之前的要点，去掉括号里的补充说明 */
 function briefTrait(value: string): string {
   return value
@@ -73,6 +78,7 @@ export default async function ColorAnalysisPillarPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  const lastUpdated = LAST_UPDATED_BY_LOCALE[locale] ?? LAST_UPDATED;
   const cta = await getFeatureCtaCopy(locale, "color_analysis");
   const t = await getTranslations({ locale, namespace: "colorGuide" });
   const tp = await getTranslations({ locale, namespace: "tryPage" });
@@ -108,7 +114,7 @@ export default async function ColorAnalysisPillarPage({
       logo: { "@type": "ImageObject", url: `${SITE_URL}/logo-full.webp` },
     },
     datePublished: "2026-06-01T00:00:00+00:00",
-    dateModified: `${LAST_UPDATED}T00:00:00+00:00`,
+    dateModified: `${lastUpdated}T00:00:00+00:00`,
     mainEntityOfPage: canonicalUrl(locale, "/color-analysis"),
   };
 
@@ -176,6 +182,18 @@ export default async function ColorAnalysisPillarPage({
     return post ? [{ slug, title: post.title }] : [];
   });
 
+  // 四个「Typ 专题」长文：只有语种文案里配了 typeGuidesTitle 才显示（目前只有德语），文章不存在时跳过，避免链到 404
+  const typeGuides = t.has("typeGuidesTitle")
+    ? (
+        [
+          { slug: "spring-color-palettes-decoded", labelKey: "typeGuideSpring" },
+          { slug: "summer-color-palettes-decoded", labelKey: "typeGuideSummer" },
+          { slug: "autumn-color-palettes-decoded", labelKey: "typeGuideAutumn" },
+          { slug: "winter-color-palettes-decoded", labelKey: "typeGuideWinter" },
+        ] as const
+      ).flatMap((item) => (getPostBySlug(locale, item.slug) && t.has(item.labelKey) ? [{ slug: item.slug, label: t(item.labelKey) }] : []))
+    : [];
+
   const tocItems = Array.from({ length: 8 }, (_, i) => t(`toc${i + 1}`));
   const tocAnchors = [
     "#what-is", "#how-it-works", "#4-season", "#12-season",
@@ -206,7 +224,7 @@ export default async function ColorAnalysisPillarPage({
           <p className="text-xs font-semibold uppercase tracking-widest text-primary">{t("quickAnswerLabel")}</p>
           <p className="mt-2 leading-relaxed">{t("quickAnswer")}</p>
           <p className="mt-3 text-xs text-muted-foreground">
-            {t("updatedLabel")} <time dateTime={LAST_UPDATED}>{LAST_UPDATED}</time>
+            {t("updatedLabel")} <time dateTime={lastUpdated}>{lastUpdated}</time>
           </p>
         </div>
       </section>
@@ -292,6 +310,22 @@ export default async function ColorAnalysisPillarPage({
               );
             })}
           </div>
+          {typeGuides.length > 0 && (
+            <div className="mt-8">
+              <h3 className="text-lg font-semibold">{t("typeGuidesTitle")}</h3>
+              <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                {typeGuides.map((item) => (
+                  <Link
+                    key={item.slug}
+                    href={`/blog/${item.slug}`}
+                    className="rounded-lg border border-border px-4 py-3 text-sm transition hover:border-primary/40 hover:bg-muted"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          )}
         </section>
 
         {/* Mid CTA：和功能页同一张成品示例卡 */}

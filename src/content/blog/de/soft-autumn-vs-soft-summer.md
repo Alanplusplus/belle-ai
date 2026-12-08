@@ -196,6 +196,6 @@ Und das lohnt sich herauszufinden.
 ## Verwandte Artikel
 
 - [Herbst-Farbpaletten Entschlüsselt: Deep Autumn vs True Autumn vs Soft Autumn](/de/blog/autumn-color-palettes-decoded) — Ausführlicher Überblick über alle drei Herbst-Subtypen
-- [Sommer-Farbpaletten entschlüsselt: Cool Summer vs True Summer vs Soft Summer](/de/blog/summer-color-palettes-decoded) — Kompletter Guide zu den drei Sommer-Subtypen
+- [Sommertyp: Farben, Subtypen und Styling – Cool, True oder Soft Summer?](/de/blog/summer-color-palettes-decoded) — Kompletter Guide zu den drei Sommer-Subtypen
 - [Die besten Make-up-Farben für jede Farbsaison](/de/blog/best-makeup-colors-color-season) — Vollständige Übersicht der Make-up-Töne für alle 12 Saisons
 - [So findest du deine beste Haarfarbe nach Farbsaison](/de/blog/best-hair-color-for-color-season) — Die richtige Haarfarbe für jeden Typ

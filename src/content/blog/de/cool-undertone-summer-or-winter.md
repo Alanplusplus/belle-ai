@@ -134,7 +134,7 @@ Es ist eine visuelle KI-Einschätzung eines einzelnen Fotos — Licht, Kameraein
 ## Verwandte Artikel
 
 - [Beste Farben für kühle Untertöne: Kleidung, Make-up und Haar](/de/blog/best-colors-for-cool-undertones): Der komplette Paletten-Guide für Kühl-Getönte
-- [Sommer-Farbpaletten entschlüsselt](/de/blog/summer-color-palettes-decoded): Die Sommer-Subtypen im Vergleich
+- [Sommertyp: Farben, Subtypen und Styling](/de/blog/summer-color-palettes-decoded): Die Sommer-Subtypen im Vergleich
 - [Winter-Farbpaletten entschlüsselt](/de/blog/winter-color-palettes-decoded): Die Winter-Subtypen im Vergleich
 - [Kühl vs. Warm: 5 einfache Tests](/de/blog/cool-tone-vs-warm-tone): Zuerst bestätigen, dass Sie kühl tendieren
 - [Persönliche Farbanalyse: 12 Typen erklärt](/de/blog/personal-color-analysis-guide): Alle 12 saisonalen Typen verstehen

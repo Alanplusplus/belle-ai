@@ -153,6 +153,6 @@ Die best gekleideten Menschen kämpfen nicht gegen den saisonalen Wechsel an —
 ## Verwandte Artikel
 
 - [Frühlings-Farbpaletten entschlüsselt: Bright Spring vs. True Spring vs. Light Spring](/de/blog/spring-color-palettes-decoded) — Die vollständige Aufschlüsselung aller drei Frühlings-Untertypen
-- [Sommer-Farbpaletten entschlüsselt: Cool Summer vs True Summer vs Soft Summer](/de/blog/summer-color-palettes-decoded) — Alles, was du über Sommer-Untertypen wissen musst
+- [Sommertyp: Farben, Subtypen und Styling – Cool, True oder Soft Summer?](/de/blog/summer-color-palettes-decoded) — Alles, was du über die Sommer-Subtypen wissen musst
 - [Capsule Wardrobe nach Farbtyp erstellen: Eine Schritt-für-Schritt-Anleitung](/de/blog/capsule-wardrobe-color-season) — Baue eine vielseitige Garderobe rund um deine saisonale Palette auf
 - [Farbanalyse: Der vollständige Leitfaden](/de/color-analysis) — Alles, was du wissen musst, um deine besten Farben zu finden

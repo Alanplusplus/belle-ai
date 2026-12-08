@@ -292,7 +292,7 @@ Aus Beschreibungen allein nicht sicher? Unsere [kostenlose KI-Farbanalyse](/de/t
 ## Verwandte Artikel
 
 - [Herbst-Farbpaletten Entschlüsselt: Deep Autumn vs True Autumn vs Soft Autumn](/de/blog/autumn-color-palettes-decoded) — Das warme Gegenstück zu diesem Guide
-- [Sommer-Farbpaletten Entschlüsselt: Cool Summer vs True Summer vs Soft Summer](/de/blog/summer-color-palettes-decoded) — Die andere kühle Saisonfamilie entschlüsselt
+- [Sommertyp: Farben, Subtypen und Styling – Cool, True oder Soft Summer?](/de/blog/summer-color-palettes-decoded) — Die andere kühle Farbfamilie im Vergleich
 - [Frühlings-Farbpaletten Entschlüsselt: Bright Spring vs True Spring vs Light Spring](/de/blog/spring-color-palettes-decoded) — Der warme Nachbar des Klaren Winters
 - [Tiefer Winter Farbpalette: Ihr Kompletter Styling-Ratgeber](/de/blog/deep-winter-color-palette-guide) — Ein noch tieferer Einblick speziell in Tiefer Winter
 - [Farbtyp bestimmen: Welcher Farbtyp bin ich?](/de/blog/what-color-season-am-i) — Schnelltest und Anleitung für alle vier Farbtypen

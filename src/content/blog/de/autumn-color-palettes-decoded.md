@@ -300,7 +300,7 @@ Aus Beschreibungen allein nicht sicher? Unsere [kostenlose KI-Farbanalyse](/) ka
 - [Warm Autumn Farbpalette](/de/color-palette/warm-autumn) — Volle Palette, Make-up- und Garderobe-Guide
 - [Deep Autumn Farbpalette](/de/color-palette/deep-autumn) — Volle Palette, Make-up- und Garderobe-Guide
 - [Frühlings-Farbpaletten Entschlüsselt: Bright Spring vs True Spring vs Light Spring](/de/blog/spring-color-palettes-decoded) — Der warme Schwester-Guide
-- [Sommer-Farbpaletten Entschlüsselt: Cool Summer vs True Summer vs Soft Summer](/de/blog/summer-color-palettes-decoded) — Vergleich der kühlen, gedämpften Saisons
+- [Sommertyp: Farben, Subtypen und Styling – Cool, True oder Soft Summer?](/de/blog/summer-color-palettes-decoded) — Vergleich der kühlen, gedämpften Farbtypen
 - [Deep Winter Farbpalette: Kompletter Stilratgeber](/de/blog/deep-winter-color-palette-guide) — Deep Autumns kühler Nachbar
 - [Beste Farben für warme Untertöne](/de/blog/best-colors-for-warm-undertones) — Breiterer Guide für warme Farben aller Herbsttypen
 - [Farbtyp bestimmen: Welcher Farbtyp bin ich?](/de/blog/what-color-season-am-i) — Schnelltest und Anleitung für alle vier Farbtypen
