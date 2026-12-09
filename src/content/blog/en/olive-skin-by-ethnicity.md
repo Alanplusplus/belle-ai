@@ -3,7 +3,7 @@ title: "Olive Skin by Ethnicity: How Olive Undertones Appear Across Cultures"
 seoTitle: "Olive Skin by Ethnicity: 5 Groups × 3 Depths (Guide)"
 description: "Is olive skin only Mediterranean? No. See how olive undertones look across 5 ethnic groups and 3 depths (Fitzpatrick I-VI), plus a free 1-minute undertone test."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-09"
 tags: ["olive undertone", "skin tone", "personal color analysis", "beauty", "diversity"]
 image: "/images/blog/olive-skin-by-ethnicity.webp"
 faq:
@@ -34,6 +34,24 @@ Before diving into ethnic variations, the core science is the same everywhere:
 Olive undertone is a **green-grey modifier** caused by higher concentrations of melanin interacting with both warm (carotene) and cool (hemoglobin) pigments. This creates a cast that makes skin appear neither purely warm nor purely cool.
 
 This modifier can sit on top of any base undertone — warm, cool, or neutral — at any depth from fair to deep. What changes across ethnicities is not whether olive exists, but how visible it is and how beauty culture recognizes it. It is also why olive so often slips through a standard [12-season color analysis](/color-analysis), which was built around skin that reads clearly warm or clearly cool.
+
+---
+
+## Olive Skin by Region at a Glance
+
+The same olive modifier shows up differently from group to group, and so does the usual mix-up. This table pulls the patterns from the sections below into one place. Each group covers a wide range of people, so read every row as a tendency, not a rule.
+
+| Group | Typical depth (Fitzpatrick) | What you usually notice | Often mistyped as | Common seasons |
+| --- | --- | --- | --- | --- |
+| Mediterranean | Light to medium (III–IV) | Visible green or golden-green cast, clearest on the inner arms, neck and jawline | Warm | Soft Autumn, Warm Autumn (Deep Autumn if darker) |
+| East Asian | Fair to medium (II–III) | Grey-green or yellow-green cast, often subtle; greener in winter, yellower in summer | Neutral, warm yellow or cool | Soft Autumn, Soft Summer |
+| South Asian | Medium to deep (IV–V) | Green cast less visible; warm golden-brown surface | Warm or neutral | Deep Autumn, Deep Winter, Soft Autumn |
+| Middle Eastern | Light to deep (III–V) | Golden-green cast at lighter depths, subtler at deeper ones | Warm | Soft Autumn, Deep Autumn, Deep Winter |
+| Latinx | Light to deep (II–V) | Subtle grey-green to visible golden-green; can differ between face, arms and chest | “Medium warm” | Soft Autumn, Deep Autumn, Deep Winter |
+
+If you want colors to start from, the palette below comes from our [color analysis for olive skin](/color-analysis-for/olive-skin) guide: muted, earthy shades that tend to work on olive undertones. The exact shades that flatter you depend on your depth and season, so hold a few near your face in daylight before you buy.
+
+![Color palette for olive skin: olive green, muted teal, warm taupe, dusty rose, sage, deep plum, terracotta and muted burgundy](/palette-cards/for-olive-skin.png)
 
 ---
 

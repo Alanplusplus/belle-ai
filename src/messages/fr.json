@@ -879,6 +879,23 @@
         "button": "Trouver mon esthétique"
       }
     },
+    "ctaTitle": {
+      "skin": "Découvrez votre propre teint, votre sous-ton et les couleurs qui vous vont",
+      "color_analysis": "Découvrez votre saison de couleur et vos meilleures couleurs",
+      "makeup": "Obtenez 3 looks maquillage avec les teintes exactes lèvres, joues et yeux",
+      "face_shape": "Découvrez votre forme de visage et les coiffures qui vous flattent",
+      "hair_preview": "Essayez 4 couleurs de cheveux sur vous",
+      "outfit_color": "Obtenez 3 tenues construites avec vos meilleures couleurs",
+      "glasses_match": "Trouvez les montures qui vont à votre visage",
+      "occasion_makeup": "Choisissez une occasion et obtenez 3 looks maquillage complets",
+      "jewelry_guide": "Découvrez les métaux et boucles d'oreilles qui vous flattent",
+      "glow_up_report": "Voyez votre propre avant/après glow-up",
+      "style_personality": "Découvrez votre type de style et 3 looks du quotidien",
+      "celebrity_match": "Trouvez les célébrités de votre saison de couleur",
+      "seasonal_outfit": "Voyez 4 tenues de saison portées par vous, avec une liste de garde-robe capsule",
+      "holiday_look": "Voyez coiffure, maquillage et tenue de fête sur vous",
+      "aesthetic_style": "Découvrez les 4 esthétiques qui vous vont, portées par vous"
+    },
     "sidebarCtaTitle": "Essayez par vous-même",
     "sidebarCtaDesc": "Téléchargez une photo et découvrez vos meilleures couleurs en 60 secondes.",
     "sidebarCtaFree": "Gratuit · Sans inscription",
@@ -888,10 +905,10 @@
     "answerCta": {
       "chart": {
         "title": "Vous ne savez pas où vous situer dans le nuancier ?",
-        "desc": "Un nuancier ne fait que s'en approcher. Avec un selfie, vous obtenez une lecture de votre propre teint et sous-ton, plus les couleurs qui vous vont."
+        "desc": "Un nuancier ne fait que s'en approcher. Obtenez une lecture de votre propre teint et sous-ton, plus les couleurs qui vous vont."
       },
       "title": "Envie de savoir ce que cela donne pour vous ?",
-      "desc": "Obtenez votre propre résultat avec un seul selfie, pas seulement la réponse générale.",
+      "desc": "Obtenez votre propre résultat, pas seulement la réponse générale.",
       "quiz": "Pas de photo sous la main ? Faites le test de sous-ton gratuit"
     },
     "oliveHub": {

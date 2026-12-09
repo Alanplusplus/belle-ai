@@ -3,6 +3,7 @@ title: "Zeytin Teni Dudak Rengi Rehberi: Zeytin Alt Tonu İçin En İyi Rujlar"
 seoTitle: "Zeytin Teni İçin En İyi Dudak Renkleri: Klasik Kırmızılar Neden Tutmaz (+ Ne İşe Yarar)"
 description: "Zeytin tende klasik kırmızılar soluk, ten tonları gri kalır. Böğürtlen, mor-pembe, tuğla kırmızısı ve sıcak ten tonlarına yakışan rujlar."
 date: "2026-09-18"
+updated: "2026-12-09"
 tags: ["zeytin alt tonu", "makyaj", "dudak rengi", "güzellik ipuçları", "kişisel renk analizi"]
 image: "/images/blog/olive-skin-lip-color-guide.webp"
 ---
@@ -99,6 +100,38 @@ Zeytin teninde ten tonu için derinlik ve sıcaklık gerekir; yoksa kaybolur. So
 | Mor-pembe | Gri-pembe nötr | Ciltteki yeşil modifikatörle uyum |
 | Tuğla | Kahve-kırmızı sıcaklık | Çatışmayan kırmızı |
 | Sıcak ten tonu | Kahve-bej derinlik | Görünür, «kapatıcı dudak» değil |
+
+---
+
+## Zeytin Teni İçin Ruj Rengi Örnekleri
+
+“Mor-pembe kahve” veya “tuğla” gibi adlar markadan markaya farklı renkleri anlatır; bu yüzden rehberdeki tonları renk örnekleri olarak topladık. Hex kodları ekranda gösterilen örnek renklerdir, herhangi bir ürünün ölçümü değildir; ruj da kendi dudak pigmentiniz üzerinde her zaman biraz farklı görünür. Yönü karşılaştırmak için (daha koyu, daha kahve, daha pembe) kullanın, sonra tonları gün ışığında deneyin.
+
+### Genellikle işe yarayan tonlar
+
+| Aile | Ton | Hex |
+| --- | --- | --- |
+| Böğürtlen | Koyu ahududu | #A3214B |
+| Böğürtlen | Kızılcık | #8F1D3F |
+| Böğürtlen | Dut | #63213F |
+| Mor-pembe | Tozlu gül mor-pembe | #B07583 |
+| Mor-pembe | Mor-pembe kahve | #8A5A5C |
+| Mor-pembe | Gül ağacı tonu | #7A444A |
+| Tuğla | Terrakota | #BB5C3E |
+| Tuğla | Pas kırmızısı | #A5402A |
+| Tuğla | Sıcak tuğla | #8E3B2F |
+| Sıcak Nude | Karamel ten tonu | #B98768 |
+| Sıcak Nude | Kavrulmuş badem | #9D6E54 |
+| Sıcak Nude | Tarçın ten tonu | #A9715B |
+
+### Sıkça yanlış giden tonlar
+
+| Ton | Hex | Zeytin teninde sık görülen |
+| --- | --- | --- |
+| Mavi-kırmızı / gerçek kırmızı | #C8102E | Bulanık, mor-gri, kül rengi |
+| Turuncu-kırmızı / domates | #E23D28 | Soluk, fazla turuncu, sararmış diş |
+| Parlak sakız pembesi | #F27DAE | Kül rengi, çizgili görünüm |
+| Soluk şeftali ten tonu | #F1C7B0 | Kaybolur veya kapatıcı gibi görünür |
 
 ---
 

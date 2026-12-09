@@ -880,6 +880,23 @@
         "button": "Meine Ästhetik finden"
       }
     },
+    "ctaTitle": {
+      "skin": "Sieh deinen eigenen Hautton, deinen Unterton und die Farben, die zu dir passen",
+      "color_analysis": "Finde deinen Farbtyp und deine besten Farben",
+      "makeup": "Erhalte 3 Make-up-Looks mit exakten Lippen-, Wangen- und Augentönen",
+      "face_shape": "Finde deine Gesichtsform und die passenden Frisuren",
+      "hair_preview": "Sieh 4 Haarfarben direkt an dir",
+      "outfit_color": "Erhalte 3 Outfits aus deinen besten Farben",
+      "glasses_match": "Finde die Brillenform, die zu deinem Gesicht passt",
+      "occasion_makeup": "Wähle einen Anlass und erhalte 3 komplette Make-up-Looks",
+      "jewelry_guide": "Finde Metalle und Ohrringe, die dir schmeicheln",
+      "glow_up_report": "Sieh dein eigenes Vorher-Nachher",
+      "style_personality": "Entdecke deinen Stiltyp mit 3 Alltags-Looks",
+      "celebrity_match": "Finde Promis aus deinem Farbtyp",
+      "seasonal_outfit": "Sieh 4 Jahreszeiten-Outfits an dir, plus Kapsel-Garderobe",
+      "holiday_look": "Sieh festliche Frisuren, Make-up und Outfits an dir",
+      "aesthetic_style": "Finde die 4 Ästhetiken, die dir stehen, direkt an dir gestylt"
+    },
     "sidebarCtaTitle": "Selbst ausprobieren",
     "sidebarCtaDesc": "Lade ein Foto hoch und finde in 60 Sekunden deine besten Farben.",
     "sidebarCtaFree": "Kostenlos · Keine Registrierung",
@@ -889,10 +906,10 @@
     "answerCta": {
       "chart": {
         "title": "Unsicher, wo du in der Tabelle landest?",
-        "desc": "Eine Tabelle bringt dich nur in die Nähe. Mit einem Selfie bekommst du eine Einschätzung deines eigenen Hauttons und Untertons – plus die Farben, die zu dir passen."
+        "desc": "Eine Tabelle bringt dich nur in die Nähe. Hol dir eine Einschätzung deines eigenen Hauttons und Untertons – plus die Farben, die zu dir passen."
       },
       "title": "Neugierig, was das für dich bedeutet?",
-      "desc": "Hol dir mit einem Selfie dein eigenes Ergebnis – nicht nur die allgemeine Antwort.",
+      "desc": "Hol dir dein eigenes Ergebnis – nicht nur die allgemeine Antwort.",
       "quiz": "Kein Foto zur Hand? Mach den kostenlosen Unterton-Test"
     },
     "oliveHub": {

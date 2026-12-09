@@ -879,6 +879,23 @@
         "button": "Estetiğimi bulun"
       }
     },
+    "ctaTitle": {
+      "skin": "Kendi cilt tonunuzu, alt tonunuzu ve size yakışan renkleri görün",
+      "color_analysis": "Renk mevsiminizi ve size en çok yakışan renkleri öğrenin",
+      "makeup": "Dudak, yanak ve göz tonları kesin 3 makyaj görünümü alın",
+      "face_shape": "Yüz şeklinizi ve size yakışan saç modellerini öğrenin",
+      "hair_preview": "4 saç rengini üzerinizde deneyin",
+      "outfit_color": "En iyi renklerinizle hazırlanmış 3 kombin alın",
+      "glasses_match": "Yüzünüze yakışan gözlük çerçevelerini bulun",
+      "occasion_makeup": "Bir etkinlik seçin, 3 eksiksiz makyaj görünümü alın",
+      "jewelry_guide": "Size yakışan metalleri ve küpe modellerini bulun",
+      "glow_up_report": "Kendi öncesi-sonrası glow-up'ınızı görün",
+      "style_personality": "Stil tipinizi ve 3 günlük görünümü keşfedin",
+      "celebrity_match": "Renk mevsiminizi paylaşan ünlüleri bulun",
+      "seasonal_outfit": "4 mevsimlik kombini üzerinizde görün; kapsül gardırop listesi de hediye",
+      "holiday_look": "Özel gün saç, makyaj ve kıyafetlerini üzerinizde görün",
+      "aesthetic_style": "Size yakışan 4 estetiği doğrudan üzerinizde bulun"
+    },
     "sidebarCtaTitle": "Kendiniz deneyin",
     "sidebarCtaDesc": "Bir fotoğraf yükleyin ve 60 saniyede en iyi renklerinizi keşfedin.",
     "sidebarCtaFree": "Ücretsiz · Kayıt gerekmez",
@@ -888,10 +905,10 @@
     "answerCta": {
       "chart": {
         "title": "Tabloda nerede olduğunuzdan emin değil misiniz?",
-        "desc": "Tablo yalnızca yaklaşık bir fikir verir. Tek bir selfie ile kendi cilt tonunuz ve alt tonunuz hakkında bir değerlendirme ve size yakışan renkleri alırsınız."
+        "desc": "Tablo yalnızca yaklaşık bir fikir verir. Kendi cilt tonunuz ve alt tonunuz hakkında bir değerlendirme ve size yakışan renkleri alın."
       },
       "title": "Bunun sizin için ne anlama geldiğini merak ediyor musunuz?",
-      "desc": "Tek bir selfie ile genel cevabı değil, size özel sonucunuzu alın.",
+      "desc": "Genel cevabı değil, size özel sonucunuzu alın.",
       "quiz": "Elinizde fotoğraf yok mu? Ücretsiz alt ton testini çözün"
     },
     "oliveHub": {

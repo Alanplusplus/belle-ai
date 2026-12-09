@@ -3,6 +3,7 @@ title: "Olive Skin Lip Color Guide: Best Lipsticks for Olive Undertones"
 seoTitle: "Best Lip Colors for Olive Skin — Why Most Reds Look Wrong (+ What Works)"
 description: "On olive skin, classic reds wash you out and nudes look gray. Berry, mauve, brick, and warm nude shades that actually flatter olive undertones."
 date: "2026-09-18"
+updated: "2026-12-09"
 tags: ["olive undertone", "makeup", "lip color", "beauty tips", "personal color analysis"]
 image: "/images/blog/olive-skin-lip-color-guide.webp"
 ---
@@ -99,6 +100,38 @@ Your ideal nude is often one to two shades deeper than you assume. A color that 
 | Mauve | Grey-pink neutral | Matches green modifier in skin |
 | Brick | Brown-red warmth | Red that harmonizes, not clashes |
 | Warm nude | Brown-beige depth | Visible on olive, not “concealer lips” |
+
+---
+
+## Lip Shade Swatches for Olive Skin
+
+A name like “mauve-brown” or “brick” means different things from brand to brand, so here are the shades from this guide as color swatches. The hex codes are illustrative colors on screen, not measurements of any product, and a lipstick always shifts over your own lip pigment. Use them to compare direction (deeper, browner, pinker), then swatch in daylight.
+
+### Shades that tend to work
+
+| Family | Shade | Hex |
+| --- | --- | --- |
+| Berry | Deep raspberry | #A3214B |
+| Berry | Cranberry | #8F1D3F |
+| Berry | Mulberry | #63213F |
+| Mauve | Dusty rose mauve | #B07583 |
+| Mauve | Mauve-brown | #8A5A5C |
+| Mauve | Rosewood | #7A444A |
+| Brick | Terracotta | #BB5C3E |
+| Brick | Rust red | #A5402A |
+| Brick | Warm brick | #8E3B2F |
+| Warm nude | Caramel nude | #B98768 |
+| Warm nude | Toasted almond | #9D6E54 |
+| Warm nude | Cinnamon nude | #A9715B |
+
+### Shades that often go wrong
+
+| Shade | Hex | What often happens on olive skin |
+| --- | --- | --- |
+| Blue-red / true crimson | #C8102E | Muddy, purple-grey, or ashy |
+| Orange-red / tomato | #E23D28 | Sallow, too orange, teeth look yellow |
+| Bright bubblegum pink | #F27DAE | Can look ashy and stripey against olive |
+| Pale peachy nude | #F1C7B0 | Disappears or reads as concealer on the lips |
 
 ---
 

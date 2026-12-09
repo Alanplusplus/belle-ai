@@ -3,7 +3,7 @@ title: "Piel oliva según etnia: cómo se manifiesta el subtono oliva en distint
 seoTitle: "Piel oliva según etnia: asiática, mediterránea y latina"
 description: "El subtono oliva existe en todas las etnias, pero cambia según la profundidad de la piel. Así se ve en piel asiática, mediterránea y latina."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-09"
 tags: ["subtono oliva", "tono de piel", "colorimetría personal", "belleza", "diversidad"]
 image: "/images/blog/olive-skin-by-ethnicity.webp"
 faq:
@@ -34,6 +34,24 @@ Antes de entrar en variaciones étnicas, la ciencia central es la misma en todas
 El subtono oliva es un **modificador verde grisáceo** causado por concentraciones más altas de melanina que interactúan con pigmentos cálidos (caroteno) y fríos (hemoglobina). Eso crea un matiz que hace que la piel no parezca puramente cálida ni puramente fría.
 
 Este modificador puede situarse sobre cualquier subtono base, cálido, frío o neutro, a cualquier profundidad, de clara a profunda. Lo que cambia entre etnias no es si existe el oliva, sino qué tan visible es y cómo la cultura de belleza lo reconoce. También explica por qué el oliva tantas veces se escapa de una [colorimetría de 12 estaciones](/color-analysis) estándar, pensada para pieles que se leen claramente cálidas o frías.
+
+---
+
+## Piel oliva por región de un vistazo
+
+El mismo modificador oliva se ve distinto según el grupo, y también cambia el error de diagnóstico más habitual. Esta tabla reúne en un solo lugar los patrones de las secciones siguientes. Cada grupo abarca a personas muy distintas, así que lee cada fila como una tendencia, no como una regla.
+
+| Grupo | Profundidad típica (Fitzpatrick) | Qué suele notarse | Se confunde a menudo con | Estaciones habituales |
+| --- | --- | --- | --- | --- |
+| Mediterráneo | Clara a media (III–IV) | Matiz verde o verde dorado visible, más claro en el interior de los brazos, el cuello y la mandíbula | Cálido | Otoño suave, Otoño cálido (Otoño profundo si es más oscura) |
+| Asia Oriental | Clara a media (II–III) | Matiz gris verdoso o verde amarillento, a menudo sutil; más verde en invierno, más amarillo en verano | Neutro, amarillo cálido o frío | Otoño suave, Verano suave |
+| Sur de Asia | Media a profunda (IV–V) | El matiz verde se ve menos; superficie dorada-marrón cálida | Cálido o neutro | Otoño profundo, Invierno profundo, Otoño suave |
+| Oriente Medio | Clara a profunda (III–V) | Verde dorado en tonos más claros, más sutil en los más profundos | Cálido | Otoño suave, Otoño profundo, Invierno profundo |
+| Latino | Clara a profunda (II–V) | De un gris verdoso sutil a un verde dorado visible; puede variar entre cara, brazos y pecho | «Medio cálido» | Otoño suave, Otoño profundo, Invierno profundo |
+
+Si buscas colores para empezar, la paleta de abajo sale de nuestra guía de [análisis de color para piel oliva](/color-analysis-for/olive-skin): tonos apagados y terrosos que suelen favorecer a los subtonos oliva. Los tonos exactos dependen de tu profundidad y tu estación, así que pruébalos junto a la cara con luz natural antes de comprar.
+
+![Paleta de colores para piel oliva: verde oliva, verde azulado apagado, topo cálido, rosa empolvado, salvia, ciruela profundo, terracota y burdeos apagado](/palette-cards/for-olive-skin.png)
 
 ---
 

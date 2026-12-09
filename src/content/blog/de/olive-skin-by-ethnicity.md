@@ -3,7 +3,7 @@ title: "Olivfarbene Haut nach Herkunft: Wie Oliv-Untertöne in verschiedenen Kul
 seoTitle: "Olivfarbene Haut: asiatisch, mediterran, lateinamerikanisch"
 description: "Oliv-Untertöne gibt es in jeder Herkunft, sie wirken aber je nach Hauttiefe anders. So sieht olivfarbene Haut aus und warum Standardtests sie übersehen."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-09"
 tags: ["Oliv-Unterton", "Hautton", "Farbanalyse", "Beauty", "Vielfalt"]
 image: "/images/blog/olive-skin-by-ethnicity.webp"
 faq:
@@ -34,6 +34,24 @@ Vor den ethnischen Unterschieden gilt überall dieselbe Grundlage:
 Ein Oliv-Unterton ist ein **grau-grüner Modifikator**, der durch höhere Melaninkonzentration entsteht, die mit warmen (Carotin) und kühlen (Hämoglobin) Pigmenten interagiert. Dadurch wirkt Haut weder rein warm noch rein kühl.
 
 Dieser Modifikator kann auf jedem Basis-Unterton (warm, kühl oder neutral) und in jeder Tiefe von hell bis tief liegen. Was sich zwischen Ethnien ändert, ist nicht, ob Oliv existiert, sondern wie sichtbar es ist und ob die Beauty-Kultur es erkennt. Deshalb rutscht Oliv auch so oft durch eine standardmäßige [12-Saisons-Farbanalyse](/color-analysis) hindurch, die auf Haut ausgelegt ist, die klar warm oder klar kühl wirkt.
+
+---
+
+## Olivfarbene Haut nach Region auf einen Blick
+
+Derselbe Oliv-Modifikator zeigt sich je nach Gruppe anders, und auch die typische Fehleinschätzung unterscheidet sich. Diese Tabelle fasst die Muster der folgenden Abschnitte an einer Stelle zusammen. Jede Gruppe umfasst ganz unterschiedliche Menschen, lies jede Zeile also als Tendenz, nicht als Regel.
+
+| Gruppe | Typische Tiefe (Fitzpatrick) | Was meist auffällt | Oft verwechselt mit | Häufige Farbtypen |
+| --- | --- | --- | --- | --- |
+| Mediterran | Hell bis mittel (III–IV) | Sichtbarer grüner oder goldgrüner Schimmer, am deutlichsten an Armbeugen, Hals und Kieferlinie | Warm | Sanfter Herbst, Warmer Herbst (Tiefer Herbst bei dunklerer Haut) |
+| Ostasiatisch | Hell bis mittel (II–III) | Graugrüner oder gelbgrüner Schimmer, oft dezent; im Winter grüner, im Sommer gelblicher | Neutral, warmes Gelb oder kühl | Sanfter Herbst, Sanfter Sommer |
+| Südasiatisch | Mittel bis tief (IV–V) | Grüner Schimmer weniger sichtbar; warme goldbraune Oberfläche | Warm oder neutral | Tiefer Herbst, Tiefer Winter, Sanfter Herbst |
+| Nahöstlich | Hell bis tief (III–V) | Goldgrüner Schimmer bei hellerer Haut, dezenter bei tieferer | Warm | Sanfter Herbst, Tiefer Herbst, Tiefer Winter |
+| Lateinamerikanisch | Hell bis tief (II–V) | Von dezentem Graugrün bis zu sichtbarem Goldgrün; kann an Gesicht, Armen und Brust verschieden wirken | „Mittel warm“ | Sanfter Herbst, Tiefer Herbst, Tiefer Winter |
+
+Wenn du Farben zum Starten suchst: Die Palette unten stammt aus unserem Leitfaden zur [Farbanalyse für olivfarbene Haut](/color-analysis-for/olive-skin) – gedeckte, erdige Töne, die zu Oliv-Untertönen oft gut passen. Welche Nuancen genau zu dir passen, hängt von deiner Tiefe und deinem Farbtyp ab; halte sie vor dem Kauf bei Tageslicht an dein Gesicht.
+
+![Farbpalette für olivfarbene Haut: Olivgrün, gedecktes Petrol, warmes Taupe, staubiges Rosé, Salbei, tiefes Pflaumenviolett, Terrakotta und gedecktes Burgunder](/palette-cards/for-olive-skin.png)
 
 ---
 

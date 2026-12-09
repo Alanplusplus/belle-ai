@@ -3,6 +3,7 @@ title: "Lippenfarben-Guide für Olivhaut: Die besten Lippenstifte für Oliv-Unte
 seoTitle: "Beste Lippenfarben für Olivhaut: Warum die meisten Rottöne falsch wirken (+ was funktioniert)"
 description: "Lippenfarben für Olivhaut: Beeren, Mauve, Ziegel und warme Nude statt Rot, das blass wirkt, und Nude, das grau wirkt."
 date: "2026-09-18"
+updated: "2026-12-09"
 tags: ["Oliv-Unterton", "Make-up", "Lippenfarbe", "Beauty-Tipps", "persönliche Farbanalyse"]
 image: "/images/blog/olive-skin-lip-color-guide.webp"
 ---
@@ -99,6 +100,38 @@ dein ideales Nude ist oft ein bis zwei Töne tiefer als angenommen. Eine Farbe, 
 | Mauve | Grau-rosa neutral | Passt zum Grün-Modifikator |
 | Ziegel | Braun-rote Wärme | Rot, das harmonisiert |
 | Warmes Nude | Braun-beige Tiefe | Sichtbar, kein „Concealer-Lippen“ |
+
+---
+
+## Lippenfarben-Swatches für Olivhaut
+
+Namen wie „Mauve-Braun“ oder „Ziegel“ bedeuten je nach Marke etwas anderes. Deshalb stehen die Töne aus diesem Leitfaden hier als Farbfelder. Die Hex-Codes sind Beispielfarben auf dem Bildschirm, keine Messwerte eines Produkts, und ein Lippenstift wirkt auf deinem eigenen Lippenpigment immer etwas anders. Nutze sie, um die Richtung zu vergleichen (dunkler, brauner, rosiger), und probiere die Töne dann bei Tageslicht aus.
+
+### Töne, die meist funktionieren
+
+| Familie | Ton | Hex |
+| --- | --- | --- |
+| Beeren | Tiefe Himbeere | #A3214B |
+| Beeren | Preiselbeere | #8F1D3F |
+| Beeren | Brombeere | #63213F |
+| Mauve | Staubiges Rosen-Mauve | #B07583 |
+| Mauve | Mauve-Braun | #8A5A5C |
+| Mauve | Rosenholz | #7A444A |
+| Ziegel | Terrakotta | #BB5C3E |
+| Ziegel | Rostrot | #A5402A |
+| Ziegel | Warmes Ziegel | #8E3B2F |
+| Warmes Nude | Karamell-Nude | #B98768 |
+| Warmes Nude | Geröstete Mandel | #9D6E54 |
+| Warmes Nude | Zimt-Nude | #A9715B |
+
+### Töne, die oft danebengehen
+
+| Ton | Hex | Häufig auf Olivhaut |
+| --- | --- | --- |
+| Blau-Rot / Karmin | #C8102E | Schlammig, violett-grau, aschig |
+| Orange-Rot / Tomate | #E23D28 | Fahl, zu orange, gelbe Zähne |
+| Knalliges Kaugummi-Pink | #F27DAE | Aschig und streifig |
+| Blasses Pfirsich-Nude | #F1C7B0 | Verschwindet oder wirkt wie Concealer |
 
 ---
 

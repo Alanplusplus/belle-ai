@@ -879,6 +879,23 @@
         "button": "Descubrir mi estética"
       }
     },
+    "ctaTitle": {
+      "skin": "Descubre tu propio tono de piel, tu subtono y los colores que te favorecen",
+      "color_analysis": "Descubre tu estación de color y tus mejores colores",
+      "makeup": "Recibe 3 looks de maquillaje con tonos exactos de labios, mejillas y ojos",
+      "face_shape": "Descubre tu forma de rostro y los peinados que te favorecen",
+      "hair_preview": "Prueba 4 colores de pelo directamente en ti",
+      "outfit_color": "Recibe 3 outfits creados con tus mejores colores",
+      "glasses_match": "Encuentra las gafas que mejor le van a tu rostro",
+      "occasion_makeup": "Elige una ocasión y recibe 3 looks de maquillaje completos",
+      "jewelry_guide": "Descubre qué metales y pendientes te favorecen",
+      "glow_up_report": "Mira tu propio antes y después",
+      "style_personality": "Descubre tu tipo de estilo con 3 looks de diario",
+      "celebrity_match": "Encuentra famosos de tu misma estación de color",
+      "seasonal_outfit": "Mira 4 outfits de temporada puestos en ti, con una lista de armario cápsula",
+      "holiday_look": "Mira peinado, maquillaje y outfit de fiesta puestos en ti",
+      "aesthetic_style": "Descubre las 4 estéticas que te favorecen, puestas en ti"
+    },
     "sidebarCtaTitle": "Pruébalo tú misma",
     "sidebarCtaDesc": "Sube una foto y descubre tus mejores colores en 60 segundos.",
     "sidebarCtaFree": "Gratis · Sin registro",
@@ -888,10 +905,10 @@
     "answerCta": {
       "chart": {
         "title": "¿No sabes en qué punto de la tabla estás?",
-        "desc": "Una tabla solo te acerca. Con un selfie obtienes una lectura de tu propio tono de piel y subtono, además de los colores que te favorecen."
+        "desc": "Una tabla solo te acerca. Obtén una lectura de tu propio tono de piel y subtono, además de los colores que te favorecen."
       },
       "title": "¿Quieres saber cómo se aplica a ti?",
-      "desc": "Con un selfie obtén tu propio resultado, no solo la respuesta general.",
+      "desc": "Obtén tu propio resultado, no solo la respuesta general.",
       "quiz": "¿Sin foto a mano? Haz el test gratuito de subtono"
     },
     "oliveHub": {

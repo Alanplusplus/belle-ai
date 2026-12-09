@@ -879,6 +879,23 @@
         "button": "Trova la mia estetica"
       }
     },
+    "ctaTitle": {
+      "skin": "Scopri il tuo tono di pelle, il tuo sottotono e i colori che ti stanno bene",
+      "color_analysis": "Scopri la tua stagione cromatica e i colori che ti stanno bene",
+      "makeup": "Ottieni 3 look make-up con tonalità esatte per labbra, guance e occhi",
+      "face_shape": "Scopri la forma del tuo viso e i tagli che ti valorizzano",
+      "hair_preview": "Prova 4 colori di capelli su di te",
+      "outfit_color": "Ottieni 3 outfit nei colori che ti stanno bene",
+      "glasses_match": "Trova le montature che si adattano al tuo viso",
+      "occasion_makeup": "Scegli un'occasione e ottieni 3 look make-up completi",
+      "jewelry_guide": "Scopri metalli e orecchini che ti valorizzano",
+      "glow_up_report": "Guarda il tuo prima e dopo glow-up",
+      "style_personality": "Scopri il tuo tipo di stile e 3 look quotidiani",
+      "celebrity_match": "Trova celebrity che condividono la tua stagione cromatica",
+      "seasonal_outfit": "Guarda 4 outfit di stagione addosso a te, con una lista per un guardaroba capsula",
+      "holiday_look": "Guarda acconciatura, trucco e outfit delle feste addosso a te",
+      "aesthetic_style": "Scopri le 4 estetiche che ti stanno meglio, indossate da te"
+    },
     "sidebarCtaTitle": "Provalo tu",
     "sidebarCtaDesc": "Carica una foto e scopri i tuoi colori migliori in 60 secondi.",
     "sidebarCtaFree": "Gratis · Nessuna registrazione",
@@ -888,10 +905,10 @@
     "answerCta": {
       "chart": {
         "title": "Non sai dove ti collochi nella tabella?",
-        "desc": "Una tabella ti avvicina soltanto. Con un selfie ottieni una lettura del tuo tono di pelle e del tuo sottotono, più i colori che ti stanno bene."
+        "desc": "Una tabella ti avvicina soltanto. Ottieni una lettura del tuo tono di pelle e del tuo sottotono, più i colori che ti stanno bene."
       },
       "title": "Vuoi scoprire cosa significa per te?",
-      "desc": "Con un selfie ottieni il tuo risultato personale, non solo la risposta generica.",
+      "desc": "Ottieni il tuo risultato personale, non solo la risposta generica.",
       "quiz": "Nessuna foto a portata di mano? Fai il test gratuito del sottotono"
     },
     "oliveHub": {

@@ -3,7 +3,7 @@ title: "Guía de labios para piel oliva: los mejores labiales para subtono oliva
 seoTitle: "Mejores colores de labios para piel oliva: por qué el rojo clásico falla (+ qué sí funciona)"
 description: "En piel oliva el rojo clásico apaga y los nude grisan. Tonos baya, malva, ladrillo y nude cálido que favorecen tu subtono."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-09"
 tags: ["subtono oliva", "maquillaje", "color de labios", "consejos de belleza", "colorimetría personal"]
 image: "/images/blog/olive-skin-lip-color-guide.webp"
 ---
@@ -102,6 +102,38 @@ Tu nude ideal suele ser uno o dos tonos más profundo de lo que crees: en el tub
 | Malva | Rosa grisáceo neutro | Combina con el verde de la piel |
 | Ladrillo | Calidez marrón-roja | Rojo que armoniza |
 | Nude cálido | Profundidad beige-marrón | Visible, no «labios corrector» |
+
+---
+
+## Muestras de labial para piel oliva
+
+Nombres como «malva marrón» o «ladrillo» significan cosas distintas según la marca, así que aquí tienes los tonos de esta guía como muestras de color. Los códigos hex son colores ilustrativos en pantalla, no mediciones de ningún producto, y un labial siempre cambia sobre tu propio pigmento labial. Úsalos para comparar la dirección (más oscuro, más marrón, más rosado) y después prueba los tonos con luz natural.
+
+### Tonos que suelen funcionar
+
+| Familia | Tono | Hex |
+| --- | --- | --- |
+| Baya | Frambuesa profunda | #A3214B |
+| Baya | Arándano rojo | #8F1D3F |
+| Baya | Mora | #63213F |
+| Malva | Malva rosa polvo | #B07583 |
+| Malva | Malva marrón | #8A5A5C |
+| Malva | Palo de rosa | #7A444A |
+| Ladrillo | Terracota | #BB5C3E |
+| Ladrillo | Rojo óxido | #A5402A |
+| Ladrillo | Ladrillo cálido | #8E3B2F |
+| Nude cálido | Nude caramelo | #B98768 |
+| Nude cálido | Nude almendra tostada | #9D6E54 |
+| Nude cálido | Nude canela | #A9715B |
+
+### Tonos que suelen fallar
+
+| Tono | Hex | Lo que suele pasar en piel oliva |
+| --- | --- | --- |
+| Azul-rojo / carmesí | #C8102E | Turbio, gris-violáceo, ceniza |
+| Naranja-rojo / tomate | #E23D28 | Apagado, muy naranja, dientes amarillos |
+| Rosa chicle brillante | #F27DAE | Puede verse ceniza y con efecto «rayas» |
+| Nude melocotón pálido | #F1C7B0 | Desaparece o parece corrector |
 
 ---
 

@@ -3,7 +3,7 @@ title: "Peau olive selon l'origine : comment le sous-ton olive se manifeste à t
 seoTitle: "Peau olive selon les origines : asiatique, méditerranéenne"
 description: "Le sous-ton olive existe dans toutes les origines et varie selon la profondeur de peau. À quoi il ressemble, et pourquoi les tests classiques le ratent."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-09"
 tags: ["sous-ton olive", "teint", "colorimétrie", "beauté", "diversité"]
 image: "/images/blog/olive-skin-by-ethnicity.webp"
 faq:
@@ -34,6 +34,24 @@ Avant les variations ethniques, la science de base est la même partout :
 Le sous-ton olive est un **modificateur vert-gris** dû à des concentrations plus élevées de mélanine interagissant avec des pigments chauds (carotène) et froids (hémoglobine). Cela crée une nuance qui fait paraître la peau ni purement chaude ni purement froide.
 
 Ce modificateur peut se superposer à tout sous-ton de base (chaud, froid ou neutre) à toute profondeur, de claire à foncée. Ce qui change selon les origines, ce n'est pas l'existence de l'olive, mais sa visibilité et la façon dont la culture beauté le reconnaît. C'est aussi pourquoi l'olive échappe si souvent à une [colorimétrie en 12 saisons](/color-analysis) standard, pensée pour une peau qui se lit clairement chaude ou clairement froide.
+
+---
+
+## La peau olive par région en un coup d'œil
+
+Le même modificateur olive se voit différemment d'un groupe à l'autre, et l'erreur de diagnostic la plus courante change aussi. Ce tableau rassemble au même endroit les tendances des sections suivantes. Chaque groupe recouvre des personnes très diverses : lisez chaque ligne comme une tendance, pas comme une règle.
+
+| Groupe | Profondeur typique (Fitzpatrick) | Ce que l'on remarque souvent | Souvent pris pour | Saisons courantes |
+| --- | --- | --- | --- | --- |
+| Méditerranéen | Claire à moyenne (III–IV) | Reflet vert ou vert doré visible, plus net à l'intérieur des bras, sur le cou et la mâchoire | Chaud | Automne doux, Automne chaud (Automne profond si plus foncé) |
+| Asie de l'Est | Claire à moyenne (II–III) | Reflet gris-vert ou vert-jaune, souvent subtil ; plus vert l'hiver, plus jaune l'été | Neutre, jaune chaud ou froid | Automne doux, Été doux |
+| Asie du Sud | Moyenne à profonde (IV–V) | Reflet vert moins visible ; surface brun doré chaude | Chaud ou neutre | Automne profond, Hiver profond, Automne doux |
+| Moyen-Orient | Claire à profonde (III–V) | Vert doré sur les teints plus clairs, plus discret sur les plus profonds | Chaud | Automne doux, Automne profond, Hiver profond |
+| Latino-américain | Claire à profonde (II–V) | D'un gris-vert subtil à un vert doré visible ; peut varier entre visage, bras et poitrine | « Moyen chaud » | Automne doux, Automne profond, Hiver profond |
+
+Pour partir sur de bonnes bases, la palette ci-dessous vient de notre guide d'[analyse colorimétrique pour peau olive](/color-analysis-for/olive-skin) : des teintes douces et terreuses qui vont souvent bien aux sous-tons olive. Les nuances exactes dépendent de votre profondeur et de votre saison ; essayez-les près du visage à la lumière du jour avant d'acheter.
+
+![Palette de couleurs pour peau olive : vert olive, bleu-vert atténué, taupe chaud, rose poudré, sauge, prune profond, terre cuite et bordeaux atténué](/palette-cards/for-olive-skin.png)
 
 ---
 

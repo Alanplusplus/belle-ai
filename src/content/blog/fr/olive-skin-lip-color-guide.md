@@ -3,6 +3,7 @@ title: "Guide des lèvres peau olive : meilleurs rouges à lèvres pour sous-ton
 seoTitle: "Meilleures couleurs de lèvres peau olive : pourquoi le rouge classique échoue"
 description: "Rouge qui ternit, nude gris, corail capricieux sur peau olive ? Baie, mauve, brique et nude chaud pour votre sous-ton."
 date: "2026-09-18"
+updated: "2026-12-09"
 tags: ["sous-ton olive", "maquillage", "couleur des lèvres", "conseils beauté", "colorimétrie"]
 image: "/images/blog/olive-skin-lip-color-guide.webp"
 ---
@@ -99,6 +100,38 @@ Votre nude idéal est souvent un ou deux tons plus foncé que prévu : « un peu
 | Mauve | Rose grisé neutre | S’accorde au vert cutané |
 | Brique | Chaleur brun-rouge | Rouge harmonieux |
 | Nude chaud | Profondeur beige-brun | Visible, pas « lèvres correcteur » |
+
+---
+
+## Nuancier de rouges à lèvres pour peau olive
+
+Des noms comme « mauve brun » ou « brique » ne désignent pas la même couleur d'une marque à l'autre ; voici donc les teintes de ce guide sous forme de nuancier. Les codes hex sont des couleurs indicatives à l'écran, pas des mesures d'un produit, et un rouge à lèvres change toujours sur votre propre pigment de lèvres. Servez-vous-en pour comparer la direction (plus foncé, plus brun, plus rosé), puis essayez les teintes à la lumière du jour.
+
+### Teintes qui fonctionnent souvent
+
+| Famille | Teinte | Hex |
+| --- | --- | --- |
+| Baie | Framboise profonde | #A3214B |
+| Baie | Canneberge | #8F1D3F |
+| Baie | Mûre | #63213F |
+| Mauve | Mauve rose poudré | #B07583 |
+| Mauve | Mauve brun | #8A5A5C |
+| Mauve | Bois de rose | #7A444A |
+| Brique | Terracotta | #BB5C3E |
+| Brique | Rouge rouille | #A5402A |
+| Brique | Brique chaude | #8E3B2F |
+| Nude chaud | Nude caramel | #B98768 |
+| Nude chaud | Nude amande grillée | #9D6E54 |
+| Nude chaud | Nude cannelle | #A9715B |
+
+### Teintes qui ratent souvent
+
+| Teinte | Hex | Souvent sur peau olive |
+| --- | --- | --- |
+| Bleu-rouge / cramoisi | #C8102E | Boueux, gris-violet, cendré |
+| Orange-rouge / tomate | #E23D28 | Terne, trop orange, dents jaunes |
+| Rose bonbon vif | #F27DAE | Cendré, effet rayé |
+| Nude pêche pâle | #F1C7B0 | Disparaît ou ressemble à du correcteur |
 
 ---
 

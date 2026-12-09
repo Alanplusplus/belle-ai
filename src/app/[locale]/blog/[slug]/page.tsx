@@ -1,4 +1,4 @@
-import { Fragment } from "react";
+import { Fragment, isValidElement, type ReactNode } from "react";
 import { notFound } from "next/navigation";
 import {
   getPostBySlug,
@@ -201,10 +201,13 @@ function BlogPostContent({
     postSlug: slug,
     toolType,
   };
-  // 顶部 / 中部 / 底部 / 吸底条共用同一套文案：一句话讲清「点进去做什么」+ 带结果的按钮（按工具各写一套）。
+  // 顶部 / 中部 / 底部 / 吸底条共用同一套文案：一句话讲清「点进去能得到什么」+ 带结果的按钮（按工具各写一套）。
   // 读者不熟悉这个网站，所以不放「类型标签」和副标题。
+  // 标题只写结果、不写「上传自拍」：读者是来读文章的，标题里的上传动作会把一部分人拦在点击之前
+  // （点了 CTA 的人到 /try 后有 78% 会选照片，流失主要发生在「没点」这一步）；上传这个动作交给 /try 页自己说明。
+  // 所以博客用 blog.ctaTitle.<类型>，而不是 blog.cta.<类型>.title——后者还被 /try 的副标题和功能页的 FeatureCta 共用，那里写「上传」是准确的。
   const ctaKey = ctaVariant ? ctaVariant.copy : toolType;
-  const cta = { title: t(`cta.${ctaKey}.title`), button: t(`cta.${ctaKey}.button`) };
+  const cta = { title: t(`ctaTitle.${ctaKey}`), button: t(`cta.${ctaKey}.button`) };
   // 桌面读者的「用手机试」二维码（只在鼠标设备上显示，见 PhoneQr）：扫码是手机上的新会话，带 utm_source=blog_qr 才能在 GA4 里拆出来
   const phoneQr = {
     path: getPathname({
@@ -556,6 +559,23 @@ function splitAfterQuickAnswer(content: string): [string, string] | null {
   return [lines.slice(0, end).join("\n"), lines.slice(end).join("\n")];
 }
 
+/** 表格单元格的纯文字（只有字符串，或只包着一个行内元素如 `code`）；有别的内容就返回 null */
+function cellText(node: ReactNode): string | null {
+  if (typeof node === "string") return node;
+  if (typeof node === "number") return String(node);
+  if (Array.isArray(node)) {
+    return node.length === 1 ? cellText(node[0]) : null;
+  }
+  if (isValidElement<{ children?: ReactNode }>(node)) return cellText(node.props.children);
+  return null;
+}
+
+/** 单元格正好是一个 #RRGGBB 色值就返回它（用来画色块），否则 null */
+function swatchHex(children: ReactNode): string | null {
+  const text = cellText(children)?.trim();
+  return text && /^#[0-9a-fA-F]{6}$/.test(text) ? text : null;
+}
+
 function MarkdownContent({
   content,
   toolType,
@@ -591,6 +611,24 @@ function MarkdownContent({
             <table>{children}</table>
           </div>
         ),
+        // 单元格里只有一个 #RRGGBB 色值时，前面补一个色块：色卡 / 色值表（asian-skin-tone-chart、olive-skin-tone-chart、口红色等）
+        // 以前只有一列十六进制文字，读者要的「图」其实就是这一格颜色。色值文字仍保留，可选中复制；所有语种的文章自动生效，不用改正文
+        td: ({ children }) => {
+          const hex = swatchHex(children);
+          if (!hex) return <td>{children}</td>;
+          return (
+            <td>
+              <span className="inline-flex items-center gap-2 whitespace-nowrap">
+                <span
+                  aria-hidden="true"
+                  className="inline-block h-6 w-6 shrink-0 rounded-md border border-black/10"
+                  style={{ backgroundColor: hex }}
+                />
+                <span>{children}</span>
+              </span>
+            </td>
+          );
+        },
         a: ({ href, children }) => (
           <a href={localizeHref(href, locale, toolType)} className="text-primary hover:underline">
             {children}

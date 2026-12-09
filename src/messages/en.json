@@ -879,6 +879,23 @@
         "button": "Find my aesthetic"
       }
     },
+    "ctaTitle": {
+      "skin": "See your own skin tone and undertone, plus the colors that suit you",
+      "color_analysis": "Find your color season and the colors that suit you",
+      "makeup": "Get 3 makeup looks with exact lip, cheek and eye shades",
+      "face_shape": "Find your face shape and the hairstyles that flatter it",
+      "hair_preview": "Preview 4 hair colors on you",
+      "outfit_color": "Get 3 outfits built from the colors that suit you",
+      "glasses_match": "Find the glasses frames that suit your face",
+      "occasion_makeup": "Pick an occasion and get 3 complete makeup looks",
+      "jewelry_guide": "Find the metals and earrings that flatter you",
+      "glow_up_report": "See your own before-and-after glow-up",
+      "style_personality": "Discover your style type and 3 everyday looks",
+      "celebrity_match": "Find celebrities who share your color season",
+      "seasonal_outfit": "See 4 seasonal outfits on you, plus a capsule wardrobe list",
+      "holiday_look": "See festive hair, makeup and outfits on you",
+      "aesthetic_style": "Find the 4 aesthetics that suit you, styled on you"
+    },
     "sidebarCtaTitle": "Try It Yourself",
     "sidebarCtaDesc": "Upload a photo and discover your best colors in 60 seconds.",
     "sidebarCtaFree": "Free · No signup needed",
@@ -888,10 +905,10 @@
     "answerCta": {
       "chart": {
         "title": "Not sure where you land on the chart?",
-        "desc": "A chart only gets you close. One selfie gives you a read on your own skin tone and undertone, plus the colors that suit you."
+        "desc": "A chart only gets you close. Get a read on your own skin tone and undertone, plus the colors that suit you."
       },
       "title": "Curious how this applies to you?",
-      "desc": "Get your own result from one selfie, not just the general answer.",
+      "desc": "Get your own result, not just the general answer.",
       "quiz": "No photo handy? Take the free undertone test"
     },
     "oliveHub": {

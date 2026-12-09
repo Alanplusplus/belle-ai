@@ -35,8 +35,8 @@ interface CtaTarget {
  * 带上该工具的示例报告缩略图，让人一眼知道「点进去会得到什么」。
  * 它离开视口之后，由底部吸附条接力（StickyBottomCta），保证任何时候屏幕上都有且只有一个主入口。
  *
- * 文案只有两样：一句话标题（点进去做什么 → 得到什么）+ 一个贴着内容的按钮，按文章对应的工具各写一套
- * （messages 的 blog.cta.<toolType>）。读者不熟悉这个网站，所以不放类型标签，也不放副标题。
+ * 文案只有两样：一句话标题（点进去能得到什么，不写「上传自拍」）+ 一个贴着内容的按钮，按文章对应的工具各写一套
+ * （messages 的 blog.ctaTitle.<toolType> 和 blog.cta.<toolType>.button）。读者不熟悉这个网站，所以不放类型标签，也不放副标题。
  */
 export function TopCta({
   title,
