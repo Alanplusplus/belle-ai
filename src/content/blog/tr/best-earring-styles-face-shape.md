@@ -1,5 +1,5 @@
 ---
-title: "Her Yüz Şekli İçin En İyi Küpe Modelleri — Görsel Rehber"
+title: "Her Yüz Şekli İçin En İyi Küpe Modelleri: Görsel Rehber"
 description: "Oval, yuvarlak, kare, kalp ve uzun yüzler için hangi küpe modelleri en iyi sonucu verir? Stil önerileri ve pratik alışveriş ipuçlarıyla öğrenin."
 date: "2026-08-14"
 tags: ["yüz şekli", "küpe", "mücevher", "aksesuar", "stil rehberi"]
@@ -8,9 +8,9 @@ image: "/images/blog/best-earring-styles-face-shape.webp"
 
 ## Neredeyse Herkesin Yaptığı Küpe Hatası
 
-Yeni küpeleri taktığınızda reyonda harika görünüp aynada garip durması tanıdık bir histir. İnce stud'lar yuvarlak yüzü genişletebilir; uzun sallantılar oblong yüzü daha da uzatabilir; minicik stud'lar yüz hatları arasında kaybolabilir. Sorun çoğu zaman küpenin kendisi değil, küpe şekli ile yüz şeklinin geometrisidir.
+Yeni küpeleri taktığınızda reyonda harika görünüp aynada garip durması tanıdık bir histir. İnce stud'lar yuvarlak yüzü genişletebilir; uzun sallantılar uzun yüzü daha da uzatabilir; minicik stud'lar yüz hatları arasında kaybolabilir. Sorun çoğu zaman küpenin kendisi değil, küpe şekli ile yüz şeklinin geometrisidir.
 
-Dikey ve yatay çizgilerin konturlarınızla nasıl etkileştiğini anladığınızda alışveriş kolaylaşır: daha az anlık alışveriş, oranlarınızı öne çıkaran şekiller — ucuz küpeler bile bilinçli görünür.
+Dikey ve yatay çizgilerin konturlarınızla nasıl etkileştiğini anladığınızda alışveriş kolaylaşır: daha az anlık alışveriş, oranlarınızı öne çıkaran şekiller; ucuz küpeler bile bilinçli görünür.
 
 Bu rehber, her yüz şekline hangi küpe modellerinin yakıştığını ve daha da önemlisi *neden* işe yaradıklarını ayrıntılı biçimde açıklıyor. Çünkü mantığı kavradığınızda bir daha küpe alırken tereddüt etmezsiniz.
 
@@ -18,7 +18,7 @@ Bu rehber, her yüz şekline hangi küpe modellerinin yakıştığını ve daha 
 
 ## Küpe Seçiminde Yüz Şekli Neden Önemli?
 
-Küpeler yüzünüzün en geniş ve en görünür noktasında durur — tam çene hattı ile elmacık kemiği kesişiminde. Bir kolye (boynunuzu çerçeveler) veya bir yüzük (yüzünüzden uzaktadır) gibi değil; küpeler yüz yapınızın algılanan oranlarını doğrudan değiştirir.
+Küpeler yüzünüzün en geniş ve en görünür noktasında durur, tam çene hattı ile elmacık kemiği kesişiminde. Bir kolye (boynunuzu çerçeveler) veya bir yüzük (yüzünüzden uzaktadır) gibi değil; küpeler yüz yapınızın algılanan oranlarını doğrudan değiştirir.
 
 Temel ilke basittir: **küpeler denge yaratmalıdır.** Yüzünüz genişse uzunluk katan küpeler istersiniz. Yüzünüz uzunsa genişlik katan küpeler istersiniz. Yüzünüz zaten dengeliyse (oval gibi) en geniş seçenek yelpazesine sahipsiniz.
 
@@ -39,20 +39,20 @@ Stilistlikte sık hedeflenen dengeli, ovala yakın bir silüettir; küpeler gör
 - **Uzun (dikdörtgen):** Yüz belirgin şekilde genişlikten uzun, alın/elmacık kemikleri/çene kabaca aynı genişlikte
 - **Elmas:** Dar alın ve çene hattı, elmacık kemikleri en geniş nokta, köşeli yüz konturları
 
-Emin değilseniz, aynadaki yüz hatlarınızı silinebilir bir kalemle çizin — şekil hemen belirginleşir. Ya da fotoğrafınızdan şeklinizi belirleyen ve kişiselleştirilmiş öneriler sunan bir [yapay zeka yüz şekli analiz aracı](/face-shape-analysis) kullanabilirsiniz.
+Emin değilseniz, aynadaki yüz hatlarınızı silinebilir bir kalemle çizin; şekil hemen belirginleşir. Ya da fotoğrafınızdan şeklinizi belirleyen ve kişiselleştirilmiş öneriler sunan bir [Yapay Zeka yüz şekli analiz aracı](/face-shape-analysis) kullanabilirsiniz.
 
 ---
 
 ## Oval Yüzler İçin En İyi Küpeler
 
-**Neden şanslısınız:** Oval yüz orantısal olarak en dengeli şekildir; bu da neredeyse her küpe modelinin işe yaradığı anlamına gelir. Göreviniz oranları düzeltmek değil — doğal dengenizi vurgulamak ve öne çıkarmaktır.
+**Neden şanslısınız:** Oval yüz orantısal olarak en dengeli şekildir; bu da neredeyse her küpe modelinin işe yaradığı anlamına gelir. Göreviniz oranları düzeltmek değil, doğal dengenizi vurgulamak ve öne çıkarmaktır.
 
 **En iyi modeller:**
-- **Damla ve sallantılı küpeler** — Yüzünüzün doğal konturunu güzelce takip eder
-- **Oval halkalar** — Yüz şeklinizi yansıtarak uyumlu bir tekrar yaratır
-- **Orta boy stud'lar** — Dengeyi korur, yüzü boğmaz
-- **Şamdan küpeler** — Oranları bozmadan dramatiklik katar
-- **Geometrik şekiller** — Köşeli küpeler yumuşak konturlarınıza ilginç bir kontrast ekler
+- **Damla ve sallantılı küpeler**: Yüzünüzün doğal konturunu güzelce takip eder
+- **Oval halkalar**: Yüz şeklinizi yansıtarak uyumlu bir tekrar yaratır
+- **Orta boy stud'lar**: Dengeyi korur, yüzü boğmaz
+- **Şamdan küpeler**: Oranları bozmadan dramatiklik katar
+- **Geometrik şekiller**: Köşeli küpeler yumuşak konturlarınıza ilginç bir kontrast ekler
 
 **Dikkatli olun:**
 - Zaten dengeli oranlarınızı aşırı uzatabilecek çok uzun, dar küpeler
@@ -60,7 +60,7 @@ Emin değilseniz, aynadaki yüz hatlarınızı silinebilir bir kalemle çizin �
 
 **Boyut rehberi:** Orta ila büyük boy güvenle tercih edebilirsiniz. Oranlarınız, diğer şekillerin taşıyamayacağı iddialı parçaları kaldırabilir.
 
-**Oval yüzler için güçlü seçim:** Orta uzunlukta damla küpe. Yüzünüzün doğal daralmasını takip eder ve ışığı yakalamak için yeterli hareket katar. Altın mı gümüş mü tercih edeceğiniz [cilt alt tonunuza](/tr/blog/jewelry-metals-skin-tone-guide) bağlıdır — yüz şeklinize değil.
+**Oval yüzler için güçlü seçim:** Orta uzunlukta damla küpe. Yüzünüzün doğal daralmasını takip eder ve ışığı yakalamak için yeterli hareket katar. Altın mı gümüş mü tercih edeceğiniz [cilt alt tonunuza](/blog/jewelry-metals-skin-tone-guide) bağlıdır, yüz şeklinize değil.
 
 ---
 
@@ -69,16 +69,16 @@ Emin değilseniz, aynadaki yüz hatlarınızı silinebilir bir kalemle çizin �
 **Hedef:** Yuvarlak yüzün genişliğini ve yumuşaklığını dengelemek için dikey uzunluk ve köşeli kontrast eklemek.
 
 **En iyi modeller:**
-- **Uzun sallantılı küpeler** — Dikey çizgi inceltici bir görsel etki yaratır
-- **Köşeli sallantılar** — Dikdörtgenler, uzatılmış üçgenler ve geometrik doğrusal sallantılar yapı katar
-- **Threader küpeler** — Yüzü uzatan nihai seçenek; kulak memesinden sarkan ince zincirler
-- **Dar halkalar (uzatılmış veya oval)** — Gözü aşağı çeken dikey yönelimli halkalar
-- **Konik küpeler** — Üstte geniş, altta dar olan her şey uzatmayı destekler
+- **Uzun sallantılı küpeler**: Dikey çizgi inceltici bir görsel etki yaratır
+- **Köşeli sallantılar**: Dikdörtgenler, uzatılmış üçgenler ve geometrik doğrusal sallantılar yapı katar
+- **Threader küpeler**: Yüzü uzatan nihai seçenek; kulak memesinden sarkan ince zincirler
+- **Dar halkalar (uzatılmış veya oval)**: Gözü aşağı çeken dikey yönelimli halkalar
+- **Konik küpeler**: Üstte geniş, altta dar olan her şey uzatmayı destekler
 
 **Kaçının:**
-- **Yuvarlak stud'lar ve düğme küpeler** — Yüzün yuvarlaklığını yansıtır ve vurgular
-- **Geniş halkalar** — Tam ihtiyacınız olmayan yere yatay genişlik ekler
-- **Yuvarlak, madeni para şeklinde sallantılar** — Aynı yuvarlak-yuvarlak tekrarı
+- **Yuvarlak stud'lar ve düğme küpeler**: Yüzün yuvarlaklığını yansıtır ve vurgular
+- **Geniş halkalar**: Tam ihtiyacınız olmayan yere yatay genişlik ekler
+- **Yuvarlak, madeni para şeklinde sallantılar**: Aynı yuvarlak-yuvarlak tekrarı
 
 **Boyut rehberi:** Genişlikten çok uzunluk tercih edin. 5–7 cm sallantılı küpe harika durur. Stud seviyorsanız, daire yerine köşeli şekiller (kare, çubuk veya elmas) seçin.
 
@@ -91,20 +91,20 @@ Emin değilseniz, aynadaki yüz hatlarınızı silinebilir bir kalemle çizin �
 **Hedef:** Güçlü çene hattını ve köşeli yapıyı eğriler ve yuvarlak formlarla yumuşatmak.
 
 **En iyi modeller:**
-- **Yuvarlak halkalar** — Kare çenenin köşelerini güzelce yumuşatır
-- **Yuvarlak stud'lar** — Köşeli çene hattına yakın eğriler getirir
-- **Kavisli sallantılı küpeler** — Keskin hatlarla kontrast oluşturan yumuşak, akan formlar
-- **Yuvarlak uçlu orta uzunlukta sallantılar** — Yumuşaklık eklerken uzunluk katar
-- **Damla şekilleri** — Konik eğri, aşırı uzatmadan yumuşatır
+- **Yuvarlak halkalar**: Kare çenenin köşelerini güzelce yumuşatır
+- **Yuvarlak stud'lar**: Köşeli çene hattına yakın eğriler getirir
+- **Kavisli sallantılı küpeler**: Keskin hatlarla kontrast oluşturan yumuşak, akan formlar
+- **Yuvarlak uçlu orta uzunlukta sallantılar**: Yumuşaklık eklerken uzunluk katar
+- **Damla şekilleri**: Konik eğri, aşırı uzatmadan yumuşatır
 
 **Kaçının:**
-- **Kare veya dikdörtgen küpeler** — Köşeli çenenizi yansıtır ve vurgular
-- **Sert geometrik şekiller** — Keskin üçgenler, sivri tasarımlar ve köşeli yapılar açısallığı artırır
-- **Çok kısa, geniş stud'lar** — Çene hattı genişliğine dikkat çeker
+- **Kare veya dikdörtgen küpeler**: Köşeli çenenizi yansıtır ve vurgular
+- **Sert geometrik şekiller**: Keskin üçgenler, sivri tasarımlar ve köşeli yapılar açısallığı artırır
+- **Çok kısa, geniş stud'lar**: Çene hattı genişliğine dikkat çeker
 
 **Boyut rehberi:** Orta boy sizin ideal noktanızdır. Ne çok küçük (güçlü bir çene karşısında kaybolur) ne de çok büyük (doğal olarak belirgin kemik yapınızla yarışır). Belirgin bir çene hattınız varsa, beklediğinizden biraz daha cesur parçalar taşıyabilirsiniz.
 
-**Stil ipucu:** Çene hattında veya hemen altında duran halka küpeler, çenenin yatay çizgisini yumuşatan güzel bir görsel kesinti yaratır. Halkanın eğrisi düz kenarı en flattering biçimde "kırar".
+**Stil ipucu:** Çene hattında veya hemen altında duran halka küpeler, çenenin yatay çizgisini yumuşatan güzel bir görsel kesinti yaratır. Halkanın eğrisi düz kenarı en yakışır biçimde "kırar".
 
 ---
 
@@ -113,21 +113,21 @@ Emin değilseniz, aynadaki yüz hatlarınızı silinebilir bir kalemle çizin �
 **Hedef:** Geniş alını dengelemek için çene hattı ve çene bölgesine görsel ağırlık eklemek. Alttan üstten daha geniş küpeler harikalar yaratır.
 
 **En iyi modeller:**
-- **Şamdan küpeler** — Altta geniş, kalp yüzün ihtiyaç duyduğu tam noktaya dolgunluk katar
-- **Damla küpeler (ters)** — Altta geniş, üstte dar
-- **Yelpaze veya kürek şeklinde küpeler** — Çene hattı seviyesinde genişlik denge yaratır
-- **Altta ağır sallantılar** — Uca doğru daha ağır veya daha geniş olan her tasarım
-- **Çene seviyesinde küçük-orta halkalar** — Dar alt yüzü doldurur
+- **Şamdan küpeler**: Altta geniş, kalp yüzün ihtiyaç duyduğu tam noktaya dolgunluk katar
+- **Damla küpeler (ters)**: Altta geniş, üstte dar
+- **Yelpaze veya kürek şeklinde küpeler**: Çene hattı seviyesinde genişlik denge yaratır
+- **Altta ağır sallantılar**: Uca doğru daha ağır veya daha geniş olan her tasarım
+- **Çene seviyesinde küçük-orta halkalar**: Dar alt yüzü doldurur
 
 **Kaçının:**
-- **Üstte ağır küpeler** — Üstte geniş olan her şey zaten geniş alnınıza genişlik ekler
-- **Büyük stud'lar** — Yüzün en geniş kısmına (elmacık kemikleri ve şakaklar) dikkat çeker
-- **Dar, sivri küpeler** — Çenenizin sivriliğini taklit ederek daralmayı abartır
-- **Ters üçgen şekilleri** — Kelimenin tam anlamıyla yüz şeklinizi kopyalar
+- **Üstte ağır küpeler**: Üstte geniş olan her şey zaten geniş alnınıza genişlik ekler
+- **Büyük stud'lar**: Yüzün en geniş kısmına (elmacık kemikleri ve şakaklar) dikkat çeker
+- **Dar, sivri küpeler**: Çenenizin sivriliğini taklit ederek daralmayı abartır
+- **Ters üçgen şekilleri**: Kelimenin tam anlamıyla yüz şeklinizi kopyalar
 
 **Boyut rehberi:** Orta ila büyük boy iyi çalışır, özellikle hacim altta yoğunlaşıyorsa. Çene hattı bölgesini "dolduran" iddialı parçalar düşünün.
 
-**Akıllı bir ipucu:** Stud seviyorsanız ama kalp yüzünüz varsa, sallantılı elemanlı stud seçin — altta sarkan küçük bir charm veya zincir. Stud'un pratikliği ile sallantının dengeleyici etkisini bir arada alırsınız.
+**Akıllı bir ipucu:** Stud seviyorsanız ama kalp yüzünüz varsa, sallantılı elemanlı stud seçin: altta sarkan küçük bir charm veya zincir. Stud'un pratikliği ile sallantının dengeleyici etkisini bir arada alırsınız.
 
 ---
 
@@ -136,18 +136,18 @@ Emin değilseniz, aynadaki yüz hatlarınızı silinebilir bir kalemle çizin �
 **Hedef:** Uzun yüzün algılanan uzunluğunu kısaltmak için genişlik ve görsel "kesintiler" eklemek. Yatay unsurlar en iyi dostunuzdur.
 
 **En iyi modeller:**
-- **Yuvarlak stud'lar** — Yüzü genişletir ve her şeyi kompakt tutar
-- **Geniş halkalar** — Elmacık kemiğinde yatay boyut ekler
-- **Küme küpeler** — Birden fazla taş veya eleman genişlik ve görsel dolgunluk yaratır
-- **Düğme küpeler** — Yüze yakın durur, uzunluk eklemeden genişlik katar
-- **Kısa, geniş sallantılar** — Aşağı değil, yana doğru uzanan küpeler
-- **Ear cuff ve climber'lar** — Kulak memesinin altına uzunluk eklemeden ilgi katar
+- **Yuvarlak stud'lar**: Yüzü genişletir ve her şeyi kompakt tutar
+- **Geniş halkalar**: Elmacık kemiğinde yatay boyut ekler
+- **Küme küpeler**: Birden fazla taş veya eleman genişlik ve görsel dolgunluk yaratır
+- **Düğme küpeler**: Yüze yakın durur, uzunluk eklemeden genişlik katar
+- **Kısa, geniş sallantılar**: Aşağı değil, yana doğru uzanan küpeler
+- **Ear cuff ve climber'lar**: Kulak memesinin altına uzunluk eklemeden ilgi katar
 
 **Kaçının:**
-- **Uzun, dar sallantılar** — Dikey çizgiyi daha da uzatır
-- **Doğrusal, omuza kadar inen küpeler** — Uzun bir yüzün en son ihtiyacı daha fazla uzunluktur
-- **İnce zincirler veya threader'lar** — Fazla uzatıcı
-- **Çok küçük stud'lar** — Kaybolur ve ihtiyacınız olan genişliği katmaz
+- **Uzun, dar sallantılar**: Dikey çizgiyi daha da uzatır
+- **Doğrusal, omuza kadar inen küpeler**: Uzun bir yüzün en son ihtiyacı daha fazla uzunluktur
+- **İnce zincirler veya threader'lar**: Fazla uzatıcı
+- **Çok küçük stud'lar**: Kaybolur ve ihtiyacınız olan genişliği katmaz
 
 **Boyut rehberi:** Uzun değil, geniş düşünün. 2,5 cm çaplı halka, 5 cm doğrusal sallantıdan daha iyidir. Sallantı takacaksanız kısa tutun ve yana doğru uzanan modeller seçin.
 
@@ -157,19 +157,19 @@ Emin değilseniz, aynadaki yüz hatlarınızı silinebilir bir kalemle çizin �
 
 ## Elmas Yüzler İçin En İyi Küpeler
 
-**Hedef:** Köşeli elmacık kemiklerini (en geniş nokta) yumuşatmak ve alın ile çene yakınına genişlik eklemek. Bu şekil, üstte veya altta daha geniş küpelerden — belirgin elmacık kemiklerini dengeleyen her şeyden — faydalanır.
+**Hedef:** Köşeli elmacık kemiklerini (en geniş nokta) yumuşatmak ve alın ile çene yakınına genişlik eklemek. Bu şekil, üstte veya altta daha geniş küpelerden (belirgin elmacık kemiklerini dengeleyen her şeyden) faydalanır.
 
 **En iyi modeller:**
-- **Doğrusal sallantılı küpeler** — Gözü elmacık kemiklerinin ötesine dikey çeker
-- **Kavisli, dar sallantılar** — Elmacık kemiğinde genişlik eklemeden uzatır
-- **Küçük-orta stud'lar** — Kulak seviyesinde (yüzün en geniş olduğu yer) sade kalır
-- **Damla küpeler** — Köşeli elmacık kemiğinin altına yumuşaklık katar
-- **Ear jacket'lar** — Ön-arka tasarım genişletmeden boyut katar
+- **Doğrusal sallantılı küpeler**: Gözü elmacık kemiklerinin ötesine dikey çeker
+- **Kavisli, dar sallantılar**: Elmacık kemiğinde genişlik eklemeden uzatır
+- **Küçük-orta stud'lar**: Kulak seviyesinde (yüzün en geniş olduğu yer) sade kalır
+- **Damla küpeler**: Köşeli elmacık kemiğinin altına yumuşaklık katar
+- **Ear jacket'lar**: Ön-arka tasarım genişletmeden boyut katar
 
 **Kaçının:**
-- **Elmacık kemiği seviyesinde geniş küpeler** — En geniş noktayı abartır
-- **Büyük halkalar** — Yüzün zaten en geniş olduğu yere genişlik ekler
-- **Sivri, köşeli şekiller** — Elmas yüzün keskin açılarını yansıtır
+- **Elmacık kemiği seviyesinde geniş küpeler**: En geniş noktayı abartır
+- **Büyük halkalar**: Yüzün zaten en geniş olduğu yere genişlik ekler
+- **Sivri, köşeli şekiller**: Elmas yüzün keskin açılarını yansıtır
 
 **Boyut rehberi:** Orta uzunluk, dar ila orta genişlik. Amaç yüzün orta noktasına hacim eklememektir. Görsel ağırlığı elmacık kemiği seviyesinin üstünde veya altında olan küpeler en iyi sonucu verir.
 
@@ -181,7 +181,7 @@ Emin değilseniz, aynadaki yüz hatlarınızı silinebilir bir kalemle çizin �
 
 **Mat vs. parlak:** Mat yüzeyler daha sade ve geri plandadır; parlak metaller ışığı yakalar ve daha fazla dikkat çeker. Küpelerin şeklinizi nazikçe vurgulamasını istiyorsanız mat tercih edin. Odak noktası olmalarını istiyorsanız parlak seçin.
 
-**Ağırlık ve hareket:** Daha ağır küpeler kulak memesini aşağı çeker, küpenin görsel etkisini etkin biçimde uzatır. Bunu hesaba katın — hafif bir şamdan küpe, ağır olanından farklı durur.
+**Ağırlık ve hareket:** Daha ağır küpeler kulak memesini aşağı çeker, küpenin görsel etkisini etkin biçimde uzatır. Bunu hesaba katın: hafif bir şamdan küpe, ağır olanından farklı durur.
 
 **Renk ve cilt tonu:** Yüz şekliniz küpe *şeklini*, alt tonunuz ise küpe *metalini* belirler. Bunlar iki ayrı karardır:
 
@@ -189,7 +189,7 @@ Emin değilseniz, aynadaki yüz hatlarınızı silinebilir bir kalemle çizin �
 - Soğuk alt tonlar → gümüş, platin, beyaz altın, soğuk tonlu metaller
 - Nötr alt tonlar → ikisini de takabilirsiniz
 
-Metal seçimi hakkında daha derinlemesine bilgi için [mücevher metalleri ve cilt tonu rehberine](/tr/blog/jewelry-metals-skin-tone-guide) göz atın.
+Metal seçimi hakkında daha derinlemesine bilgi için [mücevher metalleri ve cilt tonu rehberine](/blog/jewelry-metals-skin-tone-guide) göz atın.
 
 ---
 
@@ -201,11 +201,11 @@ Bu alışveriş kısayolları çok deneme-yanılmadan tasarruf sağlar:
 
 2. **Satın almadan önce küpeleri yüzünüzün yanında tutun.** Deneyemeseniz bile kulak seviyesinde tutmak size bir ön izleme verir.
 
-3. **Koleksiyon oluşturmadan önce bir "mükemmel çift" alın.** Yüzünüze objektif olarak uygun şekli bulun, sonra kaliteli bir çifte yatırım yapın. Anchor şekliniz olduğunda oradan denemeye başlayın.
+3. **Koleksiyon oluşturmadan önce bir "mükemmel çift" alın.** Yüzünüze objektif olarak uygun şekli bulun, sonra kaliteli bir çifte yatırım yapın. Temel şekliniz belli olduğunda oradan denemeye başlayın.
 
-4. **Saç stilinizi düşünün.** Saç toplu mu? Küpeler yüzünüzün birincil çerçevesi olur — şekil uyumu en önemli olanıdır. Saç açık mı? Küpeler saçınızla yüzünüz kadar etkileşir ve daha esnek olabilirsiniz.
+4. **Saç stilinizi düşünün.** Saç toplu mu? Küpeler yüzünüzün birincil çerçevesi olur; şekil uyumu en önemli olanıdır. Saç açık mı? Küpeler saçınızla yüzünüz kadar etkileşir ve daha esnek olabilirsiniz.
 
-5. **Gözlüklerinizi unutmayın.** Her gün gözlük takıyorsanız küpeleriniz çerçevelerinizle de uyumlu olmalıdır. [Yüz şeklinize göre gözlük seçme](/tr/blog/best-glasses-for-face-shape) rehberi bu etkileşimi anlatır.
+5. **Gözlüklerinizi unutmayın.** Her gün gözlük takıyorsanız küpeleriniz çerçevelerinizle de uyumlu olmalıdır. [Yüz şeklinize gerçekten yakışan gözlük çerçevelerini nasıl seçersiniz](/blog/best-glasses-for-face-shape) rehberi bu etkileşimi anlatır.
 
 ---
 
@@ -224,20 +224,20 @@ Bu alışveriş kısayolları çok deneme-yanılmadan tasarruf sağlar:
 
 ## Önemli Çıkarımlar
 
-- **Küpeler bir oranlama aracıdır**, sadece süs değil — başkalarının yüz şeklinizi nasıl algıladığını değiştirirler
+- **Küpeler bir oranlama aracıdır**, sadece süs değil; başkalarının yüz şeklinizi nasıl algıladığını değiştirirler
 - **Temel kural denge:** yüz şeklinizin eksik olduğu şeyi ekleyin (uzunluk, genişlik, eğri veya açı)
-- **Şekil ve metal ayrı kararlardır** — yüz şekliniz küpe stilini, alt tonunuz metali seçer
-- **Ölçek, stil kadar önemlidir** — doğru şekil yanlış boyutta denge yaratmaz
-- **Saç stili denklemi değiştirir** — aynı yüz, saç toplu veya açıkken farklı küpe modellerine uyabilir
-- **Kurallar başlangıç noktasıdır, sınır değil** — belirli şekillerin neden işe yaradığını anlamak, kuralları bilinçli olarak yıkma özgüveni verir
+- **Şekil ve metal ayrı kararlardır**: yüz şekliniz küpe stilini, alt tonunuz metali seçer
+- **Ölçek, stil kadar önemlidir**: doğru şekil yanlış boyutta denge yaratmaz
+- **Saç stili denklemi değiştirir**: aynı yüz, saç toplu veya açıkken farklı küpe modellerine uyabilir
+- **Kurallar başlangıç noktasıdır, sınır değil**: belirli şekillerin neden işe yaradığını anlamak, kuralları bilinçli olarak yıkma özgüveni verir
 
-Yüz şekli ve küpe geometrisini anlamanın en güzel yanı? Her fiyat noktasında işe yarar. Yüzünüze uygun şekilde 200 TL'lik bir küpe, yanlış şekilde 3.000 TL'lik bir çiftten daha özenli ve kasıtlı görünür. Oranlarınızı bilmenin gücü budur.
+Yüz şekli ve küpe geometrisini anlamanın en güzel yanı? Her fiyat noktasında işe yarar. Yüzünüze uygun şekilde 12 dolarlık bir küpe, yanlış şekilde 200 dolarlık bir çiftten daha özenli ve kasıtlı görünür. Oranlarınızı bilmenin gücü budur.
 
 ---
 
 ## İlgili Makaleler
 
-- [Yüz Şeklinize Gerçekten Yakışan Gözlük Çerçevelerini Nasıl Seçersiniz](/tr/blog/best-glasses-for-face-shape) — Yüz şekline dayalı başka bir aksesuar rehberi
-- [Altın mı Gümüş mü? Cilt Alt Tonunuz En İyi Metali Nasıl Belirler](/tr/blog/jewelry-metals-skin-tone-guide) — Doğru şekli doğru metal ile eşleştirin
-- [Renk Mevsiminize Göre Aksesuar Seçimi](/tr/blog/accessorize-by-color-season) — Aksesuar stratejinizi küpelerin ötesine taşıyın
-- [60 Saniyede Yüz Şeklinizi Nasıl Belirlersiniz](/tr/blog/face-shape-hairstyle-guide) — Saç modeli önerileriyle kapsamlı yüz şekli rehberi
+- [Yüz Şeklinize Gerçekten Yakışan Gözlük Çerçevelerini Nasıl Seçersiniz](/blog/best-glasses-for-face-shape) – Yüz şekline dayalı başka bir aksesuar rehberi
+- [Altın, Gümüş veya Rose Gold? Cilt Tonunuza Göre Takı Seçimi](/blog/jewelry-metals-skin-tone-guide) – Doğru şekli doğru metal ile eşleştirin
+- [Renk Mevsiminize Göre Aksesuar Seçimi: Takı, Eşarp ve Dahası](/blog/accessorize-by-color-season) – Aksesuar stratejinizi küpelerin ötesine taşıyın
+- [60 Saniyede Yüz Şeklinizi Nasıl Belirlersiniz](/blog/face-shape-hairstyle-guide) – Saç modeli önerileriyle kapsamlı yüz şekli rehberi

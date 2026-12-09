@@ -152,7 +152,7 @@ Le persone meglio vestite non combattono il cambio stagionale — lo cavalcano. 
 
 ## Articoli correlati
 
-- [Palette Primavera decodificate: Primavera brillante vs Primavera calda vs Primavera chiara](/blog/spring-color-palettes-decoded) — Analisi completa delle tre sottostagioni Primavera
-- [Palette Estate decodificate: Estate chiara vs Estate fredda vs Estate morbida](/blog/summer-color-palettes-decoded) — Tutto sulle sottostagioni Estate
+- [Armocromia Primavera: palette chiara, calda o brillante](/blog/spring-color-palettes-decoded) — Analisi completa delle tre sottostagioni Primavera
+- [Armocromia Estate: colori e palette (chiara, fredda o morbida?)](/blog/summer-color-palettes-decoded) — Tutto sulle sottostagioni Estate
 - [Come costruire un guardaroba capsula per la tua stagione cromatica](/blog/capsule-wardrobe-color-season) — Armadio versatile intorno alla palette stagionale
 - [Armocromia: guida completa](/color-analysis) — Tutto quello che devi sapere per trovare i tuoi colori migliori

@@ -3,7 +3,7 @@ title: "Tabla de tonos de piel oliva: 9 tonos, nombres y cómo encontrar el tuyo
 seoTitle: "Tono de piel oliva: tabla de 9 tonos, nombres y Hex"
 description: "Ubícate en una tabla de tono de piel oliva: 9 tonos de claro a profundo, con nombres, Hex y estación probable, más una prueba sencilla con luz natural."
 date: "2026-11-29"
-tags: ["subtono oliva", "tabla de tonos de piel", "subtono de piel", "tono de piel", "análisis de color personal"]
+tags: ["subtono oliva", "tabla de tonos de piel", "subtono de piel", "tono de piel", "colorimetría personal"]
 image: "/images/blog/olive-skin-tone-chart.webp"
 faq:
   - q: "¿Qué es un tono de piel oliva?"
@@ -40,7 +40,7 @@ Oliva describe un matiz, no una profundidad. Es una capa verdosa o gris verdosa 
 
 Como el matiz apaga la base, la piel oliva suele verse «a medio camino» en las pruebas habituales, y por eso con tanta frecuencia se clasifica como neutra. Nuestra [guía del subtono oliva](/blog/olive-undertone-guide) explica de dónde viene ese matiz y enumera las señales que lo indican.
 
-Profundidad y base son también dos de los cuatro rasgos en los que se apoya un [análisis de color de 12 estaciones](/color-analysis). Los otros dos son el contraste (cuánto se diferencian entre sí tu piel, tu pelo y tus ojos) y el croma (lo suave o vivo que es tu coloración). La tabla solo cubre los dos primeros, así que acota tu estación sin cerrarla.
+Profundidad y base son también dos de los cuatro rasgos en los que se apoya la [colorimetría de 12 estaciones](/color-analysis). Los otros dos son el contraste (cuánto se diferencian entre sí tu piel, tu pelo y tus ojos) y el croma (lo suave o vivo que es tu coloración). La tabla solo cubre los dos primeros, así que acota tu estación sin cerrarla.
 
 ---
 
@@ -54,25 +54,25 @@ Los nombres son etiquetas descriptivas hechas para esta tabla, no nombres de ton
 
 | Base | Nombre del tono | Hex | Cómo se ve en el día a día | Estación probable |
 |---|---|---|---|---|
-| Cálida | Oliva arena | #E4D0A2 | Clara, con un brillo dorado verdoso. El matiz se nota más a lo largo de la mandíbula y el cuello con luz natural. | Otoño Suave |
-| Neutra | Salvia pálida | #DDD1B5 | Clara y equilibrada, con un velo suave gris verdoso en lugar de un rosa o un amarillo claros. | Otoño Suave o Verano Suave |
-| Fría | Marfil oliva ceniza | #DACDBD | Clara, con matiz gris verdoso y un leve borde rosado. Parece fría, pero algo apagada junto al blanco. | Verano Suave |
+| Cálida | Oliva arena | #E4D0A2 | Clara, con un brillo dorado verdoso. El matiz se nota más a lo largo de la mandíbula y el cuello con luz natural. | Otoño suave |
+| Neutra | Salvia pálida | #DDD1B5 | Clara y equilibrada, con un velo suave gris verdoso en lugar de un rosa o un amarillo claros. | Otoño suave o Verano suave |
+| Fría | Marfil oliva ceniza | #DACDBD | Clara, con matiz gris verdoso y un leve borde rosado. Parece fría, pero algo apagada junto al blanco. | Verano suave |
 
 ### Oliva media
 
 | Base | Nombre del tono | Hex | Cómo se ve en el día a día | Estación probable |
 |---|---|---|---|---|
-| Cálida | Caqui dorado | #CBAE76 | Media, con un brillo cálido color caqui. El aspecto «clásico» del oliva, y el que más se llama simplemente cálido. | Otoño Suave u Otoño Cálido |
-| Neutra | Oliva natural | #BFA580 | Media y equilibrada. Ni el oro ni la plata ganan con claridad, y los colores cálidos y fríos funcionan «a medias». | Otoño Suave o Verano Suave |
-| Fría | Oliva topo | #B39B86 | Media, con un matiz gris pardo, como el topo. Puede verse cansada con colores cálidos brillantes. | Verano Suave |
+| Cálida | Caqui dorado | #CBAE76 | Media, con un brillo cálido color caqui. El aspecto «clásico» del oliva, y el que más se llama simplemente cálido. | Otoño suave u Otoño cálido |
+| Neutra | Oliva natural | #BFA580 | Media y equilibrada. Ni el oro ni la plata ganan con claridad, y los colores cálidos y fríos funcionan «a medias». | Otoño suave o Verano suave |
+| Fría | Oliva topo | #B39B86 | Media, con un matiz gris pardo, como el topo. Puede verse cansada con colores cálidos brillantes. | Verano suave |
 
 ### Oliva profunda
 
 | Base | Nombre del tono | Hex | Cómo se ve en el día a día | Estación probable |
 |---|---|---|---|---|
-| Cálida | Oliva ámbar | #9C7440 | Profunda, con una superficie marrón ámbar cálida. El matiz verdoso es sutil y se nota sobre todo como una cualidad apagada. | Otoño Profundo |
-| Neutra | Marrón musgo profundo | #85694A | Marrón profundo y equilibrado, con un matiz terroso algo apagado. | Otoño Profundo o Invierno Profundo |
-| Fría | Oliva espresso | #6F5847 | Marrón frío y profundo, con un matiz levemente ceniciento que es fácil de pasar por alto. | Invierno Profundo |
+| Cálida | Oliva ámbar | #9C7440 | Profunda, con una superficie marrón ámbar cálida. El matiz verdoso es sutil y se nota sobre todo como una cualidad apagada. | Otoño profundo |
+| Neutra | Marrón musgo profundo | #85694A | Marrón profundo y equilibrado, con un matiz terroso algo apagado. | Otoño profundo o Invierno profundo |
+| Fría | Oliva espresso | #6F5847 | Marrón frío y profundo, con un matiz levemente ceniciento que es fácil de pasar por alto. | Invierno profundo |
 
 La piel real se sitúa entre estas muestras. Si dudas entre dos profundidades, quédate con la que coincida con tu mandíbula y tu antebrazo interior, no con las mejillas. Las estaciones probables son puntos de partida, no veredictos, porque el resto lo deciden el contraste y el croma.
 
@@ -87,7 +87,7 @@ Las tres bases se parecen en las fotos, pero se comportan distinto cuando acerca
 | Matiz con luz natural | Verde dorado o caqui | Gris verdoso suave, equilibrado | Gris verdoso con un leve borde rosado o ceniciento |
 | Oro frente a plata | El oro suele favorecer más | Ambos quedan bien, ninguno perfecto | La plata o el oro rosa suelen ganar, y el oro amarillo puede verse apagado |
 | Tonos que sientan mejor | Terracota, verde oliva, topo cálido | Tonos terrosos apagados hacia cualquier lado | Rosa empolvado, verde azulado suave, topo frío |
-| Estaciones típicas | Otoño Suave, Otoño Cálido, Otoño Profundo | Otoño Suave o Verano Suave; Otoño Profundo o Invierno Profundo en profundidad | Verano Suave, Invierno Profundo |
+| Estaciones típicas | Otoño suave, Otoño cálido, Otoño profundo | Otoño suave o Verano suave; Otoño profundo o Invierno profundo en profundidad | Verano suave, Invierno profundo |
 
 El oliva neutro es la casilla que más se confunde con el neutro sin más. Nuestra comparación de [subtono oliva vs neutro](/blog/olive-vs-neutral-undertone) muestra la diferencia lado a lado.
 
@@ -114,10 +114,10 @@ La mayoría de las respuestas equivocadas vienen de unos pocos errores previsibl
 
 | Lo que notas | Por qué engaña | Qué comprobar en su lugar |
 |---|---|---|
-| «Todos los tests dicen que soy neutra» | El matiz verdoso apaga las señales cálidas y frías, y parece que se anulan entre sí. | Busca el matiz gris verdoso en la mandíbula y el cuello con luz natural. |
-| «Mi piel se ve amarilla» | Los tonos dorados de la superficie pueden ocultar un matiz gris verdoso, sobre todo en profundidades mayores. | Oro frente a plata: si el oro te apaga, probablemente no eres simplemente cálida. |
-| «Me sonrojo con facilidad» | El enrojecimiento rosado puede sentarse sobre una base oliva y hacerte parecer fría. | Valora la piel tranquila y sin maquillaje en la mandíbula, no después de hacer ejercicio ni con frío. |
-| «No veo nada de verde» | El matiz cuesta más de ver en piel profunda, donde parece apagado o ceniciento, no verde. | Fíjate en qué colores te hacen ver apagada o cetrina. |
+| «Todos los tests dicen que soy neutro/a» | El matiz verdoso apaga las señales cálidas y frías, y parece que se anulan entre sí. | Busca el matiz gris verdoso en la mandíbula y el cuello con luz natural. |
+| «Mi piel se ve amarilla» | Los tonos dorados de la superficie pueden ocultar un matiz gris verdoso, sobre todo en profundidades mayores. | Oro frente a plata: si el oro te apaga, probablemente no tengas un subtono simplemente cálido. |
+| «Me sonrojo con facilidad» | El enrojecimiento rosado puede sentarse sobre una base oliva y hacerte parecer de subtono frío. | Valora la piel tranquila y sin maquillaje en la mandíbula, no después de hacer ejercicio ni con frío. |
+| «No veo nada de verde» | El matiz cuesta más de ver en piel profunda, donde parece apagado o ceniciento, no verde. | Fíjate en qué colores te apagan o te vuelven cetrino/a. |
 | «Me bronceo con facilidad» | El bronceado cambia la profundidad durante un tiempo, no el subtono. | Compara con el antebrazo interior. |
 | «Me veo más verde en invierno y más amarilla en verano» | Lo visible que es el matiz cambia con la estación y el bronceado. | Vuelve a comprobarlo con la misma luz en dos días distintos. |
 
@@ -129,9 +129,9 @@ El matiz verdoso se ve mejor en el oliva claro y peor en el profundo, así que n
 
 Tu casilla te da la profundidad y la base, que es más o menos la mitad de lo que necesita una estación. El contraste y el croma deciden el resto, así que dos personas en la misma casilla pueden acabar en estaciones distintas.
 
-El efecto apagador del oliva empuja a la mayor parte de la piel oliva hacia las estaciones suaves y profundas: Otoño Suave, Verano Suave, Otoño Profundo e Invierno Profundo, con Otoño Cálido en el extremo cálido. Las estaciones de Primavera y Brillante son poco habituales, porque dependen de una claridad que el matiz oliva tiende a apagar.
+El efecto apagador del oliva empuja a la mayor parte de la piel oliva hacia las estaciones suaves y profundas: Otoño suave, Verano suave, Otoño profundo e Invierno profundo, con Otoño cálido en el extremo cálido. Las estaciones de Primavera y Brillante son poco habituales, porque dependen de una claridad que el matiz oliva tiende a apagar.
 
-Nuestra [guía de estación cromática con piel oliva](/blog/olive-skin-color-season) compara las cuatro estaciones principales en una tabla y propone una prueba de drapeado en 6 pasos. Si quieres colores para probar una vez que sepas tu casilla, nuestra página de [análisis de color para piel oliva](/color-analysis-for/olive-skin) incluye sugerencias. Trata cualquier lista como un punto de partida y prueba los colores junto a la cara con luz natural, porque esa es la comprobación que ninguna tabla puede sustituir.
+Nuestra [guía de estación cromática con piel oliva](/blog/olive-skin-color-season) compara las cuatro estaciones principales en una tabla y propone una prueba de drapeado en 6 pasos. Si quieres colores para probar una vez que sepas tu casilla, nuestra página de [colorimetría para piel oliva](/color-analysis-for/olive-skin) incluye sugerencias. Trata cualquier lista como un punto de partida y prueba los colores junto a la cara con luz natural, porque esa es la comprobación que ninguna tabla puede sustituir.
 
 ---
 
@@ -141,7 +141,7 @@ Cuando conoces tu casilla, tres cosas se vuelven más fáciles.
 
 - **Base de maquillaje:** tu profundidad acota la gama de tonos y tu base decide qué familia probar dentro de ella. Prueba en la mandíbula con luz natural y vuelve a mirar pasados unos minutos, porque algunas fórmulas cambian al asentarse. Nuestra [guía de base para piel oliva](/blog/olive-skin-foundation-guide) explica el proceso paso a paso.
 - **Ropa y accesorios:** los colores apagados y terrosos suelen hacer que la piel oliva se vea más limpia, mientras que los colores muy saturados y los pasteles helados pueden volverla grisácea o cetrina. Prueba dos o tres junto a la cara antes de comprar.
-- **Una segunda opinión:** haz un selfie sin maquillaje con luz natural suave y pásalo por un [análisis de color con IA](/). Es un juicio visual de tu foto, no una medición, y la luz y los ajustes de la cámara pueden cambiar el resultado, así que confírmalo con un drapeado o la prueba del papel blanco. Puedes [probarlo gratis con un solo selfie](/try) en aproximadamente un minuto.
+- **Una segunda opinión:** haz un selfie sin maquillaje con luz natural suave y pásalo por una [colorimetría con IA](/). Es un juicio visual de tu foto, no una medición, y la luz y los ajustes de la cámara pueden cambiar el resultado, así que confírmalo con un drapeado o la prueba del papel blanco. Puedes [probarlo gratis con un solo selfie](/try) en aproximadamente un minuto.
 
 ---
 
@@ -159,9 +159,9 @@ Cuando puedas nombrar tu profundidad y tu base, elegir base de maquillaje y colo
 
 ## Artículos relacionados
 
-- [Análisis de color: encuentra tu estación](/color-analysis) — Cómo funcionan las 12 estaciones y cómo encontrar la tuya
-- [Análisis de color para piel oliva](/color-analysis-for/olive-skin) — Estaciones y colores que favorecen el subtono oliva
-- [Subtono Oliva Piel: Guía para Identificarlo](/blog/olive-undertone-guide) — La guía completa para identificar y vestir la piel oliva
-- [Estación cromática con piel oliva: ¿cuál es la tuya?](/blog/olive-skin-color-season) — A qué estaciones suele pertenecer la piel oliva
-- [Subtono oliva vs neutro: cómo distinguirlos](/blog/olive-vs-neutral-undertone) — Cómo notar la diferencia entre los dos
-- [Tabla de tonos de piel asiática: nombres y cómo encontrar el tuyo](/blog/asian-skin-tone-chart) — Una tabla por profundidad y subtono para tonos de piel asiáticos
+- [Colorimetría de 12 estaciones: la guía completa](/color-analysis) – Cómo funcionan las 12 estaciones y cómo encontrar la tuya
+- [Colorimetría para piel oliva](/color-analysis-for/olive-skin) – Estaciones y colores que favorecen el subtono oliva
+- [Subtono Oliva Piel: Guía para Identificarlo](/blog/olive-undertone-guide) – La guía completa para identificar y vestir la piel oliva
+- [Estación cromática con piel oliva: ¿cuál es la tuya?](/blog/olive-skin-color-season) – A qué estaciones suele pertenecer la piel oliva
+- [Subtono oliva vs neutro: cómo distinguirlos](/blog/olive-vs-neutral-undertone) – Cómo notar la diferencia entre los dos
+- [Tabla de tonos de piel asiática: nombres y cómo encontrar el tuyo](/blog/asian-skin-tone-chart) – Una tabla por profundidad y subtono para tonos de piel asiáticos

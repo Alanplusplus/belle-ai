@@ -14,10 +14,10 @@ faq:
   - q: "Autunno morbido o Estate morbida: come distinguerli?"
     a: "Entrambe hanno colorazione attenuata, ma il sottotono cambia: Autunno morbido è caldo, Estate morbida è fredda. Prova oro vicino al viso (Autunno) e argento (Estate): il metallo che ti dà un aspetto più riposato indica la stagione giusta."
   - q: "Quante sottostagioni ha l'Autunno?"
-    a: "L'Autunno ne ha tre nel sistema delle 12 stagioni: Autunno profondo (molto scuro e intenso), Autunno caldo (dorato e equilibrato, anche True Autumn) e Autunno morbido (caldo ma smorzato). Tutte condividono il sottotono caldo; differiscono per profondità e intensità."
+    a: "L'Autunno ne ha tre nel sistema delle 12 stagioni: Autunno profondo (molto scuro e intenso), Autunno caldo (dorato e equilibrato) e Autunno morbido (caldo ma smorzato). Tutte condividono il sottotono caldo; differiscono per profondità e intensità."
 ---
 
-**Autunno in breve:** in armocromia, l'Autunno ha sottotono caldo, profondità da media a alta e colori ricchi e terrosi. Esistono tre sottostagioni: **Autunno profondo**, **Autunno caldo** (True Autumn) e **Autunno morbido** (Soft Autumn). La caldezza è comune a tutte; profondità e intensità definiscono la sottostagione. I colori migliori restano oliva, ruggine, senape, terracotta e cammello.
+**Autunno in breve:** in armocromia, l'Autunno ha sottotono caldo, profondità da media a alta e colori ricchi e terrosi. Esistono tre sottostagioni: **Autunno profondo**, **Autunno caldo** e **Autunno morbido** (Soft Autumn). La caldezza è comune a tutte; profondità e intensità definiscono la sottostagione. I colori migliori restano oliva, ruggine, senape, terracotta e cammello.
 
 ## Sei Autunno? La checklist
 
@@ -48,7 +48,7 @@ In questa guida confrontiamo **Autunno profondo**, **Autunno caldo** e **Autunno
 Prima delle differenze, ecco cosa unisce la famiglia Autunno:
 
 - **Sottotono caldo** — pelle con note dorate, pesca o oliva calda
-- **Colorazione ricca** — densità e terrosità nella palette naturale
+- **Colorazione ricca e satura** — densità e terrosità nella palette naturale
 - **Occhi caldi** — ambra, marrone caldo, nocciola con riflessi dorati, verde oliva o verde caldo
 - **Capelli caldi** — ramato, castano cioccolato, rame, biondo fragola o castano scuro con riflessi rossastri
 - **Profondità media-alta** — l'Autunno raramente appare sbiadito; c'è sostanza nel colorito
@@ -62,6 +62,8 @@ Le tre sottostagioni si distinguono per la **caratteristica secondaria**:
 | Autunno profondo | Caldo | Alta profondità | Autunno × Inverno |
 | Autunno caldo | Caldo | Calore equilibrato | L'Autunno più «classico» |
 | Autunno morbido | Caldo | Alta morbidezza | Autunno × Estate |
+
+Vediamo ora ciascuna nel dettaglio.
 
 ---
 
@@ -288,6 +290,14 @@ Oggi l'**armocromia AI** può leggere sottotono, occhi e capelli e suggerire una
 
 Conoscere la sottostagione Autunno giusta trasforma shopping, trucco e sicurezza quotidiana. Non sei solo «Autunno»: sei una nuance precisa di caldo — e la palette giusta lo dimostra.
 
+## Scopri la tua sottostagione Autunno
+
+Le descrizioni da sole non bastano? La nostra [armocromia AI gratuita](/) può suggerire la probabile sottostagione Autunno in base a pelle, capelli e occhi.
+
+[Prova l'armocromia AI gratuita →](/try)
+
+Circa 60 secondi, anteprima gratis, senza registrazione. Funziona per tutti i fototipi.
+
 ## Domande frequenti
 
 ### Quali sono i colori migliori per l'armocromia in Autunno?
@@ -304,19 +314,19 @@ Entrambe hanno colorazione attenuata, ma il sottotono cambia: Autunno morbido è
 
 ### Quante sottostagioni ha l'Autunno?
 
-L'Autunno ne ha tre nel sistema delle 12 stagioni: Autunno profondo (molto scuro e intenso), Autunno caldo (dorato e equilibrato, anche True Autumn) e Autunno morbido (caldo ma smorzato). Tutte condividono il sottotono caldo; differiscono per profondità e intensità.
+L'Autunno ne ha tre nel sistema delle 12 stagioni: Autunno profondo (molto scuro e intenso), Autunno caldo (dorato e equilibrato) e Autunno morbido (caldo ma smorzato). Tutte condividono il sottotono caldo; differiscono per profondità e intensità.
 
 ---
 
 ## Articoli correlati
 
-- [Armocromia: che stagione sei?](/blog/what-color-season-am-i) — test e guida per le quattro stagioni
-- [Palette Autunno morbido](/color-palette/soft-autumn) — colori, trucco e guardaroba
-- [Palette Autunno caldo](/color-palette/warm-autumn) — colori, trucco e guardaroba
-- [Palette Autunno profondo](/color-palette/deep-autumn) — colori, trucco e guardaroba
-- [Armocromia Primavera: sottostagioni e palette](/blog/spring-color-palettes-decoded) — la stagione calda gemella
-- [Armocromia Estate: sottostagioni e palette](/blog/summer-color-palettes-decoded) — le stagioni fredde smorzate
-- [Armocromia Inverno: sottostagioni e palette](/blog/winter-color-palettes-decoded) — il polo freddo
-- [Inverno profondo: guida palette](/blog/deep-winter-color-palette-guide) — vicino all'Autunno profondo
-- [Colori per sottotono caldo](/blog/best-colors-for-warm-undertones) — guida ampia per tutti gli Autunno
-- [Guida completa all'armocromia](/blog/personal-color-analysis-guide) — panoramica sul sistema
+- [Armocromia: che stagione sei?](/blog/what-color-season-am-i) — Test e guida per le quattro stagioni
+- [Palette Autunno morbido](/color-palette/soft-autumn) — Colori, trucco e guardaroba
+- [Palette Autunno caldo](/color-palette/warm-autumn) — Colori, trucco e guardaroba
+- [Palette Autunno profondo](/color-palette/deep-autumn) — Colori, trucco e guardaroba
+- [Armocromia Primavera: palette chiara, calda o brillante](/blog/spring-color-palettes-decoded) — La stagione calda gemella
+- [Armocromia Estate: colori e palette (chiara, fredda o morbida?)](/blog/summer-color-palettes-decoded) — Le stagioni fredde smorzate
+- [Armocromia Inverno: sottostagioni e palette](/blog/winter-color-palettes-decoded) — Il polo freddo
+- [Inverno profondo: guida palette](/blog/deep-winter-color-palette-guide) — Vicino all'Autunno profondo
+- [Colori per sottotono caldo](/blog/best-colors-for-warm-undertones) — Guida ampia per tutti gli Autunno
+- [Guida completa all'armocromia](/blog/personal-color-analysis-guide) — Panoramica sul sistema

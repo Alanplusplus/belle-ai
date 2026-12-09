@@ -162,7 +162,7 @@ La cosa migliore che TikTok ha fatto per l'armocromia è rendere le persone curi
 
 ## Articoli correlati
 
-- [La scienza dietro l'armocromia: come funziona davvero](/blog/science-behind-personal-color-analysis) — I fondamentali della scienza del colore
+- [Come funziona l’armocromia: la scienza dietro i colori che ti valorizzano](/blog/science-behind-personal-color-analysis) — I fondamentali della scienza del colore
 - [Perché i quiz di armocromia online sbagliano](/blog/why-color-analysis-quizzes-are-wrong) — Perché la maggior parte dei quiz fallisce
 - [Armocromia: guida completa](/color-analysis) — Tutto per trovare i tuoi colori migliori
 - [Armocromia fai da te: come fare il test a casa](/blog/how-to-do-color-analysis-at-home) — Metodi di draping autonomo che funzionano

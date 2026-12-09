@@ -192,6 +192,6 @@ Quando la forma delle sopracciglia lavora con il viso invece di contrastarlo, ha
 ## Articoli correlati
 
 - [Come determinare la forma del viso in 60 secondi](/blog/face-shape-hairstyle-guide) — Guida completa alla forma del viso con consigli sui tagli
-- [Come scegliere occhiali che valorizzano forma del viso e stagione cromatica](/blog/glasses-face-shape-color-season) — Estendi la logica della forma del viso alle montature quotidiane
-- [Migliori stili di orecchini per ogni forma del viso — guida visiva](/blog/best-earring-styles-face-shape) — Un'altra guida agli accessori basata sulle stesse proporzioni
+- [Occhiali: forma del viso e stagione cromatica insieme](/blog/glasses-face-shape-color-season) — Estendi la logica della forma del viso alle montature quotidiane
+- [Orecchini per forma del viso: guida visiva agli stili giusti](/blog/best-earring-styles-face-shape) — Un'altra guida agli accessori basata sulle stesse proporzioni
 - [Armocromia: guida completa](/color-analysis) — Tutto quello che devi sapere per trovare i tuoi colori migliori

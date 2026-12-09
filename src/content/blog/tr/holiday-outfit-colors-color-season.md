@@ -14,7 +14,7 @@ faq:
     a: "Sıcak alt tonlara genellikle altın detaylı domates kırmızısı, kiremit kırmızısı ve terakota yakışır. Soğuk alt tonlara ise genellikle gümüş-beyaz detaylı kiraz kırmızısı, bordo ve gül kurusu uyar. Kırmızı bu bayramın geleneksel rengidir, bu yüzden kendi kırmızınızı seçmek hem geleneği yaşatır hem de size çok yakışır."
   - q: "Sevgililer Günü'nde hangi renk giymeliyim?"
     a: "Sıcak alt tonlar mercan kırmızısı, şeftali pembesi ve sıcak şarap tonlarında harika görünür. Soğuk alt tonlar ahududu, fuşya, soğuk pembe ve bordoda öne çıkar. Alt tonunuzdan emin değilseniz, kendi alt tonunuza uygun yakışan bir kırmızı ruj, baştan aşağı o rengi giymeden günü yakalamanın kolay bir yoludur."
-  - q: "Fotoğrafım üzerinde özel gün kombinleri oluşturan bir AI aracı var mı?"
+  - q: "Fotoğrafım üzerinde özel gün kombinleri oluşturan bir yapay zeka aracı var mı?"
     a: "Evet. Belle AI; Noel, Yılbaşı Gecesi, Ay Yeni Yılı ve Sevgililer Günü olmak üzere dört özel günü selfie'niz üzerinde alt tonunuza göre seçilmiş tonlarda bir kombin, saç fikri ve makyaj önerisiyle şekillendirir. Yazılı görünüm önerileri ücretsizdir ve ilk sonuç fotoğrafınız da ücretsizdir."
 ---
 
@@ -22,9 +22,9 @@ faq:
 
 **Kısa cevap:** Her özel gün renginin bir sıcak bir de soğuk versiyonu vardır ve sizin için doğru olanı alt tonunuza bağlıdır. Sıcak alt tonlar en iyi domates veya turuncu bazlı kırmızı, zeytin ve orman yeşili, altın, şampanya ve mercan tonlarında görünür. Soğuk alt tonlar ise en iyi mavi bazlı kırmızı, zümrüt yeşili, lacivert, gümüş, ahududu ve bordoda öne çıkar. Alt tonunuzla eşleşen versiyonu seçtiğinizde aynı kutlama üzerinizde çok daha iyi durur.
 
-Özel gün hazırlıkları genellikle aceleye gelir. Davetiye ulaşır, mağazalar kalabalıktır ve sonunda yine geçen yıl giydiğiniz o güvenli siyah elbiseye dönersiniz. Oysa her özel günü tanımlayan kırmızı, yeşil, altın ve gümüş aslında tek bir renkten ibaret değildir. Kırmızının domates tonu da vardır kiraz tonu da; yeşilin zeytin tonu da vardır zümrüt tonu da — ve yanlış olanı seçmek her fotoğrafta cildinizi solgun gösterebilir.
+Özel gün hazırlıkları genellikle aceleye gelir. Davetiye ulaşır, mağazalar kalabalıktır ve sonunda yine geçen yıl giydiğiniz o güvenli siyah elbiseye dönersiniz. Oysa her özel günü tanımlayan kırmızı, yeşil, altın ve gümüş aslında tek bir renkten ibaret değildir. Kırmızının domates tonu da vardır kiraz tonu da; yeşilin zeytin tonu da vardır zümrüt tonu da. Yanlış olanı seçmek her fotoğrafta cildinizi solgun gösterebilir.
 
-Bu rehber dört özel günü — Noel, Yılbaşı Gecesi, Ay Yeni Yılı ve Sevgililer Günü — ele alıyor ve her rengin hangi tonunu seçmeniz gerektiğini gösteriyor. Sıcak mı yoksa soğuk alt tonlu mu olduğunuzdan emin değilseniz, önce [ücretsiz alt ton testini](/tools/undertone-test) çözün veya [cilt alt tonunuzu nasıl belirlersiniz](/blog/how-to-determine-skin-undertone) yazısını okuyun.
+Bu rehber Noel, Yılbaşı Gecesi, Ay Yeni Yılı ve Sevgililer Günü olmak üzere dört özel günü ele alıyor ve her rengin hangi tonunu seçmeniz gerektiğini gösteriyor. Sıcak mı yoksa soğuk alt tonlu mu olduğunuzdan emin değilseniz, önce [ücretsiz alt ton testini](/tools/undertone-test) çözün veya [cilt alt tonunuzu nasıl belirlersiniz](/blog/how-to-determine-skin-undertone) yazısını okuyun.
 
 ---
 
@@ -114,7 +114,7 @@ Parti bu hafta sonuysa, şu sırayla ilerleyin:
 
 Bir tablo size hangi renkleri seçeceğinizi söyleyebilir ama üzerinizde nasıl duracağını gösteremez. Belle AI [Özel Gün Görünümleri](/holiday-outfits) aracı selfie'niz üzerinde dört özel günü şekillendirir: Noel, Yılbaşı Gecesi, Ay Yeni Yılı ve Sevgililer Günü. Her görünüm, cildiniz için seçilmiş tonlarda bir kombin, bir saç fikri ve bir makyaj önerisi içerir.
 
-Yazılı görünüm önerileri ücretsizdir. Dörtlü tam setin sonuç fotoğrafları 1 credit tutarındadır ve ilk fotoğrafınız ücretsizdir. İş görüşmesi veya düğün gibi tatil dışı özel bir etkinlik için [Etkinlik makyajı](/occasion-makeup) aracını deneyin. Her AI renk aracında olduğu gibi sonuç görsel bir değerlendirmedir, bu nedenle aynada gördüğünüzle karşılaştırın.
+Yazılı görünüm önerileri ücretsizdir. Dörtlü tam setin sonuç fotoğrafları 1 kredi tutarındadır ve ilk fotoğrafınız ücretsizdir. İş görüşmesi veya düğün gibi tatil dışı özel bir etkinlik için [Etkinlik makyajı](/occasion-makeup) aracını deneyin. Her yapay zeka renk aracında olduğu gibi sonuç görsel bir değerlendirmedir, bu nedenle aynada gördüğünüzle karşılaştırın.
 
 ---
 
@@ -140,13 +140,13 @@ Sıcak alt tonlara genellikle altın detaylı domates kırmızısı, kiremit kı
 ### Sevgililer Günü'nde hangi renk giymeliyim?
 Sıcak alt tonlar mercan kırmızısı, şeftali pembesi ve sıcak şarap tonlarında harika görünür. Soğuk alt tonlar ahududu, fuşya, soğuk pembe ve bordoda öne çıkar. Alt tonunuzdan emin değilseniz, kendi alt tonunuza uygun yakışan bir kırmızı ruj, baştan aşağı o rengi giymeden günü yakalamanın kolay bir yoludur.
 
-### Fotoğrafım üzerinde özel gün kombinleri oluşturan bir AI aracı var mı?
+### Fotoğrafım üzerinde özel gün kombinleri oluşturan bir yapay zeka aracı var mı?
 Evet. Belle AI; Noel, Yılbaşı Gecesi, Ay Yeni Yılı ve Sevgililer Günü olmak üzere dört özel günü selfie'niz üzerinde alt tonunuza göre seçilmiş tonlarda bir kombin, saç fikri ve makyaj önerisiyle şekillendirir. Yazılı görünüm önerileri ücretsizdir ve ilk sonuç fotoğrafınız da ücretsizdir.
 
 ## İlgili Yazılar
 
-- [Özel Gün Görünümleri aracı](/holiday-outfits) — Kendi fotoğrafınız üzerinde dört özel gün görünümünü görün
-- [Sıcak Alt Tonlar İçin En İyi Renkler](/blog/best-colors-for-warm-undertones) — Tam sıcak alt ton renk paleti
-- [Soğuk Alt Tonlar İçin En İyi Renkler](/blog/best-colors-for-cool-undertones) — Tam soğuk alt ton renk paleti
-- [Sıcak mı Yoksa Soğuk Alt Tonlu muyum?](/blog/how-to-determine-skin-undertone) — Önce alt tonunuzu bulun
-- [Renk Mevsiminize Göre Mevsimlik Kombin Fikirleri](/blog/seasonal-outfit-ideas-color-season) — Her mevsim kendi renklerinizle giyinin
+- [Özel Gün Görünümleri aracı](/holiday-outfits) – Kendi fotoğrafınız üzerinde dört özel gün görünümünü görün
+- [Sıcak Alt Tonlar İçin En İyi Renkler](/blog/best-colors-for-warm-undertones) – Tam sıcak alt ton renk paleti
+- [Soğuk Alt Tonlar İçin En İyi Renkler](/blog/best-colors-for-cool-undertones) – Tam soğuk alt ton renk paleti
+- [Sıcak mı Yoksa Soğuk Alt Tonlu muyum?](/blog/how-to-determine-skin-undertone) – Önce alt tonunuzu bulun
+- [Renk Mevsiminize Göre Mevsimlik Kombin Fikirleri](/blog/seasonal-outfit-ideas-color-season) – Her mevsim kendi renklerinizle giyinin

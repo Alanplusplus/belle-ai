@@ -22,9 +22,9 @@ faq:
 
 **Respuesta rápida:** Una estética de moda es el lenguaje visual con el que te vistes, como Old Money, Quiet Luxury, Parisian Chic o Dark Academia. Para encontrar la tuya, fíjate en lo que ya usas y guardas en tus carpetas de inspiración, comprueba si esa estética armoniza con tu colorimetría (subtono, intensidad y contraste) y tus rasgos, y prueba una a la vez con tres a cinco prendas. La estética que gane tanto por gusto como por cómo te sienta es la tuya.
 
-Si alguna vez has buscado «cuál es mi estética», es muy probable que hayas hecho algún test en internet. La mayoría hace unas 20 preguntas —como tu película favorita, estación del año preferida o ciudad soñada— y al final te da una etiqueta. Eso dice mucho sobre tus gustos, pero no te dice si los tejidos gruesos de tweed del estilo Dark Academia o el blanco puro del Clean Minimal favorecerán a tu rostro y a tus tonos naturales.
+Si alguna vez has buscado «cuál es mi estética», es muy probable que hayas hecho algún test en internet. La mayoría hace unas 20 preguntas (como tu película favorita, estación del año preferida o ciudad soñada) y al final te da una etiqueta. Eso dice mucho sobre tus gustos, pero no te dice si los tejidos gruesos de tweed del estilo Dark Academia o el blanco puro del Clean Minimal favorecerán a tu rostro y a tus tonos naturales.
 
-Esa segunda parte tiene que ver con la **armonía**, y es la razón por la que dos personas pueden llevar exactamente la misma estética y que una se vea impecable y natural mientras la otra parece disfrazada. Esta guía abarca ambas mitades: diez estéticas atemporales y cómo tus características cromáticas deciden qué versiones funcionan mejor en ti.
+Esa segunda parte tiene que ver con la **armonía**, y es la razón por la que dos personas pueden llevar exactamente la misma estética y que una se vea impecable y natural mientras la otra parece llevar un disfraz. Esta guía abarca ambas mitades: diez estéticas atemporales y cómo tus características cromáticas deciden qué versiones funcionan mejor en ti.
 
 ---
 
@@ -91,7 +91,7 @@ Para ver la lista completa de tonos según tu piel, consulta [los mejores colore
 
 ## Errores comunes al elegir una estética
 
-**1. Copiar la tendencia de pies a cabeza.** Llevar un conjunto completo calcado de la estética de otra persona puede hacerte sentir disfrazada. Toma solo dos o tres prendas clave.
+**1. Copiar la tendencia de pies a cabeza.** Llevar un conjunto completo calcado de la estética de otra persona puede hacerte parecer que llevas un disfraz. Toma solo dos o tres prendas clave.
 
 **2. Elegir según el tablero de inspiración y no según el espejo.** Un collage de fotos transmite una sensación, pero solo un espejo con luz natural te muestra cómo interactúan los colores con tu rostro.
 
@@ -139,8 +139,8 @@ Sí. Belle AI analiza tu selfie, selecciona las cuatro estéticas que más te fa
 
 ## Artículos relacionados
 
-- [Herramienta Estéticas de moda](/aesthetic-quiz) — Descubre las cuatro estéticas que más te favorecen aplicadas sobre tu propia foto
-- [¿Qué estación de color soy?](/blog/what-color-season-am-i) — Descubre primero tu colorimetría personal
-- [Tipos de personalidad de estilo explicados](/blog/style-personality-types-guide) — La otra mitad de tu estilo personal
-- [Ideas de conjuntos por temporada para tu estación de color](/blog/seasonal-outfit-ideas-color-season) — Convierte tu paleta de colores en conjuntos para cada época del año
-- [Cómo crear un armario cápsula para tu estación de color](/blog/capsule-wardrobe-color-season) — Construye tu armario ideal alrededor de tu estética
+- [Herramienta Estéticas de moda](/aesthetic-quiz) – Descubre las cuatro estéticas que más te favorecen aplicadas sobre tu propia foto
+- [¿Qué estación de color soy?](/blog/what-color-season-am-i) – Descubre primero tu colorimetría personal
+- [Tipos de personalidad de estilo explicados](/blog/style-personality-types-guide) – La otra mitad de tu estilo personal
+- [Ideas de conjuntos por temporada para tu estación de color](/blog/seasonal-outfit-ideas-color-season) – Convierte tu paleta de colores en conjuntos para cada época del año
+- [Cómo crear un armario cápsula para tu estación de color](/blog/capsule-wardrobe-color-season) – Construye tu armario ideal alrededor de tu estética

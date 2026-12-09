@@ -104,6 +104,6 @@ AI 不再遵循通用指南，而是为你量身定制妆容，考虑：
 
 ## 相关文章
 
-- [每个色彩季型的最佳妆容颜色：完整图表](/zh/blog/best-makeup-colors-color-season) — 按季型推荐唇、眼、腮红色
-- [如何找到最适合你肤色的完美红唇（2026 指南）](/zh/blog/perfect-red-lipstick-skin-tone) — 按底色匹配红色，适合晚宴妆容
-- [为什么你的粉底永远不对色：底色深度解析](/zh/blog/foundation-undertone-guide) — 为任何场合打造无瑕底妆
+- [各色彩季型最佳彩妆色号：完整对照表](/blog/best-makeup-colors-color-season)——按季型推荐唇、眼、腮红色
+- [如何找到最适合你肤色的红色口红（2026 指南）](/blog/perfect-red-lipstick-skin-tone)——按底色匹配红色，适合晚宴妆容
+- [为什么你的粉底永远不对色号：肤色底色深度解析](/blog/foundation-undertone-guide)——为任何场合打造无瑕底妆

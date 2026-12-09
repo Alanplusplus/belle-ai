@@ -2,12 +2,15 @@
 title: "各脸型最佳眉形完整指南"
 description: "了解鹅蛋脸、圆脸、方脸、心形脸和长脸分别适合哪种眉形。读懂脸型与眉形之间的比例关系，找到最衬你的眉毛。"
 date: "2026-09-17"
+updated: "2026-11-12"
 category: face_shape
 tags: ["脸型", "眉毛", "美妆", "穿搭指南", "化妆"]
 image: "/images/blog/best-eyebrow-shapes-face-shape.webp"
 ---
 
 ## 为什么眉毛比你想象的更重要
+
+**快速解答：** 最佳眉形遵循平衡原则：脸圆处加长、脸长处加宽、棱角多处加柔。鹅蛋脸适合柔和挑眉，圆脸适合高拱眉，方脸适合弧线眉，心形脸适合低圆拱眉，长脸适合平直横眉，菱形脸适合柔和弧形眉。
 
 如果你曾对着照片觉得哪里有点不对，却又说不上来——很可能问题出在眉毛上。眉毛位于面部上三分之一，正是视线最先落下的区域。它们框住双眼、定义表情，也悄悄为周围所有五官定下基调。
 
@@ -188,7 +191,7 @@ image: "/images/blog/best-eyebrow-shapes-face-shape.webp"
 
 ## 相关文章
 
-- [7种脸型适合的发型完整对照表](/zh/blog/face-shape-hairstyle-guide) — 完整脸型指南，含发型推荐
-- [如何根据脸型和个人色彩分析选眼镜：形状与颜色都要对](/zh/blog/glasses-face-shape-color-season) — 把脸型逻辑延伸到日常镜框
-- [各脸型最佳耳环款式指南——图文对照详解](/zh/blog/best-earring-styles-face-shape) — 基于同样比例原则的另一篇配饰指南
-- [色彩分析：完整指南](/zh/color-analysis) — 找到最适合你的颜色所需了解的一切
+- [7种脸型适合的发型完整对照表](/blog/face-shape-hairstyle-guide)——完整脸型指南，含发型推荐
+- [如何根据脸型和个人色彩分析选眼镜：形状与颜色都要对](/blog/glasses-face-shape-color-season)——把脸型逻辑延伸到日常镜框
+- [各脸型最佳耳环款式指南——图文对照详解](/blog/best-earring-styles-face-shape)——基于同样比例原则的另一篇配饰指南
+- [色彩分析：完整指南](/color-analysis)——找到最适合你的颜色所需了解的一切

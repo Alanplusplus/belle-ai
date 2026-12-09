@@ -104,6 +104,6 @@ Seleziona l'occasione, carica la foto e ottieni un look trucco completo personal
 
 ## Articoli correlati
 
-- [I migliori colori make-up per ogni stagione cromatica](/blog/best-makeup-colors-color-season) — Labbra, occhi e blush per stagione
-- [Il rosso rossetto perfetto per il tono della pelle](/blog/perfect-red-lipstick-skin-tone) — Abbina il rosso al sottotono per la sera
-- [Perché il fondotinta non combacia mai: guida al sottotono](/blog/foundation-undertone-guide) — Base impeccabile per ogni occasione
+- [Armocromia trucco: i migliori colori make-up per ogni stagione](/blog/best-makeup-colors-color-season) — Labbra, occhi e blush per stagione
+- [Rossetto rosso perfetto: come sceglierlo in base al sottotono](/blog/perfect-red-lipstick-skin-tone) — Abbina il rosso al sottotono per la sera
+- [Fondotinta e sottotono: perché la tua base non combacia mai](/blog/foundation-undertone-guide) — Base impeccabile per ogni occasione

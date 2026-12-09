@@ -181,5 +181,5 @@ Gli shopper online più costanti non si affidano alla vista perfetta. Si affidan
 
 - [Guardaroba capsula per la tua stagione cromatica](/blog/capsule-wardrobe-color-season) — Guardaroba versatile nella tua palette
 - [Migliori colori per sottotono caldo](/blog/best-colors-for-warm-undertones) — Raccomandazioni per chi ha sottotono caldo
-- [Autunno morbido vs Estate morbida](/blog/soft-autumn-vs-soft-summer) — Distingui stagioni simili
+- [Autunno morbido vs Estate morbida: come distinguerle](/blog/soft-autumn-vs-soft-summer) — Distingui stagioni simili
 - [Armocromia: guida completa](/color-analysis) — Tutto per trovare i tuoi migliori colori

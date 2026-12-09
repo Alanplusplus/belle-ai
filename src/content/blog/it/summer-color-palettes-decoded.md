@@ -10,7 +10,7 @@ faq:
   - q: "Come capire se sei Estate?"
     a: "Tipici segnali dell'Estate in armocromia: sottotono freddo (rosa o blu), basso-medio contrasto tra pelle, occhi e capelli, colorazione attenuata, occhi in toni freddi e capelli cenere senza riflessi dorati. Oro vicino al viso spesso stanca; argento e rosa polveroso ti illuminano. Per conferma, fai il test in [che stagione sei?](/blog/what-color-season-am-i) o prova i draping con tessuti freddi alla luce naturale."
   - q: "Qual è la differenza tra Estate fredda, chiara e morbida?"
-    a: "Tutte e tre hanno sottotono freddo e palette attenuate; cambiano profondità e intensità. Estate chiara (Light Summer) è la più chiara e delicata, al confine con la Primavera. Estate fredda è il Summer classico, più definito e leggermente più intenso (nel sistema a 12 stagioni coincide con True Summer e la variante Cool Summer). Estate morbida è la più grigia e sfumata, con contrasto minimo."
+    a: "Tutte e tre hanno sottotono freddo e palette attenuate; cambiano profondità e intensità. Estate chiara (Light Summer) è la più chiara e delicata, al confine con la Primavera. Estate fredda è il Summer classico, più definito e leggermente più intenso (nel sistema a 12 stagioni coincide con la variante Cool Summer). Estate morbida è la più grigia e sfumata, con contrasto minimo."
   - q: "Quali colori stanno bene all'Estate?"
     a: "All'Estate stanno blu polveroso, lavanda, rosa antico, malva, verde salvia, teal attenuato e grigi freddi. Evita arancio, pesca calda, cammello, senape, nero puro e bianco avorio caldo: spesso stancano o spengono l'incarnato. Il tono esatto dipende dalla sottostagione: chiara tollera pastelli leggeri, fredda tollera toni medi intensi freddi, morbida tollera solo versioni polverose."
   - q: "Estate o Primavera: come distinguerle?"
@@ -94,7 +94,7 @@ Palette completa: [Palette Estate chiara](/color-palette/light-summer).
 
 ### Estate fredda
 
-**Estate fredda** è il cuore della stagione: fredda, equilibrata, con toni **polverosi ma leggibili**. Nel sistema internazionale a 12 stagioni questa fascia corrisponde soprattutto al **True Summer** (Summer puro) e alla **Cool Summer** più ghiacciata: entrambe rientrano nell'Estate fredda italiana, con la variante più chiara-cristallina che tollera blu e bacche un filo più intensi.
+**Estate fredda** è il cuore della stagione: fredda, equilibrata, con toni **polverosi ma leggibili**. Nel sistema internazionale a 12 stagioni questa fascia corrisponde soprattutto alla True Summer e alla **Cool Summer** più ghiacciata: entrambe rientrano nell'Estate fredda italiana, con la variante più chiara-cristallina che tollera blu e bacche un filo più intensi.
 
 **Come riconoscerla**
 
@@ -238,7 +238,7 @@ Tipici segnali dell'Estate in armocromia: sottotono freddo (rosa o blu), basso-m
 
 ### Qual è la differenza tra Estate fredda, chiara e morbida?
 
-Tutte e tre hanno sottotono freddo e palette attenuate; cambiano profondità e intensità. Estate chiara (Light Summer) è la più chiara e delicata, al confine con la Primavera. Estate fredda è il Summer classico, più definito e leggermente più intenso (nel sistema a 12 stagioni coincide con True Summer e la variante Cool Summer). Estate morbida è la più grigia e sfumata, con contrasto minimo.
+Tutte e tre hanno sottotono freddo e palette attenuate; cambiano profondità e intensità. Estate chiara (Light Summer) è la più chiara e delicata, al confine con la Primavera. Estate fredda è il Summer classico, più definito e leggermente più intenso (nel sistema a 12 stagioni coincide con la variante Cool Summer). Estate morbida è la più grigia e sfumata, con contrasto minimo.
 
 ### Quali colori stanno bene all'Estate?
 
@@ -254,13 +254,13 @@ Entrambe sono «morbide» (bassa intensità), ma il sottotono diverge: Autunno m
 
 ## Articoli correlati
 
-- [Armocromia: che stagione sei?](/blog/what-color-season-am-i) — test rapido e guida alle quattro stagioni
-- [Palette Estate chiara](/color-palette/light-summer) — colori, trucco e outfit
-- [Palette Estate fredda](/color-palette/cool-summer) — palette completa Cool/True Summer
-- [Palette Estate morbida](/color-palette/soft-summer) — guida Soft Summer
-- [Armocromia Primavera: sottostagioni e palette](/blog/spring-color-palettes-decoded) — la stagione calda «vicina» all'Estate chiara
-- [Armocromia Autunno: colori e sottostagioni](/blog/autumn-color-palettes-decoded) — confronto utile con Estate morbida
-- [Armocromia Inverno: palette e sottostagioni](/blog/winter-color-palettes-decoded) — il polo freddo ad alto contrasto
-- [Guida all'armocromia](/blog/personal-color-analysis-guide) — sistema delle 12 stagioni spiegato
-- [Autunno morbido vs Estate morbida](/blog/soft-autumn-vs-soft-summer) — differenze passo passo
-- [Sottotono freddo: Estate o Inverno?](/blog/cool-undertone-summer-or-winter) — quando il freddo non basta a decidere
+- [Armocromia: che stagione sei?](/blog/what-color-season-am-i) — Test rapido e guida alle quattro stagioni
+- [Palette Estate chiara](/color-palette/light-summer) — Colori, trucco e outfit
+- [Palette Estate fredda](/color-palette/cool-summer) — Palette completa Cool/True Summer
+- [Palette Estate morbida](/color-palette/soft-summer) — Guida Soft Summer
+- [Armocromia Primavera: sottostagioni e palette](/blog/spring-color-palettes-decoded) — La stagione calda «vicina» all'Estate chiara
+- [Armocromia Autunno: colori e sottostagioni](/blog/autumn-color-palettes-decoded) — Confronto utile con Estate morbida
+- [Armocromia Inverno: palette e sottostagioni](/blog/winter-color-palettes-decoded) — Il polo freddo ad alto contrasto
+- [Guida all'armocromia](/blog/personal-color-analysis-guide) — Sistema delle 12 stagioni spiegato
+- [Autunno morbido vs Estate morbida](/blog/soft-autumn-vs-soft-summer) — Differenze passo passo
+- [Sottotono freddo: Estate o Inverno?](/blog/cool-undertone-summer-or-winter) — Quando il freddo non basta a decidere

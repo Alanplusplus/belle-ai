@@ -47,7 +47,7 @@ image: "/images/blog/color-analysis-friend-group-experiment.webp"
 
 **2. 先轮流说结果——暂不争论**
 
-每人报一下自己的季型。听听整体 pattern（例如偏暖多还是冷暖混杂、浅深差异）。此阶段不必纠正谁对谁错，先建立共同基准。
+每人报一下自己的季型。听听整体规律（例如偏暖多还是冷暖混杂、浅深差异）。此阶段不必纠正谁对谁错，先建立共同基准。
 
 **3. 一起做快速色布验证**
 
@@ -155,7 +155,7 @@ image: "/images/blog/color-analysis-friend-group-experiment.webp"
 
 ## 相关文章
 
-- [30 天只穿季型色挑战：一份可照做的计划](/zh/blog/wearing-season-colors-30-days) — 一份连续 30 天只穿季型色、按周推进的计划
-- [如何根据你的色彩季节打造胶囊衣橱（分步指南）](/zh/blog/capsule-wardrobe-color-season) — 用季型颜色打造实用衣橱
-- [个人色彩分析背后的科学：它究竟是如何运作的](/zh/blog/science-behind-personal-color-analysis) — 让这一切成立的色彩科学
-- [色彩分析：完全指南](/zh/color-analysis) — 找到最适合你的颜色所需的一切
+- [30 天只穿季型色挑战：一份可照做的计划](/blog/wearing-season-colors-30-days)——一份连续 30 天只穿季型色、按周推进的计划
+- [如何根据你的色彩季节打造胶囊衣橱（分步指南）](/blog/capsule-wardrobe-color-season)——用季型颜色打造实用衣橱
+- [个人色彩分析背后的科学：它究竟是如何运作的](/blog/science-behind-personal-color-analysis)——让这一切成立的色彩科学
+- [色彩分析：完全指南](/color-analysis)——找到最适合你的颜色所需的一切

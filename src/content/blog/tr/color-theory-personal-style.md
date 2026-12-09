@@ -10,13 +10,13 @@ image: "/images/blog/color-theory-personal-style.webp"
 
 Ortaokul sanat dersindeki renk çarkını hatırlıyor musunuz? Ana renkler, ara renkler, belki "tamamlayıcı" diye geçiştirilip sonra parmak boyasına dönüş?
 
-Meğer o basit dairesel şema var olan en güçlü stil araçlarından biriymiş — ve moda dünyasında neredeyse hiç kimse bunu doğru anlatmıyor.
+Meğer o basit dairesel şema var olan en güçlü stil araçlarından biriymiş; ve moda dünyasında neredeyse hiç kimse bunu doğru anlatmıyor.
 
 Profesyonel stilistler, iç mimarlar ve marka danışmanları her gün renk teorisini kullanır. Bir tabloyu uyumlu veya bir logoyu güvenilir gösteren aynı ilkeler, bazı kombinasyonların neden zahmetsizce şık göründüğünü, diğerlerinin ise parçalar ne kadar pahalı olursa olsun neden "tutmuyor" hissettirdiğini de belirler.
 
-Renk uyumunun tamamen sezgisel olduğunu — ya «hissiniz» vardır ya da yoktur — sanmak kolaydır. Ama arkasında gerçek bir teori vardır; temelleri öğrenince her şey oturur. Kurallar var. Öğrenilebilir. Ve işe yarıyor.
+Renk uyumunun tamamen sezgisel olduğunu; ya «hissiniz» vardır ya da yoktur; sanmak kolaydır. Ama arkasında gerçek bir teori vardır; temelleri öğrenince her şey oturur. Kurallar var. Öğrenilebilir. Ve işe yarıyor.
 
-Bu yazıda kişisel stil için önemli temel renk teorisi kavramlarını anlatacağım — sanat diploması gerekmez.
+Bu yazıda kişisel stil için önemli temel renk teorisi kavramlarını anlatacağım; sanat diploması gerekmez.
 
 ---
 
@@ -26,13 +26,13 @@ Kombinlere geçmeden önce aynı dili konuşalım.
 
 Renk çarkı renkleri ilişkilerine göre düzenler. Stil için önemli üç renk özelliği vardır:
 
-**Hue (ton)** — gerçek renk ailesi (kırmızı, mavi, yeşil vb.)
+**Hue (ton)**; gerçek renk ailesi (kırmızı, mavi, yeşil vb.)
 
-**Value (değer)** — rengin ne kadar açık veya koyu olduğu (navy koyu değerli mavi; baby blue açık değerli mavi)
+**Value (değer):** rengin ne kadar açık veya koyu olduğu (navy koyu değerli mavi; baby blue açık değerli mavi)
 
-**Saturation (doygunluk)** — rengin ne kadar canlı veya soluk olduğu (parlak kiraz kırmızısı vs dusty rose — aynı ton ailesi, çok farklı doygunluk)
+**Saturation (doygunluk)**; rengin ne kadar canlı veya soluk olduğu (parlak kiraz kırmızısı vs dusty rose, yani aynı ton ailesi, çok farklı doygunluk)
 
-Çoğu stil tavsiyesi sadece hue'dan bahseder. "Maviyle turuncu giy." Ama value ve saturation asıl sihrin olduğu yer — ve çoğu kombinasyon hatasının kaynağı. Buna sonra döneceğiz.
+Çoğu stil tavsiyesi sadece hue'dan bahseder. "Maviyle turuncu giyin." Ama value ve saturation asıl sihrin olduğu yer, ama ve çoğu kombinasyon hatasının kaynağı. Buna sonra döneceğiz.
 
 ### Çarktaki 12 Renk
 
@@ -50,7 +50,7 @@ Gardırop renklerinizin çarkta nerede durduğunu anlamak, sanatçıların yüzy
 
 ## Stil İçin Gerçekten Önemli 5 Renk Uyumu
 
-Renk teorisi birkaç "harmony" türü tanımlar — görsel denge yaratan kombinasyonlar. İşte doğrudan kombinlere uyan beş tanesi.
+Renk teorisi birkaç "harmony" türü tanımlar: görsel denge yaratan kombinasyonlar. İşte doğrudan kombinlere uyan beş tanesi.
 
 ### 1. Tamamlayıcı Renkler (Complementary Colors)
 
@@ -65,11 +65,11 @@ Tamamlayıcı renkler renk çarkında tam karşı karşıyadır. Maksimum kontra
 
 **Kural:** Tamamlayıcı kombinler dinamik ve kendinden emin hissettirir. Renkler birbirinin enerjisini dengelediği için dikkat çekici ama kaotik değildir.
 
-**Tuzak:** Her iki rengi de tam doygunlukta eşit miktarda kullanmak. Bu kostüm, kombin değil. Bunun yerine bir rengi baskın yapın (70%+) diğerini vurgu (30% veya daha az). Ya da birini soluklaştırın — iki neon tona karşılık canlı mavi ile soluk, toprak turuncu eşleştirin.
+**Tuzak:** Her iki rengi de tam doygunlukta eşit miktarda kullanmak. Bu kostüm, kombin değil. Bunun yerine bir rengi baskın yapın (70%+) diğerini vurgu (30% veya daha az). Ya da birini soluklaştırın, çünkü iki neon tona karşılık canlı mavi ile soluk, toprak turuncu eşleştirin.
 
 ### 2. Analog Renkler (Analogous Colors)
 
-Analog renkler çarkta yan yanadır — genelde art arda üç renk.
+Analog renkler çarkta yan yanadır, genelde art arda üç renk.
 
 **Örnekler:** Mavi + Blue-Green + Yeşil. Veya Kırmızı + Red-Orange + Turuncu.
 
@@ -78,7 +78,7 @@ Analog renkler çarkta yan yanadır — genelde art arda üç renk.
 - Coral elbise ile şeftali aksesuarlar ve sıcak kırmızı ruj
 - Burgundy palto üzerine erik rengi kazak ve mauve atkı
 
-**Kural:** Analog kombinler uyumlu ve sofistike hissettirir. "Tonal dressing"in neden zahmetsizce zarif göründüğünün sebebi budur — göz renkler arasında sarsıcı sıçramalar olmadan akıcı geçer.
+**Kural:** Analog kombinler uyumlu ve sofistike hissettirir. "Tonal dressing"in neden zahmetsizce zarif göründüğünün sebebi budur; göz renkler arasında sarsıcı sıçramalar olmadan akıcı geçer.
 
 **Tuzak:** Yeterli value veya saturation farkı olmadan analog kombinler düz görünebilir. Üç rengin sadece hue'da değil, açıklık veya parlaklıkta farklı olduğundan emin olun. Koyu navy, orta teal ve açık mint hepsi blue-green ailesinde ama value contrast ile derinlik yaratır.
 
@@ -90,12 +90,12 @@ Triadic renkler çarkta eşkenar üçgen oluşturur. Üç renk, eşit aralıklı
 
 **Modada nasıl işler:**
 - Kırmızı elbise, mavi ayakkabı ve sarı clutch (cesur, ama doygunluk kontrol edildiğinde işe yarar)
-- Hardal hırka, zeytin pantolon ve erik çanta (soluk versiyon — aynı triad, çok daha giyilebilir)
+- Hardal hırka, zeytin pantolon ve erik çanta (soluk versiyon; aynı triad, çok daha giyilebilir)
 - Coral üst, turkuaz küpe ve lavender etek (bahar versiyonu)
 
 **Kural:** Triadic kombinasyonlar canlı ve dengeli hissettirir. Bir renk baskın, diğer ikisi destekleyici olduğunda en iyi çalışır.
 
-**Tuzak:** Üçü de eşit parlak, eşit doygun triadic renk bunaltıcıdır. Bir rengi doygun seçin diğer ikisini soluklaştırın — veya üçünü de yumuşak, daha editorial bir görünüm için soluklaştırın.
+**Tuzak:** Üçü de eşit parlak, eşit doygun triadic renk bunaltıcıdır. Bir rengi doygun seçin diğer ikisini soluklaştırın; veya üçünü de yumuşak, daha editorial bir görünüm için soluklaştırın.
 
 ### 4. Split-Complementary (Tamamlayıcının Daha Yumuşak Versiyonu)
 
@@ -121,7 +121,7 @@ Aynı renk ailesi, farklı açıklık ve doygunluk seviyeleri. Bu "tonal dressin
 
 **Kural:** Monokromatik kombinler gerçekte olduklarından daha pahalı ve derli toplu görünür. Vücudu uzatır (silueti bölen renk blokları yok) ve her zaman kasıtlı okunur.
 
-**Tuzak:** Her yerde aynı value. Üst, alt ve aksesuarlar tam aynı ton ise boya numunesi gibi görünürsünüz. Görsel derinlik için gradient oluşturun — altta koyu, üstte açık veya tersi.
+**Tuzak:** Her yerde aynı value. Üst, alt ve aksesuarlar tam aynı ton ise boya numunesi gibi görünürsünüz. Görsel derinlik için gradient oluşturun, yani altta koyu, üstte açık veya tersi.
 
 ---
 
@@ -139,17 +139,17 @@ Value, hue'dan bağımsız olarak rengin ne kadar açık veya koyu olduğudur. G
 
 - **Yüksek value contrast:** Beyaz gömlek koyu navy pantolonla. Siyah elbise krem aksesuarlarla. Net ve belirgin okunur.
 - **Düşük value contrast:** Orta gri kazak orta mavi pantolonla. Deve tüyü palto zeytin pantolonla. Yumuşak ve sofistike okunur.
-- **Orta value contrast:** Çoğu insanın doğal olarak yöneldiği tatlı nokta — ama nedenini anlamaya değer.
+- **Orta value contrast:** Çoğu insanın doğal olarak yöneldiği tatlı nokta, ama nedenini anlamaya değer.
 
 ### Value Contrast ve Kişisel Renklendirmeniz
 
 Renk teorisi kişisel renk analiziyle burada buluşur: **doğal renklendirmenizin doğuştan bir value contrast seviyesi vardır.**
 
-- **Yüksek kontrast:** Koyu saç + açık ten + canlı gözler (örnek: Deep Winter, Bright Winter). Yüksek value contrast kombinlerde en iyi görünürsünüz — koyu koyular ve açık açıklar.
-- **Düşük kontrast:** Saç, ten ve gözler benzer açıklık aralığında (örnek: Soft Summer, Soft Autumn). Düşük value contrast kombinlerde en iyi — tonal, soluk, sarsıcı sıçrama yok.
+- **Yüksek kontrast:** Koyu saç + açık ten + canlı gözler; örnek olarak Derin Kış (Deep Winter) veya Parlak Kış (Bright Winter). Yüksek value contrast kombinlerde en iyi görünürsünüz: koyu koyular ve açık açıklar.
+- **Düşük kontrast:** Saç, ten ve gözler benzer açıklık aralığında; örnek olarak Yumuşak Yaz (Soft Summer) veya Yumuşak Sonbahar (Soft Autumn). Düşük value contrast kombinlerde en iyi: tonal, soluk, sarsıcı sıçrama yok.
 - **Orta kontrast:** Çoğu insan burada. Saç, ten ve göz açıklığı arasında orta fark. Kombinlerde orta value contrast en iyi çalışır.
 
-Bu yüzden biri "doğru" renk mevsimi paletini giyse bile tuhaf görünebilir — kombindeki value contrast kişisel kontrast seviyenize uymuyorsa, her renk palete ait olsa bile bir şeyler yanlış hissettirir.
+Bu yüzden biri "doğru" renk mevsimi paletini giyse bile tuhaf görünebilir, ama kombindeki value contrast kişisel kontrast seviyenize uymuyorsa, her renk palete ait olsa bile bir şeyler yanlış hissettirir.
 
 ---
 
@@ -157,9 +157,9 @@ Bu yüzden biri "doğru" renk mevsimi paletini giyse bile tuhaf görünebilir �
 
 Value açık vs koyu ise, saturation canlı vs soluk. Ve en az o kadar önemli.
 
-**Yüksek saturation** saf, canlı renk demek — ekrandan fırlayan türden. İtfaiye kırmızısı. Elektrik mavisi. Kelly yeşili.
+**Yüksek saturation** saf, canlı renk demek: ekrandan fırlayan türden. İtfaiye kırmızısı. Elektrik mavisi. Kelly yeşili.
 
-**Düşük saturation** soluk, "tozlu" renk demek — biraz gri karışmış gibi. Dusty rose. Adaçayı yeşili. Çelik mavisi.
+**Düşük saturation** soluk, "tozlu" renk demek, çünkü biraz gri karışmış gibi. Dusty rose. Adaçayı yeşili. Çelik mavisi.
 
 ### Saturation Eşleştirme Kuralı
 
@@ -167,21 +167,21 @@ Kombininizin saturation seviyesi içsel olarak tutarlı olmalı. Aynı kombinde 
 
 **İşe yarar:** Parlak coral üst + canlı turkuaz küpe (ikisi de yüksek saturation)
 **İşe yarar:** Dusty rose kazak + soluk adaçayı pantolon (ikisi de düşük saturation)
-**İşe yaramaz:** Neon sarı çanta + soluk mauve palto (saturation uyumsuzluğu — biri "yeni" diğeri "soluk" görünür)
+**İşe yaramaz:** Neon sarı çanta + soluk mauve palto (saturation uyumsuzluğu, biri "yeni" diğeri "soluk" görünür)
 
-Bu birçok "bu kombin neden tutmuyor bilmiyorum" durumunu açıklar. Her şey doğru hue, doğru value olabilir — ama bir parça canlı diğeri soluksa birbirleriyle savaşır.
+Bu birçok "bu kombin neden tutmuyor bilmiyorum" durumunu açıklar. Her şey doğru hue, doğru value olabilir; ama bir parça canlı diğeri soluksa birbirleriyle savaşır.
 
 ### Saturation ve Renk Mevsiminiz
 
 Bu doğrudan kişisel renk analizine bağlanır:
 
-- **Bright/Clear mevsimler** (Bright Spring, Bright Winter) → yüksek saturation kombinler
-- **Muted/Soft mevsimler** (Soft Summer, Soft Autumn) → düşük saturation kombinler
-- **Pure/True mevsimler** (True Spring, True Summer, True Autumn, True Winter) → orta-yüksek saturation
-- **Light mevsimler** (Light Spring, Light Summer) → orta saturation, daha açık value
-- **Deep/Dark mevsimler** (Deep Autumn, Deep Winter) → orta saturation, daha koyu value
+- **Parlak/berrak mevsimler** (Parlak İlkbahar, Parlak Kış) → yüksek saturation kombinler
+- **Soluk/yumuşak mevsimler** (Yumuşak Yaz, Yumuşak Sonbahar) → düşük saturation kombinler
+- **Saf/gerçek mevsimler** (Gerçek İlkbahar, Gerçek Yaz, Gerçek Sonbahar, Gerçek Kış) → orta-yüksek saturation
+- **Açık mevsimler** (Açık İlkbahar, Açık Yaz) → orta saturation, daha açık value
+- **Derin/koyu mevsimler** (Derin Sonbahar, Derin Kış) → orta saturation, daha koyu value
 
-Kombininizin value contrast VE saturation seviyesini kişisel renklendirmenize eşleştirdiğinizde, insanların kıyafetlerinizden önce *SİZİ* fark ettiği "vay, bugün harika görünüyorsun" etkisini alırsınız.
+Kombininizin value contrast VE saturation seviyesini kişisel renklendirmenize eşleştirdiğinizde, insanların kıyafetlerinizden önce *SİZİ* fark ettiği "vay, bugün harika görünüyorsunuz" etkisini alırsınız.
 
 ---
 
@@ -189,16 +189,16 @@ Kombininizin value contrast VE saturation seviyesini kişisel renklendirmenize e
 
 Teoriyi pratiğe dökelim. İşte hazır formüller:
 
-### "Safe Bold" Formülü
+### «Güvenli Cesur» Formülü
 
 **Bir doygun renk + kontrast seviyenize uyan iki nötr.**
 
-Bright Winter için: Canlı kırmızı elbise + siyah topuklu + beyaz çanta
-Soft Autumn için: Terracotta üst + taupe pantolon + sıcak bej çanta
+Parlak Kış için: Canlı kırmızı elbise + siyah topuklu + beyaz çanta
+Yumuşak Sonbahar için: Terracotta üst + taupe pantolon + sıcak bej çanta
 
 Tek cesur renk nötrlerle sabitlendiğinde görsel denge her zaman sağlanır.
 
-### "Artistic" Formülü
+### «Sanatsal» Formülü
 
 **Value varyasyonlu analog renkler.**
 
@@ -206,7 +206,7 @@ Tek cesur renk nötrlerle sabitlendiğinde görsel denge her zaman sağlanır.
 
 Örnek: Koyu orman yeşili palto + orta teal kazak + açık adaçayı atkı. Hepsi çarkta komşu, farklı value, zahmetsiz editorial.
 
-### "Statement" Formülü
+### «Dikkat Çeken» Formülü
 
 **Farklı doygunlukta tamamlayıcı renkler.**
 
@@ -214,7 +214,7 @@ Tek cesur renk nötrlerle sabitlendiğinde görsel denge her zaman sağlanır.
 
 Örnek: Soluk navy kombin + çanta veya atkıda tek yanmış turuncu vurgu. Tamamlayıcı kontrast enerji yaratır, doygunluk farkı giyilebilir tutar.
 
-### "Power" Formülü
+### «Güç» Formülü
 
 **Tek "yanlış" vurgulu monokromatik.**
 
@@ -226,9 +226,9 @@ Tek cesur renk nötrlerle sabitlendiğinde görsel denge her zaman sağlanır.
 
 ## Teknoloji Bunu Zahmetsiz Kılar
 
-Dürüst gerçek: Bu ilkeleri kullanmak için renk çarkı konumlarını ezberlemenize gerek yok. Gözünüz bu uyumların çoğunu bilinçsizce zaten sezer — bazı kombinasyonların neden "doğru hissettirdiğinin" sebebi bu.
+Dürüst gerçek: Bu ilkeleri kullanmak için renk çarkı konumlarını ezberlemenize gerek yok. Gözünüz bu uyumların çoğunu bilinçsizce zaten sezer; bazı kombinasyonların neden "doğru hissettirdiğinin" sebebi bu.
 
-Ama bir başlangıç noktası mı istiyorsunuz? Yapay zeka araçları artık kişisel renklendirmenizi analiz edip olası bir paletten renk kombinasyonları önerebiliyor. [AI renk analizi](/) gibi bir araç mevsiminizi, kontrast seviyenizi ve en iyi renk ailelerinizi yaklaşık 60 saniyede önerebilir — önce hangi uyumları ve doygunluk seviyelerini denemeniz gerektiğini bulmanın iyi bir yolu.
+Ama bir başlangıç noktası mı istiyorsunuz? Yapay zeka araçları artık kişisel renklendirmenizi analiz edip olası bir paletten renk kombinasyonları önerebiliyor. [Yapay zeka renk analizi](/) gibi bir araç mevsiminizi, kontrast seviyenizi ve en iyi renk ailelerinizi yaklaşık 60 saniyede önerebilir; önce hangi uyumları ve doygunluk seviyelerini denemeniz gerektiğini bulmanın iyi bir yolu.
 
 Cilt alt tonunuzu, göz renginizi ve doğal kontrast seviyenizi de bilen kişisel bir renk teorisi öğretmeniniz varmış gibi.
 
@@ -240,23 +240,23 @@ Cilt alt tonunuzu, göz renginizi ve doğal kontrast seviyenizi de bilen kişise
 Eşleştirmek her şeyin aynı renk olması demek. Koordine etmek renklerin kasıtlı bir ilişkisi olması demek. Navy kombin navy çanta, navy ayakkabı ve navy atkıyla "eşleşmiş". Navy kombin cognac bot ve krem atkıyla "koordine". Koordine neredeyse her zaman daha iyidir.
 
 **Hata 2: Uyum içinde alt tonu görmezden gelmek**
-Mavi ve turuncu tamamlayıcı — ama soğuk mavi sıcak turuncuyla, soğuk mavi soğuk eğilimli rust ile veya sıcak mavi (teal) sıcak turuncuyla kadar iyi çalışmaz. Her rengin içindeki alt ton önemlidir.
+Mavi ve turuncu tamamlayıcı, yani ama soğuk mavi sıcak turuncuyla, soğuk mavi soğuk eğilimli rust ile veya sıcak mavi (teal) sıcak turuncuyla kadar iyi çalışmaz. Her rengin içindeki alt ton önemlidir.
 
 **Hata 3: Siyahı "nötr" saymak**
-Renk teorisinde siyah nötr değildir — hue bilgisi olmayan yüksek değerli koyu renktir. Sıcak tonlu insanlar için yüze yakın siyah sert görünebilir. Koyu kahve veya charcoal sıcak mevsimler için "koyu nötr" olarak genelde daha iyi çalışır.
+Renk teorisinde siyah nötr değildir, ama hue bilgisi olmayan yüksek değerli koyu renktir. Sıcak tonlu insanlar için yüze yakın siyah sert görünebilir. Koyu kahve veya charcoal sıcak mevsimler için "koyu nötr" olarak genelde daha iyi çalışır.
 
 **Hata 4: Trendler için ilkeleri terk etmek**
-Neon yeşil + hot pink trend olabilir. Ama düşük kontrastlı Soft Summer iseniz o kombin sizi "giyer". Trendleri ilkelerinize uyarlayın, tersi değil.
+Neon yeşil + sıcak pembe trend olabilir. Ama düşük kontrastlı Yumuşak Yaz iseniz o kombin sizi «giyer». Trendleri ilkelerinize uyarlayın, tersi değil.
 
 ---
 
 ## Önemli Çıkarımlar
 
-- Renk çarkı sadece sanat dersi için değil — complementary, analogous, triadic, split-complementary ve monochromatic uyumların hepsi doğrudan kombinlere uyar
-- **Value contrast** (açık vs koyu) belirli renklerden daha önemli — kombininizin value contrast'ını doğal kişisel kontrast seviyenize eşleştirin
-- **Saturation tutarlılığı** birçok kombinin "tutmamasının" göz ardı edilen sebebidir — canlı ve soluk parçaları dikkatsizce karıştırmayın
-- Dört kombin formülünü (Safe Bold, Artistic, Statement, Power) başlangıç noktası olarak kullanın ve renk mevsiminize göre ayarlayın
-- Çarkı ezberlemenize gerek yok — yapay zeka renk analizi araçları gerçek özelliklerinize göre önce denemeniz gereken uyumları önerebilir
+- Renk çarkı sadece sanat dersi için değil: complementary, analogous, triadic, split-complementary ve monochromatic uyumların hepsi doğrudan kombinlere uyar
+- **Value contrast** (açık vs koyu) belirli renklerden daha önemli, çünkü kombininizin value contrast'ını doğal kişisel kontrast seviyenize eşleştirin
+- **Saturation tutarlılığı** birçok kombinin "tutmamasının" göz ardı edilen sebebidir, canlı ve soluk parçaları dikkatsizce karıştırmayın
+- Dört kombin formülünü (Güvenli Cesur, Sanatsal, Dikkat Çeken, Güç) başlangıç noktası olarak kullanın ve renk mevsiminize göre ayarlayın
+- Çarkı ezberlemenize gerek yok; yapay zeka renk analizi araçları gerçek özelliklerinize göre önce denemeniz gereken uyumları önerebilir
 
 Renk teorisi bir kez gördüğünüzde artık görmemenin imkansız olduğu şeylerdendir. Belirli vitrinlerin neden gözünüze çarptığını, bazı Instagram akışlarının neden zahmetsizce uyumlu hissettirdiğini ve bazı insanların neden her zaman "derli toplu" göründüğünü fark etmeye başlayacaksınız.
 
@@ -266,7 +266,7 @@ Renk çarkı yüzyıllardır var. Gardırobunuzun yetişme zamanı geldi.
 
 ## İlgili Makaleler
 
-- [Kişisel Renk Analizinin Arkasındaki Bilim: Gerçekte Nasıl Çalışır](/tr/blog/science-behind-personal-color-analysis) — Belirli renklerin belirli insanları neden güzelleştirdiğinin optik bilimi
-- [Renk Mevsimize Göre Kapsül Gardırop Nasıl Oluşturulur (Adım Adım Rehber)](/tr/blog/capsule-wardrobe-color-season) — Renk teorisini küratörlü bir gardıropla hayata geçirin
-- [Yumuşak Sonbahar vs Yumuşak Yaz: En Sık Karıştırılan Renk Mevsimleri](/tr/blog/soft-autumn-vs-soft-summer) — Saturation'ın ayırt edici olduğu iki mevsime derin bakış
-- [Renk Analizi: Kapsamlı Rehber](/tr/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Kişisel Renk Analizinin Arkasındaki Bilim: Gerçekte Nasıl Çalışır](/blog/science-behind-personal-color-analysis) – Belirli renklerin belirli insanları neden güzelleştirdiğinin optik bilimi
+- [Renk Mevsimize Göre Kapsül Gardırop Nasıl Oluşturulur (Adım Adım Rehber)](/blog/capsule-wardrobe-color-season) – Renk teorisini küratörlü bir gardıropla hayata geçirin
+- [Yumuşak Sonbahar vs Yumuşak Yaz: En Sık Karıştırılan Renk Mevsimleri](/blog/soft-autumn-vs-soft-summer) – Saturation'ın ayırt edici olduğu iki mevsime derin bakış
+- [Renk Analizi: Kapsamlı Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey

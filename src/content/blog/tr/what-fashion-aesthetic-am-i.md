@@ -107,7 +107,7 @@ Alt tona göre renk tonlarının tam listesi için [sıcak alt tonlar için en i
 
 Bir test size neyi sevdiğinizi söyleyebilir. Belle AI [Moda Estetiği](/aesthetic-quiz) aracı ise size neyin yakıştığını gösterir. Doldurmanız gereken bir anket olmadan sadece bir selfie yükleyin; araç size en çok yakışan dört estetiği seçsin ve her birini kendi renk paletinizden oluşturulan tam bir kombin olarak üzerinizde göstersin.
 
-Yazılı sonuç ücretsizdir. Dörtlü setin tamamı için sonuç fotoğrafları 1 credit tutarındadır ve ilk fotoğrafınız ücretsizdir. Bir estetikten tam bir gardıroba geçmek isterseniz, bir sonraki adımda [Mevsimlik Kombinler](/seasonal-outfits) aracını deneyin. Her yapay zeka renk aracında olduğu gibi, sonuç görsel bir değerlendirmedir; bu nedenle bunu aynada gördüğünüzle karşılaştırın.
+Yazılı sonuç ücretsizdir. Dörtlü setin tamamı için sonuç fotoğrafları 1 kredi tutarındadır ve ilk fotoğrafınız ücretsizdir. Bir estetikten tam bir gardıroba geçmek isterseniz, bir sonraki adımda [Mevsimlik Kombinler](/seasonal-outfits) aracını deneyin. Her yapay zeka renk aracında olduğu gibi, sonuç görsel bir değerlendirmedir; bu nedenle bunu aynada gördüğünüzle karşılaştırın.
 
 ---
 
@@ -139,8 +139,8 @@ Evet. Belle AI bir selfie'yi analiz eder, size en çok yakışan dört estetiği
 
 ## İlgili Yazılar
 
-- [Moda Estetiği aracı](/aesthetic-quiz) — Size yakışan dört estetiği kendi fotoğrafınız üzerinde kombinlenmiş olarak görün
-- [Benim Renk Mevsimim Ne?](/blog/what-color-season-am-i) — Önce kendi renk özelliklerinizi bulun
-- [Stil Kişiliği Tipleri Açıklandı](/blog/style-personality-types-guide) — Kişisel stilinizin diğer yarısı
-- [Renk Mevsiminize Uygun Mevsimlik Kombin Fikirleri](/blog/seasonal-outfit-ideas-color-season) — Paletinizi her mevsim için kombinlere dönüştürün
-- [Renk Mevsiminize Uygun Kapsül Gardırop Nasıl Oluşturulur?](/blog/capsule-wardrobe-color-season) — Gardırobunuzu kendi estetiğinizin etrafında kurun
+- [Moda Estetiği aracı](/aesthetic-quiz) – Size yakışan dört estetiği kendi fotoğrafınız üzerinde kombinlenmiş olarak görün
+- [Benim Renk Mevsimim Ne?](/blog/what-color-season-am-i) – Önce kendi renk özelliklerinizi bulun
+- [Stil Kişiliği Tipleri Açıklandı](/blog/style-personality-types-guide) – Kişisel stilinizin diğer yarısı
+- [Renk Mevsiminize Uygun Mevsimlik Kombin Fikirleri](/blog/seasonal-outfit-ideas-color-season) – Paletinizi her mevsim için kombinlere dönüştürün
+- [Renk Mevsiminize Uygun Kapsül Gardırop Nasıl Oluşturulur?](/blog/capsule-wardrobe-color-season) – Gardırobunuzu kendi estetiğinizin etrafında kurun

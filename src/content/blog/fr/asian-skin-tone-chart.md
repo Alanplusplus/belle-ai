@@ -11,7 +11,7 @@ faq:
   - q: "La peau asiatique est-elle toujours jaune ou à sous-ton chaud ?"
     a: "Non. Une surface qui paraît jaune est fréquente, mais cela ne prouve pas un sous-ton chaud. La peau peut être à sous-ton froid (rosé), neutre, chaud (doré) ou olive : vérifiez avec le test du papier blanc et l'or face à l'argent plutôt que de présumer."
   - q: "Comment s'appellent les couleurs de teint dans un nuancier asiatique ?"
-    a: "Il n'existe pas de nomenclature universelle : chaque marque de beauté utilise ses propres noms, et des termes comme « ivoire » ou « beige » varient d'une marque à l'autre. Ce nuancier emploie des noms descriptifs — Porcelaine rosée, Beige naturel, Caramel profond — avec des codes hex uniquement à titre indicatif."
+    a: "Il n'existe pas de nomenclature universelle : chaque marque de beauté utilise ses propres noms, et des termes comme « ivoire » ou « beige » varient d'une marque à l'autre. Ce nuancier emploie des noms descriptifs (Porcelaine rosée, Beige naturel, Caramel profond) avec des codes hex uniquement à titre indicatif."
   - q: "Comment trouver ma teinte sur le nuancier des peaux asiatiques ?"
     a: "Travaillez à la lumière du jour douce, le visage nu. D'abord situez votre profondeur en regardant la mâchoire et l'avant-bras intérieur, puis cernez le sous-ton avec le papier blanc et l'or face à l'argent. Si les résultats se contredisent, votre sous-ton est probablement neutre ou olive."
   - q: "Que signifie un teint moyen sur le nuancier des teints asiatiques ?"
@@ -41,7 +41,7 @@ Deux personnes peuvent partager la même profondeur avec des sous-tons différen
 
 L'olive a sa propre colonne dans le nuancier parce qu'on la manque le plus souvent. Elle peut se superposer à n'importe quel sous-ton de base, mais se comporte assez différemment pour mériter une ligne à part.
 
-La profondeur et le sous-ton comptent aussi parmi les quatre critères d'une [analyse colorimétrique en 12 saisons](/color-analysis). Les deux autres sont le contraste (écart entre peau, cheveux et yeux) et l'intensité (couleurs douces ou vives). Ce nuancier ne couvre que les deux premiers : il affine la lecture sans donner une saison complète.
+La profondeur et le sous-ton comptent aussi parmi les quatre critères d'une [colorimétrie en 12 saisons](/color-analysis). Les deux autres sont le contraste (écart entre peau, cheveux et yeux) et l'intensité (couleurs douces ou vives). Ce nuancier ne couvre que les deux premiers : il affine la lecture sans donner une saison complète.
 
 ---
 
@@ -128,9 +128,9 @@ L'olive mérite un coup d'œil attentif : c'est le sous-ton le plus souvent conf
 
 Votre case dans le nuancier donne profondeur et sous-ton, soit environ la moitié de ce qu'il faut pour une saison. Une saison complète dépend aussi du contraste et de l'intensité : deux personnes dans la même case peuvent atterrir dans des saisons différentes.
 
-L'analyse saisonnière est bien ancrée en Asie de l'Est, où on parle de 퍼스널컬러 en Corée et de パーソナルカラー au Japon. Notre article sur l'[analyse de couleur personnelle coréenne](/blog/korean-personal-color-analysis) explique comment ces systèmes fonctionnent et comment ils se comparent aux 12 saisons.
+L'analyse saisonnière est bien ancrée en Asie de l'Est, où on parle de 퍼스널컬러 en Corée et de パーソナルカラー au Japon. Notre article sur la [colorimétrie personnelle coréenne](/blog/korean-personal-color-analysis) explique comment ces systèmes fonctionnent et comment ils se comparent aux 12 saisons.
 
-Si vous voulez des couleurs à tester une fois le sous-ton identifié, la page [analyse colorimétrique pour peaux asiatiques](/color-analysis-for/asian-skin) propose des pistes. Traitez toute liste comme point de départ et essayez les couleurs près du visage à la lumière du jour : c'est le contrôle qu'aucun nuancier ne remplace.
+Si vous voulez des couleurs à tester une fois le sous-ton identifié, la page [colorimétrie pour peaux asiatiques](/color-analysis-for/asian-skin) propose des pistes. Traitez toute liste comme point de départ et essayez les couleurs près du visage à la lumière du jour : c'est le contrôle qu'aucun nuancier ne remplace.
 
 ---
 
@@ -140,7 +140,7 @@ Une fois votre case repérée, trois choses deviennent plus simples.
 
 - **Fond de teint :** La profondeur réduit la plage de teintes, et le sous-ton indique quelle famille essayer dans cette plage. Faites des essais le long de la mâchoire à la lumière du jour, pas sur le poignet. Notre [guide du sous-ton pour le fond de teint](/blog/foundation-undertone-guide) détaille l'accord étape par étape.
 - **Vêtements et accessoires :** Le sous-ton oriente vers des familles de couleurs qui éclairent la peau plutôt que de l'aplatir. Testez deux ou trois nuances près du visage avant d'acheter.
-- **Un second avis :** Prenez un selfie sans maquillage à la lumière douce et passez-le dans une [analyse colorimétrique par IA](/). Il s'agit d'un jugement visuel sur votre photo, pas d'une mesure ; la lumière et les réglages de l'appareil peuvent décaler le résultat, donc recoupez avec le test du papier blanc ou un drapage. Vous pouvez [l'essayer gratuitement avec un selfie](/try) en environ une minute.
+- **Un second avis :** Prenez un selfie sans maquillage à la lumière douce et passez-le dans une [colorimétrie par IA](/). Il s'agit d'un jugement visuel sur votre photo, pas d'une mesure ; la lumière et les réglages de l'appareil peuvent décaler le résultat, donc recoupez avec le test du papier blanc ou un drapage. Vous pouvez [l'essayer gratuitement avec un selfie](/try) en environ une minute.
 
 ---
 
@@ -158,9 +158,9 @@ Quand vous pouvez nommer profondeur et sous-ton, le choix du fond de teint et de
 
 ## Articles connexes
 
-- [Guide complet : les 12 saisons colorimétriques](/color-analysis) — Fonctionnement des 12 saisons et comment trouver la vôtre
-- [Teints de peau asiatiques](/color-analysis-for/asian-skin) — Saisons et couleurs adaptées aux teints d'origine asiatique
-- [Suis-je à sous-ton chaud ou froid ?](/blog/how-to-determine-skin-undertone) — Tests simples à la maison pour chaud, froid ou neutre
-- [Analyse de couleur personnelle coréenne : pourquoi elle conquiert le monde](/blog/korean-personal-color-analysis) — Comment fonctionne le 퍼스널컬러 et le comparatif avec les 12 saisons
-- [Peau olive selon l'origine](/blog/olive-skin-by-ethnicity) — Comment le sous-ton olive se manifeste selon les cultures
-- [Sous-ton olive : le teint le plus mal compris](/blog/olive-undertone-guide) — Identifier l'olive et l'habiller avec les bonnes couleurs
+- [Colorimétrie en 12 saisons : le guide complet](/color-analysis) – Fonctionnement des 12 saisons et comment trouver la vôtre
+- [Colorimétrie pour peaux asiatiques](/color-analysis-for/asian-skin) – Saisons et couleurs adaptées aux teints d'origine asiatique
+- [Suis-je à sous-ton chaud ou froid ?](/blog/how-to-determine-skin-undertone) – Tests simples à la maison pour chaud, froid ou neutre
+- [Analyse de couleur personnelle coréenne : pourquoi elle conquiert le monde](/blog/korean-personal-color-analysis) – Comment fonctionne le 퍼스널컬러 et le comparatif avec les 12 saisons
+- [Peau olive selon l'origine](/blog/olive-skin-by-ethnicity) – Comment le sous-ton olive se manifeste selon les cultures
+- [Sous-ton olive : le teint le plus mal compris](/blog/olive-undertone-guide) – Identifier l'olive et l'habiller avec les bonnes couleurs

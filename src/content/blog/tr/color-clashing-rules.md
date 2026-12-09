@@ -12,21 +12,21 @@ Kişisel renk analizinizi yaptırdıysanız, muhtemelen düzgün bir palet kart�
 
 İlkbahar tipleri mercan ve şeftali tonlarına sahiptir. Kış tipleri mücevher tonlarına hükmeder. Yaz tipleri yumuşak pasteller içinde yaşar. Ve Sonbahar tipiyseniz, toprak sıcaklığı ebedi yuvanızdır.
 
-Ama kimsenin size söylemediği bir şey var: dünyanın en şık insanları bu kuralları sürekli kırar — ve bunu yaparken *inanılmaz* görünürler.
+Ama kimsenin size söylemediği bir şey var: dünyanın en şık insanları bu kuralları sürekli kırar ve bunu yaparken *inanılmaz* görünürler.
 
-Sır ne? Kuralları rastgele kırmıyorlar. Renk teorisi ilkelerini kullanarak *bilinçli olarak* çarpıştırıyorlar, beklenmedik, göz alıcı ve hâlâ son derece yakışıklı kombinasyonlar yaratıyorlar.
+Sır ne? Kuralları rastgele kırmıyorlar. Renk teorisi ilkelerini kullanarak *bilinçli olarak* çarpıştırıyorlar, beklenmedik, göz alıcı ve hâlâ son derece yakışan kombinasyonlar yaratıyorlar.
 
 Bu makalede, karanlıkta giyinmiş gibi görünmeden bunu tam olarak nasıl yapacağınızı göstereceğim.
 
 ---
 
-## Neden "paletinde kal" eksik bir tavsiye
+## Neden "paletinizde kalın" eksik bir tavsiye
 
 Kişisel renk analizi gerçekten faydalıdır. Alt tonunuzu, kontrast seviyenizi ve en iyi renk ailenizi bilmek, saatler süren sinir bozucu alışveriş gezilerinden ve vasat kıyafetlerle dolu dolaplardan kurtarır.
 
 Ama paletinize hapishane muamelesi yapmak konuyu tamamen kaçırmaktır.
 
-Renk analizi hangi renklerin **cildinizi parlatacağını** belirler — doğal renklerinizi öyle iyi tamamlayan renkler ki insanlar kıyafetlerinizden önce *sizi* fark eder. Bu temeldir.
+Renk analizi hangi renklerin **cildinizi parlatacağını** belirler: doğal renklerinizi öyle iyi tamamlayan renkler ki insanlar kıyafetlerinizden önce *sizi* fark eder. Bu temeldir.
 
 Hesaba katmadığı şey **görsel ilgi**, **kişisel ifade** ve modanın bilimsel bir deney değil, bir sanat formu olduğu gerçeğidir.
 
@@ -36,11 +36,11 @@ Profesyonel renk uzmanları bile size söyleyecektir: paletiniz bir başlangıç
 
 Yalnızca paletinize bağlı kaldığınızda birkaç şey olur:
 
-- **Kombinleriniz tek tip görünmeye başlar.** Her parça aynı mat, soğuk aileden geliyorsa, solgun görünebilirsiniz — ironik bir şekilde, renk analizinin önlemesi gereken tam da o durum.
+- **Kombinleriniz tek tip görünmeye başlar.** Her parça aynı mat, soğuk aileden geliyorsa, solgun görünebilirsiniz; ironik bir şekilde, renk analizinin önlemesi gereken tam da o durum.
 - **Kontrast kaybedersiniz.** En çarpıcı kombinlerin bazıları beklenmedik değer kontrastları (açık vs koyu) veya sıcaklık kontrastları (sıcak vs soğuk) birleştirdikleri için işler.
 - **Trendleri kaçırırsınız.** Pantone "Şeftali Pufu"nu yılın rengi ilan ettiğinde, Kış tipleri sadece seyirci mi kalmalı? Kesinlikle hayır.
 
-Çözüm paletinizi terk etmek değil, *bilinçli* renk çarpıştırmasının arkasındaki ilkeleri öğrenmektir — kuralları kırarken tam olarak ne yaptığınızı anlayarak.
+Çözüm paletinizi terk etmek değil, *bilinçli* renk çarpıştırmasının arkasındaki ilkeleri öğrenmektir; kuralları kırarken tam olarak ne yaptığınızı anlayarak.
 
 ---
 
@@ -52,7 +52,7 @@ Tüm renk çarpışmaları eşit yaratılmamıştır. Bazıları moda çekimi gi
 
 Bilinçli çarpıştırmanın en klasik formu, doğrudan renk çemberinden gelir.
 
-**Nasıl çalışır:** Tam karşıda duran renkleri eşleştirin — kırmızı ve yeşil, mavi ve turuncu, mor ve sarı.
+**Nasıl çalışır:** Tam karşıda duran renkleri eşleştirin: kırmızı ve yeşil, mavi ve turuncu, mor ve sarı.
 
 **Neden işler:** Tamamlayıcı renkler maksimum görsel kontrast yaratır ve her iki rengin daha canlı görünmesini sağlar. Gözünüz bu eşleşmeleri doğal olarak tatmin edici bulur çünkü sıcak ve soğuğun tam spektrumunu içerirler.
 
@@ -96,12 +96,12 @@ Nötrlerin de sıcaklıkları var ve onları karıştırmak en kolay çarpışt�
 **Sıcak nötrler:** deve tüyü, konyak, krem, ten, çikolata kahve, zeytin
 **Soğuk nötrler:** antrasit, lacivert, siyah, arduvaz gri, beyaz, vizon
 
-**Nasıl çalışır:** Aynı kombinde sıcak ve soğuk nötrleri birleştirin. Basit görünür ama "sıcaklık şeridinde kal" kuralını ihlal eder — ve olağanüstü görünür.
+**Nasıl çalışır:** Aynı kombinde sıcak ve soğuk nötrleri birleştirin. Basit görünür ama "sıcaklık şeridinde kalın" kuralını ihlal eder ve olağanüstü görünür.
 
 **Gerçek örnekler:**
-- Siyah pantolon (soğuk) ile deve tüyü blazer (sıcak) — moda editörünün vazgeçilmezi
-- Lacivert palto (soğuk) ile kahverengi deri botlar (sıcak) — evet, lacivert ve kahverengi birlikte gider
-- Antrasit takım (soğuk) ile krem boğazlı kazak (sıcak) — anında zarafet
+- Siyah pantolon (soğuk) ile deve tüyü blazer (sıcak), moda editörünün vazgeçilmezi
+- Lacivert palto (soğuk) ile kahverengi deri botlar (sıcak); evet, lacivert ve kahverengi birlikte gider
+- Antrasit takım (soğuk) ile krem boğazlı kazak (sıcak), anında zarafet
 
 Bu işe yarar çünkü nötrler düşük doygunluktadır, dolayısıyla sıcaklık çatışması inceliktedir. Gözünüz bunu "çatışma" değil "ilginç" olarak okur.
 
@@ -145,19 +145,19 @@ Renk kurallarını kırmak hiçbir kural *olmadığı* anlamına gelmez. Bu üç
 
 ### Kural 1: Değer kontrastınızı eşleştirin
 
-Değer = bir rengin ne kadar açık veya koyu olduğu. Yüksek kontrastlı bir tipseniz (Derin Kış, Parlak İlkbahar), çarpıştırma renkleriniz arasında da yüksek kontrast olmalıdır. Düşük kontrastlıysanız (Yumuşak Yaz, Yumuşak Sonbahar), çarpıştırmayı ince tutun — mat tonlarla beklenmedik kombinasyonlar.
+Değer = bir rengin ne kadar açık veya koyu olduğu. Yüksek kontrastlı bir tipseniz (Derin Kış, Parlak İlkbahar), çarpıştırma renkleriniz arasında da yüksek kontrast olmalıdır. Düşük kontrastlıysanız (Yumuşak Yaz, Yumuşak Sonbahar), çarpıştırmayı ince tutun: mat tonlarla beklenmedik kombinasyonlar.
 
 ### Kural 2: Bir çapa tutun
 
-Her kombinin görsel bir çapaya ihtiyacı var — baskın olan ve size "doğru" hissettiren bir renk. Çarpıştırma yan oyuncu (aksesuar, bir giysi, bir ayakkabı) olmalı, tüm kombin değil.
+Her kombinin görsel bir çapaya ihtiyacı var: baskın olan ve size "doğru" hissettiren bir renk. Çarpıştırma yan oyuncu (aksesuar, bir giysi, bir ayakkabı) olmalı, tüm kombin değil.
 
 **Formül:** Yüzde 60 palet rengi + yüzde 30 nötr + yüzde 10 palet dışı çarpıştırma
 
 ### Kural 3: Yüzünüz her zaman kazanır
 
-Kombininizdeki en önemli renk **yüzünüze en yakın** olandır. Yaka, boyun çizgisi, atkı, küpeler — bunlar genellikle paletinizde olmalıdır. Belden aşağı ve aksesuarlarda özgürce deneyebilirsiniz ama yüzünüzü çerçeveleyen alan size yakışmalıdır.
+Kombininizdeki en önemli renk **yüzünüze en yakın** olandır. Yaka, boyun çizgisi, atkı, küpeler; bunlar genellikle paletinizde olmalıdır. Belden aşağı ve aksesuarlarda özgürce deneyebilirsiniz ama yüzünüzü çerçeveleyen alan size yakışmalıdır.
 
-Bu yüzden Soğuk Kış tipi sıcak deve tüyü pantolon giyebilir — pantolon yüzden uzakta. Ama aynı kişi sıcak hardal boğazlı kazak giyerse? Ayarlama gerekebilir.
+Bu yüzden Soğuk Kış tipi sıcak deve tüyü pantolon giyebilir; pantolon yüzden uzakta. Ama aynı kişi sıcak hardal boğazlı kazak giyerse? Ayarlama gerekebilir.
 
 ---
 
@@ -169,7 +169,7 @@ Planladığınız çarpıştırmanın işe yarayıp yaramayacağından emin değ
 
 2. **Fotoğraf testi.** Aynada hızlı bir fotoğraf çekin. İşe yarayan çarpıştırmalar fotoğrafta genellikle daha iyi görünür. Kamerada iyi görünüyorsa başarılıdır.
 
-3. **Akıllı analiz testi.** Modern [renk analizi araçları](/outfit-color-analysis) hangi renklerin teninizi aydınlattığını ve hangilerinin solgunlaştırdığını analiz edebilir. Bunu temel olarak kullanın, sonra palet dışı eklemeleri birer birer deneyin.
+3. **Yapay zeka testi.** Modern [renk analizi araçları](/outfit-color-analysis) hangi renklerin teninizi aydınlattığını ve hangilerinin solgunlaştırdığını analiz edebilir. Bunu temel olarak kullanın, sonra palet dışı eklemeleri birer birer deneyin.
 
 ---
 
@@ -177,7 +177,7 @@ Planladığınız çarpıştırmanın işe yarayıp yaramayacağından emin değ
 
 En çok takdir edilen stil ikonlarından bazıları stratejik renk çarpıştırmasıyla tanınır:
 
-- **Zendaya** sık sık beklenmedik renk kombinasyonları sergiler — sıcak altın bir elbise ile soğuk tonlu mor takılar gibi. Stilisti kontrastın kırmızı halıda unutulmaz anlar yarattığını bilir.
+- **Zendaya** sık sık beklenmedik renk kombinasyonları sergiler; sıcak altın bir elbise ile soğuk tonlu mor takılar gibi. Stilisti kontrastın kırmızı halıda unutulmaz anlar yarattığını bilir.
 - **Cate Blanchett** Soğuk Yaz tipidir ama soğuk tonlu kombinlere düzenli olarak sıcak metalikler ve toprak tonlu aksesuarlar ekler. Kontrast yüceltir, azaltmaz.
 - **Lupita Nyong'o** Derin Kış renklerini onurlandırırken son derece yaratıcı olan cesur tamamlayıcı kombinasyonlar (kobalt + turuncu, fuşya + yeşil) giyer.
 
@@ -187,11 +187,11 @@ Ortak nokta? Bu kadınlardan hiçbiri doğal renklerini terk etmedi. Onu temel o
 
 ## Ana çıkarımlar
 
-- Mevsimsel paletiniz bir **başlangıç noktasıdır**, hapishane değil — en şık kombinler genellikle stratejik palet dışı seçimler içerir
+- Mevsimsel paletiniz bir **başlangıç noktasıdır**, hapishane değil; en şık kombinler genellikle stratejik palet dışı seçimler içerir
 - **Tamamlayıcı renkler** (renk çemberinde karşıtlar) en cesur çarpıştırmaları yaratır; **sıcaklık karıştırma** (soğuk kombinde bir sıcak aksan) en kolay günlük stratejidir
-- **Yüzünüzü çerçeveleyen renkleri** her zaman paletinizde tutun — belden aşağı ve aksesuarlarda daha özgürce deneyebilirsiniz
+- **Yüzünüzü çerçeveleyen renkleri** her zaman paletinizde tutun; belden aşağı ve aksesuarlarda daha özgürce deneyebilirsiniz
 - Çarpıştırırken **kontrast seviyenizi eşleştirin**: yüksek kontrastlı tipler cesur olabilir, düşük kontrastlı tipler ince kalmalıdır
-- En iyi renk çarpıştırıcılar kuralları görmezden gelmez — **hangilerinin bükülebileceğini bilecek kadar derin anlayışa sahiptirler**
+- En iyi renk çarpıştırıcılar kuralları görmezden gelmez; **hangilerinin bükülebileceğini bilecek kadar derin anlayışa sahiptirler**
 
 Renk analizi size bilimi verir. Stil size sanatı verir. İkisini birlikte kullandığınızda sihir gerçekleşir.
 
@@ -199,7 +199,7 @@ Renk analizi size bilimi verir. Stil size sanatı verir. İkisini birlikte kulla
 
 ## İlgili yazılar
 
-- [Renk analizi: eksiksiz rehber](/tr/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
-- [Resim dersindeki renk teorisi kişisel stilinize nasıl uygulanır](/tr/blog/color-theory-personal-style) — Bazı renk kombinasyonlarının neden işe yaradığının arkasındaki bilim
-- [Renk mevsiminiz için kapsül gardırop nasıl oluşturulur](/tr/blog/capsule-wardrobe-color-season) — Önce en iyi renklerinizle temel bir gardırop oluşturun
-- [30 günlük mevsim rengi challenge: Uygulanabilir bir plan](/tr/blog/wearing-season-colors-30-days) — 30 gün boyunca yalnızca mevsim renklerini giymek için haftalık plan
+- [Renk Analizi: Eksiksiz Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Sanat Dersindeki Renk Teorisi Kişisel Stilinize Nasıl Uygulanır](/blog/color-theory-personal-style) – Bazı renk kombinasyonlarının neden işe yaradığının arkasındaki bilim
+- [Renk Mevsimize Göre Kapsül Gardırop Nasıl Oluşturulur (Adım Adım Rehber)](/blog/capsule-wardrobe-color-season) – Önce en iyi renklerinizle temel bir gardırop oluşturun
+- [30 günlük mevsim rengi challenge: Uygulanabilir bir plan](/blog/wearing-season-colors-30-days) – 30 gün boyunca yalnızca mevsim renklerini giymek için haftalık plan

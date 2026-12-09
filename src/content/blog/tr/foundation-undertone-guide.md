@@ -8,25 +8,25 @@ image: "/images/blog/foundation-undertone-guide.webp"
 
 ## «Mükemmel» fondöten eve gelince neden bozulur?
 
-Mağaza ışığında uygun görünen, gün ışığında sarıya, griye veya maskeye dönen fondötenler — terk edilmiş şişeler birikmesi yaygındır.
+Pek çok kişinin çekmecesinde terk edilmiş fondötenler birikir – mağaza ışığında doğru görünen şişeler gün ışığında yanlış durur. Çene hattındaki swatch ikna edici görünür; öğleden sonra belirgin bir sarı ton, cildinizden kopan kül grisi bir alt ton veya fondöten gibi duran pembeimsi bir maske (cildiniz değil, ama daha iyi görünen bir katman) fark edebilirsiniz.
 
-Bu tanıdık geliyorsa sorun çoğu zaman ton derinliğinde değil, alt tondadır.
+Bu tanıdık geliyorsa kısa cevap şudur: Uyumsuzluk çoğu zaman ton derinliğinde değil, alt tondadır – ve çözüm, yanlış eksende bir düzine şişe daha denemekten daha basittir.
 
 ---
 
-## Sorun Ton Derinliğinde Değil — Alt Tonda
+## Sorun Ton Derinliğinde Değil: Alt Tonda
 
 İşte çoğu insanın yaptığı temel hata: fondötenin ne kadar açık veya koyu olduğuna (tona) odaklanırken, rengin altındaki rengi (alt tonu) görmezden gelmek.
 
-Ton derinliği basittir. Gözünüzle fondötenin çok açık mı koyu mu olduğunu söyleyebilirsiniz. Ama alt ton uyumsuzluğu sinsidir — nedenini açık etmeden "bir şeyler ters" hissini yaratır. Alt ton cildinize uymazsa, fondöten derinlik olarak mükemmel olsa bile tamamen yanlış görünebilir.
+Ton derinliği basittir. Gözünüzle fondötenin çok açık mı koyu mu olduğunu söyleyebilirsiniz. Ama alt ton uyumsuzluğu sinsidir – nedenini açık etmeden "bir şeyler ters" hissini yaratır. Alt ton cildinize uymazsa, fondöten derinlik olarak mükemmel olsa bile tamamen yanlış görünebilir.
 
-**Alt ton tam olarak nedir?** Cildinizin yüzeyinin altında, ne kadar açık veya koyu olduğunuzdan bağımsız duran renktir. İki kişi aynı ton derinliğine sahip olabilir — mesela orta bej — ama biri sıcak (altın/şeftali) alt tona sahipken diğeri soğuk (pembe/mavi) alt tona sahip olduğu için aynı fondötenle tamamen farklı görünürler.
+**Alt ton tam olarak nedir?** Cildinizin yüzeyinin altında, ne kadar açık veya koyu olduğunuzdan bağımsız duran renktir. İki kişi aynı ton derinliğine sahip olabilir (mesela orta bej), ama biri sıcak (altın/şeftali) alt tona sahipken diğeri soğuk (pembe/mavi) alt tona sahip olduğu için aynı fondötenle tamamen farklı görünürler.
 
 Fondöten alt tonları dört kategoriye ayrılır:
 
 - **Sıcak:** Altın, şeftali veya sarı temelli. Bu formüller sıcak ciltte güneş öpmüş görünür, soğuk ciltte sarımtırak.
 - **Soğuk:** Pembe, kırmızı veya mavi temelli. Soğuk ciltte taze görünür, sıcak ciltte yapay pembemsi.
-- **Nötr:** Dengeli karışım. En affedici olanlar, ama evrensel değil — güçlü sıcak veya soğuk ciltte düz görünebilir.
+- **Nötr:** Dengeli karışım. En affedici olanlar, ama evrensel değil – güçlü sıcak veya soğuk ciltte düz görünebilir.
 - **Zeytin:** Sıcak veya soğuk alt tonların üzerinde var olan yeşil-sarı değiştirici. En nadir ve en sık yanlış eşleştirilen kategori.
 
 ---
@@ -55,12 +55,12 @@ Damar testini (güvenilmez) ve takı testini (öznel) unutun. İşte gerçekten 
 
 ### 1. Çıplak Cilt Gün Işığı Testi
 
-Cildinizi çıplak bırakın — nemlendirici yok, primer yok, kalıntı ürün yok. 20 dakika bekleyin. Kuzeye bakan bir pencerenin yanında durun (dolay doğal ışık, doğrudan güneş yok). Yanakınızın yanına beyaz bir kağıt tutun.
+Cildinizi çıplak bırakın – nemlendirici yok, primer yok, kalıntı ürün yok. 20 dakika bekleyin. Kuzeye bakan bir pencerenin yanında durun (dolay doğal ışık, doğrudan güneş yok). Yanakınızın yanına beyaz bir kağıt tutun.
 
 Aradığınız şeyler:
 - **Sıcak alt ton:** Cildiniz beyaz kağıda karşı altın, şeftali veya hafif sarı görünür
 - **Soğuk alt ton:** Cildiniz pembe, pembe-kırmızı veya hafif mavi görünür
-- **Nötr alt ton:** Cildiniz güçlü biçimde hiçbir yöne çekilmez — sadece "cilt rengi" görünür
+- **Nötr alt ton:** Cildiniz güçlü biçimde hiçbir yöne çekilmez – sadece "cilt rengi" görünür
 - **Zeytin alt ton:** Özellikle ağız çevresi ve göz altında hafif yeşilimsi veya gri ton görürsünüz
 
 ### 2. Beyaz Tişört Testi
@@ -73,7 +73,7 @@ Doğal ışıkta saf beyaz (krem değil, fildişi değil) tişört giyin. Yüzü
 
 ### 3. İki Fondöten Karşılaştırması
 
-Bir makyaj standına gidin ve AYNI ton derinliğinde iki numune isteyin — biri sıcak formül, biri soğuk formül. Her birini yüzünüzün yarısına doğal ışıkta tam gün boyunca uygulayın. Hızlı swatch sırasında ikisi de "iyi" görünse bile, yanlış alt ton birkaç saat sonra apaçık belli olur.
+Bir makyaj standına gidin ve AYNI ton derinliğinde iki numune isteyin – biri sıcak formül, biri soğuk formül. Her birini yüzünüzün yarısına doğal ışıkta tam gün boyunca uygulayın. Hızlı swatch sırasında ikisi de "iyi" görünse bile, yanlış alt ton birkaç saat sonra apaçık belli olur.
 
 Bu, alt ton için en güvenilir tüketici testlerinden biridir. Sabır gerektirir, ama tahmini tamamen ortadan kaldırır.
 
@@ -85,7 +85,7 @@ Doğal ışıkta iç bileğinizin genel cilt tonuna bakın (damarları yok sayı
 - Benzerlerse → yüzünüz doğal alt tonunuzdan fazla kaymamış
 - Yanak daha sıcak/altın görünüyorsa → güneş sıcaklık eklemiş; GERÇEK alt tonunuz bileğe daha yakın
 
-### 5. Yapay Zekâ Destekli Alt Ton Analizi
+### 5. Yapay Zeka Destekli Alt Ton Analizi
 
 Teknoloji burada ikinci bir görüş olarak yardımcı olabilir. Yapay zeka renk analizi araçları selfie'den alt tonunuzu değerlendirir; yüzey rengi, bronzluk ve kızarıklıktan ayırmaya çalışır, yine de ışık ve kamera ayarları sonucu kaydırabilir. Özellikle zeytin alt tonları veya insan gözünü şaşırtan nötr eğilimli cilt gibi zor vakalarda çapraz kontrol olarak en faydalıdırlar.
 
@@ -95,11 +95,11 @@ Teknoloji burada ikinci bir görüş olarak yardımcı olabilir. Yapay zeka renk
 
 ## Zeytin Alt Tonu Sorunu (Ve Neden Eşleştirmek Bu Kadar Zor)
 
-Her zaman fondöten bulmakta zorlandıysanız — sıcak tonlar çok sarı, soğuk tonlar çok pembe, nötr tonlar garip gri görünüyorsa — zeytin olabilirsiniz.
+Her zaman fondöten bulmakta zorlandıysanız – sıcak tonlar çok sarı, soğuk tonlar çok pembe, nötr tonlar garip gri görünüyorsa; zeytin olabilirsiniz.
 
 Zeytin alt tonları yaygındır, ama çoğu fondöten serisi çok az veya hiç zeytin tonu sunmaz. Bunun yerine zeytin tenli insanlar sıcak, soğuk veya nötr kategorilerden "en az kötü seçenek" arasında seçmek zorunda kalır.
 
-**Zeytini farklı kılan ne:** Zeytin sıcak veya soğuk değildir — sıcak veya soğuk alt tonunuzun ÜZERİNDE duran yeşil-sarı bir değiştiricidir. Sıcak-zeytin (altın yeşil) veya soğuk-zeytin (gri yeşil) olabilirsiniz. Bu ekstra boyut, standart iki eksenli eşleştirmenin (sıcak vs soğuk × açık vs koyu) neden her zaman hafif uyumsuz hissettirdiğini açıklar.
+**Zeytini farklı kılan ne:** Zeytin sıcak veya soğuk değildir; sıcak veya soğuk alt tonunuzun ÜZERİNDE duran yeşil-sarı bir değiştiricidir. Sıcak-zeytin (altın yeşil) veya soğuk-zeytin (gri yeşil) olabilirsiniz. Bu ekstra boyut, standart iki eksenli eşleştirmenin (sıcak vs soğuk × açık vs koyu) neden her zaman hafif uyumsuz hissettirdiğini açıklar.
 
 **Zeytin olabileceğinizin işaretleri:**
 - Fondöten sizde garip okside olur (saatler içinde turuncu veya griye döner)
@@ -120,23 +120,23 @@ Zeytin alt tonları yaygındır, ama çoğu fondöten serisi çok az veya hiç z
 
 [Kişisel renk sezonunuz](/personal-color-analysis) fondöten alt tonunuz hakkında güçlü ipuçları verir:
 
-**İlkbahar sezonları (Light Spring, True Spring, Bright Spring):**
+**İlkbahar sezonları (Açık İlkbahar, Gerçek İlkbahar, Parlak İlkbahar):**
 Fondöten alt tonu: Sıcak. Altın, şeftali formüller arayın. İlkbaharlar genelde sıcak okside olur, mağazada göründüğünden biraz daha açık seçin.
 
-**Yaz sezonları (Light Summer, True Summer, Soft Summer):**
+**Yaz sezonları (Açık Yaz, Gerçek Yaz, Yumuşak Yaz):**
 Fondöten alt tonu: Soğuk ile nötr-soğuk arası. Pembe veya nötr formüller arayın. "Altın" veya "güneş öpmüş" diye tanımlanan her şeyden kaçının.
 
-**Sonbahar sezonları (Soft Autumn, True Autumn, Deep Autumn):**
-Fondöten alt tonu: Sıcak ile sıcak-zeytin arası. Sonbaharlar en zengin, en altın cilt tonlarına sahiptir. Sıcak, topraksı formüller arayın. Birçok Deep Autumn zeytin eğilimli tonlarda iyi durur.
+**Sonbahar sezonları (Yumuşak Sonbahar, Gerçek Sonbahar, Derin Sonbahar):**
+Fondöten alt tonu: Sıcak ile sıcak-zeytin arası. Sonbaharlar en zengin, en altın cilt tonlarına sahiptir. Sıcak, topraksı formüller arayın. Birçok Derin Sonbahar (Deep Autumn) zeytin eğilimli tonlarda iyi durur.
 
-**Kış sezonları (Deep Winter, True Winter, Bright Winter):**
-Fondöten alt tonu: Soğuk. Kışların cilt ile özellikler arasındaki kontrastı en yüksektir. Nötr-soğuk ile soğuk formüller arayın. Sıcak tonlardan kaçının — Kış renklendirmesini çamur gibi gösterirler.
+**Kış sezonları (Derin Kış, Gerçek Kış, Parlak Kış):**
+Fondöten alt tonu: Soğuk. Kışların cilt ile özellikler arasındaki kontrastı en yüksektir. Nötr-soğuk ile soğuk formüller arayın. Sıcak tonlardan kaçının, Kış renklendirmesini çamur gibi gösterirler.
 
 ---
 
 ## Kimsenin Uyarmadığı Oksidasyon Faktörü
 
-Mükemmel alt ton eşleşmesi bile birkaç saat sonra oksidasyon yüzünden başarısız olabilir — cildinizin yağları, pH seviyesi ve fondöten pigmentleri arasındaki kimyasal reaksiyon.
+Mükemmel alt ton eşleşmesi bile birkaç saat sonra oksidasyon yüzünden başarısız olabilir; cildinizin yağları, pH seviyesi ve fondöten pigmentleri arasındaki kimyasal reaksiyon.
 
 Fondöten neredeyse her zaman daha SICAK okside olur. Bu şu anlama gelir:
 - Soğuk alt tonlu cilt: Fondöten doğal tonunuzdan uzaklaşır, gün boyunca giderek daha görünür uyumsuzluk yaratır
@@ -158,17 +158,17 @@ Bir sonraki fondöten alışverişinizde bu kontrol listesini kullanın:
 - [ ] Alt ton kategorinizi bilin (sıcak/soğuk/nötr/zeytin)
 - [ ] Renk sezonunuzu bilin (seçenekleri dramatik biçimde daraltır)
 - [ ] Markanın alt ton sistemini online kontrol edin (her marka farklı kodlar)
-- [ ] Çıplak, temiz yüzle gidin — alt ton okumasını etkileyebilecek nemlendirici veya SPF olmadan
+- [ ] Çıplak, temiz yüzle gidin; alt ton okumasını etkileyebilecek nemlendirici veya SPF olmadan
 
 **Standda:**
-- [ ] Derinliğinizde İKİ ton isteyin — biri sıcak eğilimli, biri soğuk eğilimli
+- [ ] Derinliğinizde İKİ ton isteyin; biri sıcak eğilimli, biri soğuk eğilimli
 - [ ] Doğal ışıkta yanakta (çenede değil) swatch yapın (mümkünse dışarı çıkın)
 - [ ] Numuneleri eve götürün ve her birini tam gün giyin
 - [ ] Öğlen doğrudan gün ışığında VE akşam iç mekan ışığında eşleşmeyi kontrol edin
 - [ ] Oksidasyon kaymasını kontrol etmek için 4 saatlik fotoğraf çekin
 
 **Karar zamanı:**
-- [ ] Doğru eşleşme cildiniz gibi ama daha iyi görünmeli — cildinizin ÜZERİNDE bir katman gibi değil
+- [ ] Doğru eşleşme cildiniz gibi ama daha iyi görünmeli; cildinizin ÜZERİNDE bir katman gibi değil
 - [ ] İki numune de doğru değilse, tamamen farklı bir markanın alt ton formülüne ihtiyacınız olabilir
 - [ ] Sürekli sıcak ve soğuk arasında kalıyorsanız, zeytin veya nötr-zeytin tonlarını keşfedin
 
@@ -177,16 +177,16 @@ Bir sonraki fondöten alışverişinizde bu kontrol listesini kullanın:
 ## Önemli Çıkarımlar
 
 - **Ton derinliği kolay; alt ton eşleştirmesi çoğu insanın yanıldığı yer.** Fondöten mükemmel açıklık/koyulukta olsa bile alt ton ciltle çelişirse berbat görünebilir.
-- **Dört alt ton kategorisi** — sıcak, soğuk, nötr ve zeytin — her biri farklı fondöten formülü gerektirir. Standart "nötr" evrensel çözüm değildir.
+- **Dört alt ton kategorisi:** sıcak, soğuk, nötr ve zeytin; her biri farklı fondöten formülü gerektirir. Standart "nötr" evrensel çözüm değildir.
 - **Doğal gün ışığında, yanakta, birkaç saat boyunca test edin.** Yapay ışıkta hızlı mağaza swatch'ları fondöten uyumsuzluğunun 1 numaralı nedenidir.
 - **Zeytin alt tonu gerçek, yaygın ve çoğu fondöten serisi tarafından kronik olarak yetersiz hizmet görür.** Sıcak çok sarı, soğuk çok pembe görünüyorsa zeytin markalarını veya özel karışımı keşfedin.
 - **Oksidasyon her zaman sıcağa kayar.** İlk eşleşmenin önerdiğinden biraz daha soğuk ton seçerek hesaba katın.
 
-Fondöten eşleşmenizi bulmak daha fazla ton denemekle ilgili değil — muhtemelen görmezden geldiğiniz boyutu anlamakla ilgili. Alt tonu doğru yakaladığınızda uyumsuz şişeler birikmeyi bırakır.
+Fondöten eşleşmenizi bulmak daha fazla ton denemekle ilgili değil, muhtemelen görmezden geldiğiniz boyutu anlamakla ilgili. Alt tonu doğru yakaladığınızda uyumsuz şişeler birikmeyi bırakır.
 
 ## İlgili Makaleler
 
-- [Nötr Alt Ton: Teşhis Edilmesi En Zor Cilt Tonu (İşte Nasıl Belirlenir)](/tr/blog/neutral-undertone-guide) — Nötr alt ton standart testleri neden bozar ve nasıl tanımlanır
-- [Her Renk Sezonu İçin En İyi Makyaj Renkleri: Eksiksiz Tablo](/tr/blog/best-makeup-colors-color-season) — Sezona göre fondöten, dudak, göz ve allık önerileri
-- [Zeytin Alt Tonu: En Yanlış Anlaşılan Cilt Tonu Açıklanıyor](/tr/blog/olive-undertone-guide) — Zeytin alt tonu tanımlama ve stil rehberi derinlemesine inceleme
-- [Renk Analizi: Kapsamlı Rehber](/tr/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Nötr Alt Ton: Teşhis Edilmesi En Zor Cilt Tonu (İşte Nasıl Belirlenir)](/blog/neutral-undertone-guide) – Nötr alt ton standart testleri neden bozar ve nasıl tanımlanır
+- [Her Renk Sezonu İçin En İyi Makyaj Renkleri: Eksiksiz Tablo](/blog/best-makeup-colors-color-season) – Sezona göre fondöten, dudak, göz ve allık önerileri
+- [Zeytin Alt Tonu: En Yanlış Anlaşılan Cilt Tonu Açıklanıyor](/blog/olive-undertone-guide) – Zeytin alt tonu tanımlama ve stil rehberi derinlemesine inceleme
+- [Renk Analizi: Kapsamlı Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey

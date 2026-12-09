@@ -1,16 +1,16 @@
 ---
-title: "8가지 스타일 퍼스널리티 유형: 당신은 어디에 해당하나요?"
-description: "8가지 뷰티·스타일 퍼스널리티 아키타입을 알아보세요 — 로맨틱부터 드라마틱, 에테리얼까지. 당신의 이목구비에 맞는 유형과 자연스러운 미학에 맞는 스타일링 방법을 배워보세요."
+title: "8가지 스타일 퍼스널리티 유형: 어느 쪽에 해당할까요?"
+description: "8가지 뷰티·스타일 퍼스널리티 아키타입을 알아보세요 — 로맨틱부터 드라마틱, 에테리얼까지. 이목구비에 맞는 유형과 자연스러운 미학에 맞는 스타일링 방법을 배워보세요."
 date: "2026-07-29"
 tags: ["스타일 퍼스널리티", "스타일 DNA", "패션", "뷰티", "퍼스널 스타일"]
 image: "/images/blog/style-personality-types-guide.webp"
 ---
 
-## 컬러 시즌을 넘어: 당신의 스타일 퍼스널리티
+## 컬러 시즌을 넘어: 스타일 퍼스널리티
 
-퍼스널 컬러 분석은 **어떤 색**이 어울리는지 알려줍니다. 스타일 퍼스널리티 분석은 **어떻게 입을지** — 실루엣, 텍스처, 패턴, 전체 미학 — 를 당신의 자연스러운 이목구비와 에너지에 맞춰 보여줍니다.
+퍼스널컬러 진단은 **어떤 색**이 어울리는지 알려줍니다. 스타일 퍼스널리티 분석은 **어떻게 입을지** — 실루엣, 텍스처, 패턴, 전체 미학 — 을 자연스러운 이목구비와 에너지에 맞춰 보여줍니다.
 
-생각해 보세요: 같은 컬러 시즌(예: Soft Summer)이어도 전혀 다르게 보일 수 있습니다. 한 사람은 로맨틱하고 흐르는 듯한 원단과 부드러운 웨이브가 어울리고, 다른 사람은 구조적이고 미니멀한 outfit과 sleek한 헤어가 더 잘 어울립니다. 그 차이가 스타일 퍼스널리티가 설명하는 부분입니다.
+생각해 보세요: 같은 컬러 시즌(예: Soft Summer)이어도 전혀 다르게 보일 수 있습니다. 한 사람은 로맨틱하고 흐르는 듯한 원단과 부드러운 웨이브가 어울리고, 다른 사람은 구조적이고 미니멀한 코디와 윤기 있는 단정한 헤어가 더 잘 어울립니다. 그 차이가 스타일 퍼스널리티가 설명하는 부분입니다.
 
 ---
 
@@ -19,78 +19,80 @@ image: "/images/blog/style-personality-types-guide.webp"
 ### 1. 로맨틱
 **본질:** 부드럽고, 여성스럽고, 관능적이며, 따뜻함
 **특징:** 둥근 얼굴형, 도톰한 입술, 부드러운 광대뼈, 사슴 같은 눈, 흐르는 머릿결
-**잘 어울리는:** 드레이프 원단, 부드러운 질감(실크, 캐시미어, 레이스), 둥근 넥라인, body-conscious 실루엣, warm color, 플로럴
-**피할 것:** sharp tailoring, 기하학 패턴, stiff 원단, 과도한 미니멀
+**잘 어울리는:** 드레이프 원단, 부드러운 질감(실크, 캐시미어, 레이스), 둥근 넥라인, 바디를 살리는 실루엣, 웜 컬러, 플로럴 패턴
+**피할 것:** 날카로운 테일러링, 기하학 패턴, 뻣뻣한 원단, 지나치게 미니멀한 룩
 
 ### 2. 드라마틱
-**본질:** bold, striking, angular, powerful
-**특징:** sharp bone structure, prominent jaw, angular features, strong brow, tall/commanding presence
-**잘 어울리는:** structured 실루엣, bold pattern, monochrome, sharp shoulder, sleek hair, statement 액세서리
-**피할 것:** overly fussy detail, dainty jewelry, soft pastel( bold combo 제외), busy floral
+**본질:** 대담하고, 인상적이며, 각진, 강렬함
+**특징:** 선명한 골격, 두드러진 턱선, 각진 이목구비, 진한 눈썹, 키가 크거나 존재감이 강함
+**잘 어울리는:** 구조적인 실루엣, 대담한 패턴, 모노크롬 룩, 날카로운 어깨 라인, 윤기 있는 헤어, 포인트 액세서리
+**피할 것:** 지나치게 장식적인 디테일, 작고 가벼운 주얼리, 소프트 파스텔(대담한 조합이 아닐 때), 화려한 플로럴
 
 ### 3. 클래식
-**본질:** timeless, balanced, refined, polished
-**특징:** symmetric face, moderate features, balanced proportion, even coloring
-**잘 어울리는:** tailored, quality basic, structured bag, pearl, clean line, moderate contrast, neutral + accent
-**피할 것:** trend for trend, extreme 실루엣, too casual, mixed pattern 과다
+**본질:** 시대를 타지 않고, 균형 잡히며, 세련되고, 단정함
+**특징:** 대칭적인 얼굴, 극단적이지 않은 이목구비, 균형 잡힌 비율, 고른 컬러링
+**잘 어울리는:** 테일러드 피스, 퀄리티 좋은 베이직, 구조적인 핸드백, 펄 주얼리, 깔끔한 라인, 적당한 대비, 뉴트럴 팔레트에 포인트 하나
+**피할 것:** 유행만 따라가는 아이템, 극단적인 실루엣, 지나치게 캐주얼한 룩, 패턴을 너무 많이 믹스한 코디
 
 ### 4. 내추럴
-**본질:** relaxed, earthy, approachable, effortless
-**특징:** strong bone + soft edge, wide-set features, natural beauty
-**잘 어울리는:** relaxed fit, natural fabric(린넨, cotton, suede), earth tone, texture, minimal jewelry, tousled hair
-**피할 것:** overly structured/formal, heavy makeup, fussy accessory, "too done"
+**본질:** 편안하고, 어스 톤이며, 친근하고, 자연스러움
+**특징:** 강한 골격에 부드러운 모서리, 넓게 퍼진 이목구비, 과한 스타일링이 필요 없는 자연미
+**잘 어울리는:** 여유 있는 핏, 내추럴 원단(린넨, 코튼, 스웨이드), 어스 톤, 텍스처 있는 피스, 미니멀 주얼리, 살짝 헝클린 헤어
+**피할 것:** 지나치게 구조적이거나 포멀한 아이템, 진한 메이크업, 과한 액세서리, "너무 꾸민" 느낌
 
 ### 5. 가민
-**본질:** playful, youthful, petite, energetic
-**특징:** small/petite proportion, mixed features, youthful quality
-**잘 어울리는:** cropped length, fitted, color blocking, playful pattern, short/pixie, small-scale bold acc
-**피할 것:** long flowing, oversized everything, heavy fabric, ultra-formal evening
+**본질:** 장난스럽고, 젊으며, 아담하고, 에너지 넘침
+**특징:** 작거나 아담한 비율, 혼합된 이목구비(예: 작은 얼굴에 큰 눈), 나이와 관계없이 젊어 보이는 인상
+**잘 어울리는:** 크롭 기장, 핏된 실루엣, 컬러 블로킹, 경쾌한 패턴, 숏컷이나 픽시 컷, 작은 스케일의 대담한 액세서리
+**피할 것:** 길게 흐르는 의상, 전부 오버사이즈, 무거운 원단, 지나치게 포멀한 이브닝 웨어
 
 ### 6. 에테리얼
-**본질:** delicate, luminous, otherworldly, airy
-**특징:** elongated features, light coloring, fine bone, fairy-like, large light eyes
-**잘 어울리는:** light fabric(chiffon, organza, tulle), lavender/ice/pearl, delicate jewelry, flowing, soft waves, minimal makeup
-**피할 것:** heavy dark, chunky acc, stiff structured, overly sporty
+**본질:** 섬세하고, 빛나며, 이세계적이고, 가볍음
+**특징:** 길쭉한 이목구비, 밝은 컬러링, 가느다란 골격, 요정 같은 분위기, 밝고 큰 눈
+**잘 어울리는:** 가벼운 원단(시폰, 오간자, 튤), 라벤더·아이스·펄 톤, 섬세한 주얼리, 흐르는 실루엣, 부드러운 웨이브, 미니멀 메이크업
+**피할 것:** 무겁고 어두운 색, 두꺼운 액세서리, 뻣뻣하고 구조적인 피스, 지나치게 스포티한 룩
 
 ### 7. 크리에이티브
-**본질:** eclectic, artistic, unconventional, experimental
-**특징:** interesting/asymmetric, high contrast, distinctive coloring, artistic
-**잘 어울리는:** mixed pattern, unexpected color, vintage, artistic jewelry, unique hair, layering
-**피할 것:** basic/generic, head-to-toe matching, trend 그대로
+**본질:** 절충적이고, 예술적이며, 관습을 벗어나고, 실험적
+**특징:** 흥미롭거나 비대칭적인 이목구비, 높은 대비, 독특한 컬러링, "예술가" 같은 분위기
+**잘 어울리는:** 패턴 믹스, 예상 밖의 컬러 조합, 빈티지 피스, 예술적인 주얼리, 개성 있는 헤어, 레이어링
+**피할 것:** 지나치게 기본적이거나 평범한 코디, 머리부터 발끝까지 똑같이 맞춘 룩, 유행을 설명 그대로만 따르기
 
 ### 8. 센슈얼
-**본질:** confident, magnetic, sophisticated, polished
-**특징:** strong bone + feminine curves, defined features, high contrast, magnetic presence
-**잘 어울리는:** body-conscious, luxe fabric, deep color, statement, sleek hair, bold lip
-**피할 것:** casual/sloppy, competing elements, juvenile pattern
+**본질:** 자신감 있고, 매력적이며, 세련되고, 단정함
+**특징:** 강한 골격과 여성스러운 곡선, 뚜렷한 이목구비, 대비가 강한 컬러링, 자석 같은 존재감
+**잘 어울리는:** 바디 라인을 살리는 컷, 고급 원단, 딥 컬러, 포인트 피스, 윤기 있는 헤어, 대담한 립
+**피할 것:** 지나치게 캐주얼하거나 어수러한 룩, 경쟁하는 요소가 너무 많은 코디, 유치한 패턴
 
 ---
 
 ## 유형 판별 방법
 
-1. **얼굴 geometry** — angular vs rounded
-2. **체형 proportion** — petite, elongated, balanced, curved
-3. **coloring contrast** — high vs low
-4. **전체 energy** — 말하기 전 인상
+스타일 퍼스널리티는 다음으로 결정됩니다:
 
-대부분 primary + secondary blend. 예: Classic + Dramatic = clean lines power dressing.
+1. **얼굴 기하학** — 각진지 둥근지, 날카로운지 부드러운지
+2. **체형 비율** — 아담함, 길쭉함, 균형, 곡선
+3. **컬러링 대비** — 높은 대비(어두운 머리·밝은 피부) vs 낮은 대비(전체적으로 비슷한 깊이)
+4. **전체적인 "에너지"** — 말하기 전에 주는 인상
+
+대부분은 두 유형의 블렌드(주 유형 + 보조 유형)로, 그 조합이 고유한 스타일 DNA를 만듭니다. 예를 들어 클래식과 드라마틱을 섞으면 깔끔한 라인의 파워 드레싱이 되고, 내추럴과 로맨틱을 섞으면 보헤미안에 가까운 편안한 여성스러움이 됩니다.
 
 ---
 
 ## 쇼핑에 왜 중요한가
 
-스타일 퍼스널리티를 알면 hanger에서는 좋아 보이지만 나에게 flat한 옷을 사지 않게 됩니다.
+스타일 퍼스널리티를 알면 옷걸이에서는 멋져 보이거나 다른 사람에게는 잘 어울리지만 나에게는 밋밋한 아이템을 사지 않게 됩니다. 인기가 있어도 어색하게 느껴지는 유행의 이유를 설명해 주고, 입는 순간 "이게 나다" 싶은 피스가 왜 그런지도 알려줍니다.
 
 ---
 
 ## AI 스타일 퍼스널리티 분석 체험
 
-AI가 facial features, coloring, proportion을 분석해 archetype을 판별합니다. visual moodboard, signature look preview, actionable keywords 제공.
+AI가 얼굴 이목구비, 컬러링, 비율을 분석해 스타일 퍼스널리티 아키타입을 판별합니다. 소셜 미디어에 공유하기 좋은 비주얼 무드보드, 시그니처 룩 미리보기, 바로 쓸 수 있는 스타일 키워드를 제공합니다.
 
-60초 만에 Style DNA 발견.
+60초 만에 스타일 DNA를 발견해 보세요.
 
-## 관련 글
+## 관련 기사
 
-- [완전 AI 글로우업: 기술로 스타일 변화하기](/ko/blog/complete-ai-glow-up-guide)
-- [컬러 시즌 맞춤 캡슐 워드로브 만들기](/ko/blog/capsule-wardrobe-color-season)
-- [나와 같은 컬러 시즌의 셀럽은?](/ko/blog/celebrity-color-season-style-twin)
+- [완벽 AI 글로우업: 기술로 스타일을 변신시키는 방법](/blog/complete-ai-glow-up-guide) — 스타일 퍼스널리티와 컬러 시즌, 얼굴형 등을 함께 활용하기
+- [퍼스널컬러 시즌에 맞는 캡슐 옷장 만들기 (단계별 가이드)](/blog/capsule-wardrobe-color-season) — 큐레이션된 팔레트로 미학에 맞게 입기
+- [나와 같은 컬러 시즌의 셀럽은? 스타일 트윈 찾기](/blog/celebrity-color-season-style-twin) — 비슷한 스타일 퍼스널리티를 표현하는 셀럽 보기

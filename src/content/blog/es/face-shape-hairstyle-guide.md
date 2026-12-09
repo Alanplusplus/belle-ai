@@ -167,6 +167,6 @@ Por supuesto. Las recomendaciones anteriores son puntos de partida. La textura d
 
 ## Artículos relacionados
 
-- [Análisis de color personal: los 12 tipos explicados](/es/blog/personal-color-analysis-guide) — Encuentra tus mejores colores después de conocer la forma de tu rostro
-- [Tono frío vs. tono cálido: 5 pruebas sencillas](/es/blog/cool-tone-vs-warm-tone) — Determina tu subtono para elegir el color de pelo
-- [¿Tengo tono cálido o frío?](/es/blog/how-to-determine-skin-undertone) — Guía para elegir la temperatura correcta del color de pelo
+- [Colorimetría personal: los 12 tipos explicados](/blog/personal-color-analysis-guide) – Encuentra tus mejores colores después de conocer la forma de tu rostro
+- [Tono frío vs. tono cálido: 5 pruebas sencillas](/blog/cool-tone-vs-warm-tone) – Determina tu subtono para elegir el color de pelo
+- [¿Tengo tono cálido o frío?](/blog/how-to-determine-skin-undertone) – Guía para elegir la temperatura correcta del color de pelo

@@ -1,16 +1,16 @@
 ---
-title: "Subtono Oliva Piel: Guía para Identificarlo"
+title: "Subtono oliva piel: guía para identificarlo"
 seoTitle: "¿Tengo subtono oliva? 5 señales, paleta y test con IA gratis"
 description: "¿Ni el oro ni la plata te favorecen y la base sale naranja o rosa? Descubre las 5 señales del subtono oliva, tus mejores colores y haz el test con IA gratis."
 date: "2026-07-14"
 updated: "2026-11-12"
-tags: ["subtono oliva", "subtono oliva piel", "tono oliva", "análisis de color personal", "belleza"]
+tags: ["subtono oliva", "subtono oliva piel", "tono oliva", "colorimetría personal", "belleza"]
 image: "/images/blog/olive-undertone-guide.webp"
 faq:
   - q: "¿Cómo sé si tengo subtono oliva?"
     a: "Busca 5 señales: tus venas parecen azules y verdes a la vez, ni el dorado ni el plateado te quedan perfecto, las bases cálidas se ven naranjas y las frías rosadas, tu piel tiene un matiz verdoso o grisáceo con luz natural, y te bronceas en tono oliva o caqui."
   - q: "¿El subtono oliva es cálido o frío?"
-    a: "El oliva no es cálido ni frío — es un modificador que se superpone a tu subtono base. Puedes ser oliva-cálido (matiz verde-dorado) u oliva-frío (matiz verde-grisáceo). Por eso los tests estándar de cálido/frío dan resultados confusos."
+    a: "El oliva no es cálido ni frío: es un modificador que se superpone a tu subtono base. Puedes ser oliva-cálido (matiz verde-dorado) u oliva-frío (matiz verde-grisáceo). Por eso los tests estándar de cálido/frío dan resultados confusos."
   - q: "¿Qué colores favorecen más a la piel oliva?"
     a: "La piel oliva luce mejor con tonos terrosos y apagados como verde oliva, terracota, rosa empolvado, taupes cálidos y azul petróleo profundo. Evita los neones y los pasteles muy claros, que pueden dar un aspecto apagado."
 ---
@@ -40,9 +40,9 @@ Piénsalo así:
 
 Esto significa que puedes ser:
 
-- **Oliva cálida** — tu base tiende al amarillo/dorado, con un matiz verdoso encima
-- **Oliva fría** — tu base tiende al rosa/azul, pero el modificador verde la atenúa y neutraliza
-- **Oliva neutra** — tu base es bastante equilibrada, con un tinte verde/verde grisáceo evidente
+- **Oliva cálida**: tu base tiende al amarillo/dorado, con un matiz verdoso encima
+- **Oliva fría**: tu base tiende al rosa/azul, pero el modificador verde la atenúa y neutraliza
+- **Oliva neutra**: tu base es bastante equilibrada, con un tinte verde/verde grisáceo evidente
 
 El matiz verde es lo que hace que los subtonos oliva sean tan difíciles de identificar. Enmascara tu base cálida o fría real, por eso quizá salgas como "neutra" en todos los tests en línea: las señales cálidas y frías se cancelan entre sí, filtradas a través de esa capa verde.
 
@@ -58,7 +58,7 @@ Mira las venas del interior de tu muñeca a la luz natural. Si tienes subtono ol
 - A veces de un color verde azulado apagado
 - El área alrededor de las venas puede tener un tinte gris-verde o amarillo-verde sutil
 
-Si alguien te pregunta "¿tus venas son azules o verdes?" y tu respuesta honesta es "¿las dos?" — lo más probable es que seas oliva.
+Si alguien te pregunta "¿tus venas son azules o verdes?" y tu respuesta honesta es "¿las dos?", lo más probable es que seas oliva.
 
 ### 2. La prueba de la camiseta blanca
 
@@ -110,34 +110,34 @@ Una vez que sabes que eres oliva, todo cambia. Los colores que siempre "simpleme
 
 **Los tonos tierra son tu reino:**
 
-- **Verde oliva** (sí, de verdad) — esencialmente la armonía complementaria de tu piel
-- **Topo cálido y champiñón** — estos neutros cálidos apagados funcionan maravillosamente
-- **Terracota y óxido** — cálidos pero lo bastante apagados para armonizar
-- **Siena tostada y coñac** — calidez rica sin ser demasiado brillante
-- **Caqui y salvia** — verdes suaves que reflejan tus tonos naturales
+- **Verde oliva** (sí, de verdad): esencialmente la armonía complementaria de tu piel
+- **Topo cálido y champiñón**: estos neutros cálidos apagados funcionan maravillosamente
+- **Terracota y óxido**: cálidos pero lo bastante apagados para armonizar
+- **Siena tostada y coñac**: calidez rica sin ser demasiado brillante
+- **Caqui y salvia**: verdes suaves que reflejan tus tonos naturales
 
 **Tonos joya que funcionan:**
 
-- **Verde azulado** — la mezcla perfecta de azul y verde complementa la piel oliva
-- **Burdeos profundo y vino** — lo bastante intenso para no apagarte
-- **Verde bosque** — profundo y ligeramente apagado, nunca demasiado brillante
-- **Ciruela** — el morado con base roja que añade profundidad
-- **Mostaza** — uno de los pocos colores cálidos "brillantes" que realmente funciona en la mayoría de olivas
+- **Verde azulado**: la mezcla perfecta de azul y verde complementa la piel oliva
+- **Burdeos profundo y vino**: lo bastante intenso para no apagarte
+- **Verde bosque**: profundo y ligeramente apagado, nunca demasiado brillante
+- **Ciruela**: el morado con base roja que añade profundidad
+- **Mostaza**: uno de los pocos colores cálidos "brillantes" que realmente funciona en la mayoría de olivas
 
 **Neutros que no te traicionarán:**
 
-- **Gris cálido** (greige) — ni demasiado frío ni demasiado cálido
-- **Marrón chocolate** — profundo y cálido, favorece a casi todos los tonos oliva
-- **Blanco roto y crema** — mejor que el blanco brillante, que puede hacer que la piel oliva se vea grisácea
-- **Camel y marrón cálido** — lo bastante cálidos para añadir color, lo bastante apagados para armonizar
+- **Gris cálido** (greige): ni demasiado frío ni demasiado cálido
+- **Marrón chocolate**: profundo y cálido, favorece a casi todos los tonos oliva
+- **Blanco roto y crema**: mejor que el blanco brillante, que puede hacer que la piel oliva se vea grisácea
+- **Camel y marrón cálido**: lo bastante cálidos para añadir color, lo bastante apagados para armonizar
 
 ### Colores a los que acercarse con cautela
 
-- **Neón de cualquier tipo** — los colores muy saturados tienden a chocar con la cualidad apagada del oliva
-- **Rosa pastel y azul bebé** — demasiado claros, demasiado fríos, te harán ver cenicienta
-- **Naranja brillante** — abrumador en la mayoría de tonos oliva
-- **Blanco puro** — puede apagar la piel oliva y enfatizar cualquier matiz gris-verde
-- **Gris plateado frío** — puede hacerte ver enferma
+- **Neón de cualquier tipo**: los colores muy saturados tienden a chocar con la cualidad apagada del oliva
+- **Rosa pastel y azul bebé**: demasiado claros, demasiado fríos, te harán ver cenicienta
+- **Naranja brillante**: abrumador en la mayoría de tonos oliva
+- **Blanco puro**: puede apagar la piel oliva y enfatizar cualquier matiz gris-verde
+- **Gris plateado frío**: puede hacerte ver enferma
 
 **La regla de excepción:** Si eres oliva fría, quizá puedas llevar algunos tonos fríos más profundos (azul marino, esmeralda profunda) que las olivas cálidas no pueden, y viceversa. Conocer tu subtono base dentro del oliva importa.
 
@@ -167,7 +167,7 @@ El corrector para ojeras es especialmente complicado en piel oliva:
 ### Colores de labios
 
 - **Mejores nudes:** Beige cálido, marrón malva, nude terracota, rosa empolvado
-- **Mejores rojos:** Rojo ladrillo, rojo tomate, baya cálida — evita rojos azulados a menos que seas oliva fría
+- **Mejores rojos:** Rojo ladrillo, rojo tomate, baya cálida; evita rojos azulados a menos que seas oliva fría
 - **Mejores oscuros:** Marrón chocolate, baya profunda, ciruela cálida
 - **Evita:** Rosa chicle brillante, coral neón, fucsia fría
 
@@ -188,28 +188,28 @@ Aquí es donde las personas con tono oliva suelen equivocarse. La solución:
 
 ---
 
-## Subtonos oliva y análisis de color estacional
+## Subtonos oliva y colorimetría estacional
 
-En el [sistema de análisis de color de 12 estaciones](/es/color-analysis), los subtonos oliva aparecen con mayor frecuencia en:
+En el [sistema de colorimetría de 12 estaciones](/color-analysis), los subtonos oliva aparecen con mayor frecuencia en el Otoño suave (Soft Autumn), el Otoño cálido (Warm Autumn), el Otoño profundo (Deep Autumn) y el Verano suave (Soft Summer):
 
-- **Otoño Suave** — la colocación oliva más clásica; apagado, cálido, profundidad media
-- **Otoño Cálido** — olivas más cálidas con tonos base dorados
-- **Otoño Profundo** — tez oliva oscura con coloración rica y profunda
-- **Verano Suave** — olivas frías con coloración apagada y cenicienta
+- **Otoño suave:** la colocación oliva más clásica; apagado, cálido, profundidad media
+- **Otoño cálido:** olivas más cálidas con tonos base dorados
+- **Otoño profundo:** tez oliva oscura con coloración rica y profunda
+- **Verano suave:** olivas frías con coloración apagada y cenicienta
 
-Es raro que las personas con tono oliva se clasifiquen en estaciones Primavera o Invierno, porque esas paletas se construyen alrededor de la claridad y alta saturación — cualidades que normalmente chocan con la cualidad apagada inherente del oliva.
+Es raro que las personas con tono oliva se clasifiquen en estaciones Primavera o Invierno, porque esas paletas se construyen alrededor de la claridad y alta saturación, cualidades que normalmente chocan con la cualidad apagada inherente del oliva.
 
-Si has hecho un test de análisis de color y los resultados no encajaban, tu subtono oliva podría ser la razón. Los tests estándar no tienen en cuenta el modificador verde, por lo que pueden clasificarte en una estación que técnicamente coincide con tu base cálida/fría pero ignora la cualidad apagada que añade el oliva.
+Si has hecho un test de colorimetría y los resultados no encajaban, tu subtono oliva podría ser la razón. Los tests estándar no tienen en cuenta el modificador verde, por lo que pueden clasificarte en una estación que técnicamente coincide con tu base cálida/fría pero ignora la cualidad apagada que añade el oliva.
 
-Si aún tienes dudas, el [análisis de color con IA](/es) puede darte una segunda opinión. Un modelo de imagen con IA observa toda la foto y a veces nota el matiz gris-verde que muchas pruebas básicas pasan por alto. Es un juicio visual, no una medición, así que la luz y los ajustes de la cámara pueden cambiarlo. Tómalo como punto de partida.
+Si aún tienes dudas, la [colorimetría con IA](/) puede darte una segunda opinión. Un modelo de imagen con IA observa toda la foto y a veces nota el matiz gris-verde que muchas pruebas básicas pasan por alto. Es un juicio visual, no una medición, así que la luz y los ajustes de la cámara pueden cambiarlo. Tómalo como punto de partida.
 
 ---
 
 ## Confirma tu subtono con IA
 
-¿No estás segura de si eres oliva? Nuestro [análisis de color con IA gratuito](/es) puede darte una segunda opinión sobre si tu coloración se inclina al oliva, algo que los tests estándar de cálido/frío a menudo no captan.
+¿Dudas si eres oliva? Nuestra [colorimetría con IA gratuita](/) puede darte una segunda opinión sobre si tu coloración se inclina al oliva, algo que los tests estándar de cálido/frío a menudo no captan.
 
-[Prueba el análisis de color con IA gratis →](/es/try)
+[Prueba la colorimetría con IA gratis →](/try)
 
 Sube una selfie y obtén tu resultado en 60 segundos. Sin registro.
 
@@ -217,16 +217,17 @@ Sube una selfie y obtén tu resultado en 60 segundos. Sin registro.
 
 ## Conclusiones clave
 
-- **El oliva es un modificador, no un subtono separado** — puedes ser oliva cálida, oliva fría u oliva neutra
+- **El oliva es un modificador, no un subtono separado**: puedes ser oliva cálida, oliva fría u oliva neutra
 - **Las pruebas estándar de subtono a menudo fallan** en piel oliva porque el pigmento verde enmascara tu base cálida/fría
-- **La lucha con la base es real** — busca marcas que formulen específicamente para tonos oliva
-- **Tus mejores colores son apagados y terrosos** — los brillos saturados y los pasteles helados generalmente no son tus aliados
-- **La colocación en análisis de color estacional** suele ser Otoño o Verano Suave para personas con tono oliva
+- **La lucha con la base es real**: busca marcas que formulen específicamente para tonos oliva
+- **Tus mejores colores son apagados y terrosos**: los brillos saturados y los pasteles helados generalmente no son tus aliados
+- **La colocación en colorimetría estacional** suele ser Otoño suave o Verano suave para personas con tono oliva
 
 Comprender tu subtono oliva es genuinamente liberador. Una vez que dejas de intentar encajar en una caja de "cálido o frío" y abrazas la complejidad de tu coloración, elegir colores favorecedores se vuelve intuitivo en lugar de frustrante.
 
 ## Artículos relacionados
 
-- [Cómo determinar el subtono de tu piel](/es/blog/how-to-determine-skin-undertone) — La guía completa del subtono con 7 métodos de prueba
-- [Tono frío vs. tono cálido: 5 pruebas sencillas](/es/blog/cool-tone-vs-warm-tone) — Compara lo básico de frío y cálido
-- [Los mejores colores para subtonos fríos](/es/blog/best-colors-for-cool-undertones) — Específicamente para piel de tono frío
+- [Guía de colorimetría: encuentra tu estación y tus mejores colores](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores
+- [Cómo determinar el subtono de tu piel](/blog/how-to-determine-skin-undertone) – La guía completa del subtono con 7 métodos de prueba
+- [Tono frío vs. tono cálido: 5 pruebas sencillas](/blog/cool-tone-vs-warm-tone) – Compara lo básico de frío y cálido
+- [Los mejores colores para subtonos fríos](/blog/best-colors-for-cool-undertones) – Específicamente para piel de tono frío

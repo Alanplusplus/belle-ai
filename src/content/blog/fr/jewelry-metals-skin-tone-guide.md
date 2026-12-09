@@ -8,7 +8,7 @@ image: "/images/blog/jewelry-metals-skin-tone-guide.webp"
 
 ## La question du métal
 
-C'est l'un des dilemmes de style les plus courants : faut-il porter de l'or ou de l'argent ? La réponse ne dépend pas des préférences ou des tendances — mais de ce qui met votre peau en valeur.
+C'est l'un des dilemmes de style les plus courants : faut-il porter de l'or ou de l'argent ? La réponse ne dépend pas des préférences ou des tendances, mais de ce qui met votre peau en valeur.
 
 Le « bon » métal pour vous est celui qui s'harmonise avec le sous-ton de votre peau. Lorsque vous portez le bon métal près du visage, la peau paraît plus claire, les traits plus définis et l'ensemble plus soigné. Le mauvais métal peut vous donner un air jaunâtre, grisâtre ou simplement « bizarre » d'une façon difficile à identifier.
 
@@ -22,7 +22,7 @@ Le sous-ton de votre peau (la couleur sous la surface) détermine votre compatib
 
 **Sous-ton froid :** La peau a des tons de base rosés, bleutés ou rougeâtres. Les veines paraissent bleues/violettes. L'argent et le platine ont l'air naturels et flatteurs.
 
-**Sous-ton neutre :** Un mélange d'indices chauds et froids. L'or et l'argent conviennent — vous avez de la chance.
+**Sous-ton neutre :** Un mélange d'indices chauds et froids. L'or et l'argent conviennent : vous avez de la chance.
 
 ---
 
@@ -40,7 +40,7 @@ Le sous-ton de votre peau (la couleur sous la surface) détermine votre compatib
 
 ### Sous-tons neutres
 - **Meilleur :** Or rose (le métal neutre parfait), pièces bicolores
-- **Bien :** Tout — or, argent, platine fonctionnent
+- **Bien :** Tout : or, argent, platine fonctionnent
 - **Conseil :** Adaptez le métal à l'occasion plutôt que de vous limiter à un seul
 
 ---
@@ -62,7 +62,7 @@ Les pierres interagissent aussi avec votre coloration. Le principe : les pierres
 Au-delà de la couleur du métal, la FORME des boucles compte :
 
 **Visage rond :** Boucles longues, formes angulaires/géométriques, lignes verticales qui allongent
-**Visage ovale :** Presque tout fonctionne — studs, créoles, pendants, chandeliers
+**Visage ovale :** Presque tout fonctionne : studs, créoles, pendants, chandeliers
 **Visage carré :** Créoles rondes, pendants courbes, formes goutte qui adoucissent les angles
 **Visage cœur :** Designs chandelier ou plus lourds en bas qui ajoutent de la largeur à la mâchoire
 **Visage diamant :** Studs, pendants courts ou boucles en éventail qui ne rivalisent pas avec les pommettes
@@ -93,10 +93,10 @@ Vos bijoux idéaux combinent :
 
 ## Essayez l'analyse bijoux IA
 
-Notre IA analyse le sous-ton de votre peau, la forme de votre visage et votre coloration générale pour générer un tableau complet de recommandations bijoux — tons métalliques, styles de boucles, longueurs de colliers et compatibilité des pierres. Voyez des aperçus réalistes de différents bijoux sur votre vraie photo.
+Notre IA analyse le sous-ton de votre peau, la forme de votre visage et votre coloration générale pour générer un tableau complet de recommandations bijoux : tons métalliques, styles de boucles, longueurs de colliers et compatibilité des pierres. Voyez des aperçus réalistes de différents bijoux sur votre vraie photo.
 
 ## Articles connexes
 
-- [Comment choisir vos accessoires selon votre saison colorimétrique : bijoux, écharpes et plus](/fr/blog/accessorize-by-color-season) — Associez métaux et pierres à votre palette saisonnière
-- [Les meilleurs styles de boucles d'oreilles pour chaque forme de visage — Guide visuel](/fr/blog/best-earring-styles-face-shape) — Choisissez des formes de boucles qui flattent votre visage
-- [Ton froid vs ton chaud : 5 tests faciles pour trouver votre sous-ton (avec photos)](/fr/blog/cool-tone-vs-warm-tone) — Confirmez si l'or ou l'argent vous convient le mieux
+- [Comment accessoiriser selon votre saison de couleurs : bijoux, foulards et plus](/blog/accessorize-by-color-season) – Associez métaux et pierres à votre palette saisonnière
+- [Les meilleures boucles d'oreilles pour chaque forme de visage : guide visuel](/blog/best-earring-styles-face-shape) – Choisissez des formes de boucles qui flattent votre visage
+- [Ton froid vs ton chaud : 5 tests faciles pour trouver votre sous-ton (avec photos)](/blog/cool-tone-vs-warm-tone) – Confirmez si l'or ou l'argent vous convient le mieux

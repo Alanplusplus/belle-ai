@@ -20,7 +20,7 @@ faq:
 
 ## Asya Cilt Tonu Tablosu: Tek Bir Etiket Neden Yetmez
 
-**Kısa cevap:** Asya cilt tonları iki ayrı eksende değişir: derinlik (açık, orta, derin) ve alt ton (soğuk, nötr, sıcak veya zeytin). Aşağıdaki tablo 12 referans tonu isim ve hex kodlarıyla verir. Önce derinliğinizi, sonra alt tonunuzu bulun; sarımsı görünen ten otomatik olarak sıcak demek değildir — nötr veya zeytin de olabilir.
+**Kısa cevap:** Asya cilt tonları iki ayrı eksende değişir: derinlik (açık, orta, derin) ve alt ton (soğuk, nötr, sıcak veya zeytin). Aşağıdaki tablo 12 referans tonu isim ve hex kodlarıyla verir. Önce derinliğinizi, sonra alt tonunuzu bulun; sarımsı görünen ten otomatik olarak sıcak demek değildir; nötr veya zeytin de olabilir.
 
 «Asya cilt tonu», «Asya ten rengi» veya «Asya cildi» aramalarının çoğu aynı pratik sorudan gelir: hangi ton veya renk ailesine ait olduğunuzu bilmek istersiniz; bulduğunuz yanıtlar ya fazla genel («açık, orta, koyu») ya da fazla dar («Asya cildi sarımsıdır») kalır.
 
@@ -69,7 +69,7 @@ Tabloyu iki adımda okuyun. Genel cildinize en yakın derinlik tablosunu seçin,
 | Sıcak (altın) | Altın Bal | #DCAA78 | Orta, belirgin altın veya sarımsı kahverengi ışıltılı. Sık sık «sarımsı tonlu» diye anlatılır. |
 | Zeytin | Haki Ten | #C8A97B | Orta, soluk, toprak tonlu yansıma. Yanlış renklerde gri veya yorgun görünebilir. |
 
-### Derin derinlik
+### Derin ton
 
 | Alt ton | Ton adı | Hex | Günlük hayatta nasıl görünür |
 |---|---|---|---|
@@ -98,8 +98,8 @@ Gerçek cilt bu örneklerin arasında kalır. İki derinlik arasındaysanız, ya
 Alt tonu görmek daha zordur; birden fazla test kullanın ve tekrarlayan cevaba güvenin. Gün ışığında, makyajsız çalışın.
 
 - **Beyaz kağıt testi:** Düz beyaz bir kağıdı yüzünüzün yanına tutun. Kağıda karşı sarı veya altın görünüyorsanız sıcak düşünün. Pembe veya gülkurusu soğuğa işaret eder. Dengeli görünüyorsa nötr. Donuk, gri veya haki görünüyorsa zeytin.
-- **Altın ve gümüş:** Altın ve gümüş bir nesneyi çenenize yaklaştırın. Cildinizi daha sağlıklı gösteren alt tonunuza işaret eder. İkisi de iyi görünüyorsa nötr olabilirsiniz. İkisi de hafif sapsarı gösteriyorsa veya rose gold belirgin kazanıyorsa bu zeytin için yaygın bir işarettir.
-- **İki renk draping:** Çenenizin altına mercan veya şeftali, ardından ahududu veya gül rengi bir kumaş tutun. Yüzünüzü daha net ve daha az gölgeli göstereni seçin.
+- **Altın ve gümüş:** Altın ve gümüş bir nesneyi çenenize yaklaştırın. Cildinizi daha sağlıklı gösteren alt tonunuza işaret eder. İkisi de iyi görünüyorsa nötr olabilirsiniz. İkisi de hafif sapsarı gösteriyorsa veya roze altın belirgin kazanıyorsa bu zeytin için yaygın bir işarettir.
+- **İki renkli draping testi:** Çenenizin altına mercan veya şeftali, ardından ahududu veya gül rengi bir kumaş tutun. Yüzünüzü daha net ve daha az gölgeli göstereni seçin.
 
 Bilek damarı testi popülerdir ama orta ve derin tenlerde ve zeytin ciltte okuması zordur; diğerlerinin üzerine yazmasına izin vermeyin. Rehberli sürüm için ücretsiz [cilt alt ton testimizi](/tools/undertone-test) deneyin veya tam adımlar için [cilt alt tonunuzu nasıl belirlersiniz](/blog/how-to-determine-skin-undertone) yazısını okuyun.
 
@@ -126,7 +126,7 @@ Zeytin, sıcak veya nötr ile en çok karıştırılan alt ton olduğu için ayr
 
 ## Tondan Mevsime: Tablonun Kapsamadığı Şeyler
 
-Tablo sonucunuz derinliğinizi ve alt tonunuzu söyler; bir mevsimin kabaca yarısı kadar bilgi verir. Tam bir mevsim kontrast ve doyurgana da bağlıdır; tabloda aynı hücrede olan iki kişi farklı mevsimlere düşebilir.
+Tablo sonucunuz derinliğinizi ve alt tonunuzu söyler; bir mevsimin kabaca yarısı kadar bilgi verir. Tam bir mevsim kontrast ve kromaya da bağlıdır; tabloda aynı hücrede olan iki kişi farklı mevsimlere düşebilir.
 
 Mevsimsel analiz Doğu Asya’da yerleşiktir; Kore’de **퍼스널컬러**, Japonya’da **パーソナルカラー** olarak bilinir. [Kore kişisel renk analizi](/blog/korean-personal-color-analysis) bu sistemlerin nasıl işlediğini ve 12 mevsim yaklaşımıyla nasıl karşılaştırıldığını anlatır.
 
@@ -138,9 +138,9 @@ Alt tonunuzu öğrendikten sonra denenecek renkler için [Asya ten tonları içi
 
 Tablodaki hücrenizi bildiğinizde üç şey kolaylaşır.
 
-- **Fondöten:** Derinliğiniz ton aralığını daraltır; alt tonunuz o aralıkta hangi aileyi deneyeceğinize karar verir. Bilek yerine çene hattında, gün ışığında swatch yapın. [Fondöten alt ton rehberimiz](/blog/foundation-undertone-guide) eşleştirmeyi adım adım anlatır.
+- **Fondöten:** Derinliğiniz ton aralığını daraltır; alt tonunuz o aralıkta hangi aileyi deneyeceğinize karar verir. Bilek yerine çene hattında, gün ışığında numune sürün. [Fondöten alt ton rehberimiz](/blog/foundation-undertone-guide) eşleştirmeyi adım adım anlatır.
 - **Kıyafet ve aksesuar:** Alt ton, cildinizi daha soluk değil daha berrak gösteren renk ailelerine yönlendirir. Satın almadan önce iki veya üç rengi yüzünüze yakın test edin.
-- **İkinci görüş:** Yumuşak gün ışığında makyajsız bir selfie çekin ve [yapay zekâ renk analizi](/) ile çalıştırın. Bu, fotoğrafınız üzerinde görsel bir değerlendirmedir; ölçüm değildir — ışık ve kamera ayarları sonucu kaydırabilir, bu yüzden beyaz kağıt testi veya draping ile doğrulayın. Yaklaşık bir dakikada [tek selfie ile ücretsiz deneyebilirsiniz](/try).
+- **İkinci görüş:** Yumuşak gün ışığında makyajsız bir selfie çekin ve [yapay zeka renk analizi](/) ile çalıştırın. Bu, fotoğrafınız üzerinde görsel bir değerlendirmedir; ölçüm değildir. Işık ve kamera ayarları sonucu kaydırabilir, bu yüzden beyaz kağıt testi veya kumaş draping ile doğrulayın. Yaklaşık bir dakikada [tek selfie ile ücretsiz deneyebilirsiniz](/try).
 
 ---
 
@@ -150,7 +150,7 @@ Tablodaki hücrenizi bildiğinizde üç şey kolaylaşır.
 - **Sarımsı görünen ten otomatik sıcak değildir.** Karar vermeden önce beyaz kağıt testi ve altın–gümüş deneyin.
 - **Nötr ve zeytin kolay kaçırılır.** Karışık veya çelişkili test sonuçları sık sık bunlara işaret eder.
 - **Hex kodları gösterim amaçlıdır.** Göreli farkları karşılaştırmak için kullanın; makyaj veya boya eşleştirmek için değil.
-- **Tablo başlangıç noktasıdır.** Mevsim kontrast ve doyurgana da bağlıdır; sonucu gün ışığında yüzünüze yakın renklerle doğrulayın.
+- **Tablo başlangıç noktasıdır.** Mevsim kontrast ve kromaya da bağlıdır; sonucu gün ışığında yüzünüze yakın renklerle doğrulayın.
 
 Derinliğinize ve alt tonunuza isim verdiğinizde fondöten ve renk alışverişi tahmin olmaktan çıkar. Yukarıdaki iki adımla başlayın, başka bir gün tekrarlayın ve tutarlı kalan cevabı benimseyin.
 
@@ -158,9 +158,9 @@ Derinliğinize ve alt tonunuza isim verdiğinizde fondöten ve renk alışveriş
 
 ## İlgili Makaleler
 
-- [Tam Renk Analizi Rehberi](/color-analysis) — 12 mevsimin nasıl çalıştığı ve kendi mevsiminizi nasıl bulacağınız
-- [Asya Ten Tonları](/color-analysis-for/asian-skin) — Asya cilt tonlarına uygun mevsimler ve renk önerileri
-- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2026)](/blog/how-to-determine-skin-undertone) — Evde sıcak, soğuk veya nötr alt tonu belirlemenin basit testleri
-- [Kore Kişisel Renk Analizi (퍼스널 컬러): Dünyayı Neden Kasıp Kavuruyor?](/blog/korean-personal-color-analysis) — 퍼스널컬러 nasıl işler ve 12 mevsimle nasıl karşılaştırılır
-- [Etnik kökene göre zeytin ten: Zeytin alt tonu kültürler arasında nasıl görünür?](/blog/olive-skin-by-ethnicity) — Zeytin alt tonunun kültürler arası görünümü
-- [Zeytin Alt Tonu: En Yanlış Anlaşılan Cilt Tonu Açıklanıyor](/blog/olive-undertone-guide) — Zeytin cildi tanıma ve stil rehberi
+- [Tam Renk Analizi Rehberi](/color-analysis) – 12 mevsimin nasıl çalıştığı ve kendi mevsiminizi nasıl bulacağınız
+- [Asya Ten Tonları](/color-analysis-for/asian-skin) – Asya cilt tonlarına uygun mevsimler ve renk önerileri
+- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2026)](/blog/how-to-determine-skin-undertone) – Evde sıcak, soğuk veya nötr alt tonu belirlemenin basit testleri
+- [Kore Kişisel Renk Analizi (퍼스널 컬러): Dünyayı Neden Kasıp Kavuruyor?](/blog/korean-personal-color-analysis) – 퍼스널컬러 nasıl işler ve 12 mevsimle nasıl karşılaştırılır
+- [Etnik kökene göre zeytin ten: Zeytin alt tonu kültürler arasında nasıl görünür?](/blog/olive-skin-by-ethnicity) – Zeytin alt tonunun kültürler arası görünümü
+- [Zeytin Alt Tonu: En Yanlış Anlaşılan Cilt Tonu Açıklanıyor](/blog/olive-undertone-guide) – Zeytin cildi tanıma ve stil rehberi

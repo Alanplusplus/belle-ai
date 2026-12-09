@@ -8,7 +8,7 @@ image: "/images/blog/how-to-determine-skin-undertone.webp"
 
 ## La réponse rapide
 
-Pour un résultat rapide : observez les veines de votre poignet en lumière naturelle. Bleu/violet = froid. Vert = chaud. Mélange des deux = neutre. Mais pour plus de précision, vous devriez utiliser plusieurs méthodes — c'est exactement ce que couvre ce guide.
+Pour un résultat rapide : observez les veines de votre poignet en lumière naturelle. Bleu/violet = froid. Vert = chaud. Mélange des deux = neutre. Mais pour plus de précision, vous devriez utiliser plusieurs méthodes : c'est exactement ce que couvre ce guide.
 
 ## Que signifie vraiment « sous-ton chaud ou froid » ?
 
@@ -26,7 +26,7 @@ Il existe trois catégories :
 
 ## 7 méthodes pour déterminer votre sous-ton
 
-### Méthode 1 : Le test des veines (le plus populaire)
+### Méthode 1 : le test des veines (le plus populaire)
 
 Observez les veines à l'intérieur de votre poignet en lumière naturelle :
 
@@ -38,7 +38,7 @@ Observez les veines à l'intérieur de votre poignet en lumière naturelle :
 
 **Précision :** Modérée. Fonctionne mieux sur les teints clairs. Sur les teints foncés, les veines peuvent être plus difficiles à voir.
 
-### Méthode 2 : Le test or vs argent
+### Méthode 2 : le test or vs argent
 
 Tenez des bijoux (ou des étoffes) en or et en argent près de votre visage :
 
@@ -48,7 +48,7 @@ Tenez des bijoux (ou des étoffes) en or et en argent près de votre visage :
 
 **Astuce :** utilisez des métaux purs, pas de l'or rose ou des tons mixtes, pour ce test.
 
-### Méthode 3 : Le test du t-shirt blanc
+### Méthode 3 : le test du t-shirt blanc
 
 Portez un t-shirt blanc pur et observez votre visage dans un miroir en lumière naturelle :
 
@@ -56,17 +56,17 @@ Portez un t-shirt blanc pur et observez votre visage dans un miroir en lumière 
 - **Le visage paraît jaunâtre/doré** sur fond blanc → chaud
 - **Impossible de trancher** → neutre
 
-### Méthode 4 : La comparaison par drapage coloré
+### Méthode 4 : la comparaison par drapage coloré
 
 Tenez des versions chaudes et froides de la même couleur près de votre visage :
 
-- **Orange vrai vs rose fuchsia** — laquelle illumine votre visage ?
-- **Vert olive vs bleu-vert** — laquelle paraît plus naturelle ?
-- **Pêche vs lavande** — laquelle est la plus flatteuse ?
+- **Orange vrai vs rose fuchsia :** laquelle illumine votre visage ?
+- **Vert olive vs bleu-vert :** laquelle paraît plus naturelle ?
+- **Pêche vs lavande :** laquelle est la plus flatteuse ?
 
 Si les teintes chaudes l'emportent → chaud. Si les teintes froides l'emportent → froid.
 
-### Méthode 5 : Indices des yeux et des cheveux
+### Méthode 5 : indices des yeux et des cheveux
 
 Bien que non définitifs, la coloration naturelle offre des indices :
 
@@ -80,7 +80,7 @@ Bien que non définitifs, la coloration naturelle offre des indices :
 - Cheveux noirs, brun cendré ou blond platine
 - Teint rosé ou rougeur naturelle
 
-### Méthode 6 : Le test de correspondance du fond de teint
+### Méthode 6 : le test de correspondance du fond de teint
 
 Si vous portez du fond de teint, vérifiez quelle étiquette de sous-ton vous convient le mieux :
 
@@ -90,7 +90,7 @@ Si vous portez du fond de teint, vérifiez quelle étiquette de sous-ton vous co
 
 Beaucoup de personnes découvrent leur sous-ton après des années d'essais et d'erreurs avec le fond de teint.
 
-### Méthode 7 : Analyse colorimétrique par IA
+### Méthode 7 : analyse colorimétrique par IA
 
 Un second avis rapide. Les outils IA comme Belle AI s'appuient sur un modèle d'image IA pour évaluer votre sous-ton à partir d'une photo. C'est un jugement visuel plutôt qu'une mesure ; la lumière, les réglages de l'appareil photo et le maquillage peuvent encore modifier le résultat.
 
@@ -124,11 +124,11 @@ Beaucoup de personnes ont un sous-ton neutre. Signes que vous êtes neutre :
 
 ## Erreurs courantes qui mènent à de mauvais résultats
 
-1. **Tester sous un éclairage artificiel** — les ampoules LED et fluorescentes ajoutent leur propre dominante colorée
-2. **N'essayer qu'une seule méthode** — utilisez au moins 3 pour confirmer
-3. **Confondre bronzage et sous-ton** — un bronzage profond ne transforme pas un sous-ton froid en chaud
-4. **Supposer que l'origine ethnique = sous-ton** — toutes les ethnies présentent tous les types de sous-tons
-5. **Ignorer le neutre comme option** — si vous êtes perplexe, le neutre est probablement la réponse
+1. **Tester sous un éclairage artificiel :** les ampoules LED et fluorescentes ajoutent leur propre dominante colorée
+2. **N'essayer qu'une seule méthode :** utilisez au moins 3 pour confirmer
+3. **Confondre bronzage et sous-ton :** un bronzage profond ne transforme pas un sous-ton froid en chaud
+4. **Supposer que l'origine ethnique = sous-ton :** toutes les ethnies présentent tous les types de sous-tons
+5. **Ignorer le neutre comme option :** si vous êtes perplexe, le neutre est probablement la réponse
 
 ## Que faire après avoir déterminé votre sous-ton
 
@@ -138,10 +138,11 @@ Votre sous-ton vous indique la température (chaud vs froid), mais votre saison 
 - **La profondeur :** à quel point vos meilleures couleurs sont claires ou foncées
 - **La chroma :** à quel point vos meilleures couleurs sont vives ou sourdes
 
-Pour une analyse complète, essayez la fonction [colorimétrie personnelle de Belle AI](/fr/personal-color-analysis) — elle détermine votre classification saisonnière complète parmi les 12 types en 60 secondes à partir d'une seule photo. Ou commencez par notre [test colorimétrique gratuit](/fr/tools/color-quiz).
+Pour une analyse complète, essayez la fonction [colorimétrie personnelle de Belle AI](/personal-color-analysis) : elle suggère votre classification parmi les 12 types saisonniers en environ 60 secondes à partir d'une seule photo. Ou commencez par notre [test colorimétrique gratuit](/tools/color-quiz).
 
 ## Articles connexes
 
-- [Ton froid vs ton chaud : 5 tests faciles](/fr/blog/cool-tone-vs-warm-tone) — Tests rapides pour confirmer votre sous-ton
-- [Les meilleures couleurs pour les sous-tons froids](/fr/blog/best-colors-for-cool-undertones) — Guide de style complet si vous êtes à sous-ton froid
-- [Colorimétrie personnelle : les 12 types expliqués](/fr/blog/personal-color-analysis-guide) — Comprendre le système colorimétrique saisonnier complet
+- [Colorimétrie : le guide complet](/color-analysis) – Tout ce qu'il faut savoir pour trouver vos meilleures couleurs
+- [Ton froid vs ton chaud : 5 tests faciles](/blog/cool-tone-vs-warm-tone) – Tests rapides pour confirmer votre sous-ton
+- [Meilleures couleurs pour les sous-tons froids : vêtements, maquillage et cheveux](/blog/best-colors-for-cool-undertones) – Guide de style complet si vous êtes à sous-ton froid
+- [Guide de colorimétrie personnelle : les 12 types saisonniers expliqués (avec test gratuit)](/blog/personal-color-analysis-guide) – Comprendre le système colorimétrique saisonnier complet

@@ -170,6 +170,6 @@ La prossima volta che vedi una celebrity in una lista «best dressed» e pensi �
 ## Articoli correlati
 
 - [Guida completa alle 12 stagioni cromatiche](/blog/personal-color-analysis-guide) — Panoramica di tutte le 12 stagioni con palette e caratteristiche
-- [8 tipi di personalità di stile: quale sei?](/blog/style-personality-types-guide) — Scopri il tuo DNA moda oltre il solo colore
+- [8 tipi di personalità di stile: quale sei tu?](/blog/style-personality-types-guide) — Scopri il tuo DNA moda oltre il solo colore
 - [Come abbinare gli accessori alla stagione cromatica](/blog/accessorize-by-color-season) — Gioielli, sciarpe e accessori per ogni stagione
 - [I migliori colori trucco per ogni stagione cromatica](/blog/best-makeup-colors-color-season) — Tabella completa tonalità make-up per tutte le 12 stagioni

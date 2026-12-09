@@ -12,7 +12,7 @@ image: "/images/blog/olive-skin-foundation-guide.webp"
 
 **Respuesta rápida:** En piel oliva fallan las bases solo cálidas o solo frías, porque ignoran la capa verde-gris del subtono. Busca bases amarillo-verdosas o dorado-verdosas: un tono que parece «apagado» en el bote suele ser el correcto en la cara. Elige por separado la profundidad (clara, media o profunda) y el subtono.
 
-Si tienes subtono oliva, tu última visita al mostrador puede sonar familiar. Probaste diez tonos. Los cálidos se veían naranjas en la mandíbula. Los fríos, rosados o grises. El neutro hacía las dos cosas. Bajo la luz de la tienda elegiste un bote «casi» — y en casa la cara y el cuello contaban historias distintas.
+Si tienes subtono oliva, tu última visita al mostrador puede sonar familiar. Probaste diez tonos. Los cálidos se veían naranjas en la mandíbula. Los fríos, rosados o grises. El neutro hacía las dos cosas. Bajo la luz de la tienda elegiste un bote «casi», y en casa la cara y el cuello contaban historias distintas.
 
 No es falta de habilidad. La mayoría de las líneas asumen que la piel es **cálida (amarillo-dorada)** o **fría (rosa-azulada)**. La piel oliva añade un **modificador verde-gris** sobre tu subtono base. Las fórmulas sin ese «canal verde» rara vez se funden, por mucho que acertes la profundidad.
 
@@ -36,13 +36,13 @@ Incluso líneas «neutro cálidas» pueden fallar: añaden calidez sin el subton
 
 ### Las frías se ven cenizas o enfermizas
 
-Las bases frías usan pigmentos rosa, rosa intenso o rojo azulado. En piel oliva, el rosa pelea con la capa verde-gris natural. Resultado: piel plana y ceniza — sobre todo a la luz del día.
+Las bases frías usan pigmentos rosa, rosa intenso o rojo azulado. En piel oliva, el rosa pelea con la capa verde-gris natural. Resultado: piel plana y ceniza, sobre todo a la luz del día.
 
-Muchas personas oliva solo prueban fríos **después** de que fallen los cálidos. Si también fallan los fríos, es una pista fuerte de **oliva**, no de cálido o frío estándar.
+Muchas personas con tono oliva solo prueban fríos **después** de que fallen los cálidos. Cuando los fríos también fallan, ese doble fallo es una de las pistas más claras de que tratamos con **oliva**, no con cálido o frío estándar.
 
 ### «Neutro» suele ser el eje equivocado
 
-Suena seguro. En la práctica, muchas mezclan amarillo cálido y rosa frío — **sin verde**. En muestras casi aciertan y en la cara nunca asientan.
+Las bases neutras suenan a opción segura. En la práctica, muchas son una mezcla de amarillo cálido y rosa frío; siguen **sin verde**. Pueden verse casi bien en las muestras y no asentarse nunca en la cara.
 
 | Familia de base | Diseñada para | Qué pasa a menudo en piel oliva |
 | --- | --- | --- |
@@ -57,16 +57,16 @@ Suena seguro. En la práctica, muchas mezclan amarillo cálido y rosa frío — 
 
 Oliva no es una cuarta casilla junto a cálido, frío y neutro. Es un **modificador**: pigmentación extra donde la melanina interactúa con carotenoides cálidos y tonos de hemoglobina fríos. Eso crea un **matiz verdoso o verde-gris** sobre tu subtono base.
 
-Piensa en capas: la **profundidad** (clara o profunda) viene de la melanina; el **subtono base** (cálido vs frío) del equilibrio de pigmentos amarillo-rojo; el **modificador oliva** añade un filtro verde-gris suave.
+Piensa en tu piel como capas superpuestas. Tu **profundidad** (cómo de clara o profunda te lees) viene de la concentración de melanina. Tu **subtono base** (cálido o frío) viene del equilibrio de pigmentos amarillo-rojo en la piel. El **modificador oliva** añade un filtro verde-gris sutil encima, como mirar a través de un cristal ligeramente tintado.
 
-**Al comprar:**
+**Qué implica cuando compras:**
 
-- Sueles necesitar subtonos **amarillo-verde** o **dorado-verde** — no amarillo puro ni rosa puro.
+- Sueles necesitar subtonos **amarillo-verde** o **dorado-verde**, no amarillo puro ni rosa puro.
 - El verde en la fórmula **neutraliza el naranja** de bases demasiado cálidas.
 - El amarillo evita que el **rosa frío** te vuelva gris.
-- **Profundidad** y subtono van aparte: oliva clara, media o profunda — cada una su familia.
+- La **profundidad** (clara o profunda) es independiente del subtono. Puedes ser oliva clara, media o profunda: cada una necesita su propia familia de tonos.
 
-Al probar, tonos **apagados, topo o verde-gris en el bote** a menudo ganan a dorados «limpios». Contraintuitivo, pero fiable.
+Cuando haces muestras, los tonos que en el bote se ven ligeramente **apagados, topo o verde-gris** a menudo funcionan mejor que los dorados «limpios». Es contraintuitivo, pero fiable.
 
 ---
 
@@ -74,10 +74,10 @@ Al probar, tonos **apagados, topo o verde-gris en el bote** a menudo ganan a dor
 
 La luz del mostrador miente. Una rutina sencilla que funciona:
 
-1. **Tres subtonos a la misma profundidad** en la mandíbula — dorado cálido, rosa frío, apagado u oliva.
-2. **Esperar quince minutos** — la oxidación cambia más de lo que crees en oliva.
-3. **Salir o ir a la ventana** — el tono que desaparece en la línea del cabello es tu eje.
-4. **Revisar el cuello** — el desajuste oliva grita primero en la mandíbula.
+1. **Haz franjas con tres subtonos a la misma profundidad** en la mandíbula: uno dorado-cálido, uno rosa-frío y uno apagado u oliva.
+2. **Espera quince minutos:** la oxidación y el secado cambian las coincidencias en piel oliva más de lo que la gente espera.
+3. **Sal afuera o ponte junto a una ventana:** si solo un tono desaparece en la línea del cabello, ese es tu eje.
+4. **Revisa el cuello:** los desajustes oliva se notan primero en la mandíbula y después en el cuello.
 
 Si todos los tonos de tu profundidad fallan, probablemente compras la familia de subtono equivocada, no la profundidad.
 
@@ -85,88 +85,88 @@ Si todos los tonos de tu profundidad fallan, probablemente compras la familia de
 
 ## Marcas que vale la pena probar (líneas oliva)
 
-Las grandes marcas mejoraron, pero oliva exige leer notas de subtono — no solo «medio cálido». Buen punto de partida:
+Las grandes marcas han mejorado, pero la piel oliva sigue exigiendo leer las notas de subtono, no limitarse a elegir «medio cálido». Estas líneas son sitios prácticos por donde empezar.
 
 ### NARS
 
-Años de referencia en piel oliva. **Syracuse**, **Stromboli** y **Barcelona** salen constantemente en hilos de tono. En Natural Radiant y Light Reflecting, busca **dorado-verde**, no melocotón-dorado puro. NARS suele ir un poco más profundo — entre dos tonos, prueba ambos en la mandíbula y espera.
+NARS lleva años siendo un básico en piel oliva. Nombres como **Syracuse**, **Stromboli** y **Barcelona** aparecen constantemente en hilos de tono. En Natural Radiant y Light Reflecting, busca subtonos que lean a **dorado-verde**, no melocotón-dorado directo. NARS suele ir un poco más profundo que muchas líneas: si estás entre dos tonos, prueba ambos en la mandíbula y espera antes de decidirte.
 
 ### MAC
 
-Rango enorme; nombres confusos. Los **NC** (neutral-frío) a menudo llevan **calidez apagada más verde** y funcionan en oliva. Studio Fix y Face and Body son puntos de partida. Profundidad media: **NC35–NC40**; oliva profunda: **NC42+**. Confía en la muestra en la cara, no en la letra de la caja.
+La gama de MAC es enorme y los nombres de subtono confunden. Los tonos **NC** (neutral-frío) a menudo llevan **calidez apagada más verde** suficientes para funcionar en piel oliva incluso cuando la etiqueta dice otra cosa. Studio Fix y Face and Body son puntos de partida habituales. En profundidad media, **NC35–NC40** salen mucho en aciertos de la comunidad; las olivas más profundas suelen caer en **NC42+**. Confía en las muestras en tu cara, no en la letra de la caja.
 
 ### Fenty Beauty
 
-Fenty normalizó subtonos más allá de cálido/frío. En Pro Filt’r, **200–300** para muchas olivas claras a medias; **340–420** para bronceada y profunda. Muestras **ligeramente verde-gris**, no dorado brillante. Pro Filt’r oxida menos — útil cuando el match oliva se mueve al secar.
+Fenty ayudó a normalizar subtonos más allá de cálido/frío. En Pro Filt’r, el rango **200–300** encaja con muchas olivas de clara a media; **340–420** suele funcionar para oliva bronceada y profunda. Busca muestras **ligeramente verde-gris**, no dorado brillante. Pro Filt’r tiende a oxidar menos que muchas fórmulas, útil cuando la coincidencia en piel oliva se mueve de forma sutil al secar.
 
 ### NYX
 
-Una de las pocas líneas de droguería que **nombra oliva**. Can’t Stop Won’t Stop y Bare With Me para experimentar sin precio lujo. Empieza con tonos olive o neutral-olive a tu profundidad; ajusta con mezclador si hace falta.
+NYX es una de las pocas líneas de droguería que **nombra oliva** en las descripciones de tono. Can’t Stop Won’t Stop y Bare With Me son entradas prácticas si quieres experimentar sin precio de lujo. Empieza con tonos etiquetados explícitamente como oliva o neutro-oliva a tu profundidad y luego ajusta con mezclador si hace falta.
 
 ### Rare Beauty
 
-La banda Liquid Touch **230–370** incluye neutros compatibles con oliva. Subtonos **suaves y apagados** — ideal si los cálidos brillantes siempre se vuelven naranjas.
+La gama Liquid Touch de Rare Beauty, en el tramo **230–370**, incluye varios neutros compatibles con oliva. Los subtonos se inclinan **suaves y apagados**, encajan bien si los tonos cálidos brillantes siempre te tiran a naranja.
 
 ### Estée Lauder Double Wear
 
-Referencia de larga duración. Olivas cálidas suelen ir bien en **3W1 Tawny** y **4W1 Honey Bronze** — la «W» exige revisar la muestra: **calidez contenida**, no rojo-naranja. Una gota de corrector verde si la profundidad va bien pero el subtono está medio paso demasiado dorado.
+Double Wear es un caballo de batalla de larga duración. Las olivas cálidas suelen ir bien en **3W1 Tawny** y **4W1 Honey Bronze**; la «W» aquí sigue significando que revises la muestra: quieres **calidez contenida**, no rojo-naranja. Mezcla con una gota de corrector verde si la profundidad es correcta pero el subtono está medio paso demasiado dorado.
 
-**Consejo:** Si la marca no dice «oliva», busca tu profundidad más «subtono oliva» en reseñas. La comunidad documenta obsesivamente — úsalo antes del tercer bote erróneo.
+**Consejo práctico:** Cuando una marca no dice «oliva», busca en reseñas tu profundidad más «subtono oliva». La comunidad de piel oliva documenta las coincidencias de tono con obsesión; úsalo antes de comprar un tercer bote equivocado.
 
 ---
 
 ## Por profundidad: oliva clara, media y profunda
 
-Las reglas de subtono iguales; **la profundidad cambia el bote**. Mapa inicial; ajusta por estación.
+Las reglas de subtono se mantienen; **la profundidad cambia el bote** que coges. Usa esto como mapa inicial y luego ajústalo según tu estación.
 
 | Profundidad | Qué buscar | Puntos de partida (verifica en tu piel) |
 | --- | --- | --- |
 | Clara–clara oliva | Bases claras subtono verde-gris o topo; evita melocotón-rosa | NARS familia «O» claros, Fenty ~200, NYX oliva claros |
 | Oliva media | Más opciones; cuidado oxidación (a menudo más cálida) | NARS Stromboli, MAC NC35–NC40, Fenty 240–280, Rare Beauty media |
-| Bronceada–profunda | Calidez apagada — no oro neón; evita rojo-marrón excesivo | Fenty 340–420, MAC NC44+, NARS New Caledonia, EL 4W1+ |
+| Bronceada–profunda | Calidez apagada, no oro neón; evita rojo-marrón excesivo | Fenty 340–420, MAC NC44+, NARS New Caledonia, EL 4W1+ |
 
 ### Clara a clara oliva
 
-A menudo se lee «neutra» o «fría» porque el verde es sutil. Busca tonos **clara-media** con base **verde-gris o topo** — no melocotón ni rosa. Las manos broncean distinto; **mandíbula y cuello**, no el dorso.
+La oliva clara a menudo se lee «neutra» o «fría» porque el matiz verde es sutil. Busca tonos **clara-media** con base **verde-gris o topo**, no melocotón ni rosa. Las manos broncean distinto que la cara; **iguala siempre mandíbula y cuello**, no el dorso de la mano.
 
-Si la profundidad es perfecta y el subtono a medias, **una gota de corrector verde por pulsación** puede «olivarizar» un casi match.
+Si la profundidad es perfecta pero el subtono falla ligeramente, **una gota de corrector verde por pulsación** puede «olivarizar» un tono casi acertado sin cambiar toda la base.
 
 ### Oliva media
 
-La oliva media es la profundidad con la mayor variedad de marcas. Prueba **«neutro cálido»** o **«dorado oliva»**. Suele **oxidarse medio tono más cálido**; espera diez a quince minutos.
+La oliva media es la profundidad con la mayor cobertura de marcas. Descripciones como **«neutro cálido»** o **«dorado oliva»** merecen la pena. La oliva media a menudo **oxida medio tono más cálida**; espera diez a quince minutos antes de decidirte.
 
 ### Bronceada a profunda
 
-A menudo se tipifica «cálida» porque el verde se lee menos. Aún necesitas **calidez apagada oliva**, no oro neón. **Rojo-marrón** demasiado se ve rojizo contra la base verde. Olivas otoño profundo e invierno profundo pueden caer en familias distintas — misma lógica de subtono, distinta profundidad y contraste.
+La piel oliva profunda a menudo se tipifica como «cálida» porque el verde se lee menos a esa profundidad. Aun así necesitas **calidez apagada con tendencia oliva**, no oro neón. Un **rojo-marrón** excesivo se ve rojizo frente a tu base verde. Las olivas de Otoño profundo (Deep Autumn) e Invierno profundo (Deep Winter) pueden caer en familias distintas: misma lógica de subtono, pero distinta profundidad y necesidades de contraste.
 
 ---
 
 ## Cambios estacionales y estrategia de dos bases
 
-La piel oliva rara vez es un solo color todo el año. El plan debe moverse.
+La piel oliva rara vez se queda en un solo color plano todo el año. Tu plan de base debería moverse con ella.
 
-**Verano:** Muchas olivas broncean rápido a **marrón dorado o caqui**, no rojo-rosa. Puede har falta uno o dos tonos más profundo. El sol hace el **verde más visible** — el tono «perfecto» del año pasado puede volverse melocotón.
+**Verano:** Muchas olivas broncean rápido a **marrón dorado o caqui**, no rojo-rosa. Puede que necesites uno o dos tonos más profundos. El sol a menudo hace el **matiz verde más visible**; el tono «perfecto» del año pasado puede volverse de repente demasiado melocotón.
 
 **Invierno:** La piel puede aclarar; el **verde-gris se lee más fuerte**. La profundidad de verano puede verse naranja o apagada en el cuello.
 
-**Meses de transición:** Muchas personas guardan **dos bases** — verano e invierno — y las mezclan según haga falta. Es normal, no «demasiado maquillaje».
+**Meses de transición:** Muchas personas guardan **dos bases**, profundidad de verano y de invierno, y las mezclan según haga falta. Es normal, no «demasiado maquillaje».
 
-**Corrector estacional:** Verde mezclado con la base (con moderación) cubre semanas entre tonos o cuando solo hay «casi».
+**Corrector como herramienta estacional:** el corrector verde mezclado con tu base (con moderación) puede cubrir semanas en las que estás entre tonos o cuando solo hay coincidencias «casi» en stock.
 
 ---
 
 ## Consejos de aplicación que respetan el subtono
 
-El tono correcto falla si la aplicación pelea.
+El tono correcto sigue fallando si la aplicación pelea con tu subtono.
 
-1. **Prebase neutra** — melocotón y rosa añaden calidez innecesaria.
-2. **Difunde al cuello** — el desajuste oliva grita en la mandíbula.
-3. **No juzgues al instante** — deja asentar; los tonos oliva pueden moverse al secar.
-4. **Revisa a la luz del día** — ventana o exterior vencen cualquier bombilla.
-5. **Polvo translúcido** — evita banana o melocotón pesados que cambian subtono.
-6. **Subtono del corrector** — alinea con la familia de la base, no rosa «iluminador» por defecto.
+1. **Prepara con una prebase neutra:** las prebases melocotón y rosa añaden calidez que no necesitas.
+2. **Difunde hacia el cuello:** los desajustes oliva gritan primero en la mandíbula.
+3. **Espera antes de juzgar:** deja que la fórmula asiente; los tonos amigables con oliva pueden moverse al secar.
+4. **Revisa a la luz del día:** la ventana o el exterior ganan a cualquier bombilla del mostrador.
+5. **Fija con polvo translúcido:** evita polvos banana o melocotón pesados que cambian el subtono.
+6. **El subtono del corrector importa:** alinea el corrector con la familia de la base, no con rosa «iluminador» por defecto.
 
-Capas finas mejor que cobertura gruesa en oliva. Apilar producto sobre un subtono malo solo amplifica el error.
+Las capas finas ganan a la cobertura gruesa en piel oliva. Cuando apilas producto para esconder un subtono malo, el desajuste solo se amplifica.
 
 ---
 
@@ -184,24 +184,24 @@ Capas finas mejor que cobertura gruesa en oliva. Apilar producto sobre un subton
 ## Ideas clave
 
 - **Solo cálido o solo frío** pierde la capa verde-gris de la oliva.
-- **Compra amarillo-verde y dorado-verde** — «apagado» en el bote suele ser correcto en la cara.
+- **Compra amarillo-verde y dorado-verde:** «apagado» en el bote suele ser correcto en la cara.
 - **NARS, MAC, Fenty Beauty, NYX, Rare Beauty y Estée Lauder** son puntos prácticos en distintos presupuestos.
-- **Profundidad y subtono por separado** — mapas distintos para clara, media y profunda.
-- **Planifica estaciones** — dos bases o corrector mejor que un tono erróneo todo el año.
+- **Profundidad y subtono por separado:** mapas distintos para clara, media y profunda.
+- **Planifica estaciones:** dos bases o corrector mejor que un tono erróneo todo el año.
 
-Al fijar una familia de base que respeta tu oliva, rubor, bronceador y labios también encajan — todo deja de pelear con la base verde-gris.
+Cuando fijas una familia de base que respeta tu subtono oliva, el rubor, el bronceador y el labio también se facilitan; todo deja de pelear contra esa base verde-gris.
 
 ## Encuentra tu subtono de base más rápido
 
-Si estás cansada de adivinar, el **análisis de color con IA** puede señalar subtonos oliva y orientarte hacia maquillaje armonioso antes de otro bote. Es una instantánea — sigues probando — pero acorta la búsqueda.
+Si estás harto de adivinar, la **colorimetría con IA** puede señalar subtonos oliva y orientarte hacia maquillaje armonioso antes de otro bote. Es una instantánea (sigues probando), pero acorta la búsqueda.
 
-[Prueba gratis el análisis de color con IA →](/try)
+[Prueba gratis la colorimetría con IA →](/try)
 
 Vista previa gratis, un minuto, sin registro. Ve tu subtono y dirección de color para maquillaje.
 
 ## Artículos relacionados
 
-- [Análisis de color: guía completa](/es/color-analysis) — Todo para encontrar tus mejores colores
-- [Guía de subtono oliva](/es/blog/olive-undertone-guide) — Identificar y estilizar piel oliva
-- [Guía de labios para piel oliva](/es/blog/olive-skin-lip-color-guide) — Mejores labiales para subtono oliva
-- [Oliva vs subtono neutro](/es/blog/olive-vs-neutral-undertone) — Diferenciar oliva de neutro
+- [Guía completa de colorimetría](/color-analysis) – Todo para encontrar tus mejores colores
+- [Guía del subtono oliva](/blog/olive-undertone-guide) – Identificar y estilizar piel oliva
+- [Guía de labios para piel oliva](/blog/olive-skin-lip-color-guide) – Mejores labiales para subtono oliva
+- [Oliva vs subtono neutro](/blog/olive-vs-neutral-undertone) – Cómo distinguir oliva de piel neutra

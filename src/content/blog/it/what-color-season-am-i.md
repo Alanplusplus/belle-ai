@@ -145,7 +145,7 @@ Il **sistema delle 4 stagioni** è il classico per iniziare: ti dice se orientar
 
 Il **sistema delle 12 stagioni** (armocromia 12 stagioni) divide ogni famiglia in tre sottostagioni e considera l'intensità. Così distingue ad esempio Estate morbida da Estate fredda — stessa famiglia, palette diverse.
 
-Consiglio pratico: trova prima la stagione madre col test sopra, poi verifica quale sottostagione corrisponde meglio al contrasto del tuo viso. I nomi possono variare tra le fonti: Inverno freddo appare in inglese anche come Cool Winter o True Winter, ed Estate fredda come Cool Summer o True Summer; in italiano usiamo [Primavera calda](/color-palette/warm-spring), [Estate fredda](/color-palette/cool-summer) e così via nelle pagine palette.
+Consiglio pratico: trova prima la stagione madre col test sopra, poi verifica quale sottostagione corrisponde meglio al contrasto del tuo viso. I nomi possono variare tra le fonti: l'Inverno freddo (True Winter) in inglese compare anche come Cool Winter, e l'Estate fredda (True Summer) come Cool Summer; in italiano usiamo [Primavera calda](/color-palette/warm-spring), [Estate fredda](/color-palette/cool-summer) e così via nelle pagine palette.
 
 ## Errori comuni nel test armocromia
 

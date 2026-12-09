@@ -105,7 +105,7 @@ Avant d'explorer les recommandations, identifions votre forme de visage. Tenez-v
 - Raies sur le côté
 - Coiffures avec du volume sur les côtés
 
-**Franges :** Les franges pleines et droites sont vos meilleures alliées — elles raccourcissent visuellement la longueur du visage.
+**Franges :** Les franges pleines et droites sont vos meilleures alliées : elles raccourcissent visuellement la longueur du visage.
 
 **À éviter :** Les cheveux très longs et lisses sans dégradé, les styles qui ajoutent de la hauteur au sommet, les raies au centre sur les visages très longs.
 
@@ -167,6 +167,6 @@ Absolument. Les recommandations ci-dessus sont des points de départ. La texture
 
 ## Articles connexes
 
-- [Colorimétrie personnelle : les 12 types expliqués](/fr/blog/personal-color-analysis-guide) — Trouvez vos meilleures couleurs après avoir identifié votre forme de visage
-- [Ton froid vs ton chaud : 5 tests faciles](/fr/blog/cool-tone-vs-warm-tone) — Déterminez votre sous-ton pour le choix de la couleur de cheveux
-- [Suis-je à sous-ton chaud ou froid ?](/fr/blog/how-to-determine-skin-undertone) — Guide pour choisir la bonne température de couleur de cheveux
+- [Colorimétrie personnelle : les 12 types expliqués](/blog/personal-color-analysis-guide) – Trouvez vos meilleures couleurs après avoir identifié votre forme de visage
+- [Ton froid vs ton chaud : 5 tests faciles](/blog/cool-tone-vs-warm-tone) – Déterminez votre sous-ton pour le choix de la couleur de cheveux
+- [Suis-je à sous-ton chaud ou froid ?](/blog/how-to-determine-skin-undertone) – Guide pour choisir la bonne température de couleur de cheveux

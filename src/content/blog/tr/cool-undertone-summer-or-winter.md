@@ -15,7 +15,7 @@ faq:
   - q: "İki soğuk mevsim arasında kalırsam ne olur?"
     a: "Bu yaygındır. Lacivert ve soğuk gri hem Soğuk Yaz hem Soğuk Kış paletlerinde yer alır; test ederken giyebilirsiniz. İki tipinizi ayıran tek testi bulmak için yan yana karşılaştırma sayfalarını kullanın."
   - q: "Yaz ile Kış'ı ayırmak için yapay zeka renk analizi ne kadar doğru?"
-    a: "Bu, tek bir fotoğrafa dair yapay zekânın görsel yargısıdır; aydınlatma, kamera ayarları ve makyaj sonucu değiştirebilir. İki fotoğraf farklı mevsim veriyorsa yapay zeka sonucunu tek bir girdi olarak alın ve gün ışığındaki kumaş testine güvenin."
+    a: "Bu, tek bir fotoğrafa dair Yapay Zekanın görsel yargısıdır; aydınlatma, kamera ayarları ve makyaj sonucu değiştirebilir. İki fotoğraf farklı mevsim veriyorsa Yapay Zeka sonucunu tek bir girdi olarak alın ve gün ışığındaki kumaş testine güvenin."
 ---
 
 ## Kısa cevap
@@ -33,24 +33,24 @@ Hızlı kontrol: fuşya, gerçek kırmızı veya kobalt gibi canlı bir renk siz
 
 | Mevsim | Alt ton | Derinlik | Netlik | Kontrast |
 |--------|---------|----------|--------|----------|
-| [Açık Yaz](/tr/color-palette/light-summer) | Soğuk (pembe, gül kurusu) | Çok açık | Orta | Düşük |
-| [Soğuk Yaz](/tr/color-palette/cool-summer) (Gerçek Yaz) | Belirgin soğuk | Orta | Orta | Orta |
-| [Yumuşak Yaz](/tr/color-palette/soft-summer) | Soğuk-nötr | Orta | Düşük (soluk) | Düşük |
-| [Soğuk Kış](/tr/color-palette/cool-winter) (Gerçek Kış) | Belirgin soğuk | Orta-koyu | Yüksek | Yüksek |
-| [Derin Kış](/tr/color-palette/deep-winter) | Soğuk-nötr | Çok koyu | Yüksek | Yüksek |
-| [Parlak Kış](/tr/color-palette/bright-winter) | Soğuk-nötr | Orta | Çok yüksek | Çok yüksek |
+| [Açık Yaz](/color-palette/light-summer) | Soğuk (pembe, gül kurusu) | Çok açık | Orta | Düşük |
+| [Soğuk Yaz](/color-palette/cool-summer) (Gerçek Yaz) | Belirgin soğuk | Orta | Orta | Orta |
+| [Yumuşak Yaz](/color-palette/soft-summer) | Soğuk-nötr | Orta | Düşük (soluk) | Düşük |
+| [Soğuk Kış](/color-palette/cool-winter) (Gerçek Kış) | Belirgin soğuk | Orta-koyu | Yüksek | Yüksek |
+| [Derin Kış](/color-palette/deep-winter) | Soğuk-nötr | Çok koyu | Yüksek | Yüksek |
+| [Parlak Kış](/color-palette/bright-winter) | Soğuk-nötr | Orta | Çok yüksek | Çok yüksek |
 
 Başka analistler bu tipleri farklı adlandırır ve böler; aynı kişi farklı kaynaklarda farklı etiketler alabilir. İşe yarayan kısım örüntüdür: Yazlar netlik ve kontrastta daha alçaktadır, Kışlar daha yüksektedir.
 
 ## Yaz ile Kış'ı ayıran üç soru
 
 **1. Kontrastınız ne kadar güçlü?**
-Cilt, saç ve gözlerinize gün ışığında bakın. Ton olarak birbirine yakın ve karışıyorsa Yaz'a işaret eder. Aralarında net bir basamak varsa — örneğin çok koyu saç, açık cilt ve net gözler — Kış'a işaret eder.
+Cilt, saç ve gözlerinize gün ışığında bakın. Ton olarak birbirine yakın ve karışıyorsa Yaz'a işaret eder. Aralarında net bir basamak varsa (örneğin çok koyu saç, açık cilt ve net gözler) Kış'a işaret eder.
 
 Hızlı ipucu: filtresiz gün ışığında bir fotoğraf çekin ve siyah-beyaza çevirin. Her şey eriyorsa kontrast düşüktür. Net açık ve koyu basamaklar görüyorsanız yüksektir. Fotoğraf yalnızca ipucudur; aşağıdaki testlerle doğrulayın.
 
 **2. Renklendirmeniz ne kadar net veya soluk?**
-Yumuşak, harmanlanmış göz rengi ve hafif kül cast'li saç Yaz'a yönelir. Keskin, belirgin göz rengi ve zengin, net saç Kış'a yönelir. Netlik, Yumuşak Yaz ile Parlak Kış'ı ayıran ana faktördür.
+Yumuşak, harmanlanmış göz rengi ve hafif küllü saç Yaz'a yönelir. Keskin, belirgin göz rengi ve zengin, net saç Kış'a yönelir. Netlik, Yumuşak Yaz ile Parlak Kış'ı ayıran ana faktördür.
 
 **3. Genel renklendirmeniz ne kadar koyu?**
 Genel olarak çok açık renklendirme Açık Yaz'a; çok koyu Derin Kış'a işaret eder. Orta derinlik Soğuk Yaz, Yumuşak Yaz, Soğuk Kış veya Parlak Kış olabilir; netlik ve kontrast karar verir.
@@ -73,7 +73,7 @@ Yüzünüz makyajsız, saçınız geriye alınmış şekilde pencerenin yanına 
 - Yalnızca çok koyu lacivert doğal duruyorsa Derin Kış'a işaret eder.
 - Orta soğuk mavi daha keskin duruyorsa büyük olasılıkla Soğuk Kış, Parlak Kış veya bir Yaz tipisinizdir.
 
-Önce alt tonunuzu kontrol etmek isterseniz [ücretsiz alt ton testini](/tr/tools/undertone-test) deneyin.
+Önce alt tonunuzu kontrol etmek isterseniz [ücretsiz alt ton testini](/tools/undertone-test) deneyin.
 
 ## Hızlı karar rehberi
 
@@ -89,16 +89,16 @@ Yüzünüz makyajsız, saçınız geriye alınmış şekilde pencerenin yanına 
 Takıldığınız çift için yan yana sayfaları kullanın. Her biri belirli bir test listeler.
 
 Soğuk mevsimler içinde:
-- [Soğuk Yaz vs Soğuk Kış](/tr/compare/cool-summer-vs-cool-winter)
-- [Soğuk Yaz vs Yumuşak Yaz](/tr/compare/cool-summer-vs-soft-summer)
-- [Açık Yaz vs Soğuk Yaz](/tr/compare/light-summer-vs-cool-summer)
-- [Derin Kış vs Soğuk Kış](/tr/compare/deep-winter-vs-cool-winter)
-- [Parlak Kış vs Soğuk Kış](/tr/compare/bright-winter-vs-cool-winter)
+- [Soğuk Yaz vs Soğuk Kış](/compare/cool-summer-vs-cool-winter)
+- [Soğuk Yaz vs Yumuşak Yaz](/compare/cool-summer-vs-soft-summer)
+- [Açık Yaz vs Soğuk Yaz](/compare/light-summer-vs-cool-summer)
+- [Derin Kış vs Soğuk Kış](/compare/deep-winter-vs-cool-winter)
+- [Parlak Kış vs Soğuk Kış](/compare/bright-winter-vs-cool-winter)
 
 Soğuk-sıcak sınırında:
-- [Yumuşak Yaz vs Yumuşak Sonbahar](/tr/compare/soft-autumn-vs-soft-summer)
-- [Derin Kış vs Derin Sonbahar](/tr/compare/deep-autumn-vs-deep-winter)
-- [Parlak Kış vs Parlak İlkbahar](/tr/compare/bright-spring-vs-bright-winter)
+- [Yumuşak Yaz vs Yumuşak Sonbahar](/compare/soft-autumn-vs-soft-summer)
+- [Derin Kış vs Derin Sonbahar](/compare/deep-autumn-vs-deep-winter)
+- [Parlak Kış vs Parlak İlkbahar](/compare/bright-spring-vs-bright-winter)
 
 İki tip arasında kalmak normaldir. Lacivert ve soğuk gri hem Soğuk Yaz hem Soğuk Kış paletlerinde vardır; test ederken giyebilirsiniz.
 
@@ -106,13 +106,13 @@ Soğuk-sıcak sınırında:
 
 - **Gümüş ve altını belirleyici test sanmak.** Gümüşün daha iyi durması yalnızca soğuğa yöneldiğinizi doğrular; Yaz ile Kış'ı ayıramaz.
 - **Yalnızca saç rengine göre tiplemek.** Saç koyu mu diye bakmaktan çok kontrast ve netlik önemlidir.
-- **Sıcak iç mekân ışığında test etmek.** Sıcak ampuller herkese sarı ekler. Bkz. [aydınlatma renklerinizi nasıl etkiler](/tr/blog/how-lighting-affects-your-colors).
+- **Sıcak iç mekân ışığında test etmek.** Sıcak ampuller herkese sarı ekler. Bkz. [aydınlatma renklerinizi nasıl etkiler](/blog/how-lighting-affects-your-colors).
 - **Beğendiğiniz paleti seçmek.** Rengin kendisine değil, yüzünüze etkisine bakın.
 - **Yalnızca bir tür renkle test etmek.** Soluk renkler her iki tipi de mat gösterebilir; neon renkler ikisini de bozabilir. Farkın görünmesi için canlı ile yumuşağı karşılaştırın.
 
-## Yapay zeka analizini ikinci bir görüş olarak kullanmak
+## Yapay Zeka Analizini İkinci Bir Görüş Olarak Kullanmak
 
-Belle AI, tek bir selfieden mevsiminizi tahmin eder. Bu yapay zekânın görsel yargısıdır; ölçüm değildir ve yüz yüze draping seansından farklı olabilir. İki fotoğraf farklı mevsim veriyorsa yapay zeka sonucunu tek bir girdi olarak alın ve yukarıdaki gün ışığı kumaş testine güvenin. Neleri yapıp yapamayacağını [Yapay zeka renk analizi ne kadar doğru?](/tr/ai-color-analysis-accuracy) yazısında açıklıyoruz. Denemek için [yapay zeka renk analizi](/) ile başlayın.
+Belle AI, tek bir özçekimden mevsiminizi tahmin eder. Bu, Yapay Zekanın görsel yargısıdır; ölçüm değildir ve yüz yüze draping seansından farklı olabilir. İki fotoğraf farklı mevsim veriyorsa Yapay Zeka sonucunu tek bir girdi olarak alın ve yukarıdaki gün ışığı kumaş testine güvenin. Neleri yapıp yapamayacağını [Yapay Zeka Ne Kadar Doğru?](/ai-color-analysis-accuracy) yazısında açıklıyoruz. Denemek için [yapay zeka renk analizi](/) ile başlayın.
 
 ## Sık Sorulan Sorular
 
@@ -129,12 +129,12 @@ Evet. Koyu saç sizi Kış yapmaz. Soğuk Yaz saçı genelde sert değil yumuşa
 Bu yaygındır. Lacivert ve soğuk gri hem Soğuk Yaz hem Soğuk Kış paletlerinde yer alır; test ederken giyebilirsiniz. İki tipinizi ayıran tek testi bulmak için yan yana karşılaştırma sayfalarını kullanın.
 
 **Yaz ile Kış'ı ayırmak için yapay zeka renk analizi ne kadar doğru?**
-Bu, tek bir fotoğrafa dair yapay zekânın görsel yargısıdır; aydınlatma, kamera ayarları ve makyaj sonucu değiştirebilir. İki fotoğraf farklı mevsim veriyorsa yapay zeka sonucunu tek bir girdi olarak alın ve gün ışığındaki kumaş testine güvenin.
+Bu, tek bir fotoğrafa dair Yapay Zekanın görsel yargısıdır; aydınlatma, kamera ayarları ve makyaj sonucu değiştirebilir. İki fotoğraf farklı mevsim veriyorsa Yapay Zeka sonucunu tek bir girdi olarak alın ve gün ışığındaki kumaş testine güvenin.
 
 ## İlgili Makaleler
 
-- [Soğuk Alt Tonlar İçin En İyi Renkler: Giyim, Makyaj ve Saç](/tr/blog/best-colors-for-cool-undertones): Soğuk tonlular için tam palet rehberi
-- [Yaz Renk Paletleri Açıklanıyor](/tr/blog/summer-color-palettes-decoded): Yaz alt mevsimleri yan yana
-- [Kış Renk Paletleri Açıklanıyor](/tr/blog/winter-color-palettes-decoded): Kış alt mevsimleri yan yana
-- [Soğuk Ton mu Sıcak Ton mu: 5 Kolay Test](/tr/blog/cool-tone-vs-warm-tone): Önce soğuğa yönelip yönelmediğinizi doğrulayın
-- [Kişisel Renk Analizi: 12 Tip Açıklanıyor](/tr/blog/personal-color-analysis-guide): 12 mevsimsel tipin tamamını anlayın
+- [Soğuk Alt Tonlar İçin En İyi Renkler: Giyim, Makyaj ve Saç](/blog/best-colors-for-cool-undertones): Soğuk tonlular için tam palet rehberi
+- [Yaz Renk Paletleri Açıklanıyor: Açık Yaz vs Gerçek Yaz vs Yumuşak Yaz](/blog/summer-color-palettes-decoded): Yaz alt mevsimleri yan yana
+- [Kış Renk Paletleri Açıklanıyor](/blog/winter-color-palettes-decoded): Kış alt mevsimleri yan yana
+- [Soğuk Ton mu Sıcak Ton mu: 5 Kolay Test](/blog/cool-tone-vs-warm-tone): Önce soğuğa yönelip yönelmediğinizi doğrulayın
+- [Kişisel Renk Analizi: 12 Tip Açıklanıyor](/blog/personal-color-analysis-guide): 12 mevsimsel tipin tamamını anlayın

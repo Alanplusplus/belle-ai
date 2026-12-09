@@ -34,9 +34,9 @@ Nel sistema a 12 stagioni, tre Estate e tre Inverno pendono freddo. La tabella u
 | Stagione | Sottotono | Profondità | Chiarezza | Contrasto |
 |--------|-----------|-------|---------|----------|
 | [Estate chiara](/color-palette/light-summer) | Fredda (rosa, rosato) | Molto chiara | Media | Basso |
-| [Estate fredda](/color-palette/cool-summer) (True Summer) | Decisamente fredda | Media | Media | Medio |
+| [Estate fredda](/color-palette/cool-summer) | Decisamente fredda | Media | Media | Medio |
 | [Estate morbida](/color-palette/soft-summer) | Fredda-neutra | Media | Bassa (attenuata) | Basso |
-| [Inverno freddo](/color-palette/cool-winter) (True Winter) | Decisamente fredda | Medio-profonda | Alta | Alto |
+| [Inverno freddo](/color-palette/cool-winter) | Decisamente fredda | Medio-profonda | Alta | Alto |
 | [Inverno profondo](/color-palette/deep-winter) | Fredda-neutra | Molto profonda | Alta | Alto |
 | [Inverno brillante](/color-palette/bright-winter) | Fredda-neutra | Media | Molto alta | Molto alto |
 
@@ -53,7 +53,7 @@ Suggerimento: foto di giorno senza filtri in bianco e nero. Se tutto si fonde, c
 Occhi morbidi e capelli con cast leggermente cenere tendono a Estate. Occhi definiti e capelli ricchi e nitidi tendono a Inverno. La chiarezza è ciò che separa soprattutto Estate morbida da Inverno brillante.
 
 **3. Quanto è profonda la colorazione complessiva?**
-Colorazione molto chiara → Estate chiara. Molto profonda → Inverno profondo. Colorazione media potrebbe essere Estate fredda, Estate morbida, Inverno freddo o Inverno brillante: chiarezza e contrasto decidono.
+Colorazione molto chiara → Estate chiara. Molto profonda → Inverno profondo. Colorazione media potrebbe essere l'Estate fredda (True Summer), Estate morbida, l'Inverno freddo (True Winter) o Inverno brillante: chiarezza e contrasto decidono.
 
 Due trappole comuni: capelli scuri non significano automaticamente Inverno, e pelle chiara non significa automaticamente Estate. Su Estate fredda i capelli sono spesso castano medio-scuro morbido, non netto; Inverno brillante può avere pelle chiara, capelli scuri e occhi intensi.
 
@@ -133,8 +133,8 @@ Sì. Capelli scuri non ti fanno Inverno. Su Estate fredda il castano è spesso m
 
 ## Articoli correlati
 
-- [Migliori colori per sottotono freddo: abiti, make-up e capelli](/blog/best-colors-for-cool-undertones): Guida palette completa per chi ha sottotono freddo
-- [Palette Estate decodificate](/blog/summer-color-palettes-decoded): Le sottostagioni Estate a confronto
+- [Colori per sottotono freddo: abiti, trucco e capelli](/blog/best-colors-for-cool-undertones): Guida palette completa per chi ha sottotono freddo
+- [Armocromia Estate: colori e palette (chiara, fredda o morbida?)](/blog/summer-color-palettes-decoded): Le sottostagioni Estate a confronto
 - [Palette Inverno decodificate](/blog/winter-color-palettes-decoded): Le sottostagioni Inverno a confronto
 - [Sottotono freddo o caldo: 5 test facili](/blog/cool-tone-vs-warm-tone): Conferma prima che pendi freddo
 - [Armocromia: le 12 tipologie spiegate](/blog/personal-color-analysis-guide): Tutte le stagioni

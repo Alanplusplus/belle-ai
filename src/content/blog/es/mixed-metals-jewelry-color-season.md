@@ -42,7 +42,7 @@ Antes de las reglas de mezcla, un repaso rápido de por qué los metales se ven 
 
 Tu piel tiene un **subtono**, el matiz sutil bajo el color de superficie. En general se describe como cálido (dorado, melocotón), frío (rosado, azulado) o neutro (un equilibrio de ambos). El oro amarillo suele resonar con los subtonos cálidos, así que hace que la piel cálida se vea luminosa y uniforme. La plata y el platino responden a los subtonos fríos, así que iluminan la piel fría y la hacen ver nítida. El oro rosa queda en el medio, con notas cálidas y rosadas a la vez.
 
-Para un desglose completo, consulta nuestra guía para [elegir metales de joyería según tu tono de piel](/es/blog/jewelry-metals-skin-tone-guide).
+Para un desglose completo, consulta nuestra guía para [elegir metales de joyería según tu tono de piel](/blog/jewelry-metals-skin-tone-guide).
 
 La clave para mezclar es esta: **el metal más cercano a tu rostro hace la mayor parte del trabajo.** Pendientes, collares y todo lo que quede cerca del escote interactúan directamente con tu tez. Una pulsera o un anillo en la mano influyen mucho menos en cómo se ve tu cara. Eso significa que a menudo puedes mantener tu «metal del rostro» alineado con tu subtono e introducir un segundo metal en otro sitio.
 
@@ -62,7 +62,7 @@ Por ejemplo, si tienes subtono cálido, podrías llevar pendientes y collar de o
 
 Una pieza puente es un solo elemento que contiene ambos metales. Puede ser un anillo bicolor, una pulsera con eslabones de oro y plata, o un colgante con detalles mixtos. Cuando llevas una pieza puente, el ojo lee todo tu conjunto como una colección coordinada, aunque el resto de piezas sean de un solo metal.
 
-Las piezas puente son el truco más eficaz para mezclar metales. Si te pone nerviosa la mezcla, empieza por una.
+Las piezas puente son el truco más eficaz para mezclar metales. Si mezclar te pone nervioso, empieza por una.
 
 ### Regla 3: Repite cada metal al menos dos veces
 
@@ -78,30 +78,30 @@ Mezclar funciona para todo el mundo, pero lo *fácil* que resulta depende de tu 
 
 | Estación | Metal dominante junto al rostro | Segundo metal recomendado | ¿Qué tan libremente puedes mezclar? |
 | --- | --- | --- | --- |
-| **Light Spring** | Oro amarillo claro | Oro rosa | Muy libre |
-| **True Spring** | Oro amarillo brillante | Oro rosa | Moderado |
-| **Bright Spring** | Oro pulido | Plata brillante | Libre |
-| **Light Summer** | Plata u oro rosa | Oro blanco suave | Muy libre |
-| **True Summer** | Plata | Oro rosa | Moderado |
-| **Soft Summer** | Plata cepillada | Oro rosa suave | Muy libre |
-| **Soft Autumn** | Oro envejecido | Plata cepillada | Muy libre |
-| **True Autumn** | Oro amarillo cálido | Cobre o bronce | Moderado |
-| **Deep Autumn** | Oro amarillo intenso | Plata oxidada | Libre |
-| **Deep Winter** | Plata u oro blanco | Oro | Libre |
-| **True Winter** | Plata brillante | Oro blanco | Moderado |
-| **Bright Winter** | Plata | Oro pulido | Libre |
+| **Primavera clara** | Oro amarillo claro | Oro rosa | Muy libre |
+| **Primavera verdadera** | Oro amarillo brillante | Oro rosa | Moderado |
+| **Primavera brillante** | Oro pulido | Plata brillante | Libre |
+| **Verano claro** | Plata u oro rosa | Oro blanco suave | Muy libre |
+| **Verano verdadero** | Plata | Oro rosa | Moderado |
+| **Verano suave** | Plata cepillada | Oro rosa suave | Muy libre |
+| **Otoño suave** | Oro envejecido | Plata cepillada | Muy libre |
+| **Otoño verdadero** | Oro amarillo cálido | Cobre o bronce | Moderado |
+| **Otoño profundo** | Oro amarillo intenso | Plata oxidada | Libre |
+| **Invierno profundo** | Plata u oro blanco | Oro | Libre |
+| **Invierno verdadero** | Plata brillante | Oro blanco | Moderado |
+| **Invierno brillante** | Plata | Oro pulido | Libre |
 
 ### El grupo «Muy libre»: estaciones suaves y claras
 
-Si tu coloración es suave o clara, como Soft Summer, Soft Autumn, Light Spring o Light Summer, tienes las paletas más indulgentes. Tus colores tienen una cualidad suave y mezclada, y eso se traslada a los metales. Plata cepillada, oro envejecido y oro rosa conviven bien porque ninguno es duramente brillante.
+Si tu coloración es suave o clara, como Verano suave, Otoño suave, Primavera clara o Verano claro, tienes las paletas más indulgentes. Tus colores tienen una cualidad suave y mezclada, y eso se traslada a los metales. Plata cepillada, oro envejecido y oro rosa conviven bien porque ninguno es duramente brillante.
 
-### El grupo «Moderado»: estaciones True
+### El grupo «Moderado»: estaciones verdaderas
 
-True Spring, True Summer, True Autumn y True Winter se sitúan con firmeza en un lado de la línea de temperatura. Eso las hace más fáciles de leer, pero también significa que un metal de la temperatura opuesta puede notarse más en ellas. Aun así puedes mezclar: mantén el metal acorde a la temperatura cerca del rostro y usa el segundo en las manos, el reloj o la hebilla del cinturón.
+Primavera verdadera (True Spring), Verano verdadero (True Summer), Otoño verdadero (True Autumn) e Invierno verdadero (True Winter) se sitúan con firmeza en un lado de la línea de temperatura. Eso las hace más fáciles de leer, pero también significa que un metal de la temperatura opuesta puede notarse más en ellas. Aun así puedes mezclar: mantén el metal acorde a la temperatura cerca del rostro y usa el segundo en las manos, el reloj o la hebilla del cinturón.
 
 ### El grupo «Libre»: estaciones de alto contraste y profundas
 
-Las estaciones Bright y Deep llevan bien tonos fuertes y nítidos, y eso incluye el metal. Piezas pulidas y de alto brillo en dos metales suelen verse impactantes en lugar de desordenadas. La clave para estas estaciones es la calidad y el acabado: un oro pulido junto a una plata pulida transmite confianza, mientras que una mezcla opaca puede parecer cansada.
+Las estaciones brillantes y profundas llevan bien tonos fuertes y nítidos, y eso incluye el metal. Piezas pulidas y de alto brillo en dos metales suelen verse impactantes en lugar de desordenadas. La clave para estas estaciones es la calidad y el acabado: un oro pulido junto a una plata pulida transmite confianza, mientras que una mezcla opaca puede parecer cansada.
 
 ---
 
@@ -133,7 +133,7 @@ Algunos consejos extra que ayudan a evitar errores habituales:
 - **Haz coincidir reloj y herrajes con un metal.** El reloj es un elemento visual grande, así que dejarlo como tu segundo metal puede anclar el conjunto.
 - **Superpone collares con lógica clara.** Si apilas cadenas, varía longitud y grosor en lugar de mezclar cuatro metales distintos.
 - **Deja que las gemas ayuden.** Piedras con tonos cálidos y fríos, como perlas, diamantes y ópalos, actúan como mediadoras naturales entre metales.
-- **No olvides los accesorios.** Hebillas de cinturón, monturas de gafas y herrajes de bolso cuentan. Si llevas gafas doradas, trátalas como parte de tu recuento de metales. Nuestra guía sobre [cómo elegir accesorios según tu estación de color](/es/blog/accessorize-by-color-season) profundiza en esto.
+- **No olvides los accesorios.** Hebillas de cinturón, monturas de gafas y herrajes de bolso cuentan. Si llevas gafas doradas, trátalas como parte de tu recuento de metales. Nuestra guía sobre [cómo elegir accesorios según tu estación de color](/blog/accessorize-by-color-season) profundiza en esto.
 
 ---
 
@@ -164,7 +164,7 @@ Una herramienta gratuita como [aicoloranalysis.io](/jewelry-analysis) puede most
 - **Tu metal del rostro es lo que más importa.** Mantén el metal más cercano al rostro alineado con tu subtono, y mezcla en las manos.
 - **Usa las 3 reglas.** Elige un metal dominante, lleva una pieza puente y repite cada metal al menos dos veces.
 - **Haz coincidir los acabados.** Pulido con pulido, cepillado con cepillado, envejecido con envejecido.
-- **Tu estación marca la dificultad.** Las estaciones suaves y claras mezclan con facilidad; las estaciones True deberían anclarse en un metal cerca del rostro.
+- **Tu estación marca la dificultad.** Las estaciones suaves y claras mezclan con facilidad; las estaciones verdaderas deberían anclarse en un metal cerca del rostro.
 
 La joyería es una de las formas más fáciles de expresar personalidad, y cuando conoces la lógica detrás de combinar metales, eres libre de jugar. Empieza con una pieza puente, confía en el espejo y disfruta de la mezcla.
 
@@ -172,8 +172,8 @@ La joyería es una de las formas más fáciles de expresar personalidad, y cuand
 
 ## Artículos relacionados
 
-- [¿Oro, plata u oro rosa? Cómo elegir joyas según tu tono de piel](/es/blog/jewelry-metals-skin-tone-guide) — Empieza aquí para encontrar tu metal ideal
-- [Cómo Elegir Accesorios Según Tu Estación de Color: Joyería, Bufandas y Más](/es/blog/accessorize-by-color-season) — Herrajes, gafas, bufandas y más
-- [Los mejores pendientes para cada forma de rostro: guía visual](/es/blog/best-earring-styles-face-shape) — Elige pendientes que enmarquen tu rostro
-- [Guía de joyas para piel oliva: ¿oro, plata u oro rosa?](/es/blog/olive-skin-jewelry-metals) — Guía especial para subtonos oliva
-- [Análisis de color: Guía completa](/es/color-analysis) — Todo lo que necesitas saber para encontrar tus mejores colores
+- [¿Oro, plata u oro rosa? Cómo elegir joyas según tu tono de piel](/blog/jewelry-metals-skin-tone-guide) – Empieza aquí para encontrar tu metal ideal
+- [Cómo elegir accesorios según tu estación de color: joyería, bufandas y más](/blog/accessorize-by-color-season) – Herrajes, gafas, bufandas y más
+- [Los mejores pendientes para cada forma de rostro: guía visual](/blog/best-earring-styles-face-shape) – Elige pendientes que enmarquen tu rostro
+- [Guía de joyas para piel oliva: ¿oro, plata u oro rosa?](/blog/olive-skin-jewelry-metals) – Guía especial para subtonos oliva
+- [Colorimetría de 12 estaciones: la guía completa](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores

@@ -233,7 +233,7 @@ Gli occhiali sono l'accessorio più visibile che hai. Azzeccare forma e colore f
 
 ## Articoli correlati
 
-- [Migliori occhiali per forma del viso: guida completa](/blog/best-glasses-for-face-shape) — Approfondimento sulle montature per ogni tipo di viso
-- [Accessori in base alla stagione cromatica: gioielli, sciarpe e altro](/blog/accessorize-by-color-season) — Guida accessori completa per la tua palette
-- [Migliori orecchini per ogni forma del viso](/blog/best-earring-styles-face-shape) — Altro approfondimento forma del viso × accessori
+- [Occhiali in base alla forma del viso: la guida completa](/blog/best-glasses-for-face-shape) — Approfondimento sulle montature per ogni tipo di viso
+- [Accessori e armocromia: gioielli, foulard e molto altro](/blog/accessorize-by-color-season) — Guida accessori completa per la tua palette
+- [Orecchini per forma del viso: guida visiva agli stili giusti](/blog/best-earring-styles-face-shape) — Altro approfondimento forma del viso × accessori
 - [Armocromia: guida completa](/color-analysis) — Tutto per trovare i tuoi colori migliori

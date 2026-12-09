@@ -22,7 +22,7 @@ faq:
 
 **Réponse rapide :** Une esthétique de mode est le langage stylistique global dans lequel vous vous habillez, comme Old Money, Quiet Luxury, Parisian Chic ou Dark Academia. Pour trouver la vôtre, observez ce que vous portez déjà et enregistrez en favoris, vérifiez ensuite si chaque esthétique s'harmonise avec votre colorimétrie (sous-ton, profondeur et contraste) et vos traits, puis testez-en une à la fois avec trois à cinq pièces. L'esthétique qui l'emporte à la fois sur le plan du goût et de l'harmonie est la vôtre.
 
-Si vous avez déjà cherché « quelle est mon esthétique » sur internet, vous avez probablement fait un quiz. La plupart posent une vingtaine de questions — votre film préféré, votre saison favorite ou la ville de vos rêves — avant de vous attribuer une étiquette. Cela vous en dit long sur vos goûts. En revanche, cela ne vous dit pas si les tweeds épais du style Dark Academia ou le blanc éclatant du Clean Minimal mettront réellement votre visage et votre teint en valeur.
+Si vous avez déjà cherché « quelle est mon esthétique » sur internet, vous avez probablement fait un quiz. La plupart posent une vingtaine de questions (votre film préféré, votre saison favorite ou la ville de vos rêves) avant de vous attribuer une étiquette. Cela vous en dit long sur vos goûts. En revanche, cela ne vous dit pas si les tweeds épais du style Dark Academia ou le blanc éclatant du Clean Minimal mettront réellement votre visage et votre teint en valeur.
 
 Cette seconde question relève de **l'harmonie**, et c'est exactement la raison pour laquelle deux personnes peuvent adopter la même esthétique : l'une aura l'air naturellement élégante tandis que l'autre aura l'impression d'être déguisée. Ce guide couvre les deux aspects : dix esthétiques durables, et la façon dont votre colorimétrie détermine quelles versions fonctionnent sur vous.
 
@@ -51,7 +51,7 @@ Ces palettes représentent les couleurs par défaut habituelles de chaque esthé
 
 ## Pourquoi votre colorimétrie détermine quelle esthétique fonctionne
 
-Votre colorimétrie personnelle repose sur quatre critères : le sous-ton (chaud ou froid), la profondeur (claire ou sombre), la saturation ou chroma (douce ou lumineuse) et le contraste (l'écart entre vos traits les plus clairs et les plus foncés). Une esthétique est un ensemble de coupes, de matières et de couleurs — et ce sont précisément les couleurs qui interagissent le plus fortement avec votre teint.
+Votre colorimétrie personnelle repose sur quatre critères : le sous-ton (chaud ou froid), la profondeur (claire ou sombre), la saturation ou chroma (douce ou lumineuse) et le contraste (l'écart entre vos traits les plus clairs et les plus foncés). Une esthétique est un ensemble de coupes, de matières et de couleurs, et ce sont précisément les couleurs qui interagissent le plus fortement avec votre teint.
 
 | Si votre colorimétrie est... | Esthétiques qui fonctionnent naturellement | Comment adapter les autres |
 |---|---|---|
@@ -72,7 +72,7 @@ Il s'agit d'un repère général, pas d'un verdict définitif. Chaque esthétiqu
 2. **Identifiez les deux esthétiques les plus proches.** Aidez-vous du premier tableau ci-dessus. La plupart des personnes se situent entre deux styles, comme Old Money et Preppy, ou Boho et Vintage Retro.
 3. **Confrontez-les à votre colorimétrie.** Utilisez le second tableau. Si les couleurs par défaut de votre esthétique préférée ne vous flattent pas, notez les nuances de remplacement au lieu d'abandonner le style.
 4. **Testez trois à cinq pièces.** Achetez ou empruntez un blazer, une maille et un pantalon représentatifs de cette esthétique. Portez-les pendant deux semaines avant d'acheter quoi que ce soit d'autre.
-5. **Gardez les pièces vers lesquelles vous allez naturellement.** L'esthétique que vous portez vraiment — et qui vous vaut des compliments — est celle qui vous correspond.
+5. **Gardez les pièces vers lesquelles vous allez naturellement.** L'esthétique que vous portez vraiment, et qui vous vaut des compliments, est celle qui vous correspond.
 
 ---
 
@@ -93,7 +93,7 @@ Pour consulter la liste complète des teintes selon votre sous-ton, découvrez [
 
 **1. Copier la tendance de la tête aux pieds.** Reproduire intégralement le look de quelqu'un d'autre risque de vous donner l'air déguisée. Empruntez seulement deux ou trois pièces clés.
 
-**2. Choisir selon le moodboard et non selon le miroir.** Un tableau d'inspiration transmet une ambiance. Seul un miroir à la lumière du jour montre comment les couleurs interagissent réellement avec votre visage.
+**2. Choisir selon la planche d'inspiration et non selon le miroir.** Un tableau d'inspiration transmet une ambiance. Seul un miroir à la lumière du jour montre comment les couleurs interagissent réellement avec votre visage.
 
 **3. Acheter les couleurs par défaut.** La palette habituelle d'une tendance est pensée pour la tendance, pas pour votre teint. Traduisez-la dans vos propres nuances.
 
@@ -107,7 +107,7 @@ Pour consulter la liste complète des teintes selon votre sous-ton, découvrez [
 
 Un questionnaire classique peut vous dire ce que vous aimez. L'outil [Esthétiques de mode](/aesthetic-quiz) de Belle AI vous montre ce qui vous va. Téléchargez un simple selfie, sans aucun questionnaire à remplir : l'outil sélectionne les quatre esthétiques qui vous mettent le plus en valeur et génère chacune d'elles sous forme de tenue complète directement sur vous, composée à partir de votre propre palette de couleurs.
 
-Le résultat écrit est gratuit. Les photos générées pour l'ensemble des quatre styles coûtent 1 credit, et votre première photo est gratuite. Si vous souhaitez ensuite passer d'une esthétique à une garde-robe complète, essayez l'outil [Tenues de saison](/seasonal-outfits). Comme pour tout outil d'analyse colorimétrique par IA, le résultat reste une estimation visuelle : comparez-le toujours avec ce que vous observez dans le miroir.
+Le résultat écrit est gratuit. Les photos générées pour l'ensemble des quatre styles coûtent 1 crédit, et votre première photo est gratuite. Si vous souhaitez ensuite passer d'une esthétique à une garde-robe complète, essayez l'outil [Tenues de saison](/seasonal-outfits). Comme pour tout outil de colorimétrie par IA, le résultat reste une estimation visuelle : comparez-le toujours avec ce que vous observez dans le miroir.
 
 ---
 
@@ -139,8 +139,8 @@ Oui. Belle AI analyse un simple selfie, sélectionne les quatre esthétiques qui
 
 ## Articles connexes
 
-- [Outil Esthétiques de mode](/aesthetic-quiz) — Découvrez les quatre esthétiques qui vous vont, mises en scène sur votre propre photo
-- [Quelle est ma saison colorimétrique ?](/blog/what-color-season-am-i) — Commencez par identifier votre colorimétrie
-- [Les types de personnalités stylistiques expliqués](/blog/style-personality-types-guide) — L'autre moitié de votre style personnel
-- [Idées de tenues par saison pour votre saison colorimétrique](/blog/seasonal-outfit-ideas-color-season) — Transformez votre palette en tenues pour chaque saison
-- [Comment créer une garde-robe capsule pour votre saison colorimétrique](/blog/capsule-wardrobe-color-season) — Construisez votre garde-robe autour de votre esthétique
+- [Outil Esthétiques de mode](/aesthetic-quiz) – Découvrez les quatre esthétiques qui vous vont, mises en scène sur votre propre photo
+- [Quelle est ma saison colorimétrique ?](/blog/what-color-season-am-i) – Commencez par identifier votre colorimétrie
+- [Les types de personnalités stylistiques expliqués](/blog/style-personality-types-guide) – L'autre moitié de votre style personnel
+- [Idées de tenues par saison pour votre saison colorimétrique](/blog/seasonal-outfit-ideas-color-season) – Transformez votre palette en tenues pour chaque saison
+- [Comment créer une garde-robe capsule pour votre saison colorimétrique](/blog/capsule-wardrobe-color-season) – Construisez votre garde-robe autour de votre esthétique

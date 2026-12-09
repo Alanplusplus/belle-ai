@@ -3,7 +3,7 @@ title: "Fotoğraftan renk mevsimini bulma: gerçekten işe yarayan selfie kurall
 seoTitle: "Fotoğrafla Renk Analizi: Doğru Sonuç İçin 7 Selfie Kuralı"
 description: "Selfie ile renk mevsiminizi öğrenmek mi istiyorsunuz? Işık, makyaj ve kamera için 7 kuralı uygulayın, sonucu 3 hızlı testle doğrulayın."
 date: "2026-11-05"
-tags: ["fotoğrafla renk analizi", "yapay zekâ renk analizi", "renk mevsimi", "selfie ipuçları", "kişisel renk analizi"]
+tags: ["fotoğrafla renk analizi", "yapay zeka renk analizi", "renk mevsimi", "selfie ipuçları", "kişisel renk analizi"]
 image: "/images/blog/color-season-from-photo-guide.webp"
 faq:
   - q: "Fotoğraftan renk mevsimi bulunabilir mi?"
@@ -14,8 +14,8 @@ faq:
     a: "Hayır. Fondöten, bronzer, allık ve renkli nemlendiriciler doğal cilt tonunuzu örter ya da değiştirir; analizin okuması gereken şey tam olarak bu. Makyajsız ya da mümkün olduğunca makyajsıza yakın çekin ve beyaz ya da nötr bir üst giyin."
   - q: "Fotoğraf sonucum neden bir testten veya arkadaşımın görüşünden farklı?"
     a: "Test, kendinizi nasıl tarif ettiğinize; fotoğraf, kameranın renkleri nasıl kaydettiğine; arkadaşınız ise odadaki ışığa bağlıdır. Farklılıklar yaygındır ve genellikle küçüktür: sonuçlar çoğunlukla yumuşak ya da sıcak olmak gibi bir özelliği paylaşan komşu mevsimlere düşer. İki ya da üç yöntemi karşılaştırın ve tekrar eden mevsime güvenin."
-  - q: "Selfie ile yapay zekâ renk analizi ne kadar doğru?"
-    a: "Yapay zekâ analizi fotoğrafınızın görsel bir değerlendirmesidir; kalitesi görüntüye ve renklerinizin bir mevsim sınırına ne kadar yakın olduğuna bağlıdır. Güçlü bir başlangıç noktası olarak görün ve özellikle iki mevsim de mantıklı geliyorsa alt ton testi ya da drapingle doğrulayın."
+  - q: "Selfie ile yapay zeka renk analizi ne kadar doğru?"
+    a: "Yapay zeka analizi fotoğrafınızın görsel bir değerlendirmesidir; kalitesi görüntüye ve renklerinizin bir mevsim sınırına ne kadar yakın olduğuna bağlıdır. Güçlü bir başlangıç noktası olarak görün ve özellikle iki mevsim de mantıklı geliyorsa alt ton testi ya da drapingle doğrulayın."
 ---
 
 ## Bir Fotoğraf Gerçekten Renk Mevsiminizi Söyleyebilir mi?
@@ -30,7 +30,7 @@ Yani cevabınızın kalitesi, herhangi bir analiz başlamadan önce büyük öl�
 
 ## Analiz Aslında Neyi Okuyor?
 
-İster yapay zekâ aracı ister eğitimli bir göz olsun, renk mevsimi dört özelliğe dayanır:
+İster yapay zeka aracı ister eğitimli bir göz olsun, renk mevsimi dört özelliğe dayanır:
 
 - **Alt ton:** Cildinizin altındaki rengin sıcak (altın, şeftali), soğuk (pembe, mavimsi) ya da nötr olup olmadığı
 - **Derinlik:** Cilt, saç ve gözler dahil genel renklerinizin ne kadar açık ya da koyu olduğu
@@ -57,7 +57,7 @@ Sıcak ev ampulleri her şeyi sarı-turuncuya doğru iter. Bazı soğuk LED'ler 
 
 ### 3. Makyajsız çekin
 
-Fondöten, kapatıcı, bronzer, allık ve hatta renkli nemlendirici kameranın gördüğünü değiştirir. Hafif renkli bir baz kızarıklığı ya da solgunluğu gizleyebilir; analizin kullandığı bilgiler bunlar. Yüzünüzü yıkayın, cildin birkaç dakika dinlenmesine izin verin ve herhangi bir ürün sürmeden önce çekin. Dudak rengi daha az önemli, ama doğal dudak yine de cesur bir renkten iyidir.
+Fondöten, kapatıcı, bronzer, allık ve hatta renkli nemlendirici kameranın gördüğünü değiştirir. Hafif renkli bir baz kızarıklığı ya da solgunluğu gizleyebilir; analizin kullandığı bilgiler bunlar. Yüzünüzü yıkayın, cildinizin birkaç dakika dinlenmesine izin verin ve herhangi bir ürün sürmeden önce çekin. Dudak rengi daha az önemli, ama doğal dudak yine de cesur bir renkten iyidir.
 
 ### 4. Tüm filtreleri ve iyileştirmeleri kapatın
 
@@ -97,11 +97,11 @@ Bronzlaşma ayrıca anılmaya değer. Yüzey renginizi bir süre koyulaştırır
 ## Adım Adım: Fotoğrafınızdan Sonuç Almak
 
 1. Yukarıdaki yedi kuralı uygulayın ve en doğal fotoğrafınızı seçin.
-2. Bir [yapay zekâ renk analizi](/) aracına yükleyin. Bizimkini [tek bir selfie ile yaklaşık bir dakikada](/try) deneyebilirsiniz; başlamak ücretsiz ve kayıt gerektirmiyor.
+2. Bir [yapay zeka renk analizi](/) aracına yükleyin. Bizimkini [tek bir selfie ile yaklaşık bir dakikada](/try) deneyebilirsiniz; başlamak ücretsiz ve kayıt gerektirmiyor.
 3. Sonucu yalnızca bir etiket olarak değil, bir profil olarak okuyun: hangi alt ton, ne kadar derin, ne kadar yumuşak ya da canlı.
 4. Paleti kaydedin ve test edin. Gün ışığında, önerilen renklerden birindeki bir üstü ve kaçınmanız söylenen bir renkteki bir üstü yüzünüze tutun ve cildinize ne olduğunu izleyin.
 
-Yapay zekâ görüntünüz hakkında görsel bir değerlendirme yapar; cevabı, ona verdiğiniz fotoğraf kadar iyidir. Sonraki adımın önemi de buradan geliyor.
+Yapay zeka görüntünüz hakkında görsel bir değerlendirme yapar; cevabı, ona verdiğiniz fotoğraf kadar iyidir. Sonraki adımın önemi de buradan geliyor.
 
 ---
 
@@ -113,7 +113,7 @@ Fotoğraf sonucunu en az bir bağımsız yöntemle doğrulayın. Bu üçü nered
 - **Altın ve gümüş:** Yüzünüze bir altın ve bir gümüş nesne tutun. Cildinizi daha sağlıklı, gözlerinizi daha parlak gösteren alt tonunuzu işaret eder.
 - **İki renkle draping:** Çenenizin altına sıcak bir renk (mercan ya da hardal gibi), sonra soğuk bir renk (ahududu ya da lacivert gibi) tutun. Yüzünüzün daha net ve daha az gölgeli göründüğü rengi seçin.
 
-Bu kontroller esas olarak alt ton hakkında bilgi verir, tüm mevsim hakkında değil; bu yüzden yerine değil, çapraz kontrol olarak kullanın. Rehberli bir sürüm isterseniz ücretsiz [cilt alt ton testimiz](/tools/undertone-test) yaklaşık bir dakika sürer; [evde renk analizi rehberi](/blog/how-to-do-color-analysis-at-home) ise tam drapingi adım adım gösterir.
+Bu kontroller esas olarak alt ton hakkında bilgi verir, tüm mevsim hakkında değil; bu yüzden yerine değil, çapraz kontrol olarak kullanın. Rehberli bir sürüm isterseniz ücretsiz [Alt Ton Testimiz](/tools/undertone-test) yaklaşık bir dakika sürer; [evde renk analizi rehberi](/blog/how-to-do-color-analysis-at-home) ise tam drapingi adım adım gösterir.
 
 ---
 
@@ -136,7 +136,7 @@ Tüm bunlardan sonra bile iki mevsim arasında kalıyorsanız bu da yararlı bir
 
 İkisi de kesin olarak daha iyi değil; farklı sorunları çözüyorlar.
 
-Fotoğraf hızlı, ücretsiz ya da ucuz ve tekrarlanabilir olduğu için birkaç koşulu kendiniz deneyebilirsiniz. Yüz yüze drapingde eğitimli biri, kontrollü ışıkta cildinizin kumaşlara tepkisini gerçek zamanlı izler; tek bir görüntü bunun yerini tam olarak tutamaz. Pek çok kişi önce fotoğrafla adayları daraltır, ardından başa baş durumlarda karar vermek için draping ya da ayna testi kullanır. [Yapay zekâ vs profesyonel renk analizi](/blog/ai-vs-professional-color-analysis) karşılaştırmamız artı ve eksileri daha ayrıntılı ele alıyor.
+Fotoğraf hızlı, ücretsiz ya da ucuz ve tekrarlanabilir olduğu için birkaç koşulu kendiniz deneyebilirsiniz. Yüz yüze drapingde eğitimli biri, kontrollü ışıkta cildinizin kumaşlara tepkisini gerçek zamanlı izler; tek bir görüntü bunun yerini tam olarak tutamaz. Pek çok kişi önce fotoğrafla adayları daraltır, ardından başa baş durumlarda karar vermek için draping ya da ayna testi kullanır. [Yapay zeka vs profesyonel renk analizi](/blog/ai-vs-professional-color-analysis) karşılaştırmamız artı ve eksileri daha ayrıntılı ele alıyor.
 
 ---
 
@@ -154,10 +154,10 @@ Fotoğraf hızlı, ücretsiz ya da ucuz ve tekrarlanabilir olduğu için birkaç
 
 ## İlgili Makaleler
 
-- [Aydınlatma Renklerinizi Nasıl Etkiler](/blog/how-lighting-affects-your-colors) — Aynı yüz neden farklı ışıkta farklı görünür
-- [Evde Renk Analizi Nasıl Yapılır](/blog/how-to-do-color-analysis-at-home) — Draping testleriyle adım adım DIY rehber
-- [Ben Hangi Mevsimim? Renk Mevsiminizi Bulun](/blog/what-color-season-am-i) — Dört mevsim ve 12 alt mevsim anlatımı
-- [Ücretsiz Yapay Zekâ Renk Analizi Online](/blog/free-ai-color-analysis-online) — Ücretsiz yapay zekâ renk analizi nasıl çalışır, ne beklemeli
-- [Sıcak mı Soğuk mu Tonluyum? Alt Ton Rehberi](/blog/how-to-determine-skin-undertone) — Sıcak, soğuk ya da nötr için evde basit testler
-- [Ücretsiz Renk Mevsimi Testi](/tools/color-quiz) — Fotoğraf yüklemek istemiyorsanız kısa bir test çözün
-- [Renk Analizi Rehberi: Mevsiminizi ve Renklerinizi Bulun](/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Aydınlatma Renklerinizi Nasıl Etkiler](/blog/how-lighting-affects-your-colors) – Aynı yüz neden farklı ışıkta farklı görünür
+- [Evde Renk Analizi Nasıl Yapılır](/blog/how-to-do-color-analysis-at-home) – Draping testleriyle adım adım rehber
+- [Ben Hangi Mevsimim? Renk Mevsiminizi Bulun](/blog/what-color-season-am-i) – Dört mevsim ve 12 alt mevsim anlatımı
+- [Ücretsiz Yapay Zeka Renk Analizi Online](/blog/free-ai-color-analysis-online) – Ücretsiz yapay zeka renk analizi nasıl çalışır, ne beklemeli
+- [Sıcak mı Soğuk mu Tonluyum? Alt Ton Rehberi](/blog/how-to-determine-skin-undertone) – Sıcak, soğuk ya da nötr için evde basit testler
+- [Ücretsiz Renk Analizi Testi – 2 Dakikada Mevsiminizi Bulun](/tools/color-quiz) – Fotoğraf yüklemek istemiyorsanız kısa bir test çözün
+- [Renk Analizi Rehberi: Mevsiminizi ve Renklerinizi Bulun](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey

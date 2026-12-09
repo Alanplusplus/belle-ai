@@ -6,7 +6,20 @@ date: "2026-07-24"
 updated: "2026-10-17"
 tags: ["armocromia", "cos'è l'armocromia", "armocromia significato", "stagione cromatica", "test armocromia"]
 image: "/images/blog/what-is-color-analysis.webp"
+faq:
+  - q: "Cos'è l'armocromia?"
+    a: "È un metodo per capire quali colori ti stanno meglio. Valuta sottotono, profondità, croma e contrasto della tua colorazione naturale (pelle, capelli e occhi). Il risultato è una stagione cromatica con una palette coordinata per abbigliamento, trucco, capelli e gioielli."
+  - q: "Quanto costa un'armocromia?"
+    a: "Un'analisi in presenza con un'armocromista formato costa in genere circa $200–$500. Le consulenze in video sono di solito più economiche. Alternative gratuite sono un quiz, un test fai da te con campioni di stoffa e l'armocromia AI da selfie."
+  - q: "Come funziona l'armocromia?"
+    a: "Si valutano quattro dimensioni: sottotono (caldo, freddo o neutro), profondità (chiara o profonda), croma (brillante o morbida) e il contrasto tra pelle, capelli e occhi. Insieme indicano una delle quattro stagioni, Primavera, Estate, Autunno o Inverno, e in modo più fine una delle 12 sottostagioni."
+  - q: "Si può fare l'armocromia a casa?"
+    a: "Sì. In luce diurna e senza trucco puoi controllare sottotono e contrasto, avvicinare tessuti colorati al viso, fare un quiz online o farti leggere un selfie dall'AI. La nostra guida Armocromia fai da te: come fare il test armocromia a casa ti accompagna passo passo."
+  - q: "Vale la pena fare un'armocromia?"
+    a: "Se conosci i tuoi colori migliori, acquisti con più criterio, abbini i capi con meno tentativi ed eviti errori con trucco e tinta. Il risultato è una guida, non una regola rigida: puoi continuare a indossare i colori che ami anche fuori palette, per esempio lontano dal viso."
 ---
+
+**In breve:** L'armocromia (detta anche analisi del colore personale o analisi stagionale dei colori) serve a capire quali tonalità valorizzano la tua colorazione naturale. Valuta sottotono, profondità, croma e contrasto di pelle, capelli e occhi e ti assegna a una delle quattro stagioni: Primavera, Estate, Autunno o Inverno. Il sistema più fine a 12 stagioni distingue tre sottostagioni per ogni stagione.
 
 ## Cos'è l'armocromia?
 
@@ -154,6 +167,30 @@ Dove può essere meno precisa:
 - Combinazioni di colori molto insolite
 
 Per risultati migliori: foto nitida in luce naturale, niente trucco, viso rivolto alla fotocamera.
+
+La nostra guida [Armocromia da foto: 7 regole selfie per una stagione cromatica precisa](/blog/color-season-from-photo-guide) spiega esattamente come scattare la foto.
+
+## Armocromia: domande frequenti
+
+### Cos'è l'armocromia?
+
+È un metodo per capire quali colori ti stanno meglio. Valuta sottotono, profondità, croma e contrasto della tua colorazione naturale (pelle, capelli e occhi). Il risultato è una stagione cromatica con una palette coordinata per abbigliamento, trucco, capelli e gioielli.
+
+### Quanto costa un'armocromia?
+
+Un'analisi in presenza con un'armocromista formato costa in genere circa $200–$500. Le consulenze in video sono di solito più economiche. Alternative gratuite sono un quiz, un test fai da te con campioni di stoffa e l'armocromia AI da selfie.
+
+### Come funziona l'armocromia?
+
+Si valutano quattro dimensioni: sottotono (caldo, freddo o neutro), profondità (chiara o profonda), croma (brillante o morbida) e il contrasto tra pelle, capelli e occhi. Insieme indicano una delle quattro stagioni, Primavera, Estate, Autunno o Inverno, e in modo più fine una delle 12 sottostagioni.
+
+### Si può fare l'armocromia a casa?
+
+Sì. In luce diurna e senza trucco puoi controllare sottotono e contrasto, avvicinare tessuti colorati al viso, fare un quiz online o farti leggere un selfie dall'AI. La nostra guida [Armocromia fai da te: come fare il test armocromia a casa](/blog/how-to-do-color-analysis-at-home) ti accompagna passo passo.
+
+### Vale la pena fare un'armocromia?
+
+Se conosci i tuoi colori migliori, acquisti con più criterio, abbini i capi con meno tentativi ed eviti errori con trucco e tinta. Il risultato è una guida, non una regola rigida: puoi continuare a indossare i colori che ami anche fuori palette, per esempio lontano dal viso.
 
 ## Ottieni la tua armocromia gratis
 

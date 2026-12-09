@@ -12,22 +12,22 @@ Kore kişisel renk analizi (퍼스널 컬러 진단, «personal color jindan»),
 
 Aynı Batı renk teorisi temellerine (4 mevsim ve 12 mevsim sistemleri) dayansa da Kore yaklaşımının belirgin özellikleri vardır:
 
-- **Daha ayrıntılı alt tipler** — Kore renk uzmanları sıklıkla 16 hatta 20 alt mevsim kullanır
-- **Ten tonu uyumuna vurgu** — Doğu Asya ten tonları için özel kalibre edilmiş
-- **K-beauty ile entegrasyon** — Doğrudan ürün önerilerine bağlı
-- **Sosyal/yaşam tarzı aracı** — Flört profillerinden özgeçmiş fotoğraflarına kadar her şey için kullanılır
+- **Daha ayrıntılı alt tipler:** Kore renk uzmanları sıklıkla 16 hatta 20 alt mevsim kullanır
+- **Ten tonu uyumuna vurgu:** Doğu Asya ten tonları için özel kalibre edilmiş
+- **K-beauty ile entegrasyon:** Doğrudan ürün önerilerine bağlı
+- **Sosyal/yaşam tarzı aracı:** Flört profillerinden özgeçmiş fotoğraflarına kadar her şey için kullanılır
 
-## Kore Neden Kişisel Renkle Obsesif?
+## Kore Neden Kişisel Renkle Bu Kadar İlgili?
 
 Güney Kore'de kişisel renginizi bilmek neredeyse kan grubunuzu bilmek kadar yaygındır. Trend 2019–2020 civarında patladı ve yavaşlama belirtisi göstermiyor.
 
 ### Benimsenmeyi yönlendiren kültürel faktörler:
 
-1. **K-beauty kültürü** — Koreliler zaten en iyi görünmeye büyük yatırım yapar. Renk analizi mantıklı bir uzantıdır.
-2. **K-pop etkisi** — Hayranlar favori idollerinin renklerini analiz eder, viral içerik üretir.
-3. **Sosyal medya** — Önce/sonra renk draping videoları Kore platformlarında çok iyi performans gösterir.
-4. **Flört kültürü** — Birçok Kore flört profili kişisel renk tipini içerir.
-5. **Profesyonel faydalar** — Kimlik fotoğrafları ve mülakat kıyafetleri kişisel renge göre seçilir.
+1. **K-beauty kültürü:** Koreliler zaten en iyi görünmeye büyük yatırım yapar. Renk analizi mantıklı bir uzantıdır.
+2. **K-pop etkisi:** Hayranlar favori idollerinin renklerini analiz eder, viral içerik üretir.
+3. **Sosyal medya:** Önce/sonra renk draping videoları Kore platformlarında çok iyi performans gösterir.
+4. **Flört kültürü:** Birçok Kore flört profili kişisel renk tipini içerir.
+5. **Profesyonel faydalar:** Kimlik fotoğrafları ve mülakat kıyafetleri kişisel renge göre seçilir.
 
 ### Pazar büyüklüğü:
 
@@ -51,27 +51,27 @@ Kore renk analizi aynı dört mevsimle başlar ama Korece terminoloji kullanır:
 Birçok Kore renk uzmanı daha ayrıntılı bir sistem kullanır:
 
 **İlkbahar (봄):**
-- Light Spring (라이트 스프링)
-- Bright Spring (브라이트 스프링)
-- Warm Spring (웜 스프링)
+- Açık İlkbahar (라이트 스프링)
+- Parlak İlkbahar (브라이트 스프링)
+- Sıcak İlkbahar (웜 스프링)
 - Vivid Spring (비비드 스프링)
 
 **Yaz (여름):**
-- Light Summer (라이트 써머)
+- Açık Yaz (라이트 써머)
 - Bright Summer (브라이트 써머)
-- Cool Summer (쿨 써머)
+- Soğuk Yaz (쿨 써머)
 - Mute Summer (뮤트 써머)
 
 **Sonbahar (가을):**
 - Mute Autumn (뮤트 오텀)
-- Warm Autumn (웜 오텀)
-- Deep Autumn (딥 오텀)
+- Sıcak Sonbahar (웜 오텀)
+- Derin Sonbahar (딥 오텀)
 - Strong Autumn (스트롱 오텀)
 
 **Kış (겨울):**
-- Deep Winter (딥 윈터)
-- Cool Winter (쿨 윈터)
-- Bright Winter (브라이트 윈터)
+- Derin Kış (딥 윈터)
+- Soğuk Kış (쿨 윈터)
+- Parlak Kış (브라이트 윈터)
 - Vivid Winter (비비드 윈터)
 
 ## Kore Renk Analizi Batı'dan Nasıl Farklı?
@@ -91,18 +91,18 @@ Kore renk uzmanları Doğu Asya cildinde alt ton farklarını belirlemek için �
 - Kore markalarında fondöten ton eşleştirmesi
 - Renkli lens önerileri
 
-### «Best Color» (베스트 컬러) Kavramı
+### «En İyi Renk» (베스트 컬러) Kavramı
 
-Kore analizi sizi en canlı gösteren tek güçlü «en iyi renginizi» (베스트 컬러) belirler — genelde kimlik fotoğrafları veya önemli etkinlikler için kullanılan ton. Bu, sizi en canlı gösteren renktir.
+Kore analizi sizi en canlı gösteren tek güçlü «en iyi renginizi» (베스트 컬러) belirler; genelde kimlik fotoğrafları veya önemli etkinlikler için kullanılan ton. Bu, sizi en canlı gösteren renktir.
 
 ## Kore Tarzı Renk Analizi Nasıl Yaptırılır?
 
 ### Seul'de
 
 Popüler renk analizi salonları arasında:
-- **Myday Color** (마이데이컬러) — Gangnam, 150.000 won'dan
-- **Color Dear** (컬러디어) — Hongdae, 120.000 won'dan
-- **Personal Tone Lab** — Apgujeong, 200.000 won'dan
+- **Myday Color** (마이데이컬러). Gangnam, 150.000 won'dan
+- **Color Dear** (컬러디어). Hongdae, 120.000 won'dan
+- **Personal Tone Lab:** Apgujeong, 200.000 won'dan
 
 Çoğu seans şunları içerir:
 1. Ön görüşme (standart aydınlatmada cilt değerlendirmesi)
@@ -115,15 +115,15 @@ Popüler renk analizi salonları arasında:
 ### Kore Dışında
 
 Trend şu bölgelere yayıldı:
-- **Japonya** — Tokyo ve Osaka'da パーソナルカラー (personal color) salonları
-- **Çin** — Büyük şehirlerde 个人色彩诊断 hizmetleri
-- **Güneydoğu Asya** — Bangkok, Singapur ve Manila'da artan varlık
-- **Batı ülkeleri** — NYC, LA, Londra'da Kore eğitimli analistler
+- **Japonya:** Tokyo ve Osaka'da パーソナルカラー (personal color) salonları
+- **Çin:** Büyük şehirlerde 个人色彩诊断 hizmetleri
+- **Güneydoğu Asya:** Bangkok, Singapur ve Manila'da artan varlık
+- **Batı ülkeleri:** NYC, LA, Londra'da Kore eğitimli analistler
 
-### Online / Yapay Zekâ Seçenekleri
+### Online / Yapay Zeka Seçenekleri
 
 Kore salonuna gidemeyenler için:
-- Yapay zekâ renk analizi araçları Kore tarzı bir başlangıç noktası sunabilir
+- Yapay zeka renk analizi araçları Kore tarzı bir başlangıç noktası sunabilir
 - Kore renk uzmanlarıyla video danışmanlık mevcut (80.000–150.000 won)
 - Korece öz değerlendirme rehberleri Naver'da yaygın
 
@@ -131,18 +131,18 @@ Kore salonuna gidemeyenler için:
 
 K-pop idollerinin kişisel renk analizi çok popüler içeriktir:
 
-- **IU (아이유)** — Sıklıkla Light Spring veya Bright Spring olarak tiplenir
-- **Jennie (BLACKPINK)** — Genelde Sonbahar (Warm veya Deep) olarak tanımlanır
-- **V (BTS)** — Sıkça Deep Winter veya Cool Winter olarak tiplenir
-- **Tzuyu (TWICE)** — Genelde Cool Summer olarak sınıflandırılır
+- **IU (아이유):** Sıklıkla Açık İlkbahar veya Parlak İlkbahar olarak tiplenir
+- **Jennie (BLACKPINK):** Genelde Sıcak Sonbahar veya Derin Sonbahar olarak tanımlanır
+- **V (BTS):** Sıkça Derin Kış veya Soğuk Kış olarak tiplenir
+- **Tzuyu (TWICE):** Genelde Soğuk Yaz olarak sınıflandırılır
 
 Bu ünlü tiplemeler hayran etkileşimini artırır ve insanların kendi mevsimlerini karşılaştırarak bulmasına yardım eder.
 
-## Yapay Zekâ Renk Analizini Deneyin (Kore Tarzı 12 Mevsim Tipi)
+## Yapay Zeka Renk Analizini Deneyin (Kore Tarzı 12 Mevsim Tipi)
 
-Yapay zekâmız, Kore salon tarzı analizle aynı 12 mevsim sistemini kullanarak size bir başlangıç noktası sunar. 12 mevsim tipinizi, en iyi renklerinizi ve makyaj önerilerinizi anında alın.
+Yapay zekamız, Kore salon tarzı analizle aynı 12 mevsim sistemini kullanarak size bir başlangıç noktası sunar. 12 mevsim tipinizi, en iyi renklerinizi ve makyaj önerilerinizi anında alın.
 
-[Ücretsiz Renk Analizine Başlayın →](/tr/try)
+[Ücretsiz Renk Analizine Başlayın →](/try)
 
 60 saniye, ücretsiz önizleme, kayıt gerekmez. Korece (한국어) ve 8 diğer dilde mevcut.
 
@@ -150,4 +150,4 @@ Yapay zekâmız, Kore salon tarzı analizle aynı 12 mevsim sistemini kullanarak
 
 ## İlgili Makaleler
 
-- [Renk Analizi: Eksiksiz Rehber](/tr/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Renk Analizi: Eksiksiz Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey

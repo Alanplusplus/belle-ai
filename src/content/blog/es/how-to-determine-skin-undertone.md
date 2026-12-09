@@ -2,7 +2,7 @@
 title: "¿Tengo tono cálido o frío? La guía definitiva del subtono (2026)"
 description: "¿Tono cálido o frío? Siete métodos para determinar tu subtono en casa, con fotos de ejemplo y consejos de expertos."
 date: "2026-07-08"
-tags: ["subtono", "cálido o frío", "tono de piel", "análisis de color", "consejos de belleza"]
+tags: ["subtono", "cálido o frío", "tono de piel", "colorimetría", "consejos de belleza"]
 image: "/images/blog/how-to-determine-skin-undertone.webp"
 ---
 
@@ -60,9 +60,9 @@ Ponte una camiseta blanca pura y mírate al espejo bajo luz natural:
 
 Coloca versiones cálidas y frías del mismo color junto a tu rostro:
 
-- **Naranja puro vs. rosa fucsia** — ¿cuál ilumina tu rostro?
-- **Verde oliva vs. verde azulado** — ¿cuál se ve más natural?
-- **Melocotón vs. lavanda** — ¿cuál te favorece más?
+- **Naranja puro vs. rosa fucsia:** ¿cuál ilumina tu rostro?
+- **Verde oliva vs. verde azulado:** ¿cuál se ve más natural?
+- **Melocotón vs. lavanda:** ¿cuál te favorece más?
 
 Si ganan los tonos cálidos → Cálido. Si ganan los tonos fríos → Frío.
 
@@ -90,7 +90,7 @@ Si usas base, comprueba qué etiqueta de subtono te queda mejor:
 
 Muchas personas descubren su subtono tras años de prueba y error con bases de maquillaje.
 
-### Método 7: Análisis de color con IA
+### Método 7: Colorimetría con IA
 
 Una segunda opinión rápida. Herramientas de IA como Belle AI usan un modelo de imagen con IA para valorar tu subtono a partir de una foto. Es un juicio visual, no una medición, así que la luz, los ajustes de la cámara y el maquillaje aún pueden cambiar el resultado.
 
@@ -113,7 +113,7 @@ Una segunda opinión rápida. Herramientas de IA como Belle AI usan un modelo de
 
 ## El caso especial: subtono neutro
 
-Muchas personas tienen subtonos neutros. Señales de que eres neutra:
+Muchas personas tienen subtonos neutros. Señales de que tienes subtono neutro:
 
 - Las pruebas dan resultados mixtos (algunas dicen cálido, otras frío)
 - Tanto el oro como la plata te quedan bien
@@ -124,11 +124,11 @@ Muchas personas tienen subtonos neutros. Señales de que eres neutra:
 
 ## Errores comunes que llevan a resultados incorrectos
 
-1. **Probar bajo luz artificial** — las bombillas LED y fluorescentes añaden su propio matiz de color
-2. **Probar solo un método** — usa al menos 3 para confirmar
-3. **Confundir el bronceado con el subtono** — un bronceado intenso no cambia tu subtono de frío a cálido
-4. **Asumir que etnia = subtono** — todas las etnias tienen todos los tipos de subtono
-5. **Ignorar el neutro como opción** — si estás confundida, lo más probable es que seas neutra
+1. **Probar bajo luz artificial:** las bombillas LED y fluorescentes añaden su propio matiz de color
+2. **Probar solo un método:** usa al menos 3 para confirmar
+3. **Confundir el bronceado con el subtono:** un bronceado intenso no cambia tu subtono de frío a cálido
+4. **Asumir que etnia = subtono:** todas las etnias tienen todos los tipos de subtono
+5. **Ignorar el neutro como opción:** si dudas, lo más probable es que tengas subtono neutro
 
 ## Qué hacer después de determinar tu subtono
 
@@ -138,10 +138,11 @@ El subtono te indica la temperatura (cálido vs. frío), pero tu estación tambi
 - **Profundidad:** qué tan claros u oscuros son tus mejores colores
 - **Croma:** qué tan brillantes o apagados son tus mejores colores
 
-Para un análisis completo, prueba la función de [análisis de color personal de Belle AI](/es/personal-color-analysis): determina tu clasificación estacional completa de 12 tipos en 60 segundos a partir de una sola foto. O empieza con nuestro [test de color gratuito](/es/tools/color-quiz).
+Para una colorimetría completa, prueba la función de [colorimetría personal de Belle AI](/personal-color-analysis): determina tu clasificación estacional completa de 12 tipos en 60 segundos a partir de una sola foto. O empieza con nuestro [test de color gratuito](/tools/color-quiz).
 
 ## Artículos relacionados
 
-- [Tono frío vs. tono cálido: 5 pruebas sencillas](/es/blog/cool-tone-vs-warm-tone) — Pruebas rápidas para confirmar tu subtono
-- [Los mejores colores para subtonos fríos](/es/blog/best-colors-for-cool-undertones) — Guía de estilo completa si eres de tono frío
-- [Análisis de color personal: los 12 tipos explicados](/es/blog/personal-color-analysis-guide) — Comprende el sistema completo de color estacional
+- [Colorimetría: la guía completa](/color-analysis) – Todo lo que necesitas para encontrar tus mejores colores
+- [Tono frío vs. tono cálido: 5 pruebas sencillas](/blog/cool-tone-vs-warm-tone) – Pruebas rápidas para confirmar tu subtono
+- [Los mejores colores para subtonos fríos](/blog/best-colors-for-cool-undertones) – Guía de estilo completa si eres de tono frío
+- [Guía de análisis de color personal: los 12 tipos estacionales explicados (con test gratuito)](/blog/personal-color-analysis-guide) – Comprende el sistema completo de color estacional

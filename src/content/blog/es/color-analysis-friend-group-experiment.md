@@ -1,16 +1,16 @@
 ---
-title: "Análisis de color con amigas: guía para una reunión en grupo"
-description: "Cómo organizar una sesión de análisis de color con amigas: luz y selfies, comprobación con telas, sorpresas habituales, desacuerdos y lista de acciones después."
+title: "Colorimetría con amistades: guía para una reunión en grupo"
+description: "Cómo organizar una sesión de colorimetría con amistades: luz y selfies, comprobación con telas, sorpresas habituales, desacuerdos y qué hacer después con vuestras paletas."
 date: "2026-09-20"
-tags: ["análisis de color personal", "estación de color", "estilo personal", "superación personal", "belleza"]
+tags: ["colorimetría personal", "estación de color", "estilo personal", "superación personal", "belleza"]
 image: "/images/blog/color-analysis-friend-group-experiment.webp"
 ---
 
-## Por qué el análisis de color funciona mejor con amigas
+## Por qué la colorimetría funciona mejor con amistades
 
-Hacer el análisis estacional en solitario ya ayuda, pero sumar amigas convierte la teoría abstracta en algo que se *ve*. En grupo, cada una es punto de referencia de la otra: alguien puede ser fría y suave, otra cálida y de alto contraste, y las diferencias aparecen una al lado de la otra con la misma luz, no solo en la pantalla.
+Hacer la colorimetría estacional en solitario ya ayuda, pero sumar amistades convierte la teoría abstracta en algo que se *ve*. En grupo, os convertís en puntos de referencia mutuos: una persona puede ser fría y suave, otra cálida y de alto contraste, y las diferencias aparecen una al lado de la otra con la misma luz, no solo en la pantalla.
 
-Esa comparación importa. El nivel de contraste, el subtono cálido o frío y si el conjunto se lee «claro» o «suave» es más fácil de juzgar cuando hay varios rostros, misma luz, mismo método de foto. También ayuda detectar cuando un color «de cabecera» del armario apaga a una y en otra resplandece — y al revés.
+Esa comparación importa. El nivel de contraste, el subtono cálido o frío y si el conjunto se lee «claro» o «suave» es más fácil de juzgar cuando hay varios rostros, misma luz, mismo método de foto. También ayuda detectar cuando un color «de cabecera» del armario apaga a una y en otra resplandece, y al revés.
 
 La reunión no es una competición por la estación «correcta», sino calibrar la mirada. Cada persona sigue teniendo un resultado individual; el grupo hace que la prueba con tela y hablar de paletas sea mucho más convincente.
 
@@ -29,8 +29,8 @@ Un poco de logística mantiene los resultados comparables y hace que la comproba
 
 **Qué llevar**
 
-- Móviles cargados (para subir al [análisis de color con IA](/)).
-- **Bufandas, tops o retales lisos** que ya uses — sobre todo neutros y favoritos.
+- Móviles cargados (para subir a la [colorimetría con IA](/)).
+- **Bufandas, tops o retales lisos** que ya uses, sobre todo neutros y favoritos.
 - Opcional: espejo, algo de comer y una mesa para colocar la tela bajo la barbilla.
 
 **Actitud**
@@ -45,7 +45,7 @@ Un poco de logística mantiene los resultados comparables y hace que la comproba
 
 Con la luz acordada, cada persona hace el análisis y anota estación, subtono y pistas de contraste de la herramienta.
 
-**2. Compartid resultados en voz alta — sin debatir aún**
+**2. Compartid resultados en voz alta, sin debatir aún**
 
 Por turnos, nombrad estaciones. Escuchad patrones (varias cálidas, mezcla de profundidades, etc.). En esta fase no hace falta corregir; solo alinear una base común.
 
@@ -71,7 +71,7 @@ Guardad las fotos comparativas. Sirven al comprar o revisar el armario y cuando 
 
 ## Momentos de sorpresa habituales (y qué significan)
 
-En grupo suelen repetirse los mismos tipos de revelación, sin atarse a personas ni resultados concretos.
+En las sesiones en grupo suelen salir a la luz los mismos tipos de revelación. Nada de esto exige una persona o una historia concreta; es lo que vuelve a aparecer una y otra vez cuando los armarios se encuentran con las paletas.
 
 **Un color favorito puede no estar en tu mejor paleta**
 
@@ -85,11 +85,11 @@ Profundidad y subtono bajo la superficie son ejes distintos. Dos profundidades d
 
 Tipos profundos, fríos y de alto contraste pueden lucir el negro; tipos claros, cálidos o suaves a menudo lucen mejor carbón, azul marino cálido, marfil o camel cerca del rostro. Los neutros se prueban, no se dan por hechos.
 
-**Los colores «malos» no solo quedan «regulares» — cambian cómo se lee el rostro**
+**Los colores «malos» no solo quedan «regulares», cambian cómo se lee el rostro**
 
 En un mal match, las sombras bajo los ojos pueden intensificarse; en un buen match, la piel suele verse más uniforme y despierta sin más maquillaje. La prueba en foto del grupo lo deja claro rápido.
 
-**Comprar se simplifica — y a veces se gasta menos**
+**Comprar se simplifica, y a veces se gasta menos**
 
 Con la paleta como filtro baja la fatiga de decisión y las compras impulsivas en tonos que chocan junto al rostro.
 
@@ -109,11 +109,11 @@ La paleta estacional es tu **rango más fácil**, no una lista de prohibidos. El
 
 **Desacuerdos por la luz**
 
-La luz del centro comercial y la de la ventana en casa cambian cómo se ve una tela. Es normal — la constancia del color es un fenómeno perceptivo real. Confiad más en comparaciones con **luz natural**; para tonos conflictivos, volved a probar junto a la ventana.
+La luz del centro comercial y la de la ventana en casa cambian cómo se ve una tela. Es normal, la constancia del color es un fenómeno perceptivo real. Confiad más en comparaciones con **luz natural**; para tonos conflictivos, volved a probar junto a la ventana.
 
 **Apego a otra estética**
 
-Alguien puede haber esperado un tipo tierra suave y la herramienta sugerir una familia fría y clara. Estilo y halago cromático no siempre coinciden. Que cierren la conversación las fotos con tela — no la etiqueta.
+Alguien puede haber esperado un tipo tierra suave y la herramienta sugerir una familia fría y clara. Estilo y halago cromático no siempre coinciden. Que cierren la conversación las fotos con tela, no la etiqueta.
 
 **Herramienta vs. cuestionarios vs. vídeos de draping**
 
@@ -123,7 +123,7 @@ Los cuestionarios en línea suelen contradecirse. Los vídeos de draping ayudan 
 
 - No policiar lo que alguien lleve a largo plazo.
 - Comentar **colores junto al rostro**, no cuerpos ni identidades.
-- Si hay empate fuerte, repetid fotos con la misma luz o probad otro retazo antes de declarar a alguien «equivocada».
+- Si hay empate fuerte, repetid fotos con la misma luz o probad otro retazo antes de dar por sentado que alguien va mal.
 
 ---
 
@@ -133,29 +133,29 @@ Usad esta lista en las semanas siguientes para convertir la tarde en criterio de
 
 1. **Guardar** las fotos comparativas de la prueba con tela.
 2. **Marcar colores núcleo** para lo más cercano al rostro: tops, bufandas, cuellos, gafas, pendientes.
-3. **Revisar neutros de cabecera** — sustituid solo lo que perdió claramente en la comparación lado a lado.
+3. **Revisar neutros de cabecera:** sustituid solo lo que perdió claramente en la comparación lado a lado.
 4. **Comprar con la paleta abierta** (captura o notas) para frenar compras impulsivas en tonos fuera.
 5. **Reconfirmar bajo la luz de tienda** antes de compras grandes; si puede ser, junto a la ventana en casa.
-6. **Compartir la herramienta** con quien no vino — el grupo facilita el seguimiento.
+6. **Compartir la herramienta** con quien no vino, el grupo facilita el seguimiento.
 
-¿Curiosa por tu estación de color? Prueba un [análisis de color con IA](/) gratis — 60 segundos y un selfie.
+¿Quieres saber cuál es tu estación de color? Prueba una [colorimetría con IA](/) gratis y compruébalo tú mismo, 60 segundos y un selfie.
 
 ---
 
 ## Ideas clave
 
-- **Misma luz y mismo método de foto**: las amigas hacen visible el subtono y el contraste.
+- **Las amistades hacen visible el subtono y el contraste** cuando todas usáis la misma luz y el mismo método de foto.
 - **Tela junto al rostro** gana a discutir etiquetas.
-- **Colores favoritos y mejores colores** no siempre coinciden — probad, no supongáis.
+- **Colores favoritos y mejores colores** no siempre coinciden, probad, no supongáis.
 - **Subtono y profundidad van separados** al mirar paletas.
-- **La paleta guía; no encarcela** — interrumpid neutros duros con acentos de estación.
-- **Los desacuerdos son normales** — volved a probar con luz natural y centráos en cómo cambia el rostro.
+- **La paleta guía; no encarcela:** interrumpid neutros duros con acentos de estación.
+- **Los desacuerdos son normales:** volved a probar con luz natural y centráos en cómo cambia el rostro.
 
-Si el análisis de color lleva tiempo en tu lista, reúne amigas, reserva una tarde y trátalo como un taller con algo de picar. Es una de esas habilidades de belleza útiles al momento, fáciles de repetir y más divertidas juntas.
+Si la colorimetría lleva tiempo en tu lista, reúne a algunas amistades, reserva una tarde y trátalo como un taller con algo de picar. Es una de esas habilidades de belleza útiles al momento, fáciles de repetir y más divertidas en grupo.
 
-## Artículos Relacionados
+## Artículos relacionados
 
-- [Reto de 30 días solo con colores de tu estación: un plan que puedes seguir](/es/blog/wearing-season-colors-30-days) — Un plan semana a semana para vestir solo tus colores de estación durante 30 días
-- [Cómo Crear un Armario Cápsula Según tu Estación de Color (Paso a Paso)](/es/blog/capsule-wardrobe-color-season) — Construcción práctica del armario con tus colores estacionales
-- [La Ciencia Detrás del Análisis de Color Personal: Cómo Funciona Realmente](/es/blog/science-behind-personal-color-analysis) — La ciencia del color que hace posible todo esto
-- [Análisis de color: la guía completa](/es/color-analysis) — Todo lo que necesitas para encontrar tus mejores colores
+- [Reto de 30 días solo con colores de tu estación: un plan que puedes seguir](/blog/wearing-season-colors-30-days) – Un plan semana a semana para vestir solo tus colores de estación durante 30 días
+- [Cómo Crear un Armario Cápsula Según tu Estación de Color (Paso a Paso)](/blog/capsule-wardrobe-color-season) – Construcción práctica del armario con tus colores estacionales
+- [La ciencia detrás de la colorimetría personal: cómo funciona realmente](/blog/science-behind-personal-color-analysis) – La ciencia del color que hace posible todo esto
+- [Colorimetría de 12 estaciones: la guía completa](/color-analysis) – Todo lo que necesitas para encontrar tus mejores colores

@@ -1,20 +1,20 @@
 ---
 title: "Descubre tu estación de color con una foto: las reglas del selfie que sí funcionan"
-seoTitle: "Análisis de color con foto: 7 reglas de selfie precisas"
+seoTitle: "Colorimetría con foto: 7 reglas de selfie precisas"
 description: "¿Quieres saber tu estación de color con un selfie? Sigue 7 reglas de luz, maquillaje y cámara y comprueba el resultado con 3 pruebas rápidas."
 date: "2026-11-05"
-tags: ["análisis de color con foto", "análisis de color con IA", "estación de color", "consejos para selfies", "colorimetría personal"]
+tags: ["colorimetría con foto", "colorimetría con IA", "estación de color", "consejos para selfies", "colorimetría personal"]
 image: "/images/blog/color-season-from-photo-guide.webp"
 faq:
   - q: "¿Se puede saber la estación de color a partir de una foto?"
     a: "Sí, una foto es un buen punto de partida para encontrar tu estación de color, siempre que la foto sea precisa. Usa luz natural suave e indirecta, la cara sin maquillaje, sin filtros y con un fondo neutro. Como una mala foto es la causa más común de un resultado equivocado, confírmalo después con una prueba de draping o de subtono."
-  - q: "¿Cuál es la mejor luz para un selfie de análisis de color?"
+  - q: "¿Cuál es la mejor luz para un selfie de colorimetría?"
     a: "La luz natural suave e indirecta: colócate frente a una ventana luminosa o en sombra abierta al aire libre. Evita el sol directo del mediodía, la luz de la hora dorada, el flash y la mezcla de bombillas de interior, porque todos desplazan el color de tu piel en la imagen."
-  - q: "¿Debo llevar maquillaje en la foto del análisis de color?"
+  - q: "¿Debo llevar maquillaje en la foto de colorimetría?"
     a: "No. La base, el bronceador, el colorete y las cremas con color cubren o modifican tu tono natural de piel, justo lo que el análisis necesita leer. Hazte la foto sin maquillaje, o lo más cerca posible, y con una camiseta blanca o neutra."
   - q: "¿Por qué mi resultado con la foto es distinto al de un test o a la opinión de una amiga?"
     a: "Un test depende de cómo describes tu coloración, una foto de cómo la registró la cámara y una amiga de la luz de la habitación. Las diferencias son comunes y suelen ser pequeñas: los resultados caen en estaciones vecinas que comparten un rasgo, como ser suaves o cálidas. Compara dos o tres métodos y confía en la estación que se repite."
-  - q: "¿Qué tan preciso es el análisis de color con IA a partir de un selfie?"
+  - q: "¿Qué tan preciso es la colorimetría con IA a partir de un selfie?"
     a: "Un análisis con IA es un juicio visual de tu foto, así que su calidad depende de la imagen y de lo cerca que esté tu coloración del límite entre dos estaciones. Tómalo como un punto de partida sólido y confírmalo con un test de subtono o un draping, sobre todo si dos estaciones te parecen posibles."
 ---
 
@@ -22,7 +22,7 @@ faq:
 
 **Respuesta rápida:** Sí, una foto puede darte un punto de partida sólido para tu estación de color, pero solo si la foto es precisa. Usa luz natural suave e indirecta, la cara sin maquillaje, sin filtros y con un fondo neutro. Después confirma el resultado con una prueba rápida de draping o de subtono, porque una mala foto es la razón más común de acabar con la estación equivocada.
 
-El análisis por foto tiene una gran ventaja frente al del espejo: puedes mirar la misma imagen con calma, tantas veces como quieras, sin que tus ojos se adapten a los colores que te acercas a la cara. Su debilidad es igual de clara. Una cámara no registra tu piel como la ven tus ojos. Registra la luz que rebota en tu piel y luego la ajusta con el balance de blancos, la exposición y, a veces, un retoque de belleza automático.
+La colorimetría a partir de una foto tiene una gran ventaja frente a la del espejo: puedes mirar la misma imagen con calma, tantas veces como quieras, sin que tus ojos se adapten a los colores que te acercas a la cara. Su debilidad es igual de clara. Una cámara no registra tu piel como la ven tus ojos. Registra la luz que rebota en tu piel y luego la ajusta con el balance de blancos, la exposición y, a veces, un retoque de belleza automático.
 
 Eso significa que la calidad de tu respuesta se decide casi por completo antes de que empiece ningún análisis. Las siete reglas de abajo son lo que separa una foto que muestra tu coloración real de una que te empuja, sin que lo notes, hacia la estación equivocada.
 
@@ -39,11 +39,11 @@ Ya sea una herramienta de IA o un ojo entrenado, una estación de color se reduc
 
 Una foto captura los cuatro, pero cada uno puede distorsionarse. Una bombilla cálida añade amarillo, lo que puede simular un subtono cálido. Una edición fuerte sube la saturación, lo que puede simular una intensidad alta. La luz tenue aplana el contraste. El objetivo de cada regla de abajo es mantener intactos esos cuatro rasgos entre tu cara y la imagen final.
 
-Si quieres la visión de conjunto de cómo esos rasgos se corresponden con las 12 estaciones, empieza por nuestra [guía de análisis de color de 12 estaciones](/color-analysis); después, nuestra [guía de estaciones de color](/blog/what-color-season-am-i) repasa cada una.
+Si quieres la visión de conjunto de cómo esos rasgos se corresponden con las 12 estaciones, empieza por nuestra [guía de colorimetría de 12 estaciones](/color-analysis); después, nuestra [guía de estaciones de color](/blog/what-color-season-am-i) repasa cada una.
 
 ---
 
-## Las 7 reglas del selfie para un análisis de color preciso
+## Las 7 reglas del selfie para una colorimetría precisa
 
 ### 1. Haz la foto con luz natural suave e indirecta
 
@@ -65,7 +65,7 @@ El modo belleza, el suavizado de retrato, la "mejora automática" y el HDR alter
 
 ### 5. Usa un fondo neutro y una camiseta neutra
 
-Las paredes y la ropa de color rebotan su color sobre tu piel, sobre todo alrededor de la mandíbula, el cuello y las mejillas. Colócate frente a una pared blanca o gris claro y ponte una camiseta blanca lisa o gris neutro. Si no estás segura de qué hay sobre tus hombros, cúbrelos con una toalla o sábana blanca. También ayuda en la comprobación posterior con draping, porque el blanco te da una referencia limpia.
+Las paredes y la ropa de color rebotan su color sobre tu piel, sobre todo alrededor de la mandíbula, el cuello y las mejillas. Colócate frente a una pared blanca o gris claro y ponte una camiseta blanca lisa o gris neutro. Si no tienes claro qué hay sobre tus hombros, cúbrelos con una toalla o sábana blanca. También ayuda en la comprobación posterior con draping, porque el blanco te da una referencia limpia.
 
 ### 6. Muestra tus rasgos reales
 
@@ -97,7 +97,7 @@ El bronceado merece una mención especial. Oscurece el color de tu superficie du
 ## Paso a paso: cómo obtener un resultado con tu foto
 
 1. Sigue las siete reglas de arriba y elige tu foto más natural.
-2. Súbela a una herramienta de [análisis de color con IA](/). Puedes probar la nuestra con [un solo selfie en alrededor de un minuto](/try), gratis para empezar y sin registro.
+2. Súbela a una herramienta de [colorimetría con IA](/). Puedes probar la nuestra con [un solo selfie en alrededor de un minuto](/try), gratis para empezar y sin registro.
 3. Lee el resultado como un perfil, no solo como una etiqueta: qué subtono, qué profundidad, cuán suave o vívida es tu coloración.
 4. Guarda la paleta y pruébala. Con luz natural, acércate a la cara una prenda en uno de los colores sugeridos y otra en un color que te dijeron que evitaras, y observa qué le pasa a tu piel.
 
@@ -113,19 +113,19 @@ Confirma el resultado de la foto con al menos un método independiente. Estos tr
 - **Oro frente a plata:** Acércate a la cara un objeto dorado y otro plateado. El que haga que tu piel luzca más sana y tus ojos más brillantes apunta a tu subtono.
 - **Draping con dos colores:** Sostén un color cálido (como coral o mostaza) bajo la barbilla y luego uno frío (como frambuesa o azul marino). Elige el que haga que tu cara se vea más limpia y con menos sombras.
 
-Estas comprobaciones hablan sobre todo del subtono, no de la estación completa, así que úsalas como contraste, no como sustituto. Si prefieres una versión guiada, nuestro [test de subtono de piel](/tools/undertone-test) gratuito dura alrededor de un minuto, y la [guía de análisis de color en casa](/blog/how-to-do-color-analysis-at-home) recorre el draping completo paso a paso.
+Estas comprobaciones hablan sobre todo del subtono, no de la estación completa, así que úsalas como contraste, no como sustituto. Si prefieres una versión guiada, nuestro [test de subtono](/tools/undertone-test) gratuito dura alrededor de un minuto, y la [guía de análisis de color en casa: Guía DIY (sin estilista)](/blog/how-to-do-color-analysis-at-home) recorre el draping completo paso a paso.
 
 ---
 
 ## Cuando tu foto y tus pruebas no coinciden
 
-Que no coincidan es normal, y suele ser menos dramático de lo que parece. Las estaciones están una junto a otra en un espectro, así que dos métodos a menudo caen en vecinas que comparten un rasgo: Otoño Suave y Verano Suave son ambas apagadas, por ejemplo, mientras que Otoño Profundo e Invierno Profundo son ambas profundas.
+Que no coincidan es normal, y suele ser menos dramático de lo que parece. Las estaciones están una junto a otra en un espectro, así que dos métodos a menudo caen en vecinas que comparten un rasgo: Otoño suave (Soft Autumn) y Verano suave (Soft Summer) son ambas apagadas, por ejemplo, mientras que Otoño profundo (Deep Autumn) e Invierno profundo (Deep Winter) son ambas profundas.
 
 Cuando eso pase:
 
 1. **Busca el rasgo compartido.** Si ambas respuestas son suaves o ambas profundas, ese rasgo es probablemente lo más fuerte de tu coloración.
 2. **Repite la foto.** Con luz natural nueva, otro día y un fondo limpio, y mira qué estación vuelve.
-3. **Haz la comparación entre vecinas.** Nuestra guía de [Otoño Suave vs Verano Suave](/blog/soft-autumn-vs-soft-summer) muestra cómo separar dos de las estaciones que más se confunden.
+3. **Haz la comparación entre vecinas.** Nuestra guía de [Otoño suave vs Verano suave](/blog/soft-autumn-vs-soft-summer) muestra cómo separar dos de las estaciones que más se confunden.
 4. **Confía en la consistencia.** La estación que aparece en dos o tres métodos independientes es una apuesta más segura que cualquier resultado aislado.
 
 Si aun así quedas entre dos estaciones, eso también es información útil: tus mejores colores probablemente sean los que ambas estaciones comparten.
@@ -136,7 +136,7 @@ Si aun así quedas entre dos estaciones, eso también es información útil: tus
 
 Ninguno es estrictamente mejor, y resuelven problemas distintos.
 
-Una foto es rápida, gratuita o barata y repetible, así que puedes probar varias condiciones tú misma. El draping en persona permite que una profesional entrenada observe en tiempo real cómo reacciona tu piel a las telas, con una luz controlada, algo que una sola imagen no puede reemplazar del todo. Mucha gente usa primero una foto para acotar candidatas y luego un draping o una prueba de espejo para resolver un caso dudoso. Nuestra comparación de [IA vs análisis de color profesional](/blog/ai-vs-professional-color-analysis) cubre los pros y contras con más detalle.
+Una foto es rápida, gratuita o barata y repetible, así que puedes probar varias condiciones por tu cuenta. El draping en persona permite que una persona entrenada observe en tiempo real cómo reacciona tu piel a las telas, con una luz controlada, algo que una sola imagen no puede reemplazar del todo. Mucha gente usa primero una foto para acotar opciones y luego un draping o una prueba de espejo para resolver un caso dudoso. Nuestra comparación de [IA vs colorimetría profesional](/blog/ai-vs-professional-color-analysis) cubre los pros y contras con más detalle.
 
 ---
 
@@ -154,10 +154,10 @@ Un buen selfie no sustituye al criterio, pero te da una base limpia y repetible.
 
 ## Artículos relacionados
 
-- [Cómo la iluminación afecta tus colores](/blog/how-lighting-affects-your-colors) — Por qué la misma cara se ve distinta con distinta luz
-- [Cómo hacer análisis de color en casa](/blog/how-to-do-color-analysis-at-home) — Guía DIY paso a paso con pruebas de draping
-- [¿Qué estación soy? Encuentra tu estación de color](/blog/what-color-season-am-i) — Las cuatro estaciones y sus 12 subestaciones explicadas
-- [Análisis de color con IA gratis online](/blog/free-ai-color-analysis-online) — Cómo funciona el análisis de color con IA gratuito y qué esperar
-- [¿Tengo tono cálido o frío? Guía del subtono](/blog/how-to-determine-skin-undertone) — Pruebas sencillas en casa para cálido, frío o neutro
-- [Test gratuito de estación de color](/tools/color-quiz) — Haz un test breve si prefieres no subir una foto
-- [Análisis de color: guía para hallar tu estación](/color-analysis) — Todo lo que necesitas saber para encontrar tus mejores colores
+- [Cómo la iluminación afecta tus colores](/blog/how-lighting-affects-your-colors) – Por qué la misma cara se ve distinta con distinta luz
+- [Cómo hacer análisis de color en casa](/blog/how-to-do-color-analysis-at-home) – Guía DIY paso a paso con pruebas de draping
+- [¿Qué estación soy? Encuentra tu estación de color](/blog/what-color-season-am-i) – Las cuatro estaciones y sus 12 subestaciones explicadas
+- [Colorimetría con IA gratis online](/blog/free-ai-color-analysis-online) – Cómo funciona la colorimetría con IA gratuita y qué esperar
+- [¿Tengo tono cálido o frío? Guía del subtono](/blog/how-to-determine-skin-undertone) – Pruebas sencillas en casa para cálido, frío o neutro
+- [Test gratuito de estación de color](/tools/color-quiz) – Haz un test breve si prefieres no subir una foto
+- [Colorimetría de 12 estaciones: la guía completa](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores

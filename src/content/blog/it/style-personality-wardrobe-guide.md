@@ -218,6 +218,6 @@ Detto questo, la tecnologia è un punto di partenza, non sostituto dell'intuizio
 
 ## Articoli correlati
 
-- [8 tipi di personalità di stile: quale sei?](/blog/style-personality-types-guide) — Gli 8 archetipi e quale si abbina ai tuoi lineamenti
+- [8 tipi di personalità di stile: quale sei tu?](/blog/style-personality-types-guide) — Gli 8 archetipi e quale si abbina ai tuoi lineamenti
 - [Guardaroba capsula per la stagione cromatica](/blog/capsule-wardrobe-color-season) — Costruire l'armadio passo passo con i tuoi colori migliori
 - [Armocromia: guida completa](/color-analysis) — Tutto per trovare i tuoi colori migliori

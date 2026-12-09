@@ -10,9 +10,9 @@ image: "/images/blog/brunette-shades-skin-undertone-guide.webp"
 
 Kahverengi güvenli seçenek sanılır. Ağartma yok, toner takvimi yok, dramatik dip çizgisi yok. Birçok kişi colorist'ine hâlâ «Güzel bir kahverengi olsun yeter» diyor.
 
-Birkaç hafta sonra ofis ışığında benzer örnek sık görülür: kahve kül tonluysa sıcak ten yanında düzleşmiş, biraz griye dönmüş görünebilir; Tam aynı «güzel kahverengi»yi isteyen bir arkadaş ışıl ışıl görünüyordu. Aynı kelime, bambaşka sonuç.
+Birkaç hafta sonra ofis ışığında benzer örnek sık görülür: kahve kül tonluysa sıcak ten yanında düzleşmiş, biraz griye dönmüş görünebilir; tam aynı «güzel kahverengi»yi isteyen bir arkadaş ışıl ışıl görünüyordu. Aynı kelime, bambaşka sonuç.
 
-Colorist'lerin zaten bildiği şey budur: **kahverengi tek bir renk değil. Üç ayrı ayarı olan bir spektrumdur** — derinlik, sıcaklık ve yoğunluk — ve «güvenli» yalnızca üçünün de renklendirmenize uyduğunda mümkündür.
+Colorist'lerin zaten bildiği şey budur: **kahverengi tek bir renk değil. Üç ayrı ayarı olan bir spektrumdur** – derinlik, sıcaklık ve yoğunluk – ve «güvenli» yalnızca üçünün de renklendirmenize uyduğunda mümkündür.
 
 Bu rehberde o ayarları nasıl okuyacağınızı, alt ton ve renk mevsiminize nasıl eşleştireceğinizi ve salona kafanızdaki kahverengiyi gerçekten almanızı sağlayan bir dille nasıl gireceğinizi anlatıyorum.
 
@@ -21,7 +21,7 @@ Bu rehberde o ayarları nasıl okuyacağınızı, alt ton ve renk mevsiminize na
 - Her kahverengi tonu tanımlayan üç ayar
 - Alt tonun altın, nötr ve kül kahveler arasında nasıl karar verdiği
 - 12 renk mevsimi için en iyi kahverengi tonlar
-- En sık yapılan kumral hataları — ve bunlardan kaçınma yolları
+- En sık yapılan kumral hataları – ve bunlardan kaçınma yolları
 - Boyamadan önce kahverengiyi kendi yüzünüzde nasıl önizleyeceğiniz
 
 ---
@@ -59,7 +59,7 @@ Bunları adlandırabildiğinizde «güzel bir kahverengi» yerine «4. seviye n�
 
 Alt tonunuz cildin yüzeyinin altındaki kalıcı renktir. Bronzlaşma veya kızarıklıkla değişmez; bu da onu saç sıcaklığı seçerken en güvenilir rehber yapar.
 
-Emin değilseniz doğal gün ışığında iki hızlı test yapın: altın ve gümüş takıyı yüzünüze tutup hangisinin cildinizi daha parlak gösterdiğine bakın; bilek damarlarınıza bakın (mavi veya mor soğuğu, yeşil sıcağı düşündürür). Daha ayrıntılı anlatım için [cilt alt tonunuzu nasıl belirlersiniz](/tr/blog/how-to-determine-skin-undertone) rehberimize bakın.
+Emin değilseniz doğal gün ışığında iki hızlı test yapın: altın ve gümüş takıyı yüzünüze tutup hangisinin cildinizi daha parlak gösterdiğine bakın; bilek damarlarınıza bakın (mavi veya mor soğuğu, yeşil sıcağı düşündürür). Daha ayrıntılı anlatım için [cilt alt tonunuzu nasıl belirlersiniz](/blog/how-to-determine-skin-undertone) rehberimize bakın.
 
 ### Sıcak Alt Tonlar: Altın, Kestane veya Karamel
 
@@ -79,7 +79,7 @@ Altın ve gümüş ikisi de size yakışıyorsa muhtemelen nötrsünüzdür. **M
 
 ### Zeytin İstisnası
 
-Zeytin cilt yüzey altında yeşilimsi bir tabaka taşır; basit sıcak-soğuk kuralını bozar. Zeytin tonları genelde **hafif soluk bitişli nötr-soğuk kahvelerde**, mocha veya yumuşak mantar kahve gibi, en iyi görünür. Güçlü altın veya kırmızı kahveler yeşili öne çıkarabilir. Bu sizseniz [zeytin ten için en iyi saç renkleri](/tr/blog/olive-skin-best-hair-colors) rehberimiz çok daha derine iniyor.
+Zeytin cilt yüzey altında yeşilimsi bir tabaka taşır; basit sıcak-soğuk kuralını bozar. Zeytin tonları genelde **hafif soluk bitişli nötr-soğuk kahvelerde**, mocha veya yumuşak mantar kahve gibi, en iyi görünür. Güçlü altın veya kırmızı kahveler yeşili öne çıkarabilir. Bu sizseniz [zeytin ten için en iyi saç renkleri](/blog/olive-skin-best-hair-colors) rehberimiz çok daha derine iniyor.
 
 ---
 
@@ -87,7 +87,7 @@ Zeytin cilt yüzey altında yeşilimsi bir tabaka taşır; basit sıcak-soğuk k
 
 Alt ton hangi yöne gideceğinizi söyler. **Kontrast ne kadar uzağa gideceğinizi söyler.**
 
-Kontrast, cildiniz, gözleriniz ve doğal saçınız arasındaki farktır. Yüksek kontrastlı kişiler — açık ten koyu gözler veya koyu ten parlak gözler — espresso gibi daha derin, daha dramatik kahveleri sert görünmeden taşıyabilir. Düşük kontrastlı, yumuşak harman renklendirmeye sahip kişiler genelde orta, biraz daha yumuşak kahvelerde daha uyumlu görünür.
+Kontrast, cildiniz, gözleriniz ve doğal saçınız arasındaki farktır. Yüksek kontrastlı kişiler – açık ten koyu gözler veya koyu ten parlak gözler – espresso gibi daha derin, daha dramatik kahveleri sert görünmeden taşıyabilir. Düşük kontrastlı, yumuşak harman renklendirmeye sahip kişiler genelde orta, biraz daha yumuşak kahvelerde daha uyumlu görünür.
 
 Uygulanması kolay basit kural: inandırıcı bir sonuç için **doğal renginize yaklaşık iki seviye içinde kalın**; cildinizi daha parlak göstermek istiyorsanız yüz çevresine biraz açıklık isteyin. Doğal tonunuzdan üç veya daha fazla seviye koyulaşmak ağır okunabilir ve sürekli dip bakımının en hızlı yoludur.
 
@@ -112,7 +112,7 @@ Renk mevsiminiz alt ton, derinlik ve netliği birleştirir; seçimi sıcak-soğu
 | Gerçek Kış | Mavi tonlu espresso, derin soğuk kahve | Kestane, karamel, kestane kırmızısı |
 | Parlak Kış | Soğuk derinlikli yüksek parlaklıklı koyu kahve | Soluk mantar, sıcak karamel |
 
-Hangi mevsimde olduğunuzdan emin değilseniz [kişisel renk analizi](/tr/color-analysis) sizi belirli bir alt mevsime indirger; bu önemlidir çünkü Yumuşak Yaz ile Gerçek Yaz çok farklı kahvelere ihtiyaç duyar.
+Hangi mevsimde olduğunuzdan emin değilseniz [kişisel renk analizi](/color-analysis) sizi belirli bir alt mevsime indirger; bu önemlidir çünkü Yumuşak Yaz ile Gerçek Yaz çok farklı kahvelere ihtiyaç duyar.
 
 ### İki Mevsim Arasındaysanız
 
@@ -155,7 +155,7 @@ Saç ayda kabaca yarım inç uzar; doğal tonunuzdan uzak bir renkte dip çizgil
 3. **Kontrast seviyenize göre çok koyu gitmek.** Renklendirmeniz yumuşaksa simsiyah saç zengin değil sert görünebilir.
 4. **Solmayı görmezden gelmek.** Salondan çıktığınız kahve, altı hafta sonra sahip olacağınız kahve değildir. Bakım rutininizi gerçekten taşıyacağınız renge göre planlayın.
 
-Alt ton ve mevsimin her saç seçimini nasıl yönlendirdiğine daha geniş bir bakış için [renk sezonunuza göre en iyi saç rengini nasıl bulursunuz](/tr/blog/best-hair-color-for-color-season) rehberimizi okuyun. Bunun yerine açılmayı düşünüyorsanız [sarışın olmak: cilt tonunuza hangi sarı tonu yakışır](/tr/blog/going-blonde-best-shade-skin-tone) spektrumun açık tarafını anlatır. [Amerikan Dermatoloji Akademisi](https://www.aad.org/public/everyday-care/hair-scalp-care) gibi dermatoloji kuruluşları da boyalı saçı sağlıklı tutma konusunda faydalı rehberler yayımlar.
+Alt ton ve mevsimin her saç seçimini nasıl yönlendirdiğine daha geniş bir bakış için [renk sezonunuza göre en iyi saç rengini nasıl bulursunuz](/blog/best-hair-color-for-color-season) rehberimizi okuyun. Bunun yerine açılmayı düşünüyorsanız [sarışın olmak: cilt tonunuza hangi sarı tonu yakışır](/blog/going-blonde-best-shade-skin-tone) spektrumun açık tarafını anlatır. [Amerikan Dermatoloji Akademisi](https://www.aad.org/public/everyday-care/hair-scalp-care) gibi dermatoloji kuruluşları da boyalı saçı sağlıklı tutma konusunda faydalı rehberler yayımlar.
 
 ---
 
@@ -163,9 +163,9 @@ Alt ton ve mevsimin her saç seçimini nasıl yönlendirdiğine daha geniş bir 
 
 Yıllarca kahve seçmek örnek kitabına bakıp tonun size uyup uymayacağını ummak demekti. Örnekler bir tonun cildiniz, gözleriniz ve kontrast seviyenizle nasıl etkileştiğini göstermez.
 
-Yapay zekâ destekli araçlar artık gerçek fotoğrafınızda farklı kahve tonlarını gösterebilir; kestane ile mocha veya kül ile sıcak çikolatayı yan yana karşılaştırabilirsiniz — randevudan önce fotoğrafta tonları karşılaştırmak çoğu zaman seçimi dakikalar içinde daraltır. [aicoloranalysis.io](/tr/hair-color-analysis) gibi ücretsiz araçlar alt tonunuzu analiz eder ve boyaya para harcamadan önce renklendirmeniz için en iyi ve en kötü saç rengi seçeneklerini gösterir.
+Yapay zeka destekli araçlar artık gerçek fotoğrafınızda farklı kahve tonlarını gösterebilir; kestane ile mocha veya kül ile sıcak çikolatayı yan yana karşılaştırabilirsiniz – randevudan önce fotoğrafta tonları karşılaştırmak çoğu zaman seçimi dakikalar içinde daraltır. [aicoloranalysis.io](/hair-color-analysis) gibi ücretsiz araçlar alt tonunuzu analiz eder ve boyaya para harcamadan önce renklendirmeniz için en iyi ve en kötü saç rengi seçeneklerini gösterir.
 
-Yetkin colorist'in yerini tutmaz; kimya ve teknik hâlâ ona aittir. Ama en büyük değişkeni — tonun size hiç yakışıp yakışmadığını — koltuğa oturmadan önce ortadan kaldırır.
+Yetkin colorist'in yerini tutmaz; kimya ve teknik hâlâ ona aittir. Ama en büyük değişkeni – tonun size hiç yakışıp yakışmadığını – koltuğa oturmadan önce ortadan kaldırır.
 
 ---
 
@@ -183,8 +183,8 @@ Kahve belki en sessiz saç rengidir ama doğru ton cildinizin, gözlerinizin ve 
 
 ## İlgili Yazılar
 
-- [Renk Sezonunuza Göre En İyi Saç Rengini Nasıl Bulursunuz](/tr/blog/best-hair-color-for-color-season) — Sezona göre saç rengi seçimi için kapsamlı rehber
-- [Sarışın Olmak: Cilt Tonunuza Hangi Sarı Tonu Yakışır — Eksiksiz Rehber](/tr/blog/going-blonde-best-shade-skin-tone) — Saç rengi spektrumunun daha açık tarafı
-- [Zeytin Tenliler İçin En İyi Saç Renkleri: Eksiksiz Ton Rehberi](/tr/blog/olive-skin-best-hair-colors) — Zeytin alt tonları için saç rengi önerileri
-- [Yapay Zeka Saç Rengi Önizlemesi Kötü Bir Boyadan Nasıl Kurtarır](/tr/blog/ai-hair-color-preview-guide) — Yapay zekâ ile önizlemenin tahmin etmekten neden daha iyi olduğu
-- [Renk Analizi: Eksiksiz Rehber](/tr/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Renk Sezonunuza Göre En İyi Saç Rengini Nasıl Bulursunuz](/blog/best-hair-color-for-color-season) – Sezona göre saç rengi seçimi için kapsamlı rehber
+- [Sarışın Olmak: Cilt Tonunuza Hangi Sarı Tonu Yakışır: Eksiksiz Rehber](/blog/going-blonde-best-shade-skin-tone) – Saç rengi spektrumunun daha açık tarafı
+- [Zeytin Tenliler İçin En İyi Saç Renkleri: Eksiksiz Ton Rehberi](/blog/olive-skin-best-hair-colors) – Zeytin alt tonları için saç rengi önerileri
+- [Yapay Zeka Saç Rengi Önizlemesi Kötü Bir Boyadan Nasıl Kurtarır](/blog/ai-hair-color-preview-guide) – Yapay zeka ile önizlemenin tahmin etmekten neden daha iyi olduğu
+- [Renk Analizi: Eksiksiz Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey

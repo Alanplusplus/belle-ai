@@ -3,7 +3,7 @@ title: "Tabla de tonos de piel asiática: nombres y cómo encontrar el tuyo"
 seoTitle: "Tonos de piel asiática: 12 referencias, nombres y Hex"
 description: "Ubícate en una tabla de tonos de piel asiática: 12 referencias por profundidad y subtono, con nombres y Hex, y pasos sencillos para acertar el tuyo."
 date: "2026-11-17"
-tags: ["tono de piel asiática", "tabla de tonos de piel", "subtono de piel", "tono de piel", "análisis de color personal"]
+tags: ["tono de piel asiática", "tabla de tonos de piel", "subtono de piel", "tono de piel", "colorimetría personal"]
 image: "/images/blog/asian-skin-tone-chart.webp"
 faq:
   - q: "¿Cuáles son los tonos de piel asiáticos más habituales?"
@@ -11,7 +11,7 @@ faq:
   - q: "¿La piel asiática siempre es amarillenta o de subtono cálido?"
     a: "No. Es común que la superficie se vea amarillenta, pero eso no demuestra un subtono cálido. La piel asiática puede ser fría (rosada), neutra, cálida (dorada) u oliva; compruébalo con la prueba del papel blanco y con oro frente a plata, sin asumir nada."
   - q: "¿Cómo se llaman los colores de los tonos de piel asiáticos?"
-    a: "No hay un sistema de nombres universal. Cada marca de belleza usa los suyos, y palabras como «marfil» o «beige» significan cosas distintas según la marca. Esta tabla usa nombres descriptivos —por ejemplo Porcelana rosada, Beige natural o Caramelo profundo— y los códigos Hex solo como referencia ilustrativa."
+    a: "No hay un sistema de nombres universal. Cada marca de belleza usa los suyos, y palabras como «marfil» o «beige» significan cosas distintas según la marca. Esta tabla usa nombres descriptivos (por ejemplo Porcelana rosada, Beige natural o Caramelo profundo) y los códigos Hex solo como referencia ilustrativa."
   - q: "¿Cómo encuentro mi tono en la tabla de piel asiática?"
     a: "Trabaja con luz diurna suave y la cara sin maquillaje. Primero elige la profundidad mirando la mandíbula y el antebrazo interior; después determina el subtono con el papel blanco y con oro frente a plata. Si los resultados no coinciden, lo más probable es que tu subtono sea neutro u oliva."
   - q: "¿Qué es un tono de piel medio en la tabla asiática?"
@@ -41,7 +41,7 @@ Dos personas pueden compartir profundidad y tener subtonos distintos, y al revé
 
 La oliva tiene columna propia en la tabla porque es la que más se pasa por alto. Puede superponerse a cualquier subtono base, pero se comporta lo bastante distinto como para merecer descripción aparte.
 
-Profundidad y subtono son también dos de los cuatro rasgos del [análisis de color de 12 estaciones](/color-analysis). Los otros dos son el contraste (cuánto se separan piel, pelo y ojos entre sí) y la croma (si tu coloración es suave o vívida). La tabla solo cubre los dos primeros: acota el terreno, pero no te da una estación completa.
+Profundidad y subtono son también dos de los cuatro rasgos de la [colorimetría de 12 estaciones](/color-analysis). Los otros dos son el contraste (cuánto se separan piel, pelo y ojos entre sí) y la croma (si tu coloración es suave o vívida). La tabla solo cubre los dos primeros: acota el terreno, pero no te da una estación completa.
 
 ---
 
@@ -98,8 +98,8 @@ La profundidad es el rasgo más fácil, y la mayoría acierta a un paso de la re
 El subtono cuesta más ver, así que combina varias pruebas y confía en lo que se repite. Trabaja a la luz del día y sin maquillaje.
 
 - **Prueba del papel blanco:** Coloca una hoja blanca junto al rostro. Si la piel se ve amarillenta o dorada en comparación, apunta a cálido; si rosada o rosácea, a frío; si equilibrada, piensa en neutro; si apagada, grisácea o caqui, en oliva.
-- **Oro frente a plata:** Acerca un objeto dorado y otro plateado a la mandíbula. El que haga que la piel se vea más sana señala el subtono. Si ambos van bien, puedes ser neutra. Si ambos te amarillean un poco, o el oro rosa gana con claridad, es una señal habitual de oliva.
-- **Doble draping:** Sostén bajo la barbilla un paño coral o melocotón, y después uno frambuesa o rosa. Elige el que deje el rostro más claro y con menos sombra.
+- **Oro frente a plata:** Acerca un objeto dorado y otro plateado a la mandíbula. El que haga que la piel se vea más sana señala el subtono. Si ambos van bien, tu subtono puede ser neutro. Si ambos te amarillean un poco, o el oro rosa gana con claridad, es una señal habitual de oliva.
+- **Drapeado de dos colores:** Sostén bajo la barbilla un paño coral o melocotón, y después uno frambuesa o rosa. Elige el que deje el rostro más claro y con menos sombra.
 
 La prueba de las venas de la muñeca es popular, pero en pieles medias, profundas u olivas cuesta leerla; no dejes que anule al resto. Para una versión guiada, prueba nuestro [test gratuito de subtono](/tools/undertone-test), o lee [cómo determinar tu subtono de piel](/blog/how-to-determine-skin-undertone) con el recorrido completo.
 
@@ -113,8 +113,8 @@ La mayoría de los errores vienen de un puñado de equívocos previsibles.
 
 | Lo que notas | Por qué engaña | Qué comprobar en su lugar |
 |---|---|---|
-| «Mi piel se ve amarillenta» | El amarillo superficial es común en varios subtonos, así que no prueba calidez. | Oro frente a plata: si el dorado te amarillea, probablemente no seas cálida. |
-| «Me ruborizo en rosa con facilidad» | El enrojecimiento rosado puede superponerse a una base neutra u oliva y hacerte leer fría. | Mira la piel en calma y sin maquillaje a lo largo de la mandíbula, no tras ejercicio o frío. |
+| «Mi piel se ve amarillenta» | El amarillo superficial es común en varios subtonos, así que no prueba calidez. | Oro frente a plata: si el dorado te amarillea, probablemente no tengas subtono cálido. |
+| «Me ruborizo en rosa con facilidad» | El enrojecimiento rosado puede superponerse a una base neutra u oliva y hacerte leer como de subtono frío. | Mira la piel en calma y sin maquillaje a lo largo de la mandíbula, no tras ejercicio o frío. |
 | «Tengo pelo y ojos oscuros» | El color del pelo y de los ojos afecta el contraste, no el subtono. | Juzga la piel por sí sola. |
 | «Me bronceo con facilidad» | El bronceado cambia la profundidad un tiempo, no el subtono. | Compara con el antebrazo interior. |
 | «La base se ve naranja o gris» | Suele indicar familia de subtono equivocada, u oliva pasada por alto. | Prueba tonos etiquetados como neutros u oliva en la mandíbula. |
@@ -128,9 +128,9 @@ La oliva merece atención extra porque es el subtono que más se confunde con c�
 
 El resultado de la tabla te dice profundidad y subtono, algo menos de la mitad de lo que hace falta para una estación. La estación completa depende también del contraste y la croma, así que dos personas en la misma casilla pueden caer en estaciones distintas.
 
-El análisis estacional está muy arraigado en Asia Oriental, donde en Corea se conoce como 퍼스널컬러 y en Japón como パーソナルカラー. Nuestra guía de [análisis de color personal coreano](/blog/korean-personal-color-analysis) explica cómo funcionan esos sistemas y en qué se parecen al enfoque de 12 estaciones.
+La colorimetría estacional está muy arraigada en Asia Oriental, donde en Corea se conoce como 퍼스널컬러 y en Japón como パーソナルカラー. Nuestra guía de [colorimetría personal coreano](/blog/korean-personal-color-analysis) explica cómo funcionan esos sistemas y en qué se parecen al enfoque de 12 estaciones.
 
-Si ya conoces tu subtono y quieres colores para probar, en la página de [análisis de color para tonos de piel asiáticos](/color-analysis-for/asian-skin) hay sugerencias. Tómalo como punto de partida y prueba tonos junto al rostro a la luz del día: es la comprobación que ninguna tabla sustituye.
+Si ya conoces tu subtono y quieres colores para probar, en la página de [Tonos de piel asiáticos](/color-analysis-for/asian-skin) hay sugerencias. Tómalo como punto de partida y prueba tonos junto al rostro a la luz del día: es la comprobación que ninguna tabla sustituye.
 
 ---
 
@@ -140,7 +140,7 @@ Cuando sabes en qué casilla caes, tres cosas se simplifican.
 
 - **Base:** La profundidad reduce el rango de tonos, y el subtono indica qué familia probar dentro de ese rango. Haz la prueba en la mandíbula con luz diurna, no en la muñeca. Nuestra [guía de subtono para elegir la base](/blog/foundation-undertone-guide) recorre el emparejado paso a paso.
 - **Ropa y accesorios:** El subtono orienta hacia familias de color que dejan la piel más clara en lugar de más apagada. Antes de comprar, compara dos o tres junto al rostro.
-- **Segunda opinión:** Hazte un selfie sin maquillaje con luz suave y pásalo por un [análisis de color con IA](/). Es un juicio visual de tu foto, no una medición; la luz y los ajustes de la cámara pueden cambiar el resultado, así que confírmalo con la prueba del papel blanco o con draping. Puedes [probarlo gratis con un solo selfie](/try) en alrededor de un minuto.
+- **Segunda opinión:** Hazte un selfie sin maquillaje con luz suave y pásalo por una [colorimetría con IA](/). Es un juicio visual de tu foto, no una medición; la luz y los ajustes de la cámara pueden cambiar el resultado, así que confírmalo con la prueba del papel blanco o con un drapeado. Puedes [probarlo gratis con un solo selfie](/try) en alrededor de un minuto.
 
 ---
 
@@ -158,9 +158,9 @@ Cuando puedes nombrar profundidad y subtono, elegir base y colores deja de ser a
 
 ## Artículos relacionados
 
-- [Guía completa del análisis de color](/color-analysis) — Cómo funcionan las 12 estaciones y cómo encontrar la tuya
-- [Tonos de piel asiáticos](/color-analysis-for/asian-skin) — Estaciones y colores que favorecen los tonos de piel asiáticos
-- [¿Tengo tono cálido o frío? La guía definitiva del subtono](/blog/how-to-determine-skin-undertone) — Pruebas sencillas en casa para cálido, frío o neutro
-- [Análisis de color personal coreano: Por qué conquista el mundo](/blog/korean-personal-color-analysis) — Cómo funciona 퍼스널컬러 y en qué se parece al sistema de 12 estaciones
-- [Piel oliva según etnia](/blog/olive-skin-by-ethnicity) — Cómo aparece el subtono oliva en distintas culturas
-- [Subtono oliva: guía para identificarlo](/blog/olive-undertone-guide) — Señales, pruebas y colores que favorecen la piel oliva
+- [Colorimetría de 12 estaciones: la guía completa](/color-analysis) – Cómo funcionan las 12 estaciones y cómo encontrar la tuya
+- [Tonos de piel asiáticos](/color-analysis-for/asian-skin) – Estaciones y colores que favorecen los tonos de piel asiáticos
+- [¿Tengo tono cálido o frío? La guía definitiva del subtono](/blog/how-to-determine-skin-undertone) – Pruebas sencillas en casa para cálido, frío o neutro
+- [Análisis de color personal coreano: Por qué conquista el mundo](/blog/korean-personal-color-analysis) – Cómo funciona 퍼스널컬러 y en qué se parece al sistema de 12 estaciones
+- [Piel oliva según etnia](/blog/olive-skin-by-ethnicity) – Cómo aparece el subtono oliva en distintas culturas
+- [Subtono oliva: guía para identificarlo](/blog/olive-undertone-guide) – Señales, pruebas y colores que favorecen la piel oliva

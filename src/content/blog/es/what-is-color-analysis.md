@@ -1,22 +1,37 @@
 ---
-title: "¿Qué es el análisis de color? Guía completa para principiantes (2026)"
-description: "Qué es el análisis de color, cómo funciona y por qué importa: 4 y 12 estaciones, subtono y herramienta IA gratuita."
+title: "¿Qué es la colorimetría? Guía completa para principiantes (2026)"
+seoTitle: "¿Qué es la colorimetría? La guía completa (2026)"
+description: "¿Qué es la colorimetría? Aprende cómo funciona, el sistema de 4 vs. 12 estaciones, cómo hallar tu subtono y tus mejores colores. Incluye test gratis."
 date: "2026-07-24"
-tags: ["análisis de color", "qué es el análisis de color", "análisis de color estacional", "guía para principiantes", "teoría del color"]
+updated: "2026-10-17"
+tags: ["colorimetría", "qué es la colorimetría", "colorimetría estacional", "guía para principiantes", "teoría del color"]
 image: "/images/blog/what-is-color-analysis.webp"
+faq:
+  - q: "¿Qué es la colorimetría?"
+    a: "La colorimetría determina qué colores te favorecen más. Valora el subtono, la profundidad, el croma y el contraste de tu coloración natural en piel, cabello y ojos. El resultado es una estación con una paleta a juego para ropa, maquillaje, cabello y joyería."
+  - q: "¿Cuánto cuesta una colorimetría?"
+    a: "Una colorimetría presencial con una analista formada suele costar entre 200 y 500 $. Las consultas por vídeo suelen ser más baratas. Las alternativas gratuitas incluyen un cuestionario, un autotest con muestras de tela y un análisis con IA a partir de un selfie."
+  - q: "¿Cómo funciona la colorimetría?"
+    a: "Se valoran cuatro dimensiones: subtono (cálido, frío o neutro), profundidad (clara u oscura), croma (nítida o apagada) y el contraste entre piel, cabello y ojos. Juntas apuntan a una de las cuatro estaciones, Primavera, Verano, Otoño o Invierno, y con más detalle a una de las 12 subestaciones."
+  - q: "¿Puedo hacer colorimetría en casa?"
+    a: "Sí. Con luz diurna y sin maquillaje puedes comprobar tu subtono y contraste, acercar telas de colores al rostro, hacer un cuestionario online o dejar que la IA lea un selfie. Nuestra guía Cómo hacer colorimetría en casa: guía DIY (sin estilista) te guía paso a paso."
+  - q: "¿Merece la pena hacerse una colorimetría?"
+    a: "Si conoces tus mejores colores, compras con más criterio, combinas la ropa con más facilidad y evitas errores con maquillaje y tinte. El resultado es orientación, no una regla estricta: puedes seguir llevando colores favoritos fuera de tu paleta, por ejemplo lejos del rostro."
 ---
 
-## ¿Qué es el análisis de color?
+**En resumen:** La colorimetría personal (también llamada colorimetría estacional) averigua qué colores armonizan con tu coloración natural. Valora el subtono, la profundidad, el croma y el contraste de tu piel, cabello y ojos y te asigna a una de cuatro estaciones: Primavera, Verano, Otoño o Invierno. El sistema más fino de 12 estaciones distingue tres subestaciones por estación.
 
-El análisis de color es un sistema para determinar qué colores te favorecen más según tu coloración natural. Tiene en cuenta tres factores clave: el subtono de tu piel, la profundidad de tu cabello y el color de tus ojos. Cuando llevas colores que armonizan con tu pigmentación natural, la piel se ve más luminosa, los ojos resaltan y tu aspecto general gana vitalidad.
+## ¿Qué es la colorimetría?
+
+La colorimetría (en inglés británico, *colour analysis*) es un sistema para determinar qué colores te favorecen más según tu coloración natural. Tiene en cuenta tres factores clave: el subtono de tu piel, la profundidad de tu cabello y el color de tus ojos. Cuando llevas colores que armonizan con tu pigmentación natural, la piel se ve más luminosa, los ojos resaltan y tu aspecto general gana vitalidad.
 
 Esta práctica tiene sus raíces en el artista Johannes Itten, quien en la década de 1920 observó que sus alumnos se inclinaban hacia paletas que coincidían con su coloración natural. Se popularizó en los años 80 con *Color Me Beautiful* de Carole Jackson y desde entonces ha evolucionado hasta convertirse en un sistema sofisticado utilizado por estilistas, maquilladores y consultores de imagen en todo el mundo.
 
-Hoy, el análisis de color vive un renacimiento masivo gracias a las redes sociales (especialmente TikTok y la cultura K-beauty) y a la inteligencia artificial, que hace accesible a todos un análisis de nivel profesional.
+Hoy, la colorimetría vive un renacimiento masivo gracias a las redes sociales (especialmente TikTok y la cultura K-beauty) y a la inteligencia artificial, que hace accesible a todos un análisis de nivel profesional.
 
-## Cómo funciona el análisis de color
+## Cómo funciona la colorimetría
 
-El análisis de color evalúa cuatro dimensiones de tu coloración natural:
+La colorimetría evalúa cuatro dimensiones de tu coloración natural:
 
 ### 1. Subtono (cálido vs. frío vs. neutro)
 
@@ -28,7 +43,7 @@ El subtono es el matiz subyacente bajo la superficie de tu piel. No cambia con e
 
 ### 2. Valor/profundidad (claro vs. oscuro)
 
-Mide qué tan clara u oscura es tu coloración general — considerando piel, cabello y ojos juntos.
+Mide qué tan clara u oscura es tu coloración general, considerando piel, cabello y ojos juntos.
 
 - **Claro:** Piel clara, cabello rubio o castaño claro, ojos claros
 - **Oscuro:** Piel oscura, cabello oscuro, ojos oscuros
@@ -47,7 +62,7 @@ La diferencia entre tus rasgos más claros y más oscuros. Alguien con cabello m
 
 ## El sistema de las 4 estaciones
 
-La versión más sencilla del análisis de color divide a las personas en cuatro categorías basadas en las estaciones:
+La versión más sencilla de la colorimetría divide a las personas en cuatro categorías basadas en las estaciones:
 
 ### Primavera (cálido + claro + nítido)
 
@@ -79,10 +94,10 @@ El sistema de 12 estaciones ofrece mucha más precisión al crear tres subtipos 
 
 | Estación | Subtipos | Rasgo dominante |
 |----------|----------|-----------------|
-| Primavera | Light Spring, Warm Spring, Bright Spring | Claro, cálido o brillante |
-| Verano | Light Summer, Cool Summer, Soft Summer | Claro, frío o suave |
-| Otoño | Soft Autumn, Warm Autumn, Deep Autumn | Suave, cálido u oscuro |
-| Invierno | Deep Winter, Cool Winter, Bright Winter | Oscuro, frío o brillante |
+| Primavera | Primavera clara, Primavera cálida, Primavera brillante | Claro, cálido o brillante |
+| Verano | Verano claro, Verano frío, Verano suave | Claro, frío o suave |
+| Otoño | Otoño suave, Otoño cálido, Otoño profundo | Suave, cálido u oscuro |
+| Invierno | Invierno profundo, Invierno frío, Invierno brillante | Oscuro, frío o brillante |
 
 Es el sistema que utilizan la mayoría de los coloristas profesionales hoy en día, y sobre el que está construido nuestro análisis con IA.
 
@@ -96,13 +111,13 @@ Un colorista entrenado coloca telas de colores junto a tu rostro y observa cómo
 
 ### Método 2: Análisis fotográfico con IA
 
-Sube una selfie clara con luz natural y la IA analiza tu subtono, contraste y profundidad para sugerir tu estación. Es rápido (unos 60 segundos) y de bajo coste, aunque sigue siendo un punto de partida, no un veredicto definitivo. [Prueba nuestro análisis de color con IA gratis →](/try)
+Sube una selfie clara con luz natural y la IA analiza tu subtono, contraste y profundidad para sugerir tu estación. Es rápido (unos 60 segundos) y de bajo coste, y cada vez es más fiable, aunque sigue siendo un punto de partida, no un veredicto definitivo. [Prueba nuestra colorimetría con IA →](/)
 
 ### Método 3: Cuestionario de autoevaluación
 
 Responde preguntas sobre tus rasgos (color de venas, cómo te bronceas, qué metales te favorecen) para acotar tu estación. Menos preciso que la IA o el análisis profesional, pero no requiere foto. [Haz nuestro test de color gratis →](/tools/color-quiz)
 
-## Por qué importa el análisis de color
+## Por qué importa la colorimetría
 
 ### Para tu armario
 
@@ -119,29 +134,29 @@ Tu estación de color determina tu ideal en:
 
 ### Para el color del cabello
 
-El análisis de color evita errores costosos al teñir el cabello. Te indica si debes ir hacia tonos cálidos (rubio dorado, cobre) o fríos (rubio ceniza, negro azulado) y qué tan claro u oscuro ir.
+La colorimetría evita errores costosos al teñir el cabello. Te indica si debes ir hacia tonos cálidos (rubio dorado, cobre) o fríos (rubio ceniza, negro azulado) y qué tan claro u oscuro ir.
 
 ### Para joyería y accesorios
 
-Oro vs. plata, oro rosa vs. platino — tu estación simplifica esta decisión.
+Oro frente a plata, oro rosa frente a platino: tu estación simplifica esta decisión.
 
-## Análisis de color con IA: el enfoque moderno
+## Colorimetría con IA: el enfoque moderno
 
-El análisis de color tradicional requería reservar una cita presencial costosa. Hoy, la IA puede ofrecer un buen punto de partida a partir de una sola foto.
+La colorimetría tradicional requería reservar una cita presencial costosa. Hoy, la IA puede ofrecer un buen punto de partida a partir de una sola foto.
 
-### Cómo funciona el análisis de color con IA
+### Cómo funciona la colorimetría con IA
 
 1. **Sube una selfie** tomada con luz natural diurna, sin maquillaje ni filtros
-2. **La visión por computadora** extrae datos de color de tu piel, cabello y ojos a nivel de píxel
-3. **El aprendizaje automático** compara tu perfil cromático con el marco de las 12 estaciones
-4. **Resultados instantáneos** — tu estación, paleta y recomendaciones de estilo en menos de 60 segundos
+2. **Un modelo de imagen con IA** observa tu piel, cabello y ojos en la foto
+3. **La IA** compara lo que ve con el marco de las 12 estaciones
+4. **Resultados instantáneos:** tu estación, paleta y recomendaciones de estilo en menos de 60 segundos
 
 ### ¿Es precisa la IA?
 
-El análisis de color con IA es un buen punto de partida, aunque los resultados pueden diferir de una consulta presencial. Destaca especialmente en:
+La colorimetría con IA es un buen punto de partida, aunque los resultados pueden diferir de una consulta presencial. Destaca especialmente en:
 - Identificar el subtono (cálido vs. frío)
-- Medir los niveles de contraste
-- Determinar la profundidad/valor
+- Valorar los niveles de contraste
+- Valorar la profundidad/valor
 
 Donde puede ser menos precisa:
 - Personas cuya coloración cae exactamente entre dos estaciones
@@ -150,10 +165,42 @@ Donde puede ser menos precisa:
 
 Para mejores resultados, usa una foto clara con luz natural diurna, sin maquillaje y mirando directamente a la cámara.
 
-## Obtén tu análisis de color gratis
+Nuestra guía [Descubre tu estación de color con una foto: las reglas del selfie que sí funcionan](/blog/color-season-from-photo-guide) explica exactamente cómo hacer la foto.
 
-¿Lista para descubrir tu tipo de color estacional? Nuestra herramienta con IA analiza tu foto y te muestra una vista previa de tu perfil cromático en 60 segundos — gratis para probar, sin registro. La versión gratuita ya muestra tu estación y tu paleta completa; una compra única desbloquea los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook y el PDF.
+## Colorimetría: preguntas frecuentes
 
-[Empezar análisis de color con IA gratis →](/try)
+### ¿Qué es la colorimetría?
+
+La colorimetría determina qué colores te favorecen más. Valora el subtono, la profundidad, el croma y el contraste de tu coloración natural en piel, cabello y ojos. El resultado es una estación con una paleta a juego para ropa, maquillaje, cabello y joyería.
+
+### ¿Cuánto cuesta una colorimetría?
+
+Una colorimetría presencial con una analista formada suele costar entre 200 y 500 $. Las consultas por vídeo suelen ser más baratas. Las alternativas gratuitas incluyen un cuestionario, un autotest con muestras de tela y un análisis con IA a partir de un selfie.
+
+### ¿Cómo funciona la colorimetría?
+
+Se valoran cuatro dimensiones: subtono (cálido, frío o neutro), profundidad (clara u oscura), croma (nítida o apagada) y el contraste entre piel, cabello y ojos. Juntas apuntan a una de las cuatro estaciones, Primavera, Verano, Otoño o Invierno, y con más detalle a una de las 12 subestaciones.
+
+### ¿Puedo hacer colorimetría en casa?
+
+Sí. Con luz diurna y sin maquillaje puedes comprobar tu subtono y contraste, acercar telas de colores al rostro, hacer un cuestionario online o dejar que la IA lea un selfie. Nuestra guía [Cómo hacer colorimetría en casa: guía DIY (sin estilista)](/blog/how-to-do-color-analysis-at-home) te guía paso a paso.
+
+### ¿Merece la pena hacerse una colorimetría?
+
+Si conoces tus mejores colores, compras con más criterio, combinas la ropa con más facilidad y evitas errores con maquillaje y tinte. El resultado es orientación, no una regla estricta: puedes seguir llevando colores favoritos fuera de tu paleta, por ejemplo lejos del rostro.
+
+## Obtén tu colorimetría gratis
+
+¿Listo para descubrir tu tipo de color estacional? Nuestra herramienta con IA analiza tu foto y te muestra una vista previa de tu perfil cromático en unos 60 segundos, gratis para probar y sin registro. La versión gratuita ya muestra tu estación y tu paleta completa; una compra única desbloquea los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook y el PDF.
+
+[Empezar vista previa de colorimetría con IA gratis →](/try)
 
 ¿Prefieres no subir foto? [Haz el test de color gratis →](/tools/color-quiz)
+
+## Artículos relacionados
+
+- [Colorimetría: la guía completa](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores
+- [Colorimetría con IA gratis online](/blog/free-ai-color-analysis-online) – Encuentra tus colores sin pagar a un estilista
+- [¿Qué estación soy?](/blog/what-color-season-am-i) – Determina tu estación paso a paso
+- [Cómo hacer análisis de color en casa: Guía DIY (sin estilista)](/blog/how-to-do-color-analysis-at-home) – Guía DIY con pruebas sencillas
+- [Mejores apps y herramientas de colorimetría con IA (2026): comparativa honesta](/blog/best-ai-color-analysis-apps) – Comparativa honesta de las principales herramientas

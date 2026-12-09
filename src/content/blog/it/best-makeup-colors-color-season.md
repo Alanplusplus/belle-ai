@@ -259,4 +259,4 @@ Per il sottotono, gli strumenti di armocromia AI possono essere un secondo parer
 - [Palette Inverno profondo: guida style completa](/blog/deep-winter-color-palette-guide) — Cosa devono sapere gli Inverni profondi sui colori signature
 - [Come trovare il rossetto rosso perfetto per il tono della pelle](/blog/perfect-red-lipstick-skin-tone) — Abbinare il rosso a sottotoni caldi, freddi e neutri
 - [La scienza dietro l’armocromia](/blog/science-behind-personal-color-analysis) — La scienza del colore che rende possibile la tipizzazione stagionale
-- [Guida make-up per occasione: il look giusto per ogni evento](/blog/occasion-makeup-guide-by-event) — Adattare l’intensità del make-up al contesto
+- [Make-up per occasione: il look giusto per ogni evento](/blog/occasion-makeup-guide-by-event) — Adattare l’intensità del make-up al contesto

@@ -156,8 +156,8 @@ Non controlli ogni parte del colloquio, ma puoi controllare come entri. Quando i
 
 ## Articoli correlati
 
-- [Migliori colori outfit da invitata al matrimonio per ogni stagione](/blog/wedding-guest-outfit-colors) — Un'altra occasione, vestita per stagione cromatica
-- [Come creare un guardaroba capsula per la stagione cromatica (passo passo)](/blog/capsule-wardrobe-color-season) — Un guardaroba da lavoro che valorizza sempre
-- [Guida make-up per occasione: il look giusto per ogni evento](/blog/occasion-makeup-guide-by-event) — Make-up allineato all'occasione
-- [Psicologia del colore: perché indossare i tuoi colori migliori dà sicurezza](/blog/psychology-of-color-confidence) — Il lato fiducia del colore
+- [Invitata al matrimonio: migliori colori outfit per stagione cromatica](/blog/wedding-guest-outfit-colors) — Un'altra occasione, vestita per stagione cromatica
+- [Guardaroba capsula per la stagione cromatica: guida passo passo](/blog/capsule-wardrobe-color-season) — Un guardaroba da lavoro che valorizza sempre
+- [Make-up per occasione: il look giusto per ogni evento](/blog/occasion-makeup-guide-by-event) — Make-up allineato all'occasione
+- [Psicologia del colore: perché i tuoi colori migliori danno sicurezza](/blog/psychology-of-color-confidence) — Il lato fiducia del colore
 - [Armocromia: guida completa](/color-analysis) — Tutto ciò che serve per trovare i tuoi colori migliori

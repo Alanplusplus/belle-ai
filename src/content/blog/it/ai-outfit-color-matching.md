@@ -80,6 +80,6 @@ Vedi subito la differenza tra i migliori e i peggiori colori per te.
 
 ## Articoli correlati
 
-- [Cos'è l'armocromia? Guida per principianti (2026)](/blog/what-is-color-analysis) — Le basi prima di provare l'abbinamento con AI
-- [Guardaroba capsula per la tua stagione cromatica (passo passo)](/blog/capsule-wardrobe-color-season) — Applica la palette allo shopping quotidiano
-- [Shopping online per la tua stagione senza sbagliare colore](/blog/online-shopping-color-season) — Compra online con fiducia
+- [Cos'è l'armocromia? Guida completa per principianti (2026)](/blog/what-is-color-analysis) — Le basi prima di provare l'abbinamento con AI
+- [Guardaroba capsula per la stagione cromatica: guida passo passo](/blog/capsule-wardrobe-color-season) — Applica la palette allo shopping quotidiano
+- [Shopping online e stagione cromatica: come non sbagliare colore](/blog/online-shopping-color-season) — Compra online con fiducia

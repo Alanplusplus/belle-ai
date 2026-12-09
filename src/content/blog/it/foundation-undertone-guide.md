@@ -186,7 +186,7 @@ Trovare il fondotinta giusto non è provare più tonalità — è capire la dime
 
 ## Articoli correlati
 
-- [Sottotono neutro: il più difficile da diagnosticare (ecco come)](/blog/neutral-undertone-guide) — Perché il neutro rompe i test standard e come riconoscerlo
-- [I migliori colori make-up per ogni stagione cromatica](/blog/best-makeup-colors-color-season) — Fondotinta, labbra, occhi e blush per stagione
-- [Sottotono oliva: la guida completa](/blog/olive-undertone-guide) — Approfondimento su oliva e stile
+- [Sottotono neutro: il più difficile da capire (ecco come)](/blog/neutral-undertone-guide) — Perché il neutro rompe i test standard e come riconoscerlo
+- [Armocromia trucco: i migliori colori make-up per ogni stagione](/blog/best-makeup-colors-color-season) — Fondotinta, labbra, occhi e blush per stagione
+- [Sottotono oliva: guida completa al tono più frainteso](/blog/olive-undertone-guide) — Approfondimento su oliva e stile
 - [Armocromia: la guida completa](/color-analysis) — Tutto per trovare i tuoi colori migliori

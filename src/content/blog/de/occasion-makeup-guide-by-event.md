@@ -8,15 +8,15 @@ image: "/images/blog/occasion-makeup-guide-by-event.webp"
 
 ## Ein Gesicht, viele Anlässe
 
-Derselbe rote Lippenstift, der auf einer Cocktailparty auffällt, kann sich in einem Vorstellungsgespräch deplatziert anfühlen. Das frische „No-Makeup-Make-up“ zum Brunch kann Sie auf einer Black-Tie-Gala unterdressiert wirken lassen. Der Kontext zählt — und Ihr Make-up an den Anlass anzupassen ist eine Fähigkeit, die sich lohnt.
+Derselbe rote Lippenstift, der auf einer Cocktailparty auffällt, kann sich in einem Vorstellungsgespräch deplatziert anfühlen. Das frische „No-Makeup-Make-up“ zum Brunch kann dich bei einer Black-Tie-Gala unterdressiert wirken lassen. Der Kontext zählt, und dein Make-up an den Anlass anzupassen ist eine Fähigkeit, die sich lohnt.
 
-Aber hier liegt die Herausforderung: Die meisten Make-up-Guides geben generische Ratschläge („tagsüber natürlich, abends bold“), ohne Ihre individuellen Gesichtszüge, Hautton oder Unterton zu berücksichtigen. Ein „natürlicher Look“ auf einem Gesicht erfordert völlig andere Produkte und Techniken als auf einem anderen.
+Aber hier liegt die Herausforderung: Die meisten Make-up-Guides geben generische Ratschläge („tagsüber natürlich, abends bold“), ohne deine individuellen Gesichtszüge, deinen Hautton oder deinen Hautunterton zu berücksichtigen. Ein „natürlicher Look“ auf einem Gesicht erfordert völlig andere Produkte und Techniken als auf einem anderen.
 
 ---
 
 ## Das Anlass-Spektrum
 
-Denken Sie an Anlässe auf einem Spektrum von minimal bis maximal:
+Stell dir Anlässe auf einem Spektrum von minimal bis maximal vor:
 
 ```
 Minimal ←→ Maximal
@@ -24,86 +24,86 @@ Minimal ←→ Maximal
 Büro → Brunch → Date → Hochzeitsgast → Abendgala → Festival
 ```
 
-Jede Stufe erlaubt mehr Farbe, mehr Shimmer, mehr Drama — aber immer gefiltert durch das, was WIRKLICH Ihr Gesicht schmeichelt.
+Jede Stufe erlaubt mehr Farbe, mehr Shimmer, mehr Drama, aber immer gefiltert durch das, was deinem Gesicht wirklich schmeichelt.
 
 ---
 
-## Anlass für Anlass
+## Anlass für Anlass im Detail
 
 ### Büro / Professionell
 **Ziel:** Gepflegt, zusammengestellt, nicht ablenkend
 **Schlüsselprinzipien:** Nur matte oder satinierte Finishes. Farben nahe an natürlichen Tönen. Definition ohne Drama.
 **Fokus:** Gleichmäßige Haut, gepflegte Brauen, subtile Definition (Mascara, Nude-Lip, leichtes Contouring)
-**Vermeiden:** Shimmer, bold Lip, schweres Augen-Make-up, Glitter
+**Vermeiden:** Shimmer, kräftige Lippenfarbe, schweres Augen-Make-up, Glitter
 
 ### Brunch / Casual Social
 **Ziel:** Frisch, dewy, mühelos
-**Schlüsselprinzipien:** Haut im Vordergrund. Wenige Produkte, maximaler Glow. Soll aussehen, als wären Sie so aufgewacht.
+**Schlüsselprinzipien:** Haut im Vordergrund. Wenige Produkte, maximaler Glow. Soll aussehen, als wärst du so aufgewacht.
 **Fokus:** Strahlende Haut, Creme-Blush, getönter Lip, fluffy Brauen
-**Vermeiden:** Full-Coverage-Foundation, dramatisches Contouring, strukturierte Looks
+**Vermeiden:** Full-Coverage-Foundation, dramatisches Contouring, sehr strukturierte Looks
 
 ### Date-Abend
-**Ziel:** Ihre attraktivste Version — weich, verführerisch, einladend
+**Ziel:** Deine attraktivste Version: weich, verführerisch, einladend
 **Schlüsselprinzipien:** Augen ODER Lippen betonen (nicht beides). Warmes Licht schmeichelt warmen Tönen. Soft Focus, nicht hart.
-**Fokus:** Ein Highlight (Smoky Eye oder bold Lip), strahlende Haut, strategischer Highlight
-**Vermeiden:** Schweres Puder (wirkt flach bei gedimmtem Licht), trendige experimentelle Looks
+**Fokus:** Ein Highlight (Smoky Eye oder kräftige Lippenfarbe), strahlende Haut, strategischer Highlight
+**Vermeiden:** Schweres Puder (wirkt bei gedimmtem Licht flach), trendige experimentelle Looks
 
 ### Vorstellungsgespräch
 **Ziel:** Selbstvertrauen, Kompetenz, Zugänglichkeit
-**Schlüsselprinzipien:** Sie wollen, dass man Ihre Antworten erinnert, nicht Ihr Make-up. Gepflegt aber unsichtbar.
-**Fokus:** Makellose Base, natürliche Braue, MLBB-Lip, subtile Wimpern-Definition
+**Schlüsselprinzipien:** Du willst, dass man sich an deine Antworten erinnert, nicht an dein Make-up. Gepflegt, aber quasi unsichtbar.
+**Fokus:** Makellose Base, natürliche Brauen, MLBB-Lip, subtile Wimpern-Definition
 **Vermeiden:** Alles, was kontrovers oder ablenkend sein könnte
 
 ### Hochzeitsgast
 **Ziel:** Elegant, fotogen, langanhaltend
-**Schlüsselprinzipien:** Sie werden fotografiert. Blitzlicht wäscht Farbe aus. Hitze und Tanzen erfordern Haltbarkeit.
+**Schlüsselprinzipien:** Du wirst fotografiert. Blitzlicht wäscht Farbe aus. Hitze und Tanzen erfordern Haltbarkeit.
 **Fokus:** Aufbaubare Coverage, Setting Spray, wasserfeste Mascara, fotogene Farben
-**Vermeiden:** SPF (verursacht Flashback), transferierende Lip-Produkte, Trends, die auf Fotos schlecht altern
+**Vermeiden:** SPF (verursacht Flashback), leicht abfärbende Lip-Produkte, Trends, die auf Fotos schnell alt wirken
 
 ### Abendgala / Black Tie
-**Ziel:** Glamour, Impact, red-carpet-ready
-**Schlüsselprinzipien:** Go big or go home. Der eine Anlass, bei dem „zu viel“ schwer zu erreichen ist. Full Glam erwartet.
-**Fokus:** Dramatische Augen ODER bold Lip, sculptiertes Contouring, Statement-Wimpern, strahlende Haut
-**Vermeiden:** Subtilität (Sie verschwinden), alles matt (Dimension nötig)
+**Ziel:** Glamour, Wirkung, ready für den roten Teppich
+**Schlüsselprinzipien:** Hier darfst du richtig aufdrehen. Der eine Anlass, bei dem „zu viel“ schwer zu erreichen ist. Voller Glam-Look ist erwartet.
+**Fokus:** Dramatische Augen ODER kräftige Lippenfarbe, sculptiertes Contouring, Statement-Wimpern, strahlende Haut
+**Vermeiden:** Zu viel Zurückhaltung (du gehst unter), alles matt (Dimension ist nötig)
 
 ### Festival / Party
 **Ziel:** Kreativ, expressiv, fun
-**Schlüsselprinzipien:** Regeln gelten nicht. Glitter, Farbe, grafischer Liner — Spielzeit. Außerdem: alles waterproof.
-**Fokus:** Kreative Expression, bold Farbe, Glitter/Gems, grafische Elemente
-**Vermeiden:** Alles Langweilige (ehrlich), nicht-wasserfeste Produkte
+**Schlüsselprinzipien:** Regeln gelten nicht. Glitter, Farbe, grafischer Liner: hier ist Spielzeit. Außerdem: alles waterproof.
+**Fokus:** Kreative Expression, kräftige Farbe, Glitter/Gems, grafische Elemente
+**Vermeiden:** Alles Langweilige (ehrlich), nicht wasserfeste Produkte
 
 ---
 
 ## Der Hautton-Faktor
 
-Generische Anlass-Ratschläge scheitern, weil sie den Unterton ignorieren. So passen Sie an:
+Generische Anlass-Ratschläge scheitern, weil sie den Hautunterton ignorieren. So passt du an:
 
-**Warme Untertöne:** Ihr „Neutral“ ist nicht grau-braun — es ist warmes Nude. Ihr „Bold“ ist nicht blau-rot — es ist Tomate oder Ziegelrot. Warmer Shimmer (Gold, Kupfer) schmeichelt mehr als kühler (Silber, eisig).
+**Warme Untertöne:** Dein „Neutral“ ist nicht grau-braun, sondern warmes Nude. Dein „Bold“ ist nicht blau-rot, sondern Tomate oder Ziegelrot. Warmer Shimmer (Gold, Kupfer) schmeichelt mehr als kühler (Silber, eisig).
 
-**Kühle Untertöne:** Ihr „Neutral“ ist rosiger. Ihr „Bold“ ist Beere, Wein oder blau-rot. Silber und eisige Highlights funktionieren besser als Gold für High-Impact-Looks.
+**Kühle Untertöne:** Dein „Neutral“ ist rosiger. Dein „Bold“ ist Beere, Wein oder blau-rot. Silber und eisige Highlights funktionieren besser als Gold für High-Impact-Looks.
 
-**Neutrale Untertöne:** Sie haben Flexibilität in beide Richtungen. Nutzen Sie das, indem Sie Farben wählen, die zur Event-Energie passen, statt in warm oder kalt eingesperrt zu sein.
+**Neutrale Untertöne:** Du hast Flexibilität in beide Richtungen. Nutze das, indem du Farben wählst, die zur Stimmung des Events passen, statt in warm oder kalt eingesperrt zu sein.
 
 ---
 
 ## Wie KI-Anlass-Make-up funktioniert
 
 Statt generischer Guides erstellt KI einen Make-up-Look speziell für:
-- Ihre Gesichtsform (Blush-Platzierung, Contouring-Strategie)
-- Ihren Hautton (Farbempfehlungen, die wirklich auf Ihnen funktionieren)
-- Ihre Gesichtszüge (Lidschatten-Techniken nach Augenform)
-- Den Anlass (angemessenes Drama-Level)
+- deine Gesichtsform (Blush-Platzierung, Contouring-Strategie)
+- deinen Hautton (Farbempfehlungen, die bei dir wirklich funktionieren)
+- deine Gesichtszüge (Lidschatten-Techniken nach Augenform)
+- den Anlass (angemessenes Drama-Level)
 
-Sie sehen sich SELBST mit dem Look — kein generisches Model. Sie können „Date-Abend“ und „Interview“ nacheinander testen und genau sehen, wie Sie anpassen.
+Du siehst dich selbst mit dem Look, kein generisches Model. Du kannst „Date-Abend“ und „Interview“ nacheinander testen und genau sehen, wie du anpassen kannst.
 
 ---
 
 ## KI-Anlass-Make-up ausprobieren
 
-Wählen Sie Ihren Anlass, laden Sie Ihr Foto hoch und erhalten Sie einen vollständigen personalisierten Make-up-Look mit Produktempfehlungen und Application-Tipps — alles generiert für Ihre spezifischen Gesichtszüge und Färbung.
+Wähl deinen Anlass, lade dein Foto hoch und erhalte einen vollständigen personalisierten Make-up-Look mit Produktempfehlungen und Anwendungstipps, alles generiert für deine konkreten Gesichtszüge und deine Färbung.
 
 ## Verwandte Artikel
 
-- [Die besten Make-up-Farben für jede Farbtyp-Saison: Vollständige Tabelle](/de/blog/best-makeup-colors-color-season) — Saison-spezifische Lip-, Eye- und Blush-Empfehlungen
-- [Den perfekten roten Lippenstift für Ihren Hautton finden (2026 Guide)](/de/blog/perfect-red-lipstick-skin-tone) — Rottöne an Unterton für Abend-Looks anpassen
-- [Warum Ihre Foundation nie passt: Unterton Deep Dive](/de/blog/foundation-undertone-guide) — Makellose Base für jeden Anlass
+- [Die Besten Make-up-Farben für Jeden Farbtyp: Komplette Übersicht mit Tabelle](/blog/best-makeup-colors-color-season) – Saison-spezifische Lip-, Eye- und Blush-Empfehlungen
+- [So findest du den perfekten roten Lippenstift für deinen Hautton (Ratgeber 2026)](/blog/perfect-red-lipstick-skin-tone) – Rottöne an den Hautunterton für Abend-Looks anpassen
+- [Warum deine Foundation nie passt: Ein Hautunterton-Tiefeneinstieg](/blog/foundation-undertone-guide) – Makellose Base für jeden Anlass

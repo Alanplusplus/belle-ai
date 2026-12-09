@@ -203,6 +203,6 @@ Il bello degli accessori per stagione cromatica è che semplifica la vita. Invec
 ## Articoli correlati
 
 - [Oro o argento? Il sottotono che decide il metallo migliore](/blog/jewelry-metals-skin-tone-guide) — Approfondimento sulla scelta del metallo
-- [Autunno morbido vs Estate morbida: le stagioni più confuse](/blog/soft-autumn-vs-soft-summer) — Se hai dubbi su quale stagione attenuata ti appartiene
+- [Autunno morbido vs Estate morbida: come distinguerle](/blog/soft-autumn-vs-soft-summer) — Se hai dubbi su quale stagione attenuata ti appartiene
 - [Guardaroba capsula per la tua stagione cromatica](/blog/capsule-wardrobe-color-season) — Estendi la strategia stagionale all’abbigliamento
 - [I migliori colori make-up per ogni stagione cromatica](/blog/best-makeup-colors-color-season) — Completa l’armonia cromatica dalla testa ai piedi

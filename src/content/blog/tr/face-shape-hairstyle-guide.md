@@ -1,6 +1,6 @@
 ---
 title: "Yüz Şeklinize En Uygun Saç Modeli: 7 Tip Görsel Örneklerle (2026)"
-description: "Yüz şeklinize göre mükemmel saç modelinizi bulun. Oval, yuvarlak, kare, kalp, uzun, elmas ve üçgen yüzler için uzman önerileri — perde ve ayrım dahil."
+description: "Yüz şeklinize göre mükemmel saç modelinizi bulun. Oval, yuvarlak, kare, kalp, uzun, elmas ve üçgen yüzler için uzman önerileri; perde ve ayrım dahil."
 date: "2026-07-03"
 tags: ["yüz şekli", "saç modeli", "güzellik rehberi", "saç", "yüz şekline göre saç"]
 image: "/images/blog/face-shape-hairstyle-guide.webp"
@@ -10,7 +10,7 @@ image: "/images/blog/face-shape-hairstyle-guide.webp"
 
 Yüz şekliniz, yüz güzelleştirici bir saç modeli seçmenin temelidir. Doğru kesim oranlarınızı dengeleyebilir, en iyi özelliklerinizi öne çıkarabilir ve yüzünüzü güzelce çerçeveleyebilir. Yanlış kesim ise küçültmek istediğiniz özellikleri vurgulayabilir.
 
-Profesyonel kuaförler onlarca yıldır önerilerini yönlendirmek için yüz şekli analizini kullanır. Artık yapay zekâ teknolojisiyle telefonunuzdan aynı uzman düzeyinde rehberlik alabilirsiniz.
+Profesyonel kuaförler onlarca yıldır önerilerini yönlendirmek için yüz şekli analizini kullanır. Artık yapay zeka teknolojisiyle telefonunuzdan aynı uzman düzeyinde rehberlik alabilirsiniz.
 
 ## Yüz Şeklinizi Nasıl Belirlersiniz?
 
@@ -73,7 +73,7 @@ Profesyonel kuaförler onlarca yıldır önerilerini yönlendirmek için yüz ş
 
 **Perde:** Yana taranmış veya ince, hafif perdeler. Uzun perde saç iyi uyum sağlar.
 
-**Kaçının:** Çene hattında biten düz, tek uzunlukta kesimler — köşeli çeneyi vurgular.
+**Kaçının:** Çene hattında biten düz, tek uzunlukta kesimler; köşeli çeneyi vurgular.
 
 ### 4. Kalp Yüz
 
@@ -105,7 +105,7 @@ Profesyonel kuaförler onlarca yıldır önerilerini yönlendirmek için yüz ş
 - Yan ayrımlar
 - Yanlarda hacimli stiller
 
-**Perde:** Tam, düz perdeler en iyi dostunuzdur — yüz uzunluğunu görsel olarak kısaltır.
+**Perde:** Tam, düz perdeler en iyi dostunuzdur; yüz uzunluğunu görsel olarak kısaltır.
 
 **Kaçının:** Katmansız çok uzun düz saç, tepe bölgesinde yükseklik ekleyen stiller, çok uzun yüzlerde orta ayrım.
 
@@ -143,9 +143,9 @@ Profesyonel kuaförler onlarca yıldır önerilerini yönlendirmek için yüz ş
 
 **Kaçının:** Çene hizasında hacim ekleyen stiller, hacimsiz çok uzun düz stiller.
 
-## Yapay Zekâ Nasıl Yardımcı Olabilir?
+## Yapay Zeka Nasıl Yardımcı Olabilir?
 
-Bu rehber size bir başlangıç noktası sunarken, yapay zekâ yüz şekli analizi daha hızlı bir ikinci görüş verebilir. Belle AI gibi uygulamalar:
+Bu rehber size bir başlangıç noktası sunarken, yapay zeka yüz şekli analizi daha hızlı bir ikinci görüş verebilir. Belle AI gibi uygulamalar:
 
 1. Bir yapay zeka görüntü modeliyle fotoğrafınızdan yüz şeklinizi önerir (ölçüm değil, görsel değerlendirme)
 2. Yalnızca genel şekli değil, özel oranlarınızı analiz eder
@@ -167,6 +167,6 @@ Kesinlikle. Yukarıdaki öneriler başlangıç noktalarıdır. Saç dokunuz (inc
 
 ## İlgili Makaleler
 
-- [Kişisel Renk Analizi: 12 Tip Açıklanıyor](/tr/blog/personal-color-analysis-guide) — Yüz şeklinizi bulduktan sonra en iyi renklerinizi keşfedin
-- [Soğuk Ton mu Sıcak Ton mu: 5 Kolay Test](/tr/blog/cool-tone-vs-warm-tone) — Saç rengi seçimleri için alt tonunuzu belirleyin
-- [Sıcak mı Soğuk mu Tonluyum?](/tr/blog/how-to-determine-skin-undertone) — Doğru saç rengi sıcaklığını seçme rehberi
+- [Kişisel Renk Analizi: 12 Tip Açıklanıyor](/blog/personal-color-analysis-guide) – Yüz şeklinizi bulduktan sonra en iyi renklerinizi keşfedin
+- [Soğuk Ton mu Sıcak Ton mu: 5 Kolay Test](/blog/cool-tone-vs-warm-tone) – Saç rengi seçimleri için alt tonunuzu belirleyin
+- [Sıcak mı Soğuk mu Tonluyum?](/blog/how-to-determine-skin-undertone) – Doğru saç rengi sıcaklığını seçme rehberi

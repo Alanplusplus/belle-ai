@@ -44,30 +44,30 @@ Tu subtono es el matiz sutil bajo la superficie de la piel. Se mantiene cuando t
 - Junto a papel blanco liso a luz del día, tu piel se ve rosada más que dorada.
 - Las venas de la muñeca se ven azules o moradas (la menos fiable de las tres).
 
-Si las señales no coinciden, puede que seas neutra u oliva. Consulta [Tono frío vs. tono cálido: 5 pruebas sencillas](/es/blog/cool-tone-vs-warm-tone), prueba el [test gratuito de subtono](/es/tools/undertone-test) o lee la [guía de subtono neutro](/es/blog/neutral-undertone-guide) y la [guía de subtono oliva](/es/blog/olive-undertone-guide).
+Si las señales no coinciden, puede que tengas subtono neutro u oliva. Consulta [Tono frío vs. tono cálido: 5 pruebas sencillas](/blog/cool-tone-vs-warm-tone), prueba el [test gratuito de subtono](/tools/undertone-test) o lee la [guía de subtono neutro](/blog/neutral-undertone-guide) y la [guía de subtono oliva](/blog/olive-undertone-guide).
 
 ## El subtono frío no es una sola paleta
 
 «Frío» describe la temperatura de tus mejores colores. No dice qué tan claros, suaves o vivos deben ser. En el sistema de 12 estaciones, seis tipos se inclinan al frío: tres Veranos y tres Inviernos.
 
-- [Light Summer](/es/color-palette/light-summer): muy claro, delicado, bajo contraste
-- [Cool Summer (True Summer)](/es/color-palette/cool-summer): profundidad media, contraste moderado, ligeramente apagado
-- [Soft Summer](/es/color-palette/soft-summer): apagado y polvoriento, bajo contraste
-- [Cool Winter (True Winter)](/es/color-palette/cool-winter): audaz y nítido, medio-profundo
-- [Deep Winter](/es/color-palette/deep-winter): muy profundo y rico, alto contraste
-- [Bright Winter](/es/color-palette/bright-winter): el más vívido, contraste muy alto
+- [Verano claro](/color-palette/light-summer): muy claro, delicado, bajo contraste
+- [Verano frío (Verano verdadero)](/color-palette/cool-summer): profundidad media, contraste moderado, ligeramente apagado
+- [Verano suave](/color-palette/soft-summer): apagado y empolvado, bajo contraste
+- [Invierno frío (Invierno verdadero)](/color-palette/cool-winter): audaz y nítido, medio-profundo
+- [Invierno profundo](/color-palette/deep-winter): muy profundo y rico, alto contraste
+- [Invierno brillante](/color-palette/bright-winter): el más vívido, contraste muy alto
 
-Soft Summer, Deep Winter y Bright Winter están más cerca del centro del rango de temperatura en nuestras paletas, así que suelen tolerar algunos tonos que Cool Summer o Cool Winter no.
+Verano suave (Soft Summer), Invierno profundo (Deep Winter) e Invierno brillante (Bright Winter) están más cerca del centro del rango de temperatura en nuestras paletas, así que suelen tolerar algunos tonos que Verano frío o Invierno frío no.
 
-¿No sabes cuál de los seis eres? Lee [Subtono frío: ¿eres Verano o Invierno?](/es/blog/cool-undertone-summer-or-winter). Cada página de paleta anterior lista los colores exactos con códigos hex.
+¿No sabes cuál de los seis eres? Lee [Subtono frío: ¿eres Verano o Invierno?](/blog/cool-undertone-summer-or-winter). Cada página de paleta anterior lista los colores exactos con códigos hex.
 
 ## Mejores colores para subtonos fríos, por familia
 
 En cada familia, empieza con el primer tono y pasa a una versión más suave o más nítida según tu contraste.
 
-**Azules.** El azul marino es el punto de partida más versátil y puede sustituir al negro en ropa de trabajo, vaqueros y abrigos. Más suaves: pizarra, azul polvoriento, azul polvo. Más nítidos: cobalto, zafiro, azul rey.
+**Azules.** El azul marino es el punto de partida más versátil y puede sustituir al negro en ropa de trabajo, vaqueros y abrigos. Más suaves: pizarra, azul empolvado, azul polvo. Más nítidos: cobalto, zafiro, azul rey.
 
-**Rosas y rojos.** Mira la base del color. Cereza, arándano, frambuesa y vino se inclinan al azul. Tomate, ladrillo, salmón y coral anaranjado se inclinan al amarillo. Más suaves: rosa polvoriento, malva. Más nítidos: cereza, fucsia, rojo puro.
+**Rosas y rojos.** Mira la base del color. Cereza, arándano, frambuesa y vino se inclinan al azul. Tomate, ladrillo, salmón y coral anaranjado se inclinan al amarillo. Más suaves: rosa empolvado, malva. Más nítidos: cereza, fucsia, rojo puro.
 
 **Morados.** Casi todo morado se inclina al frío. La ciruela es un acento oscuro práctico para punto y chaquetas. Lavanda y brezo favorecen coloraciones más suaves; el violeta nítido favorece más contraste.
 
@@ -77,22 +77,22 @@ En cada familia, empieza con el primer tono y pasa a una versión más suave o m
 
 ## Neutros y metales
 
-- **Blanco:** el blanco nítido favorece coloraciones de alto contraste. El blanco suave es más fácil en coloraciones más suaves. Crema e marfil a menudo se vuelven amarillentos junto a piel fría.
-- **Negro:** funciona bien en los tipos Invierno. Para Light Summer, Cool Summer y Soft Summer, carbón, azul marino o gris azulado suelen ser más amables que el negro puro.
+- **Blanco:** el blanco nítido favorece coloraciones de alto contraste. El blanco suave es más fácil en coloraciones más suaves. Crema y marfil a menudo se vuelven amarillentos junto a piel fría.
+- **Negro:** funciona bien en los tipos Invierno. Para Verano claro (Light Summer), Verano frío y Verano suave, carbón, azul marino o gris azulado suelen ser más amables que el negro puro.
 - **Gris:** gris frío, carbón, gris paloma y gris azulado son seguros para todo tipo frío.
 - **Beige y camel:** el beige y el camel con base amarilla suelen dar aspecto apagado. Si quieres un neutro inclinado al cálido, prueba topo frío o seta, que llevan un matiz grisáceo.
-- **Metales:** plata, platino y oro blanco favorecen a casi todo tipo frío. Soft Summer también puede llevar oro cepillado o mate y oro rosa. Consulta [mezclar metales según tu estación de color](/es/blog/mixed-metals-jewelry-color-season).
+- **Metales:** plata, platino y oro blanco favorecen a casi todo tipo frío. Verano suave también puede llevar oro cepillado o mate y oro rosa. Consulta [mezclar metales según tu estación de color](/blog/mixed-metals-jewelry-color-season).
 
 ## Ajusta según contraste y profundidad
 
 Este es el paso que la mayoría de listas de colores omiten.
 
-- **Bajo contraste** (piel, cabello y ojos con luminosidad similar): quédate en valores vecinos, como gris paloma con rosa polvoriento o pizarra con azul ahumado. Los contrastes bruscos negro y blanco pueden hacerte ver «partida en dos».
+- **Bajo contraste** (piel, cabello y ojos con luminosidad similar): quédate en valores vecinos, como gris paloma con rosa empolvado o pizarra con azul ahumado. Los contrastes bruscos negro y blanco pueden hacerte ver «partida en dos».
 - **Alto contraste:** usa separación nítida, como azul marino con blanco nítido, carbón con fucsia o negro con rosa helado.
 - **Coloración clara:** pasteles fríos como azul polvo, rosa helado y lavanda suelen funcionar mejor que tonos muy oscuros y pesados.
 - **Coloración profunda:** tonos fríos más oscuros y ricos como azul marino medianoche, ciruela profunda, esmeralda y vino suelen verse más naturales.
 
-**Subtono frío en piel más profunda.** El subtono es independiente de la profundidad, así que la piel profunda puede ser fría. Tonos joya, rojos con base azul y plata suelen funcionar bien. Consulta [análisis de color para piel oscura](/es/blog/color-analysis-for-dark-skin).
+**Subtono frío en piel más profunda.** El subtono es independiente de la profundidad, así que la piel profunda puede ser fría. Tonos joya, rojos con base azul y plata suelen funcionar bien. Consulta [colorimetría para piel oscura](/blog/color-analysis-for-dark-skin).
 
 ## Colores que chocan con la coloración fría (y cómo llevarlos igualmente)
 
@@ -107,33 +107,33 @@ Si te encanta alguno:
 ## Maquillaje para subtonos fríos
 
 - **Base:** busca tonos etiquetados como fríos, rosados o rosáceos. Las marcas difieren; prueba a lo largo de la mandíbula a luz del día y comprueba que se funda con el cuello.
-- **Labios:** malva, rosa polvoriento, frutos rojos y ciruela para un look más suave. Rojo azulado, frambuesa y fucsia para uno más audaz. Coral inclinado al naranja, melocotón y nude cálido suelen chocar con piel fría.
+- **Labios:** malva, rosa empolvado, frutos rojos y ciruela para un look más suave. Rojo azulado, frambuesa y fucsia para uno más audaz. Coral inclinado al naranja, melocotón y nude cálido suelen chocar con piel fría.
 - **Rubor:** rosa suave, rosa, frutos rojos o ciruela fría. Melocotón, albaricoque y terracota suelen verse mal.
 - **Ojos:** topo grisáceo, ciruela, malva, plata, azul marino y pizarra. Oro cálido, cobre y óxido suelen chocar.
 - **Bronceador:** elige un contorno marrón grisáceo, porque el marrón anaranjado puede verse turbio.
 
-Más ideas de tonos por estación en [mejores colores de maquillaje para tu estación de color](/es/blog/best-makeup-colors-color-season).
+Más ideas de tonos por estación en [mejores colores de maquillaje para tu estación de color](/blog/best-makeup-colors-color-season).
 
 ## Color de cabello para subtonos fríos
 
 - **Suelen favorecer:** rubio ceniza, castaño frío o ceniza, castaño seta, espresso o negro azulado para alto contraste, y tonos burdeos, vino o ciruela.
 - **Suelen costar más:** rubio dorado, cobre, caramelo y miel.
-- **Platino:** depende de tu tipo. Light Summer encaja con un platino suave; los tipos Invierno pueden llevar platino helado cuando su contraste natural lo permite; Soft Summer suele verse mejor en cenizas más suaves.
+- **Platino:** depende de tu tipo. Verano claro encaja con un platino suave; los tipos Invierno pueden llevar platino helado cuando su contraste natural lo permite; Verano suave suele verse mejor en cenizas más suaves.
 
-Consulta [mejor color de cabello para tu estación de color](/es/blog/best-hair-color-for-color-season) para tonos específicos por estación.
+Consulta [mejor color de cabello para tu estación de color](/blog/best-hair-color-for-color-season) para tonos específicos por estación.
 
 ## Un test de 2 minutos a luz del día
 
 1. Siéntate junto a una ventana a luz del día, con el rostro limpio y el cabello recogido. Evita filtros, paredes de color y lámparas cálidas.
 2. Sostén bajo la barbilla una versión cálida y una fría del mismo color: rojo tomate y frambuesa, oliva y esmeralda, melocotón y rosa frío.
 3. Mira tus ojos, las sombras debajo y lo uniforme que se ve la piel. El mejor color hace que la piel se vea uniforme y los ojos claros. El peor la hace ver amarillenta, grisácea o enrojecida.
-4. Toma el color ganador y compara una versión más suave y una más nítida, como rosa polvoriento y fucsia, o pizarra y cobalto. La que coincida con tu intensidad natural indica si te inclinas a lo suave (Verano) o a lo nítido (Invierno).
+4. Toma el color ganador y compara una versión más suave y una más nítida, como rosa empolvado y fucsia, o pizarra y cobalto. La que coincida con tu intensidad natural indica si te inclinas a lo suave (Verano) o a lo nítido (Invierno).
 
-Es una valoración subjetiva, y la luz cambia lo que ves. Si los resultados van y vienen, lee [cómo la iluminación afecta a tus colores](/es/blog/how-lighting-affects-your-colors).
+Es una valoración subjetiva, y la luz cambia lo que ves. Si los resultados van y vienen, lee [cómo la iluminación afecta a tus colores](/blog/how-lighting-affects-your-colors).
 
-## Dónde encaja un análisis con IA
+## Dónde encaja la colorimetría con IA
 
-Belle AI estima tu estación de color a partir de un selfie. Es un juicio visual de la IA sobre una foto, no una medición, así que la luz, los ajustes de la cámara y el maquillaje pueden cambiar el resultado. Úsalo como punto de partida y confírmalo con la prueba de telas anterior. Explicamos qué puede y qué no en [¿Qué tan preciso es el análisis de color con IA?](/es/ai-color-analysis-accuracy). Para probarlo, empieza con [análisis de color con IA](/).
+Belle AI estima tu estación de color a partir de un selfie. Es un juicio visual de la IA sobre una foto, no una medición, así que la luz, los ajustes de la cámara y el maquillaje pueden cambiar el resultado. Úsalo como punto de partida y confírmalo con la prueba de telas anterior. Explicamos qué puede y qué no en [¿Qué tan precisa es la colorimetría con IA?](/ai-color-analysis-accuracy). Para probarlo, empieza con [Colorimetría](/).
 
 ## Preguntas frecuentes
 
@@ -157,8 +157,8 @@ Sí. El subtono es independiente de lo clara u oscura que sea tu piel. La piel p
 
 ## Artículos relacionados
 
-- [Subtono frío: ¿eres Verano o Invierno?](/es/blog/cool-undertone-summer-or-winter): Cómo distinguir las estaciones frías
-- [Análisis de color: la guía completa](/es/color-analysis): Todo lo que necesitas para encontrar tus mejores colores
-- [Tono frío vs. tono cálido: 5 pruebas sencillas](/es/blog/cool-tone-vs-warm-tone): Confirma si de verdad eres de tono frío
-- [¿Tengo tono cálido o frío? 7 métodos](/es/blog/how-to-determine-skin-undertone): La guía definitiva del subtono
-- [Análisis de color personal: los 12 tipos explicados](/es/blog/personal-color-analysis-guide): Comprende los 12 tipos estacionales
+- [Subtono frío: ¿eres Verano o Invierno?](/blog/cool-undertone-summer-or-winter): Cómo distinguir las estaciones frías
+- [Colorimetría: la guía completa](/color-analysis): Todo lo que necesitas para encontrar tus mejores colores
+- [Tono frío vs. tono cálido: 5 pruebas sencillas](/blog/cool-tone-vs-warm-tone): Confirma si de verdad eres de tono frío
+- [¿Tengo tono cálido o frío? 7 métodos](/blog/how-to-determine-skin-undertone): La guía definitiva del subtono
+- [Análisis de color personal: los 12 tipos explicados](/blog/personal-color-analysis-guide): Comprende los 12 tipos estacionales

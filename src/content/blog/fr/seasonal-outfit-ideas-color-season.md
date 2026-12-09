@@ -9,7 +9,7 @@ faq:
   - q: "Comment m'habiller pour chaque saison avec ma palette de couleurs ?"
     a: "Gardez la même palette et modifiez trois éléments : l'épaisseur du tissu, le nombre de superpositions et l'intensité de la teinte (claire ou profonde). L'hiver appelle vos nuances les plus profondes et riches sur le manteau. Le printemps et l'été demandent des versions plus claires et fraîches de cette même palette. L'automne fonctionne mieux avec vos teintes les plus chaudes ou les plus douces, superposées en deux ou trois tons."
   - q: "Ma saison colorimétrique change-t-elle avec la météo ?"
-    a: "Non. Votre saison colorimétrique, comme Automne Doux ou Hiver Profond, repose sur la pigmentation naturelle de votre peau, de vos cheveux et de vos yeux ; elle reste donc identique toute l'année. Seuls les vêtements que vous choisissez évoluent avec la météo."
+    a: "Non. Votre saison colorimétrique, comme Automne doux ou Hiver profond, repose sur la pigmentation naturelle de votre peau, de vos cheveux et de vos yeux ; elle reste donc identique toute l'année. Seuls les vêtements que vous choisissez évoluent avec la météo."
   - q: "Un profil Hiver peut-il porter des couleurs claires en été ?"
     a: "Oui, à condition de choisir les teintes les plus claires au sein de votre propre palette, comme les tons glacés ou le blanc pur pour un type Hiver. Ce qui ne fonctionne pas, c'est d'emprunter une nuance pâle à une autre palette, car elle risquerait de ternir votre teint."
   - q: "Que doit contenir une garde-robe capsule pour les quatre saisons ?"
@@ -18,11 +18,11 @@ faq:
     a: "Oui. Belle AI identifie votre saison colorimétrique à partir d'un selfie, compose quatre tenues (une par saison) avec vos meilleures couleurs, les affiche sur votre photo et ajoute une liste de garde-robe capsule. Le plan écrit et la liste sont gratuits, tout comme la première photo générée."
 ---
 
-## Deux types de « saisons » — et pourquoi votre garde-robe a besoin des deux
+## Deux types de « saisons » – et pourquoi votre garde-robe a besoin des deux
 
-**Réponse rapide :** Votre saison colorimétrique (Automne Doux, Hiver Profond, etc.) ne change jamais, contrairement à la saison météo. Pour vous habiller chaque saison dans vos propres couleurs, gardez une palette fixe et ajustez trois éléments : l'épaisseur du tissu, les superpositions et la profondeur des teintes. Portez vos nuances les plus profondes et riches en hiver, des versions plus claires et fraîches au printemps, les plus lumineuses et aériennes en été, et vos teintes les plus chaudes et feutrées en automne, superposées en deux ou trois tons.
+**Réponse rapide :** Votre saison colorimétrique (Automne doux, Hiver profond, etc.) ne change jamais, contrairement à la saison météo. Pour vous habiller chaque saison dans vos propres couleurs, gardez une palette fixe et ajustez trois éléments : l'épaisseur du tissu, les superpositions et la profondeur des teintes. Portez vos nuances les plus profondes et riches en hiver, des versions plus claires et fraîches au printemps, les plus lumineuses et aériennes en été, et vos teintes les plus chaudes et feutrées en automne, superposées en deux ou trois tons.
 
-Le mot « saison » a une double fonction en analyse colorimétrique, et c'est là que la plupart des gens bloquent. Si vous avez fait votre diagnostic, vous connaissez votre **saison colorimétrique** : une étiquette comme Printemps Clair ou Été Froid qui décrit les couleurs qui flattent votre peau, vos cheveux et vos yeux. Puis décembre arrive, vous êtes devant votre armoire, et cette étiquette ne vous dit pas quoi enfiler par un mois de janvier glacial ou un juillet caniculaire.
+Le mot « saison » a une double fonction en colorimétrie, et c'est là que la plupart des gens bloquent. Si vous avez fait votre diagnostic, vous connaissez votre **saison colorimétrique** : une étiquette comme Printemps clair ou Été froid qui décrit les couleurs qui flattent votre peau, vos cheveux et vos yeux. Puis décembre arrive, vous êtes devant votre armoire, et cette étiquette ne vous dit pas quoi enfiler par un mois de janvier glacial ou un juillet caniculaire.
 
 Cette seconde question concerne la **saison calendaire**, et c'est un tout autre sujet. Une palette vous indique quelles couleurs porter. Elle ne vous dit pas s'il faut les porter en laine ou en lin, en manteau ou en caraco. Ce guide relie les deux pour qu'une seule palette vous accompagne tout au long des douze mois de l'année.
 
@@ -58,7 +58,7 @@ Ce tableau montre comment une seule palette se décline en quatre tenues. Les fo
 
 ### Hiver : la profondeur à l'extérieur, votre meilleure couleur près du visage
 
-Le froid pousse à porter de grandes pièces sombres comme un manteau, des bottes et un gros pull — et c'est précisément là qu'une mauvaise teinte fait le plus de dégâts. Placez vos nuances les plus sombres sur les pièces éloignées du visage (manteau, pantalon, bottes) et gardez votre couleur la plus flatteuse tout près du visage, grâce à une écharpe, un col roulé ou un col de chemise.
+Le froid pousse à porter de grandes pièces sombres comme un manteau, des bottes et un gros pull – et c'est précisément là qu'une mauvaise teinte fait le plus de dégâts. Placez vos nuances les plus sombres sur les pièces éloignées du visage (manteau, pantalon, bottes) et gardez votre couleur la plus flatteuse tout près du visage, grâce à une écharpe, un col roulé ou un col de chemise.
 
 ### Printemps : des versions plus claires des mêmes couleurs
 
@@ -70,7 +70,7 @@ Avec la chaleur, les couleurs sombres et denses semblent hors de propos et crée
 
 ### Automne : chaud, feutré et superposé
 
-L'automne est la saison où la plupart des palettes trouvent naturellement leur place. Superposez deux ou trois tons de votre palette — par exemple une maille, un blazer et une écharpe — et laissez les textures (daim, tweed, velours côtelé) apporter le relief que la couleur vive apporte aux autres saisons.
+L'automne est la saison où la plupart des palettes trouvent naturellement leur place. Superposez deux ou trois tons de votre palette – par exemple une maille, un blazer et une écharpe – et laissez les textures (daim, tweed, velours côtelé) apporter le relief que la couleur vive apporte aux autres saisons.
 
 ---
 
@@ -102,7 +102,7 @@ Vous n'avez pas besoin d'une nouvelle garde-robe à chaque saison. Une courte li
 7. **Un pantalon tailleur** dans un ton neutre coordonné à votre manteau
 8. **Une robe ou une jupe** qui fonctionne avec des sandales en juillet et avec des collants et des bottes en janvier
 
-Choisissez chaque pièce dans une nuance de votre palette et notez son nom exact ou son code couleur pour pouvoir la comparer facilement en boutique. Lorsque vous serez prête à aller plus loin, notre [guide de la garde-robe capsule de 30 pièces](/blog/capsule-wardrobe-color-season) vous montre comment la construire sur six mois.
+Choisissez chaque pièce dans une nuance de votre palette et notez son nom exact ou son code couleur pour pouvoir la comparer facilement en boutique. Lorsque vous souhaiterez aller plus loin, notre [guide de la garde-robe capsule de 30 pièces](/blog/capsule-wardrobe-color-season) vous montre comment la construire sur six mois.
 
 ---
 
@@ -143,7 +143,7 @@ Le plan de tenues écrit et la liste capsule sont gratuits. Les photos de résul
 Gardez la même palette et modifiez trois éléments : l'épaisseur du tissu, le nombre de superpositions et l'intensité de la teinte (claire ou profonde). L'hiver appelle vos nuances les plus profondes et riches sur le manteau. Le printemps et l'été demandent des versions plus claires et fraîches de cette même palette. L'automne fonctionne mieux avec vos teintes les plus chaudes ou les plus douces, superposées en deux ou trois tons.
 
 ### Ma saison colorimétrique change-t-elle avec la météo ?
-Non. Votre saison colorimétrique, comme Automne Doux ou Hiver Profond, repose sur la pigmentation naturelle de votre peau, de vos cheveux et de vos yeux ; elle reste donc identique toute l'année. Seuls les vêtements que vous choisissez évoluent avec la météo.
+Non. Votre saison colorimétrique, comme Automne doux ou Hiver profond, repose sur la pigmentation naturelle de votre peau, de vos cheveux et de vos yeux ; elle reste donc identique toute l'année. Seuls les vêtements que vous choisissez évoluent avec la météo.
 
 ### Un profil Hiver peut-il porter des couleurs claires en été ?
 Oui, à condition de choisir les teintes les plus claires au sein de votre propre palette, comme les tons glacés ou le blanc pur pour un type Hiver. Ce qui ne fonctionne pas, c'est d'emprunter une nuance pâle à une autre palette, car elle risquerait de ternir votre teint.
@@ -154,10 +154,10 @@ Une courte liste d'environ huit pièces polyvalentes suffit pour commencer : un 
 ### Existe-t-il un outil qui crée des tenues de saison à partir de mes couleurs ?
 Oui. Belle AI identifie votre saison colorimétrique à partir d'un selfie, compose quatre tenues (une par saison) avec vos meilleures couleurs, les affiche sur votre photo et ajoute une liste de garde-robe capsule. Le plan écrit et la liste sont gratuits, tout comme la première photo générée.
 
-## Articles similaires
+## Articles connexes
 
-- [Outil Tenues de saison](/seasonal-outfits) — Visualisez 4 tenues, une par saison, sur votre propre photo
-- [Comment créer une garde-robe capsule pour votre saison colorimétrique](/blog/capsule-wardrobe-color-season) — La version en 30 pièces, étape par étape
-- [Quelle est ma saison colorimétrique ?](/blog/what-color-season-am-i) — Trouvez d'abord votre saison
-- [Couleurs de tenue d'entretien d'embauche selon votre saison colorimétrique](/blog/job-interview-outfit-colors-color-season) — Mettez votre palette au service d'une journée importante
-- [Shopping en ligne selon sa saison colorimétrique](/blog/online-shopping-color-season) — Vérifiez les couleurs avant d'acheter
+- [Outil Tenues de saison](/seasonal-outfits) – Visualisez 4 tenues, une par saison, sur votre propre photo
+- [Comment créer une garde-robe capsule pour votre saison colorimétrique](/blog/capsule-wardrobe-color-season) – La version en 30 pièces, étape par étape
+- [Quelle est ma saison colorimétrique ?](/blog/what-color-season-am-i) – Trouvez d'abord votre saison
+- [Couleurs de tenue d'entretien d'embauche selon votre saison colorimétrique](/blog/job-interview-outfit-colors-color-season) – Mettez votre palette au service d'une journée importante
+- [Shopping en ligne selon sa saison colorimétrique](/blog/online-shopping-color-season) – Vérifiez les couleurs avant d'acheter

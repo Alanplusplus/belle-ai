@@ -1,10 +1,10 @@
 ---
 title: "Guía de labios para piel oliva: los mejores labiales para subtono oliva"
-seoTitle: "Mejores colores de labios para piel oliva — por qué el rojo clásico falla (+ qué sí funciona)"
+seoTitle: "Mejores colores de labios para piel oliva: por qué el rojo clásico falla (+ qué sí funciona)"
 description: "En piel oliva el rojo clásico apaga y los nude grisan. Tonos baya, malva, ladrillo y nude cálido que favorecen tu subtono."
 date: "2026-09-18"
 updated: "2026-11-12"
-tags: ["subtono oliva", "maquillaje", "color de labios", "consejos de belleza", "análisis de color personal"]
+tags: ["subtono oliva", "maquillaje", "color de labios", "consejos de belleza", "colorimetría personal"]
 image: "/images/blog/olive-skin-lip-color-guide.webp"
 ---
 
@@ -14,7 +14,7 @@ image: "/images/blog/olive-skin-lip-color-guide.webp"
 
 En las conversaciones sobre piel oliva, la base se lleva casi todo el protagonismo, pero la decepción de verdad suele estar en el labial.
 
-Puede que hayas probado un rojo que en una amiga cálida brilla — y en tus propios labios se vuelve naranja, turbio o hace que los dientes se vean amarillos. Un rosa frío puede quedar plano y gris junto a la piel. Un «nude universal» puede desaparecer o parecer corrector en la boca.
+Puede que hayas probado un rojo que en una amiga cálida brilla, y en tus propios labios se vuelve naranja, turbio o hace que los dientes se vean amarillos. Un rosa frío puede quedar plano y gris junto a la piel. Un «nude universal» puede desaparecer o parecer corrector en la boca.
 
 El subtono oliva lee el pigmento labial a través del modificador verde-gris. Los tonos equilibrados para cálido o frío «puro» chocan con ese matiz y se desplazan de formas que la carta de tonos nunca prometió. Esta guía recorre las familias que de verdad armonizan, los tonos que conviene saltar y cómo montar un guardarropa de cinco labiales para todo el año.
 
@@ -22,17 +22,17 @@ El subtono oliva lee el pigmento labial a través del modificador verde-gris. Lo
 
 ## Por qué los rojos clásicos fallan en piel oliva
 
-El labial rojo clásico — rojo azulado, rojo fuego, carmesí puro — suele formularse para subtonos fríos con base rosada. En piel oliva, ese rojo azulado choca con el matiz verde. En lugar de un rojo limpio y vibrante, a menudo obtienes un labio turbio o gris-violáceo.
+El labial rojo clásico, rojo azulado, rojo fuego, carmesí puro, suele formularse para subtonos fríos con base rosada. En piel oliva, ese rojo azulado choca con el matiz verde. En lugar de un rojo limpio y vibrante, a menudo obtienes un labio turbio o gris-violáceo.
 
-Los rojos cálidos tampoco son refugio seguro. Los naranja-rojo y tomate pueden verse bien en el tubo, pero en piel oliva — sobre todo oliva cálida — se ven apagados o demasiado naranjas. La calidez del labial amplifica el amarillo de la base de tu piel mientras el verde crea ese efecto de «casi, pero no».
+Los rojos cálidos tampoco son refugio seguro. Los naranja-rojo y tomate pueden verse bien en el tubo, pero en piel oliva, sobre todo oliva cálida, se ven apagados o demasiado naranjas. La calidez del labial amplifica el amarillo de la base de tu piel mientras el verde crea ese efecto de «casi, pero no».
 
-**La familia de rojos amiga de la oliva es el rojo ladrillo** — un rojo apagado, inclinado al marrón, con calidez suficiente para iluminar y profundidad para armonizar con el subtono verde. Piensa en terracota, óxido y baya-rojo cálido, no en carmesí puro u naranja-rojo.
+**La familia de rojos amiga de la oliva es el rojo ladrillo:** un rojo apagado, inclinado al marrón, con calidez suficiente para iluminar y profundidad para armonizar con el subtono verde. Piensa en terracota, óxido y baya-rojo cálido, no en carmesí puro u naranja-rojo.
 
 | Tipo de rojo | Lo que esperas | Lo que suele pasar en piel oliva |
 | --- | --- | --- |
 | Azul-rojo / carmesí | Rojo clásico de Hollywood | Turbio, gris-violáceo, ceniza |
 | Naranja-rojo / tomate | Rojo soleado | Apagado, muy naranja, dientes amarillos |
-| Ladrillo / terracota | Toque protagonista sutil | Armoniza — se lee como rojo de verdad en ti |
+| Ladrillo / terracota | Toque protagonista sutil | Armoniza; se lee como rojo de verdad en ti |
 
 ---
 
@@ -42,7 +42,7 @@ Estas cuatro familias cubren la mayor parte del día a día. Son el punto de par
 
 ### Baya
 
-Los tonos baya — frambuesa, arándano rojo, cereza oscura, mora — están entre los más favorecedores para piel oliva. Tienen profundidad azul-violeta sin la frialdad extrema que deja un labio gris.
+Los tonos baya, frambuesa, arándano rojo, cereza oscura, mora, están entre los más favorecedores para piel oliva. Tienen profundidad azul-violeta sin la frialdad extrema que deja un labio gris.
 
 **Tonos baya a probar:**
 
@@ -112,16 +112,16 @@ El coral divide opiniones en piel oliva. A algunas les queda espectacular; a otr
 ### Cuándo funciona el coral
 
 - **Oliva cálida con base dorada:** coral suave y apagado, equilibrio melocotón-rosa, puede verse fresco y veraniego.
-- **Oliva otoño suave:** coral-terracota apagado armoniza con coloración cálida y suave.
+- **Otoño suave (Soft Autumn):** el coral-terracota apagado armoniza con coloración cálida y suave.
 - **Profundidad media a bronceada:** suele ir mejor cuando hay contraste labio-piel.
 
-**Corales más seguros:** coral apagado, coral-terracota, rosa salmón — no coral naranja chillón.
+**Corales más seguros:** coral apagado, coral-terracota, rosa salmón, no coral naranja chillón.
 
 ### Cuándo evitar el coral
 
 - **Oliva fría:** el coral brillante suele verse naranja y apagado.
 - **Oliva clara:** el coral saturado puede dominar pieles oliva claras.
-- **Coral neón o muy naranja:** casi nunca — choca con la cualidad apagada natural de la oliva.
+- **Coral neón o muy naranja:** casi nunca, choca con la cualidad apagada natural de la oliva.
 
 **Prueba rápida:** en luz natural, acerca un coral-terracota apagado al rostro. Si la piel se ve más clara y cálida, el coral probablemente te va. Si te ves amarilla o gris, quédate en baya y malva.
 
@@ -138,12 +138,12 @@ El coral divide opiniones en piel oliva. A algunas les queda espectacular; a otr
 
 Ahorra dinero evitando estas trampas habituales:
 
-- **Azul-rojo o carmesí puro** — turbio o gris-violáceo
-- **Rosa chicle brillante** — ceniza y efecto «rayas»
-- **Coral neón y naranja intenso** — abrumador y amarillento
-- **Fucsia fría** — pelea con el verde y se desconecta de la piel
-- **Nude melocotón pálido** — desaparece o parece corrector
-- **Marrón demasiado gris** — labios apagados y sin vida
+- **Azul-rojo o carmesí puro:** turbio o gris-violáceo
+- **Rosa chicle brillante:** ceniza y efecto «rayas»
+- **Coral neón y naranja intenso:** abrumador y amarillento
+- **Fucsia fría:** pelea con el verde y se desconecta de la piel
+- **Nude melocotón pálido:** desaparece o parece corrector
+- **Marrón demasiado gris:** labios apagados y sin vida
 
 ---
 
@@ -165,7 +165,7 @@ Para trabajo, salidas casuales y color sin drama.
 
 ### 3. Tu rojo (ladrillo o terracota)
 
-El rojo de evento — el que en ti sí se ve rojo.
+El rojo de evento, el que en ti sí se ve rojo.
 
 *Busca:* rojo ladrillo, terracota, óxido
 
@@ -201,7 +201,7 @@ Profundidad con frescura sutil:
 
 ### Labios oliva neutra
 
-Sueles tener más flexibilidad — prueba familias cálidas y frías:
+Sueles tener más flexibilidad, prueba familias cálidas y frías:
 
 - Rosa polvo, palo de rosa, baya media, ladrillo suave, malva-marrón
 
@@ -217,35 +217,35 @@ Sueles tener más flexibilidad — prueba familias cálidas y frías:
 
 Con la familia correcta, pequeños cambios marcan la diferencia:
 
-- **Evita delineador grueso de alto contraste** — resalta el desajuste labio-piel.
-- **Presiona y reaplica** — el color puede moverse al fijarse; presionar estabiliza.
-- **Combina la familia del rubor** — labios baya con rubor rosa polvo, no rosa chicle.
-- **Prueba en labios, no en mano** — la interacción del pigmento es distinta.
-- **Prueba tintes en bayas** — a menudo se ven más naturales que mates muy densos.
+- **Evita delineador grueso de alto contraste:** resalta el desajuste labio-piel.
+- **Presiona y reaplica:** el color puede moverse al fijarse; presionar estabiliza.
+- **Combina la familia del rubor:** labios baya con rubor rosa polvo, no rosa chicle.
+- **Prueba en labios, no en mano:** la interacción del pigmento es distinta.
+- **Prueba tintes en bayas:** a menudo se ven más naturales que mates muy densos.
 
 ---
 
 ## Ideas clave
 
-- **Azul-rojos y naranja-rojos clásicos suelen fallar** — ladrillo, terracota y baya cálida son «rojos» más seguros.
+- **Azul-rojos y naranja-rojos clásicos suelen fallar:** ladrillo, terracota y baya cálida son «rojos» más seguros.
 - **Baya, malva, ladrillo y nude cálido son tus pilares.**
-- **El coral funciona sobre todo en oliva cálida apagada** — prueba en luz natural antes de comprar.
+- **El coral funciona sobre todo en oliva cálida apagada:** prueba en luz natural antes de comprar.
 - **Cinco labiales** (nude, baya, rojo, profundo, comodín) bastan.
 - **Tu subtipo oliva** decide el mejor matiz dentro de cada familia.
 
-Cuando conoces tu familia labial, comprar se vuelve mucho más fácil — y entiendes por fin por qué ese «rojo universal» nunca fue universal en ti.
+Cuando conoces tu familia labial, comprar se vuelve mucho más fácil, y entiendes por fin por qué ese «rojo universal» nunca fue universal en ti.
 
 ## Encuentra tus mejores colores de labios
 
-Si aún dudas entre baya cálida y ciruela fría, un análisis de color con IA puede sugerir un subtipo oliva probable y labios que armonicen con tu piel — no tonos genéricos para todos.
+Si aún dudas entre baya cálida y ciruela fría, una colorimetría con IA rápida puede sugerir un subtipo oliva probable y labios que armonicen con tu piel, no tonos genéricos para todos.
 
-[Prueba el análisis de color con IA gratis →](/try)
+[Prueba la colorimetría con IA gratis →](/try)
 
 60 segundos, vista previa gratis, sin registro. Recomendaciones personalizadas de maquillaje.
 
 ## Artículos relacionados
 
-- [Análisis de color: guía completa](/es/color-analysis) — Todo lo que necesitas para encontrar tus mejores colores
-- [Guía de subtono oliva](/es/blog/olive-undertone-guide) — Identificar y vestir piel oliva
-- [Guía de base para piel oliva](/es/blog/olive-skin-foundation-guide) — La base perfecta para subtono oliva
-- [Oliva vs subtono cálido](/es/blog/olive-vs-warm-undertone) — Por qué la piel oliva no es solo cálida o fría
+- [Colorimetría de 12 estaciones: la guía completa](/color-analysis) – Todo lo que necesitas para encontrar tus mejores colores
+- [Guía de subtono oliva](/blog/olive-undertone-guide) – Identificar y vestir piel oliva
+- [Guía de base para piel oliva](/blog/olive-skin-foundation-guide) – La base perfecta para subtono oliva
+- [Oliva vs subtono cálido](/blog/olive-vs-warm-undertone) – Por qué la piel oliva no es solo cálida o fría

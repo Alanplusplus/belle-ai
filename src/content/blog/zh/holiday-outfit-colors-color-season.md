@@ -114,7 +114,7 @@ faq:
 
 表格能告诉你该选什么颜色，却无法直接展示它们穿在你身上的样子。Belle AI 的[节日造型](/holiday-outfits)工具可以在你的自拍照上生成四个节日的专属造型：圣诞节、跨年夜、农历新年和情人节。每套造型都包含服装、发型和妆容方案，所有色调均根据你的肤色量身挑选。
 
-文字版造型方案完全免费。生成全套 4 张效果图仅需 1 credit，且你的第一张效果图免费。如果是面试或婚礼等非节日的特定场合，可以试试[场景妆容](/occasion-makeup)。和所有 AI 色彩工具一样，生成结果属于视觉参考，建议结合镜子里的实际效果进行比对。
+文字版造型方案完全免费。生成全套 4 张效果图仅需 1 积分，且你的第一张效果图免费。如果是面试或婚礼等非节日的特定场合，可以试试[场景妆容](/occasion-makeup)。和所有 AI 色彩工具一样，生成结果属于视觉参考，建议结合镜子里的实际效果进行比对。
 
 ---
 
@@ -145,8 +145,8 @@ faq:
 
 ## 相关文章
 
-- [节日造型工具](/holiday-outfits) — 在你自己的照片上预览四款节日造型
-- [暖底色最适合的颜色](/blog/best-colors-for-warm-undertones) — 完整的暖底色专属色卡
-- [冷底色最适合的颜色](/blog/best-colors-for-cool-undertones) — 完整的冷底色专属色卡
-- [我是暖皮还是冷皮？](/blog/how-to-determine-skin-undertone) — 先找到你的肤色底色
-- [适合你色彩季型的四季穿搭灵感](/blog/seasonal-outfit-ideas-color-season) — 一年四季都穿对属于你的颜色
+- [节日造型工具](/holiday-outfits)——在你自己的照片上预览四款节日造型
+- [暖底色最适合的颜色](/blog/best-colors-for-warm-undertones)——完整的暖底色专属色卡
+- [冷底色最适合的颜色](/blog/best-colors-for-cool-undertones)——完整的冷底色专属色卡
+- [我是暖皮还是冷皮？](/blog/how-to-determine-skin-undertone)——先找到你的肤色底色
+- [适合你色彩季型的四季穿搭灵感](/blog/seasonal-outfit-ideas-color-season)——一年四季都穿对属于你的颜色

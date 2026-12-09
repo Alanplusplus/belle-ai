@@ -3,13 +3,13 @@ title: "Looks por estación según tu estación de color: qué ponerte en invier
 seoTitle: "Looks por estación en tus colores: qué vestir todo el año"
 description: "Transforma tu estación de color en 4 looks por estación. Cómo adaptar tejidos, capas y tonos en invierno, primavera, verano y otoño sin salir de tu paleta."
 date: "2026-12-07"
-tags: ["looks por estación", "estación de color", "armario cápsula", "análisis de color personal", "guía de estilo"]
+tags: ["looks por estación", "estación de color", "armario cápsula", "colorimetría personal", "guía de estilo"]
 image: "/images/blog/seasonal-outfit-ideas-color-season.webp"
 faq:
   - q: "¿Cómo me visto para cada estación dentro de mi paleta de colores?"
     a: "Mantén fija tu paleta y cambia tres cosas: el grosor del tejido, el número de capas y lo claro u oscuro que sea el tono. El invierno pide tus tonos más profundos y ricos en el abrigo. La primavera y el verano piden versiones más claras y frescas de esa misma paleta. El otoño funciona mejor con tus tonos más cálidos o suaves, superpuestos en dos o tres matices."
   - q: "¿Cambia mi estación de color con el clima?"
-    a: "No. Tu estación de color, como Otoño Suave o Invierno Profundo, se basa en la coloración natural de tu piel, cabello y ojos, por lo que se mantiene igual todo el año. Solo la ropa que eliges cambia según el clima."
+    a: "No. Tu estación de color, como Otoño suave o Invierno profundo, se basa en la coloración natural de tu piel, cabello y ojos, por lo que se mantiene igual todo el año. Solo la ropa que eliges cambia según el clima."
   - q: "¿Puede una persona de estación Invierno llevar colores claros en verano?"
     a: "Sí, si eliges los tonos más claros dentro de tu propia paleta, como los tonos helados o el blanco puro para un tipo Invierno. Lo que no funciona es tomar prestado un tono pálido de otra paleta distinta, porque puede apagar tus rasgos."
   - q: "¿Qué debe incluir un armario cápsula para las cuatro estaciones?"
@@ -18,11 +18,11 @@ faq:
     a: "Sí. Belle AI identifica tu estación de color a partir de un selfie, crea cuatro conjuntos (uno por estación) con tus mejores colores, te muestra cómo te quedan y añade una lista de armario cápsula. El plan escrito y la lista son gratis, y la primera foto de resultado también es gratuita."
 ---
 
-## Dos tipos de «estación» — y por qué tu armario necesita ambos
+## Dos tipos de «estación» y por qué tu armario necesita ambos
 
-**Respuesta rápida:** Tu estación de color (Otoño Suave, Invierno Profundo, etc.) nunca cambia, pero la estación climática sí. Para vestirte en cada época del año con tus propios colores, mantén fija tu paleta y ajusta tres cosas: el grosor del tejido, las capas y la profundidad del tono. Usa tus tonos más oscuros y ricos en invierno, versiones más claras y frescas en primavera, los más ligeros y luminosos en verano, y tus tonos más cálidos y suaves en otoño, combinados en dos o tres matices.
+**Respuesta rápida:** Tu estación de color, como Otoño suave (Soft Autumn) o Invierno profundo (Deep Winter), nunca cambia, pero la estación climática sí. Para vestirte en cada época del año con tus propios colores, mantén fija tu paleta y ajusta tres cosas: el grosor del tejido, las capas y la profundidad del tono. Usa tus tonos más oscuros y ricos en invierno, versiones más claras y frescas en primavera, los más ligeros y luminosos en verano, y tus tonos más cálidos y suaves en otoño, combinados en dos o tres matices.
 
-La palabra «estación» cumple una doble función en el análisis de color, y ahí es donde la mayoría de la gente se bloquea. Si ya te has hecho un estudio de color, conoces tu **estación de color**: una etiqueta como Primavera Clara o Verano Frío que describe los tonos que favorecen a tu piel, cabello y ojos. Pero entonces llega diciembre, te plantas frente al armario y esa etiqueta no te dice qué ponerte en un enero helado o en un julio caluroso.
+La palabra «estación» cumple una doble función en la colorimetría, y ahí es donde la mayoría de la gente se bloquea. Si ya te has hecho tu colorimetría, conoces tu **estación de color**: una etiqueta como Primavera clara (Light Spring) o Verano frío (Cool Summer) que describe los tonos que favorecen a tu piel, cabello y ojos. Pero entonces llega diciembre, te plantas frente al armario y esa etiqueta no te dice qué ponerte en un enero helado o en un julio caluroso.
 
 Esa segunda duda tiene que ver con la **estación del calendario**, y es un problema distinto. Una paleta de colores te dice qué tonos llevar, pero no te dice si debes llevarlos en lana o en lino, en un abrigo o en un top de tirantes. Esta guía conecta ambos conceptos para que una sola paleta te acompañe durante los doce meses del año.
 
@@ -70,7 +70,7 @@ Con el calor, los colores oscuros y densos se sienten fuera de lugar y a menudo 
 
 ### Otoño: cálido, suave y a capas
 
-El otoño es el momento en que la mayoría de las paletas se sienten en su elemento. Superpón dos o tres tonos de tu paleta —por ejemplo, un jersey de punto, un blazer y un pañuelo— y deja que las texturas (ante, tweed, pana) hagan el trabajo que el color hace en otras estaciones.
+El otoño es el momento en que la mayoría de las paletas se sienten en su elemento. Superpón dos o tres tonos de tu paleta (por ejemplo, un jersey de punto, un blazer y un pañuelo) y deja que las texturas (ante, tweed, pana) hagan el trabajo que el color hace en otras estaciones.
 
 ---
 
@@ -80,10 +80,10 @@ Las fórmulas anteriores son universales, pero los tonos no. Así es como cambia
 
 | Familia de color | Abrigo de invierno | Vestido de verano |
 |---|---|---|
-| Tipos Primavera (Clara, Cálida, Brillante) | Camel, crema cálido, rojo coral suave, azul marino cálido | Melocotón, aguamarina cálido, coral claro, marfil |
-| Tipos Verano (Claro, Frío, Suave) | Azul marino suave, rosa empolvado, gris piedra, ciruela oscuro | Azul empolvado, lavanda suave, rosa palo, blanco frío |
-| Tipos Otoño (Suave, Cálido, Profundo) | Marrón chocolate, verde oliva, óxido, verde azulado oscuro | Terracota, verde salvia, mostaza, crema |
-| Tipos Invierno (Profundo, Frío, Brillante) | Negro, gris carbón, azul marino, rojo puro | Azul helado, blanco puro, fucsia, verde esmeralda |
+| Tipos Primavera (clara, cálida, brillante) | Camel, crema cálido, rojo coral suave, azul marino cálido | Melocotón, aguamarina cálido, coral claro, marfil |
+| Tipos Verano (claro, frío, suave) | Azul marino suave, rosa empolvado, gris piedra, ciruela oscuro | Azul empolvado, lavanda suave, rosa palo, blanco frío |
+| Tipos Otoño (suave, cálido, profundo) | Marrón chocolate, verde oliva, óxido, verde azulado oscuro | Terracota, verde salvia, mostaza, crema |
+| Tipos Invierno (profundo, frío, brillante) | Negro, gris carbón, azul marino, rojo puro | Azul helado, blanco puro, fucsia, verde esmeralda |
 
 Estos son puntos de partida, no reglas estrictas. Tu propio resultado será más específico, así que consulta las guías de las 12 estaciones: paletas de [primavera](/blog/spring-color-palettes-decoded), [verano](/blog/summer-color-palettes-decoded), [otoño](/blog/autumn-color-palettes-decoded) e [invierno](/blog/winter-color-palettes-decoded).
 
@@ -143,7 +143,7 @@ El plan de looks por escrito y la lista del armario cápsula son gratuitos. Las 
 Mantén fija tu paleta y cambia tres cosas: el grosor del tejido, el número de capas y lo claro u oscuro que sea el tono. El invierno pide tus tonos más profundos y ricos en el abrigo. La primavera y el verano piden versiones más claras y frescas de esa misma paleta. El otoño funciona mejor con tus tonos más cálidos o suaves, superpuestos en dos o tres matices.
 
 ### ¿Cambia mi estación de color con el clima?
-No. Tu estación de color, como Otoño Suave o Invierno Profundo, se basa en la coloración natural de tu piel, cabello y ojos, por lo que se mantiene igual todo el año. Solo la ropa que eliges cambia según el clima.
+No. Tu estación de color, como Otoño suave o Invierno profundo, se basa en la coloración natural de tu piel, cabello y ojos, por lo que se mantiene igual todo el año. Solo la ropa que eliges cambia según el clima.
 
 ### ¿Puede una persona de estación Invierno llevar colores claros en verano?
 Sí, si eliges los tonos más claros dentro de tu propia paleta, como los tonos helados o el blanco puro para un tipo Invierno. Lo que no funciona es tomar prestado un tono pálido de otra paleta distinta, porque puede apagar tus rasgos.
@@ -156,8 +156,8 @@ Sí. Belle AI identifica tu estación de color a partir de un selfie, crea cuatr
 
 ## Artículos relacionados
 
-- [Herramienta Looks por estación](/seasonal-outfits) — Mira cuatro conjuntos, uno por estación, sobre tu propia foto
-- [Cómo crear un armario cápsula para tu estación de color](/blog/capsule-wardrobe-color-season) — La versión de 30 prendas, paso a paso
-- [¿Qué estación de color soy?](/blog/what-color-season-am-i) — Descubre primero tu estación
-- [Colores para una entrevista de trabajo según tu estación de color](/blog/job-interview-outfit-colors-color-season) — Pon tu paleta a trabajar en un día importante
-- [Cómo comprar online según tu estación de color](/blog/online-shopping-color-season) — Comprueba los colores antes de comprar
+- [Herramienta Looks por estación](/seasonal-outfits) – Mira cuatro conjuntos, uno por estación, sobre tu propia foto
+- [Cómo crear un armario cápsula para tu estación de color](/blog/capsule-wardrobe-color-season) – La versión de 30 prendas, paso a paso
+- [¿Qué estación de color soy?](/blog/what-color-season-am-i) – Descubre primero tu estación
+- [Colores para una entrevista de trabajo según tu estación de color](/blog/job-interview-outfit-colors-color-season) – Pon tu paleta a trabajar en un día importante
+- [Cómo comprar online según tu estación de color](/blog/online-shopping-color-season) – Comprueba los colores antes de comprar

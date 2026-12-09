@@ -1,14 +1,14 @@
 ---
-title: "Análisis de Color Personal para Principiantes en Maquillaje: Una Guía Sin Agobios"
+title: "Colorimetría estacional para principiantes en maquillaje: una guía sin agobios"
 description: "¿Empiezas en maquillaje? Tu estación convierte un neceser caótico en cinco básicos en tonos que de verdad te favorecen."
 date: "2026-11-03"
-tags: ["maquillaje para principiantes", "análisis de color personal", "estación de color", "maquillaje", "belleza"]
+tags: ["maquillaje para principiantes", "colorimetría personal", "estación de color", "maquillaje", "belleza"]
 image: "/images/blog/color-analysis-makeup-beginners.webp"
 ---
 
 ## Cuando tu cajón de maquillaje no encaja contigo
 
-Es fácil acumular decenas de productos — labiales, coloretes, paletas y una base «para todo el mundo» — mientras solo usas unos pocos cada día.
+Es fácil acumular decenas de productos, labiales, coloretes, paletas y una base «para todo el mundo», mientras solo usas unos pocos cada día.
 
 El resto suele comprarse en momentos de optimismo: rebajas, tutoriales, recomendaciones. Muchos no son malos productos; simplemente no van con *tu* color. Pruebas uno, te miras al espejo y algo no cuadra, pero sin explicación, así que culpas a la técnica y compras más.
 
@@ -19,7 +19,7 @@ Si estás empezando en el maquillaje y todo te abruma, esta guía es para ti.
 **Lo que aprenderás:**
 
 - Por qué el maquillaje abruma tanto al principio (y por qué no es culpa tuya)
-- Los únicos tres conceptos de color que necesita una principiante
+- Los únicos tres conceptos de color que necesitas si empiezas
 - Un kit básico de 5 productos adaptado a tu estación
 - Una rutina sencilla de 10 minutos
 - Los errores de principiante que más dinero hacen perder
@@ -32,19 +32,19 @@ Entra en cualquier tienda de belleza y verás cientos de tonos de base, miles de
 
 La mayoría de los consejos para principiantes lo empeoran. «¡Experimenta!» suena precioso si tienes tiempo y dinero ilimitados. Para todos los demás significa ensayo y error a quince o cuarenta euros por intento.
 
-Lo que una principiante necesita no son más opciones, sino **menos opciones, mejor dirigidas**. Eso es exactamente lo que te da el análisis de color: una forma de descartar la mayor parte del estante antes de coger nada.
+Lo que necesitas al empezar no son más opciones, sino **menos opciones, mejor dirigidas**. Eso es exactamente lo que te da la colorimetría: una forma de descartar la mayor parte del estante antes de coger nada.
 
 ---
 
-## Los 3 conceptos de color que toda principiante necesita
+## Los 3 conceptos de color que necesitas al empezar
 
-El análisis de color suena técnico, pero para el maquillaje solo necesitas tres ideas. Todo lo demás es detalle que puedes aprender más adelante.
+La colorimetría suena técnica, pero para el maquillaje solo necesitas tres ideas. Todo lo demás es detalle que puedes aprender más adelante.
 
 ### 1. Subtono: cálido, frío o neutro
 
 Tu subtono es el matiz sutil que hay bajo el color superficial de tu piel. Los subtonos **cálidos** tienden a lo dorado, melocotón o amarillento. Los subtonos **fríos** tienden a lo rosado, sonrosado o azulado. Los subtonos **neutros** son un equilibrio de ambos.
 
-Este es el factor más importante para el maquillaje. Una base que coincide con tu profundidad pero no con tu subtono se verá gris, naranja o ceniza por mucho que la difumines. Si no estás segura del tuyo, nuestra guía [¿Tengo tono cálido o frío? La guía definitiva del subtono (2026)](/es/blog/how-to-determine-skin-undertone) repasa comprobaciones sencillas que puedes hacer en casa.
+Este es el factor más importante para el maquillaje. Una base que coincide con tu profundidad pero no con tu subtono se verá gris, naranja o ceniza por mucho que la difumines. Si no tienes claro el tuyo, nuestra guía [¿Tengo tono cálido o frío? La guía definitiva del subtono (2026)](/blog/how-to-determine-skin-undertone) repasa comprobaciones sencillas que puedes hacer en casa.
 
 ### 2. Profundidad: clara, media o profunda
 
@@ -72,10 +72,10 @@ Esta es la chuleta para empezar el primer día. Busca la familia más cercana a 
 Unas notas para que esto no se convierta en un reglamento:
 
 - Los **subtonos neutros** pueden tomar prestado de la familia vecina. Si estás entre Verano y Otoño, por ejemplo, los beige rosados suaves y las terracotas apagadas suelen funcionar bien.
-- Las **estaciones suaves** (Verano Suave, Otoño Suave) lucen mejor con fórmulas difuminables: rubor en crema, eyeliner esfumado, labial satinado.
-- Las **estaciones brillantes** (Primavera Brillante, Invierno Brillante) aguantan una definición nítida: un contorno de labios limpio, un rubor intenso, un eyeliner gráfico.
+- Las **estaciones suaves**, Verano suave (Soft Summer) y Otoño suave (Soft Autumn), lucen mejor con fórmulas difuminables: rubor en crema, eyeliner esfumado, labial satinado.
+- Las **estaciones brillantes**, Primavera brillante (Bright Spring) e Invierno brillante (Bright Winter), aguantan una definición nítida: un contorno de labios limpio, un rubor intenso, un eyeliner gráfico.
 
-Si quieres la versión completa de las 12 estaciones, nuestra [tabla completa de colores de maquillaje por estación](/es/blog/best-makeup-colors-color-season) cubre cada subestación en detalle.
+Si quieres la versión completa de las 12 estaciones, nuestra [tabla completa de colores de maquillaje por estación](/blog/best-makeup-colors-color-season) cubre cada subestación en detalle.
 
 ---
 
@@ -87,7 +87,7 @@ Aquí es donde el sistema da sus frutos. En lugar de comprar una colección ente
 
 Elige primero por subtono y después por profundidad. Prueba tres tonos en una franja a lo largo de la mandíbula y compruébalos con luz natural. El adecuado desaparece en tu cuello; el equivocado deja una línea visible. Para empezar, una crema con color ligera perdona más que una base de cobertura total. Si quieres algo de contexto sobre cómo se formulan los productos de base, [la descripción de Wikipedia sobre los cosméticos de base](https://en.wikipedia.org/wiki/Foundation_(cosmetics)) es una introducción sorprendentemente clara.
 
-Las bases son donde más se notan los errores de subtono, así que si la tuya nunca termina de encajar, lee nuestro [análisis a fondo sobre por qué tu base nunca encaja](/es/blog/foundation-undertone-guide).
+Las bases son donde más se notan los errores de subtono, así que si la tuya nunca termina de encajar, lee nuestro [análisis a fondo sobre por qué tu base nunca encaja](/blog/foundation-undertone-guide).
 
 ### 2. Rubor en crema
 
@@ -95,7 +95,7 @@ Si compras un solo producto para transformar tu rostro, que sea un rubor de la f
 
 ### 3. Un labial de firma
 
-Elige un tono de labios para el día a día de la fila de tu tabla y llévalo hasta que te sientas segura. Un bálsamo con color o un labial satinado en un tono «mis labios, pero mejor» es la opción más segura. Cuando eso te resulte natural, podrás pasar a colores más atrevidos.
+Elige un tono de labios para el día a día de la fila de tu tabla y llévalo hasta que te sientas cómodo con él. Un bálsamo con color o un labial satinado en un tono «mis labios, pero mejor» es la opción más segura. Cuando eso te resulte natural, podrás pasar a colores más atrevidos.
 
 ### 4. Un color de ojos
 
@@ -126,14 +126,14 @@ No hace falta hacer todos los pasos todos los días. Muchos días, solo rubor, c
 
 ## 6 errores de principiante que más dinero malgastan
 
-Son las trampas más comunes para principiantes — y cómo evitarlas.
+Son las trampas más comunes para principiantes, y cómo evitarlas.
 
 - **Comprar por el muestrario en el dorso de la mano.** La piel de la mano suele tener un subtono distinto al de la cara. Prueba en la mandíbula o en la mejilla.
 - **Elegir la base que coincide con el cuello bajo la luz de la tienda.** Compruébala con luz del día antes de irte o pide muestras.
 - **Copiar un tutorial al pie de la letra.** Una modelo de otra estación llevará un color de forma distinta a ti. Usa la técnica, no los tonos.
-- **Elegir los colores que «te encantan» en la paleta.** Un tono puede ser precioso y aun así hacerte parecer cansada. Fíate de cómo se ve en ti, no en la paleta.
+- **Elegir los colores que «te encantan» en la paleta.** Un tono puede ser precioso y aun así hacerte ver apagado. Fíate de cómo se ve en ti, no en la paleta.
 - **Comprar una paleta entera por un solo tono.** Si solo te gustan dos colores de una paleta, compra esos dos por separado.
-- **Saltarte el rubor.** El producto más transformador y más olvidado para las principiantes.
+- **Saltarte el rubor.** El producto más transformador y más olvidado para quien empieza.
 
 ---
 
@@ -143,7 +143,7 @@ La parte más difícil de este sistema es el primer paso: conocer tu estación. 
 
 Aquí es donde las herramientas de IA se han vuelto realmente útiles. Sube un selfi sin maquillaje con luz natural y una buena herramienta de análisis lee tu subtono, profundidad y croma, y los traduce en tonos de maquillaje. Herramientas gratuitas como [aicoloranalysis.io](/makeup-analysis) pueden sugerir familias de base, labial y rubor antes de comprar. No sustituyen la prueba del espejo, pero ayudan a evitar desajustes evidentes.
 
-Si quieres una introducción más amplia y sin jerga a todo esto, hay una [guía de análisis de color para principiantes](/es/color-analysis-for/beginners) que explica lo básico paso a paso.
+Si quieres una introducción más amplia y sin jerga a todo esto, hay una [guía de colorimetría para principiantes](/color-analysis-for/beginners) que explica lo básico paso a paso.
 
 ---
 
@@ -161,9 +161,9 @@ El maquillaje debería ser divertido, no un examen que se pueda suspender. Cuand
 
 ## Artículos relacionados
 
-- [Los Mejores Colores de Maquillaje para Cada Estación de Color: Guía Completa con Tabla](/es/blog/best-makeup-colors-color-season) — La tabla completa de las 12 estaciones para base, labios, ojos y rubor
-- [Por qué tu base nunca encaja: una inmersión profunda en el subtono](/es/blog/foundation-undertone-guide) — Corrige los errores de subtono en tu base
-- [¿Tengo tono cálido o frío? La guía definitiva del subtono (2026)](/es/blog/how-to-determine-skin-undertone) — Pruebas sencillas en casa para cálido, frío o neutro
-- [Cómo encontrar el lápiz labial rojo perfecto para tu tono de piel (Guía 2026)](/es/blog/perfect-red-lipstick-skin-tone) — Pasa de los labios nude a tu rojo de firma
-- [Análisis de color para principiantes](/es/color-analysis-for/beginners) — Una guía de inicio sin jerga
-- [Análisis de color: Guía completa](/es/color-analysis) — Todo lo que necesitas saber para encontrar tus mejores colores
+- [Los mejores colores de maquillaje para cada estación de color: guía completa con tabla](/blog/best-makeup-colors-color-season) – La tabla completa de las 12 estaciones para base, labios, ojos y rubor
+- [Por qué tu base nunca encaja: una inmersión profunda en el subtono](/blog/foundation-undertone-guide) – Corrige los errores de subtono en tu base
+- [¿Tengo tono cálido o frío? La guía definitiva del subtono (2026)](/blog/how-to-determine-skin-undertone) – Pruebas sencillas en casa para cálido, frío o neutro
+- [Cómo encontrar el lápiz labial rojo perfecto para tu tono de piel (Guía 2026)](/blog/perfect-red-lipstick-skin-tone) – Pasa de los labios nude a tu rojo de firma
+- [Análisis de color para principiantes](/color-analysis-for/beginners) – Una guía de inicio sin jerga
+- [Colorimetría de 12 estaciones: la guía completa](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores

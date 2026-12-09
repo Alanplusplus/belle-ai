@@ -10,15 +10,15 @@ image: "/images/blog/sunglasses-face-shape-skin-tone.webp"
 
 So ziemlich jeder Sonnenbrillen-Guide im Internet sagt dasselbe: Wähle die Rahmenform passend zu deiner Gesichtsform. Rundes Gesicht? Nimm eckige Fassungen. Eckiger Kiefer? Probier runde Formen.
 
-Dieser Rat ist nicht falsch — er ist nur unvollständig.
+Dieser Rat ist nicht falsch, er ist nur unvollständig.
 
 Oft stimmt die Rahmenform, und trotzdem wirkt alles komisch: Die Form passt zur Knochenstruktur, aber die Rahmenfarbe lässt die Haut fahl, blass oder müde wirken.
 
 **Die fehlende Zutat? Dein Hautunterton und dein Farbtyp.**
 
-Sonnenbrillen sitzen am sichtbarsten Punkt deines Körpers — genau in der Mitte deines Gesichts. Die Rahmenfarbe interagiert ständig mit deiner Haut. Ein warmer Schildpattrahmen auf kühlem Hautton erzeugt einen subtilen, aber echten Konflikt. Kühle schwarze Fassungen auf einem warmen Gesicht können die Ausstrahlung regelrecht absaugen.
+Sonnenbrillen sitzen am sichtbarsten Punkt deines Körpers: genau in der Mitte deines Gesichts. Die Rahmenfarbe interagiert ständig mit deiner Haut. Ein warmer Schildpattrahmen auf kühlem Hautton erzeugt einen subtilen, aber echten Konflikt. Kühle schwarze Fassungen auf einem warmen Gesicht können die Ausstrahlung regelrecht absaugen.
 
-In diesem Guide führe ich dich durch beide Seiten: **Rahmenform für dein Gesicht** und **Rahmenfarbe für deinen Farbtyp**. Am Ende wirst du genau wissen, worauf du achten — und was du meiden solltest — wenn du das nächste Mal vor dem Sonnenbrillenregal stehst.
+In diesem Guide führe ich dich durch beide Seiten: **Rahmenform für dein Gesicht** und **Rahmenfarbe für deinen Farbtyp**. Am Ende wirst du genau wissen, worauf du achten und was du meiden solltest, wenn du das nächste Mal vor dem Sonnenbrillenregal stehst.
 
 ---
 
@@ -32,17 +32,17 @@ Bevor wir über Fassungen sprechen, musst du deine Gesichtsform kennen. So geht 
 
 ### Die 6 Hauptgesichtsformen
 
-**Oval** — Die Stirn ist etwas breiter als der Kiefer, mit sanften Kurven. Gilt als die ausgewogenste Gesichtsform.
+**Oval**: Die Stirn ist etwas breiter als der Kiefer, mit sanften Kurven. Gilt als die ausgewogenste Gesichtsform.
 
-**Rund** — Ähnliche Breite und Länge, mit weichen Kurven und rundem Kiefer. Volle Wangen sind typisch.
+**Rund**: Ähnliche Breite und Länge, mit weichen Kurven und rundem Kiefer. Volle Wangen sind typisch.
 
-**Eckig (Quadratisch)** — Starke, eckige Kieferlinie mit einer Stirn von ähnlicher Breite. Das Gesicht hat definierte Ecken.
+**Eckig (Quadratisch)**: Starke, eckige Kieferlinie mit einer Stirn von ähnlicher Breite. Das Gesicht hat definierte Ecken.
 
-**Herzförmig** — Breite Stirn und Wangenknochen, die zu einem schmalen, manchmal spitzen Kinn hin zulaufen.
+**Herzförmig**: Breite Stirn und Wangenknochen, die zu einem schmalen, manchmal spitzen Kinn hin zulaufen.
 
-**Länglich (Rechteckig)** — Länger als breit, mit einer relativ geraden Wangenlinie und gestreckten Proportionen.
+**Länglich (Rechteckig)**: Länger als breit, mit einer relativ geraden Wangenlinie und gestreckten Proportionen.
 
-**Diamant** — Schmale Stirn und schmaler Kiefer mit breiten, prominenten Wangenknochen. Seltener, aber sehr markant.
+**Diamant**: Schmale Stirn und schmaler Kiefer mit breiten, prominenten Wangenknochen. Seltener, aber sehr markant.
 
 > **Abkürzung:** Wenn du schon einmal ein KI-gestütztes Gesichtsanalyse-Tool verwendet hast, kennst du deine Form bereits. Tools wie [aicoloranalysis.io/face-shape-analysis](/face-shape-analysis) können anhand eines einzigen Fotos in Sekunden eine wahrscheinliche Gesichtsform vorschlagen.
 
@@ -50,7 +50,7 @@ Bevor wir über Fassungen sprechen, musst du deine Gesichtsform kennen. So geht 
 
 ## Schritt 2: Rahmenformen zu deiner Gesichtsform zuordnen
 
-Das Grundprinzip ist **Balance durch Kontrast** — deine Fassung soll die natürliche Gesichtsgeometrie ausgleichen, nicht verstärken.
+Das Grundprinzip ist **Balance durch Kontrast**: deine Fassung soll die natürliche Gesichtsgeometrie ausgleichen, nicht verstärken.
 
 ### Ovales Gesicht → Fast alles funktioniert
 
@@ -65,7 +65,7 @@ Glückwunsch! Ovale Gesichter haben ausgewogene Proportionen, daher schmeicheln 
 Das Ziel: Struktur und Länge zu deinen weichen Gesichtszügen hinzufügen.
 
 - **Beste Wahl:** Rechteckige Fassungen, Wayfarer, eckige Cat-Eye, Browline
-- **Vermeiden:** Perfekt runde Fassungen, kleine runde Gläser — sie spiegeln deine Gesichtsform und lassen es runder wirken
+- **Vermeiden:** Perfekt runde Fassungen, kleine runde Gläser: sie spiegeln deine Gesichtsform und lassen es runder wirken
 - **Tipp:** Fassungen mit leichtem Aufwärtsschwung an den äußeren Ecken erzeugen einen visuellen „Lifting"-Effekt
 
 ### Eckiges Gesicht → Weichere, rundere Formen
@@ -74,7 +74,7 @@ Du willst die markanten Winkel ergänzen, nicht mit ihnen konkurrieren.
 
 - **Beste Wahl:** Runde Fassungen, ovale Fassungen, Aviator, randlos, Schmetterlingsform
 - **Vermeiden:** Kastige Rechteckfassungen, scharfkantige geometrische Styles
-- **Tipp:** Große runde Fassungen sehen auf eckigen Gesichtern besonders beeindruckend aus — durch den dramatischen Kontrast
+- **Tipp:** Große runde Fassungen sehen auf eckigen Gesichtern besonders beeindruckend aus: durch den dramatischen Kontrast
 
 ### Herzförmiges Gesicht → Fassungen mit Gewicht unten oder ausbalanciert
 
@@ -89,7 +89,7 @@ Das Ziel: Die breite Stirn mit Fassungen ausbalancieren, die unten Breite hinzuf
 Du willst Breite hinzufügen und die Gesichtslänge optisch unterbrechen.
 
 - **Beste Wahl:** Oversize-Fassungen, breite Rechtecke, runde Fassungen mit dickem Rand, Wraparound
-- **Vermeiden:** Kleine, schmale Fassungen — sie lassen ein langes Gesicht noch länger wirken
+- **Vermeiden:** Kleine, schmale Fassungen: sie lassen ein langes Gesicht noch länger wirken
 - **Tipp:** Fassungen mit dekorativen Bügeln fügen horizontales Interesse hinzu
 
 ### Diamantförmiges Gesicht → Wangenknochen betonen
@@ -102,18 +102,18 @@ Deine Wangenknochen sind dein Star-Feature. Wähle Fassungen, die sie ergänzen,
 
 ---
 
-## Schritt 3: Was alle vergessen — Rahmenfarbe und Hautton
+## Schritt 3: Was alle vergessen: Rahmenfarbe und Hautton
 
-Hier hören die meisten Guides auf — und hier macht der Unterton den größten Unterschied.
+Hier hören die meisten Guides auf, und hier macht der Unterton den größten Unterschied.
 
-Dein Hautunterton fällt in eine von drei Kategorien, und jede hat Rahmenfarben, die ihn zum Strahlen bringen — und Farben, die ihn müde wirken lassen.
+Dein Hautunterton fällt in eine von drei Kategorien, und jede hat Rahmenfarben, die ihn zum Strahlen bringen, sowie Farben, die ihn müde wirken lassen.
 
 ### Warme Untertöne
 
 **Anzeichen für warmen Unterton:** Goldschmuck sieht besser aus als Silber. Deine Venen erscheinen grünlich. Du wirst leicht braun und deine Haut hat goldene, pfirsichfarbene oder olivfarbene Wärme.
 
 **Beste Rahmenfarben:**
-- Schildpatt (der warme Klassiker — Honig-, Bernstein- und Brauntöne)
+- Schildpatt (der warme Klassiker: Honig-, Bernstein- und Brauntöne)
 - Warmes Braun und Karamell
 - Gold oder Roségold Metall
 - Olive und Khakigrün
@@ -158,45 +158,45 @@ Dein Hautunterton fällt in eine von drei Kategorien, und jede hat Rahmenfarben,
 - Zweifarbige Metallfassungen
 
 **Rahmenfarben zum Vermeiden:**
-- Nichts ist komplett tabu — aber vermeide extrem gesättigte warme ODER kühle Fassungen. Deine Stärke ist die Balance.
+- Nichts ist komplett tabu, aber vermeide extrem gesättigte warme ODER kühle Fassungen. Deine Stärke ist die Balance.
 
 ---
 
 ## Schritt 4: Präzisere Auswahl mit deinem Farbtyp
 
-Wenn du deinen spezifischen Farbtyp kennst (das vollständige System hat 12 Untertypen), kannst du deine Fassungswahl noch feiner abstimmen.
+Wenn du deinen spezifischen Farbtyp kennst (das vollständige System hat 12 Sub-Saisons), kannst du deine Fassungswahl noch feiner abstimmen.
 
 ### Frühlingstypen (warm + hell/leuchtend)
 
-**Heller Frühling:** Zarte warme Neutraltöne — helles Schildpatt, Champagnergold, warmes Nude, helle Korallenfassungen.
+**Heller Frühling:** Zarte warme Neutraltöne wie helles Schildpatt, Champagnergold, warmes Nude, helle Korallenfassungen.
 
-**Wahrer Frühling:** Lebendige Warmtöne — klassisches Schildpatt, leuchtendes Gold, warmer Pfirsich, Karamellbraun.
+**Wahrer Frühling:** Lebendige Warmtöne wie klassisches Schildpatt, leuchtendes Gold, warmer Pfirsich, Karamellbraun.
 
-**Leuchtender Frühling:** Hoher Kontrast mit Wärme — dunkles Schildpatt mit Gold, klare leuchtende Fassungen, warme Metalltöne.
+**Leuchtender Frühling:** Hoher Kontrast mit Wärme, etwa dunkles Schildpatt mit Gold, klare leuchtende Fassungen, warme Metalltöne.
 
 ### Sommertypen (kühl + sanft/hell)
 
-**Heller Sommer:** Sanfte Kühltöne — helles Silber, Lavendel, sanftes Grau, Rosé-getönte Fassungen, kühles Nude.
+**Heller Sommer:** Sanfte Kühltöne wie helles Silber, Lavendel, sanftes Grau, Rosé-getönte Fassungen, kühles Nude.
 
-**Wahrer Sommer:** Mittlere Kühltöne — Silber, Blaugrau, Rosé, sanftes Pflaume, staubiges Blau.
+**Wahrer Sommer:** Mittlere Kühltöne wie Silber, Blaugrau, Rosé, sanftes Pflaume, staubiges Blau.
 
-**Sanfter Sommer:** Gedämpfte Kühltöne — mattes Grau, Altrosa, Taupe (kühl), sanftes Anthrazit.
+**Sanfter Sommer:** Gedämpfte Kühltöne wie mattes Grau, Altrosa, Taupe (kühl), sanftes Anthrazit.
 
 ### Herbsttypen (warm + tief/gedämpft)
 
-**Sanfter Herbst:** Gedämpfte Warmtöne — warmes Taupe, Olivgrün, gedämpftes Schildpatt, gebürstetes Gold.
+**Sanfter Herbst:** Gedämpfte Warmtöne wie warmes Taupe, Olivgrün, gedämpftes Schildpatt, gebürstetes Gold.
 
-**Wahrer Herbst:** Reiche Warmtöne — tiefes Schildpatt, brüniertes Gold, Rostbraun, Waldgrün.
+**Wahrer Herbst:** Reiche Warmtöne wie tiefes Schildpatt, brüniertes Gold, Rostbraun, Waldgrün.
 
-**Tiefer Herbst:** Dunkle Warmtöne — Dunkelbraun, Bronze, Olivschwarz, dunkles Schildpatt, antikes Gold.
+**Tiefer Herbst:** Dunkle Warmtöne wie Dunkelbraun, Bronze, Olivschwarz, dunkles Schildpatt, antikes Gold.
 
 ### Wintertypen (kühl + tief/leuchtend)
 
-**Leuchtender Winter:** Hoher Kontrast Kühltöne — scharfes Schwarz, leuchtendes Silber, juwelentonige Fassungen (Smaragd, Saphir), Weiß.
+**Leuchtender Winter:** Hoher Kontrast Kühltöne wie scharfes Schwarz, leuchtendes Silber, juwelentonige Fassungen (Smaragd, Saphir), Weiß.
 
-**Wahrer Winter:** Reine Kühltöne — Tiefschwarz, Eissilber, echtes Rot, Marine, kühle Beerentöne.
+**Wahrer Winter:** Reine Kühltöne wie Tiefschwarz, Eissilber, echtes Rot, Marine, kühle Beerentöne.
 
-**Tiefer Winter:** Dunkle Kühltöne — mattes Schwarz, tiefes Anthrazit, tiefes Bordeaux, Gunmetal, dunkles Marine.
+**Tiefer Winter:** Dunkle Kühltöne wie mattes Schwarz, tiefes Anthrazit, tiefes Bordeaux, Gunmetal, dunkles Marine.
 
 ---
 
@@ -212,13 +212,13 @@ Wenn du deinen spezifischen Farbtyp kennst (das vollständige System hat 12 Unte
 
 Deine Sonnenbrille sollte ungefähr so breit sein wie dein Gesicht. Der obere Rand der Fassung sollte deiner Brauenlinie folgen.
 
-**Lösung:** Beim Anprobieren prüfen, ob deine Augen ungefähr in der Mitte jedes Glases sitzen — horizontal und vertikal.
+**Lösung:** Beim Anprobieren prüfen, ob deine Augen ungefähr in der Mitte jedes Glases sitzen: horizontal und vertikal.
 
 ### Fehler 3: Standardmäßig Schwarz wählen
 
 Schwarze Fassungen sind sicher, aber nicht universell schmeichelhaft. Bei warmen Untertönen mit niedrigem Kontrast (Heller Frühling, Sanfter Herbst) können schwarze Fassungen hart und erdrückend wirken.
 
-**Lösung:** Wenn Schwarz zu hart wirkt, probiere Dunkelbraun, dunkles Schildpatt oder Anthrazit.
+**Lösung:** Wenn Schwarz zu hart wirkt, probiere Dunkelbraun, dunkles Schildpatt oder Anthrazit. Du erreichst denselben „dunkle Fassung“-Effekt ohne den Temperatur-Mismatch.
 
 ### Fehler 4: Glasfarbe vergessen
 
@@ -228,7 +228,7 @@ Die Glastönung zählt auch. Braune und bernsteinfarbene Gläser ergänzen warme
 
 ### Fehler 5: Haarfarbe nicht berücksichtigen
 
-Deine Haare rahmen dein Gesicht genauso wie die Sonnenbrille. Sie müssen zusammenarbeiten.
+Deine Haare rahmen dein Gesicht genauso wie die Sonnenbrille. Beides muss zusammenpassen.
 
 **Lösung:** Bei warmer Haarfarbe (Goldblond, Auburn, Warmbraun) zu warmen Fassungen greifen. Kühle Haarfarben (Aschblond, Schwarz, Kühlbraun) passen besser zu kühlen Fassungen.
 
@@ -251,9 +251,9 @@ Deine Haare rahmen dein Gesicht genauso wie die Sonnenbrille. Sie müssen zusamm
 
 Du musst nicht mehr alles nur durch Ausprobieren klären.
 
-KI-Gesichtsanalyse-Tools schlagen in Sekunden aus einem Foto eine wahrscheinliche Gesichtsform und Rahmentypen vor. Manche analysieren zusätzlich Hautton und Farbtyp für Rahmenfarben — z. B. „oval mit leicht hohen Wangenknochen“ plus passende Stile zum Unterton.
+KI-Gesichtsanalyse-Tools schlagen in Sekunden aus einem Foto eine wahrscheinliche Gesichtsform und Rahmentypen vor. Manche analysieren zusätzlich Hautton und Farbtyp für Rahmenfarben: z. B. „oval mit leicht hohen Wangenknochen“ plus passende Stile zum Unterton.
 
-Kostenlose Tools wie [aicoloranalysis.io](/glasses-analysis) kombinieren Gesichtsformerkennung mit Farbanalyse, um dir eine umfassende Brillenempfehlung zu geben — Form und Farbe in einer Analyse.
+Kostenlose Tools wie [aicoloranalysis.io](/glasses-analysis) kombinieren Gesichtsformerkennung mit Farbanalyse, um dir eine umfassende Brillenempfehlung zu geben: Form und Farbe in einer Analyse.
 
 Die Technologie ist noch nicht perfekt. Du solltest Fassungen immer noch persönlich anprobieren. Aber einen Ausgangspunkt zu haben, ist besser als ziellos fünfzig Paare durchzuprobieren.
 
@@ -261,18 +261,18 @@ Die Technologie ist noch nicht perfekt. Du solltest Fassungen immer noch persön
 
 ## Die wichtigsten Punkte
 
-- **Gesichtsform bestimmt Rahmenform** — nutze Kontrast und Balance als Leitprinzipien
-- **Hautunterton bestimmt Rahmenfarbe** — warme Haut liebt Schildpatt und Gold; kühle Haut liebt Schwarz und Silber
-- **Dein Farbtyp bringt Präzision** — dein Untertyp hilft dir, den exakten Braunton oder die ideale Metallausführung zu wählen
-- **Wähle nicht automatisch Schwarz** — es ist nicht immer die beste Option, besonders bei warmen und hellen Hauttypen
-- **Glastönung zählt auch** — passe sie an deine Unterton-Familie an
-- **Technologie hilft** — KI-Gesichts- und Farbanalyse-Tools geben dir einen Ausgangspunkt
+- **Gesichtsform bestimmt Rahmenform**: nutze Kontrast und Balance als Leitprinzipien
+- **Hautunterton bestimmt Rahmenfarbe**: warme Haut liebt Schildpatt und Gold; kühle Haut liebt Schwarz und Silber
+- **Dein Farbtyp bringt Präzision**: wenn du deine konkrete Sub-Saison kennst, hilft dir das beim exakten Braunton oder der idealen Metallausführung
+- **Wähle nicht automatisch Schwarz**: es ist nicht immer die beste Option, besonders bei warmen und hellen Hauttypen
+- **Glastönung zählt auch**: passe sie an deine Unterton-Familie an
+- **Technologie hilft**: KI-Gesichts- und Farbanalyse-Tools geben dir einen Ausgangspunkt
 
-Die perfekte Sonnenbrille zu finden, heißt nicht einem Trend zu folgen oder irgendeine aus dem Regal zu nehmen. Es geht darum, zwei Dinge zu verstehen: die Geometrie deines Gesichts und die Temperatur deiner Haut. Stimmst du beides aufeinander ab, sieht deine Sonnenbrille nicht nur gut aus — sie wirkt wie maßgefertigt.
+Die perfekte Sonnenbrille zu finden, heißt nicht einem Trend zu folgen oder irgendeine aus dem Regal zu nehmen. Es geht darum, zwei Dinge zu verstehen: die Geometrie deines Gesichts und die Temperatur deiner Haut. Stimmst du beides aufeinander ab, sieht deine Sonnenbrille nicht nur gut aus, sondern wirkt wie maßgefertigt.
 
 ## Verwandte Artikel
 
-- [So wählst du Brillen, die zu deiner Gesichtsform UND deinem Farbtyp passen](/de/blog/glasses-face-shape-color-season) — Der Guide für Korrektionsbrillen
-- [Die besten Ohrring-Stile für jede Gesichtsform — Ein visueller Guide](/de/blog/best-earring-styles-face-shape) — Ein weiterer gesichtsformbasierter Accessoire-Guide
-- [Accessoires nach Farbtyp kombinieren](/de/blog/accessorize-by-color-season) — Der komplette Accessoire-Guide nach Farbsaison
-- [Farbanalyse: Der komplette Guide](/de/color-analysis) — Alles, was du über deine besten Farben wissen musst
+- [So wählst du Brillen, die deiner Gesichtsform UND deinem Farbtyp schmeicheln](/blog/glasses-face-shape-color-season): Der Guide für Korrektionsbrillen
+- [Die besten Ohrring-Stile für jede Gesichtsform: Ein visueller Ratgeber](/blog/best-earring-styles-face-shape): Ein weiterer gesichtsformbasierter Accessoire-Guide
+- [Accessoires nach Farbtyp kombinieren](/blog/accessorize-by-color-season): Der komplette Accessoire-Guide nach Farbsaison
+- [Farbanalyse: Der komplette Guide](/color-analysis): Alles, was du über deine besten Farben wissen musst

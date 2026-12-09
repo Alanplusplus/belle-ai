@@ -14,7 +14,7 @@ faq:
   - q: "Les sous-tons froids peuvent-ils porter des bijoux dorés ?"
     a: "L'argent, le platine et l'or blanc sont en général les plus faciles. Les types froids plus doux peuvent souvent porter l'or brossé ou mat et l'or rosé. L'or jaune vif tout près du visage est en général le plus difficile."
   - q: "Les sous-tons froids peuvent-ils porter des couleurs chaudes comme l'orange ou le camel ?"
-    a: "Elles ont tendance à mieux aller plus bas sur la silhouette : pantalon, jupe, chaussures ou sac. Près du visage, les couleurs chaudes peuvent faire ressortir des ombres grises ou des rougeurs. Intercaler une couleur froide — foulard, col ou collier — entre la teinte chaude et votre visage aide souvent."
+    a: "Elles ont tendance à mieux aller plus bas sur la silhouette : pantalon, jupe, chaussures ou sac. Près du visage, les couleurs chaudes peuvent faire ressortir des ombres grises ou des rougeurs. Intercaler une couleur froide (foulard, col ou collier) entre la teinte chaude et votre visage aide souvent."
   - q: "Un sous-ton froid, est-ce la même chose qu'être un Été ?"
     a: "Non. Un sous-ton froid peut correspondre à un Été ou à un Hiver dans le système des 12 saisons. La coloration Été est froide et douce ; la coloration Hiver est froide et nette, avec un contraste plus marqué."
   - q: "Une peau profonde ou foncée peut-elle avoir un sous-ton froid ?"
@@ -44,22 +44,22 @@ Votre sous-ton est la teinte subtile sous la surface de votre peau. Il reste le 
 - À côté d'une feuille de papier blanc en lumière du jour, votre peau paraît plutôt rose que dorée.
 - Les veines du poignet paraissent bleues ou violettes (le moins fiable des trois).
 
-Si les signes se contredisent, vous êtes peut-être neutre ou olive. Consultez [Ton froid vs ton chaud : 5 tests faciles](/fr/blog/cool-tone-vs-warm-tone), essayez le [test de sous-ton gratuit](/fr/tools/undertone-test), ou lisez le [guide du sous-ton neutre](/fr/blog/neutral-undertone-guide) et le [guide du sous-ton olive](/fr/blog/olive-undertone-guide).
+Si les signes se contredisent, vous êtes peut-être neutre ou olive. Consultez [Ton froid vs ton chaud : 5 tests faciles](/blog/cool-tone-vs-warm-tone), essayez le [test de sous-ton gratuit](/tools/undertone-test), ou lisez le [guide du sous-ton neutre](/blog/neutral-undertone-guide) et le [guide du sous-ton olive](/blog/olive-undertone-guide).
 
 ## Le sous-ton froid, ce n'est pas une seule palette
 
-« Froid » décrit la température de vos meilleures couleurs. Cela ne dit pas à quel point elles doient être claires, douces ou vives. Dans le système des 12 saisons, six types penchent froid : trois Étés et trois Hivers.
+« Froid » décrit la température de vos meilleures couleurs. Cela ne dit pas à quel point elles doivent être claires, douces ou vives. Dans le système des 12 saisons, six types penchent froid : l'Été clair (Light Summer), l'Été froid (Cool Summer), l'Été doux (Soft Summer), l'Hiver froid (Cool Winter), l'Hiver profond (Deep Winter) et l'Hiver vif (Bright Winter).
 
-- [Light Summer](/fr/color-palette/light-summer) : très clair, délicat, faible contraste
-- [Cool Summer (True Summer)](/fr/color-palette/cool-summer) : profondeur moyenne, contraste modéré, légèrement atténué
-- [Soft Summer](/fr/color-palette/soft-summer) : atténué et poussiéreux, faible contraste
-- [Cool Winter (True Winter)](/fr/color-palette/cool-winter) : audacieux et net, moyen-foncé
-- [Deep Winter](/fr/color-palette/deep-winter) : très profond et riche, contraste élevé
-- [Bright Winter](/fr/color-palette/bright-winter) : le plus vif, contraste le plus élevé
+- [Été clair](/color-palette/light-summer) : très clair, délicat, faible contraste
+- [Été froid](/color-palette/cool-summer) : profondeur moyenne, contraste modéré, légèrement atténué
+- [Été doux](/color-palette/soft-summer) : atténué et poussiéreux, faible contraste
+- [Hiver froid](/color-palette/cool-winter) : audacieux et net, moyen-foncé
+- [Hiver profond](/color-palette/deep-winter) : très profond et riche, contraste élevé
+- [Hiver vif](/color-palette/bright-winter) : le plus vif, contraste le plus élevé
 
-Soft Summer, Deep Winter et Bright Winter se situent plus au centre de la plage de température dans nos palettes ; ils peuvent en général porter quelques teintes que Cool Summer ou Cool Winter ne supportent pas.
+L'Été doux, l'Hiver profond et l'Hiver vif se situent plus au centre de la plage de température dans nos palettes ; ils peuvent en général porter quelques teintes que l'Été froid ou l'Hiver froid ne supportent pas.
 
-Vous hésitez entre les six ? Lisez [Sous-ton froid : êtes-vous un Été ou un Hiver ?](/fr/blog/cool-undertone-summer-or-winter). Chaque page de palette ci-dessus liste les couleurs exactes avec leurs codes hex.
+Vous hésitez entre les six ? Lisez [Sous-ton froid : êtes-vous un Été ou un Hiver ?](/blog/cool-undertone-summer-or-winter). Chaque page de palette ci-dessus liste les couleurs exactes avec leurs codes hex.
 
 ## Meilleures couleurs pour les sous-tons froids, par famille
 
@@ -78,10 +78,10 @@ Pour chaque famille, commencez par la première teinte, puis passez à une versi
 ## Neutres et métaux
 
 - **Blanc :** le blanc net convient aux colorations à contraste élevé. Le blanc doux est plus indulgent sur les colorations douces. Crème et ivoire prennent souvent un reflet jaunâtre à côté d'une peau froide.
-- **Noir :** il fonctionne bien pour les types Hiver. Pour Light Summer, Cool Summer et Soft Summer, charbon, marine ou gris bleuté sont en général plus doux que le noir pur.
+- **Noir :** il fonctionne bien pour les types Hiver. Pour l'Été clair, l'Été froid et l'Été doux, charbon, marine ou gris bleuté sont en général plus doux que le noir pur.
 - **Gris :** gris froid, charbon, gris colombe et gris bleuté sont sûrs pour tous les types froids.
 - **Beige et camel :** le beige et le camel à base jaune ont tendance à jaunir le teint. Pour un neutre légèrement chaud, essayez le taupe froid ou le champignon, qui ont une dominante grise.
-- **Métaux :** argent, platine et or blanc conviennent à presque tous les types froids. Soft Summer peut aussi porter l'or brossé ou mat et l'or rosé. Voir [mélanger les métaux selon la saison colorimétrique](/fr/blog/mixed-metals-jewelry-color-season).
+- **Métaux :** argent, platine et or blanc conviennent à presque tous les types froids. L'Été doux peut aussi porter l'or brossé ou mat et l'or rosé. Voir [mélanger les métaux selon la saison colorimétrique](/blog/mixed-metals-jewelry-color-season).
 
 ## Ajuster selon le contraste et la profondeur
 
@@ -92,7 +92,7 @@ C'est l'étape que la plupart des listes de couleurs ignorent.
 - **Coloration claire :** les pastels froids comme bleu poudré, rose glacé et lavande conviennent en général mieux que les couleurs très sombres et lourdes.
 - **Coloration profonde :** les tons froids plus foncés et riches comme marine nuit, prune profonde, émeraude et vin paraissent souvent plus naturels.
 
-**Sous-ton froid sur peau profonde.** Le sous-ton est indépendant de la profondeur : une peau profonde peut être froide. Tons bijoux, rouges à base bleue et argent fonctionnent souvent bien. Voir [analyse de couleur pour peau foncée](/fr/blog/color-analysis-for-dark-skin).
+**Sous-ton froid sur peau profonde.** Le sous-ton est indépendant de la profondeur : une peau profonde peut être froide. Tons bijoux, rouges à base bleue et argent fonctionnent souvent bien. Voir [colorimétrie pour peau foncée](/blog/color-analysis-for-dark-skin).
 
 ## Couleurs qui combattent la coloration froide (et comment les porter quand même)
 
@@ -112,15 +112,15 @@ Si vous aimez l'une d'elles :
 - **Yeux :** taupe grisâtre, prune, mauve, argent, marine et ardoise. Or chaud, cuivre et rouille entrent souvent en conflit.
 - **Bronzer :** choisissez une teinte contour brun-gris, car le brun-orangé peut paraître boueux.
 
-D'autres idées de teintes par saison dans [meilleures couleurs de maquillage pour votre saison colorimétrique](/fr/blog/best-makeup-colors-color-season).
+D'autres idées de teintes par saison dans [meilleures couleurs de maquillage pour votre saison colorimétrique](/blog/best-makeup-colors-color-season).
 
 ## Couleur de cheveux pour les sous-tons froids
 
 - **En général flatteur :** blond cendré, brun froid ou cendré, brun champignon, espresso ou noir bleuté pour un contraste élevé, et bordeaux, vin ou prune.
 - **En général plus difficile :** blond doré, cuivre, caramel et miel.
-- **Platine :** cela dépend de votre type. Light Summer convient à un platine doux ; les types Hiver peuvent porter un platine glacé lorsque leur contraste naturel le permet ; Soft Summer est en général plus harmonieux dans des cendrés plus doux.
+- **Platine :** cela dépend de votre type. L'Été clair convient à un platine doux ; les types Hiver peuvent porter un platine glacé lorsque leur contraste naturel le permet ; l'Été doux est en général plus harmonieux dans des cendrés plus doux.
 
-Voir [meilleure couleur de cheveux pour votre saison colorimétrique](/fr/blog/best-hair-color-for-color-season) pour des teintes par saison.
+Voir [meilleure couleur de cheveux pour votre saison colorimétrique](/blog/best-hair-color-for-color-season) pour des teintes par saison.
 
 ## Un test de 2 minutes à faire à la lumière du jour
 
@@ -129,11 +129,11 @@ Voir [meilleure couleur de cheveux pour votre saison colorimétrique](/fr/blog/b
 3. Observez vos yeux, les ombres en dessous et l'uniformité de votre peau. La meilleure couleur rend la peau plus uniforme et les yeux plus clairs. La pire la rend jaunâtre, grise ou rougeâtre.
 4. Prenez la couleur gagnante et comparez une version plus douce et une plus nette, par exemple rose poussiéreux et fuchsia, ou ardoise et cobalt. Celle qui correspond à votre intensité naturelle indique si vous penchez doux (Été) ou net (Hiver).
 
-C'est un jugement subjectif, et la lumière change ce que vous voyez. Si vos résultats oscillent, lisez [comment l'éclairage affecte vos couleurs](/fr/blog/how-lighting-affects-your-colors).
+C'est un jugement subjectif, et la lumière change ce que vous voyez. Si vos résultats oscillent, lisez [comment l'éclairage affecte vos couleurs](/blog/how-lighting-affects-your-colors).
 
 ## Où se situe une analyse IA
 
-Belle AI estime votre saison colorimétrique à partir d'un selfie. Il s'agit du jugement visuel de l'IA sur une photo, pas d'une mesure : l'éclairage, les réglages de l'appareil et le maquillage peuvent modifier le résultat. Utilisez-le comme point de départ, puis confirmez avec le test d'étoffes ci-dessus. Nous expliquons ce que cela peut et ne peut pas faire dans [Quelle est la fiabilité de l'analyse colorimétrique par IA ?](/fr/ai-color-analysis-accuracy). Pour l'essayer, commencez par [l'analyse colorimétrique par IA](/).
+Belle AI estime votre saison colorimétrique à partir d'un selfie. Il s'agit du jugement visuel de l'IA sur une photo, pas d'une mesure : l'éclairage, les réglages de l'appareil et le maquillage peuvent modifier le résultat. Utilisez-le comme point de départ, puis confirmez avec le test d'étoffes ci-dessus. Nous expliquons ce que cela peut et ne peut pas faire dans [Quelle est la fiabilité de l'analyse colorimétrique par IA ?](/ai-color-analysis-accuracy). Pour l'essayer, commencez par [l'analyse colorimétrique par IA](/).
 
 ## Questions fréquentes
 
@@ -147,7 +147,7 @@ Souvent oui, surtout si votre coloration est très contrastée (les types Hiver)
 L'argent, le platine et l'or blanc sont en général les plus faciles. Les types froids plus doux peuvent souvent porter l'or brossé ou mat et l'or rosé. L'or jaune vif tout près du visage est en général le plus difficile.
 
 **Les sous-tons froids peuvent-ils porter des couleurs chaudes comme l'orange ou le camel ?**
-Elles ont tendance à mieux aller plus bas sur la silhouette : pantalon, jupe, chaussures ou sac. Près du visage, les couleurs chaudes peuvent faire ressortir des ombres grises ou des rougeurs. Intercaler une couleur froide — foulard, col ou collier — entre la teinte chaude et votre visage aide souvent.
+Elles ont tendance à mieux aller plus bas sur la silhouette : pantalon, jupe, chaussures ou sac. Près du visage, les couleurs chaudes peuvent faire ressortir des ombres grises ou des rougeurs. Intercaler une couleur froide (foulard, col ou collier) entre la teinte chaude et votre visage aide souvent.
 
 **Un sous-ton froid, est-ce la même chose qu'être un Été ?**
 Non. Un sous-ton froid peut correspondre à un Été ou à un Hiver dans le système des 12 saisons. La coloration Été est froide et douce ; la coloration Hiver est froide et nette, avec un contraste plus marqué.
@@ -157,8 +157,8 @@ Oui. Le sous-ton est indépendant de la clarté ou de l'obscurité de votre peau
 
 ## Articles connexes
 
-- [Sous-ton froid : êtes-vous un Été ou un Hiver ?](/fr/blog/cool-undertone-summer-or-winter) : Comment distinguer les saisons froides
-- [Analyse colorimétrique : le guide complet](/fr/color-analysis) : Tout ce qu'il faut savoir pour trouver vos meilleures couleurs
-- [Ton froid vs ton chaud : 5 tests faciles](/fr/blog/cool-tone-vs-warm-tone) : Confirmer que vous êtes bien à sous-ton froid
-- [Suis-je à sous-ton chaud ou froid ? 7 méthodes](/fr/blog/how-to-determine-skin-undertone) : Le guide définitif du sous-ton
-- [Colorimétrie personnelle : les 12 types expliqués](/fr/blog/personal-color-analysis-guide) : Comprendre les 12 types saisonniers
+- [Sous-ton froid : êtes-vous un Été ou un Hiver ?](/blog/cool-undertone-summer-or-winter) : Comment distinguer les saisons froides
+- [Analyse colorimétrique : le guide complet](/color-analysis) : Tout ce qu'il faut savoir pour trouver vos meilleures couleurs
+- [Ton froid vs ton chaud : 5 tests faciles](/blog/cool-tone-vs-warm-tone) : Confirmer que vous êtes bien à sous-ton froid
+- [Suis-je à sous-ton chaud ou froid ? 7 méthodes](/blog/how-to-determine-skin-undertone) : Le guide définitif du sous-ton
+- [Colorimétrie personnelle : les 12 types expliqués](/blog/personal-color-analysis-guide) : Comprendre les 12 types saisonniers

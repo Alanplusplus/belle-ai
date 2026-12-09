@@ -93,6 +93,6 @@ Scopri il tuo Style DNA in 60 secondi.
 
 ## Articoli correlati
 
-- [Glow Up completo con l'AI: trasforma il tuo stile con la tecnologia](/blog/complete-ai-glow-up-guide) — Combina personalità di stile, stagione cromatica, forma del viso e altro
-- [Guardaroba capsula per la stagione cromatica (passo passo)](/blog/capsule-wardrobe-color-season) — Vestirti per la tua estetica con palette curata
+- [Glow Up completo con AI: trasforma il tuo stile con la tecnologia](/blog/complete-ai-glow-up-guide) — Combina personalità di stile, stagione cromatica, forma del viso e altro
+- [Guardaroba capsula per la stagione cromatica: guida passo passo](/blog/capsule-wardrobe-color-season) — Vestirti per la tua estetica con palette curata
 - [Quale celebrity ha la tua stagione? Trova il gemello di stile](/blog/celebrity-color-season-style-twin) — Come le celebrity esprimono personalità di stile simili

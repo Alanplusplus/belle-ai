@@ -2,13 +2,13 @@
 title: "Quoi porter à un entretien d'embauche selon votre saison colorimétrique"
 description: "Le marine n'est pas toujours le choix sûr. Couleurs d'entretien pour les 12 saisons et celles qui passent pro mais vous desservent."
 date: "2026-10-21"
-tags: ["tenue d'entretien", "saison colorimétrique", "analyse colorimétrique", "style professionnel", "style par occasion"]
+tags: ["tenue d'entretien", "saison colorimétrique", "colorimétrie", "style professionnel", "style par occasion"]
 image: "/images/blog/job-interview-outfit-colors-color-season.webp"
 ---
 
 ## Quand la tenue d'entretien « sûre » se retourne contre vous
 
-Vous avez sans doute suivi le conseil classique : veste marine, chemise blanche, soignée et professionnelle. Dans le miroir avant l'appel, tout semble juste. Sur une capture vidéo, la peau paraît terne, les cernes dominent et le blanc pur près du visage ternit le reste. Ce n'est pas un sous-vêtement inadéquat : ce sont des couleurs « correctes » qui se battent avec votre coloration.
+Vous avez sans doute suivi le conseil classique : veste marine, chemise blanche, soignée et professionnelle. Dans le miroir avant l'appel, tout semble juste. Sur une capture vidéo, la peau paraît terne, les cernes dominent et le blanc pur près du visage ternit le reste. Vous n'étiez pas sous-habillée : ce sont des couleurs réputées « correctes » qui se battent avec votre coloration.
 
 Le marine n'est pas une erreur pour tout le monde, mais un marine *froid, foncé et à fort contraste* ne convient pas à toutes les saisons près du visage. Le même costume peut paraître net pour une candidate et fatigante pour une autre.
 
@@ -51,7 +51,7 @@ Ces traits se regroupent en quatre familles :
 - **Automne :** chaud, profond et doux
 - **Hiver :** froid, profond et net
 
-Si vous n'êtes pas encore sûre de votre saison, commencez par notre guide [comment trouver votre saison colorimétrique](/fr/blog/what-color-season-am-i). Le reste de cet article suppose que vous avez au moins une idée approximative.
+Si vous n'êtes pas encore sûre de votre saison, commencez par notre guide [comment trouver votre saison colorimétrique](/blog/what-color-season-am-i). Le reste de cet article suppose que vous avez au moins une idée approximative.
 
 ---
 
@@ -73,20 +73,20 @@ Voici le tableau complet. Pour chaque saison, j'ai indiqué un neutre de base, u
 
 | Saison | Neutre de base | Couleur visage | Accent | À éviter près du visage |
 | --- | --- | --- | --- | --- |
-| **Light Spring** | Chameau doux, gris clair chaud | Pêche, aqua clair | Or doux | Noir pur |
-| **True Spring** | Beige doré, marine chaud | Corail, turquoise | Or jaune | Gris cendré |
-| **Bright Spring** | Marine net, charbon chaud | Blanc chaud, bleu canard vif | Or poli | Taupe poussiéreux |
-| **Light Summer** | Bleu-gris doux, ardoise claire | Bleu poudré, rose doux | Argent ou or rosé | Noir, orange |
-| **True Summer** | Ardoise, gris-bleu moyen | Bleu poussiéreux, framboise | Argent | Chameau doré |
-| **Soft Summer** | Marine grisé, charbon doux | Mauve, sauge-bleu canard | Argent brossé | Noir et blanc à fort contraste |
-| **Soft Autumn** | Taupe chaud, olive douce | Crème, bleu canard atténué | Or antique | Noir pur |
-| **True Autumn** | Chocolat, olive | Ivoire, bleu canard profond | Or chaud | Gris froid, rose glacé |
-| **Deep Autumn** | Espresso, vert forêt foncé | Crème, bleu canard profond | Or riche | Pastels |
-| **Deep Winter** | Noir, marine profond | Blanc net, émeraude | Argent ou or blanc | Beige atténué |
-| **True Winter** | Marine, charbon | Blanc pur, bleu roi | Argent | Orange, beige doré |
-| **Bright Winter** | Noir, marine profond | Blanc optique, bleu canard vif | Argent | Tons terre atténués |
+| **Printemps clair** | Chameau doux, gris clair chaud | Pêche, aqua clair | Or doux | Noir pur |
+| **Printemps vrai** | Beige doré, marine chaud | Corail, turquoise | Or jaune | Gris cendré |
+| **Printemps vif** | Marine net, charbon chaud | Blanc chaud, bleu canard vif | Or poli | Taupe poussiéreux |
+| **Été clair** | Bleu-gris doux, ardoise claire | Bleu poudré, rose doux | Argent ou or rosé | Noir, orange |
+| **Été vrai** | Ardoise, gris-bleu moyen | Bleu poussiéreux, framboise | Argent | Chameau doré |
+| **Été doux** | Marine grisé, charbon doux | Mauve, sauge-bleu canard | Argent brossé | Noir et blanc à fort contraste |
+| **Automne doux** | Taupe chaud, olive douce | Crème, bleu canard atténué | Or antique | Noir pur |
+| **Automne vrai** | Chocolat, olive | Ivoire, bleu canard profond | Or chaud | Gris froid, rose glacé |
+| **Automne profond** | Espresso, vert forêt foncé | Crème, bleu canard profond | Or riche | Pastels |
+| **Hiver profond** | Noir, marine profond | Blanc net, émeraude | Argent ou or blanc | Beige atténué |
+| **Hiver vrai** | Marine, charbon | Blanc pur, bleu roi | Argent | Orange, beige doré |
+| **Hiver vif** | Noir, marine profond | Blanc optique, bleu canard vif | Argent | Tons terre atténués |
 
-Laissez-moi vous montrer à quoi cela ressemble concrètement, famille par famille.
+Laissez-moi vous montrer à quoi cela ressemble concrètement, famille par famille — du Printemps vrai (True Spring) et de l'Été vrai (True Summer) à l'Automne vrai (True Autumn) et à l'Hiver vrai (True Winter).
 
 ### Printemps : chaud, frais et accessible
 
@@ -110,7 +110,7 @@ La coloration Hiver est à fort contraste, ce qui en fait le terrain naturel du 
 
 Certaines couleurs portent une réputation professionnelle qu'elles n'ont pas méritée pour tous les teints. Méfiez-vous de celles-ci :
 
-- **Le noir près d'un visage doux ou chaud.** Le noir est fort, et il peut avaler Light Spring, Light Summer et les saisons douces. Si vous adorez le noir, portez-le en pantalon ou jupe, loin du visage.
+- **Le noir près d'un visage doux ou chaud.** Le noir est fort, et il peut avaler le Printemps clair, l'Été clair et les saisons douces. Si vous adorez le noir, portez-le en pantalon ou jupe, loin du visage.
 - **Les chemises blanc pur.** Le blanc pur convient aux saisons Hiver et vives. Sur une coloration chaude ou douce, il peut paraître dur ; crème, ivoire ou blanc doux est plus doux et paraît souvent plus chic.
 - **Le beige et les tons « nude ».** Ce sont les couleurs les plus susceptibles de se confondre avec votre peau, ce qui vous fait paraître éteinte. Assurez-vous que le beige a le bon sous-ton et la bonne profondeur.
 - **Le gris à la mauvaise température.** Un gris chaud sur un visage froid, ou un gris froid sur un visage chaud, peut rendre la peau terne. Accordez le gris à votre température.
@@ -128,15 +128,15 @@ Aucune de ces couleurs n'est interdite. Il faut juste le bon emplacement, la bon
 
 **Secteurs créatifs.** Vous avez plus de marge. Assumez votre couleur d'accent, ou placez une nuance plus affirmée de votre palette au niveau du visage.
 
-**Maquillage et cheveux.** Gardez aussi le maquillage dans les tons de votre saison. Un rouge à lèvres qui se bat contre votre tenue attire plus l'attention que la tenue elle-même. Si vous voulez plus de repères ici, notre [guide maquillage par occasion](/fr/blog/occasion-makeup-guide-by-event) détaille des looks pour des événements de l'entretien à la soirée en amoureux.
+**Maquillage et cheveux.** Gardez aussi le maquillage dans les tons de votre saison. Un rouge à lèvres qui se bat contre votre tenue attire plus l'attention que la tenue elle-même. Si vous voulez plus de repères ici, notre [guide maquillage par occasion](/blog/occasion-makeup-guide-by-event) détaille des looks pour des événements de l'entretien à la soirée en amoureux.
 
-**Testez avant le jour J.** Essayez votre tenue à la lumière naturelle quelques jours à l'avance, et prenez une photo. Si votre visage paraît lumineux et reposé, vous êtes prête. Si vous avez l'air fatiguée, changez la pièce la plus près de votre visage.
+**Testez avant le jour J.** Essayez votre tenue à la lumière naturelle quelques jours à l'avance, et prenez une photo. Si votre visage paraît lumineux et reposé, la tenue est validée. Si vous avez l'air fatigué, changez la pièce la plus près de votre visage.
 
 ---
 
 ## L'approche moderne : tester les couleurs avant d'acheter
 
-Trouver sa saison signifiait autrefois une séance de drapage professionnelle. Aujourd'hui, l'IA peut analyser une photo et vous dire quelles nuances flattent votre sous-ton et lesquelles vous ternissent — souvent avec une liste base, visage et accent en moins d'une minute. Des outils gratuits comme [aicoloranalysis.io](/outfit-color-analysis) peuvent montrer quelles couleurs de vêtements illuminent votre teint avant de dépenser de l'argent dans un nouveau blazer.
+Trouver sa saison signifiait autrefois une séance de drapage professionnelle. Aujourd'hui, l'IA peut analyser une photo et vous dire quelles nuances flattent votre sous-ton et lesquelles vous ternissent, souvent avec une liste base, visage et accent en moins d'une minute. Des outils gratuits comme [aicoloranalysis.io](/outfit-color-analysis) peuvent montrer quelles couleurs de vêtements illuminent votre teint avant de dépenser de l'argent dans un nouveau blazer.
 
 Cela ne remplace pas d'essayer les vêtements, mais cela réduit le champ pour ne pas deviner en cabine d'essayage.
 
@@ -156,8 +156,8 @@ Vous ne maîtrisez pas tout en entretien, mais vous pouvez maîtriser votre appa
 
 ## Articles connexes
 
-- [Les Meilleures Couleurs de Tenue d'Invitée de Mariage pour Chaque Saison Colorimétrique](/fr/blog/wedding-guest-outfit-colors) — Une autre occasion, habillée selon votre saison colorimétrique
-- [Comment Créer une Garde-robe Capsule Selon Votre Saison de Couleurs (Guide Étape par Étape)](/fr/blog/capsule-wardrobe-color-season) — Construire une garde-robe pro qui vous flatte toujours
-- [Guide maquillage par occasion : le bon look pour chaque événement](/fr/blog/occasion-makeup-guide-by-event) — Un maquillage adapté à l'occasion
-- [La Psychologie des Couleurs : Pourquoi Porter Vos Meilleures Couleurs Booste la Confiance](/fr/blog/psychology-of-color-confidence) — Le lien entre couleur et confiance en soi
-- [Analyse colorimétrique : Guide complet](/fr/color-analysis) — Tout ce qu'il faut savoir pour trouver vos meilleures couleurs
+- [Les meilleures couleurs de tenue d'invitée de mariage pour chaque saison colorimétrique](/blog/wedding-guest-outfit-colors) – Une autre occasion, habillée selon votre saison colorimétrique
+- [Comment créer une garde-robe capsule selon votre saison de couleurs (guide étape par étape)](/blog/capsule-wardrobe-color-season) – Construire une garde-robe pro qui vous flatte toujours
+- [Guide maquillage par occasion : le bon look pour chaque événement](/blog/occasion-makeup-guide-by-event) – Un maquillage adapté à l'occasion
+- [La psychologie des couleurs : pourquoi porter vos meilleures couleurs booste la confiance](/blog/psychology-of-color-confidence) – Le lien entre couleur et confiance en soi
+- [Analyse colorimétrique : Guide complet](/color-analysis) – Tout ce qu'il faut savoir pour trouver vos meilleures couleurs

@@ -22,7 +22,7 @@ faq:
 
 **Kurze Antwort:** Ja, ein Foto kann ein solider Ausgangspunkt für deine Farbsaison sein, aber nur, wenn das Foto stimmt. Nutze weiches, indirektes Tageslicht, ein ungeschminktes Gesicht, keine Filter und einen neutralen Hintergrund. Bestätige das Ergebnis dann mit einem schnellen Draping- oder Unterton-Test, denn ein schlechtes Foto ist der häufigste Grund für die falsche Saison.
 
-Die Farbanalyse per Foto hat gegenüber der vor dem Spiegel einen großen Vorteil: Du kannst dasselbe Bild in Ruhe so oft ansehen, wie du willst, ohne dass sich deine Augen an die Farben gewöhnen, die du dir ans Gesicht hältst. Ihre Schwäche ist genauso klar. Eine Kamera nimmt deine Haut nicht so auf, wie deine Augen sie sehen. Sie zeichnet das Licht auf, das von deiner Haut zurückgeworfen wird, und passt es dann mit Weißabgleich, Belichtung und manchmal automatischer Beauty-Bearbeitung an.
+Die Farbanalyse per Foto hat gegenüber der vor dem Spiegel einen großen Vorteil: Du kannst dasselbe Bild in Ruhe so oft ansehen, wie du willst, ohne dass sich deine Augen an die Farben gewöhnen, die du dir ans Gesicht hältst. Die Schwäche ist genauso klar. Eine Kamera nimmt deine Haut nicht so auf, wie deine Augen sie sehen – sie zeichnet das Licht auf, das von deiner Haut zurückgeworfen wird, und passt es dann mit Weißabgleich, Belichtung und manchmal automatischer Beauty-Bearbeitung an.
 
 Das heißt: Die Qualität deiner Antwort entscheidet sich größtenteils, bevor irgendeine Analyse beginnt. Die sieben Regeln unten machen den Unterschied zwischen einem Foto, das deine echte Farbgebung zeigt, und einem, das dich unbemerkt in die falsche Saison schiebt.
 
@@ -90,7 +90,7 @@ Halte das Handy auf Augenhöhe, eine Armlänge entfernt, ohne zu zoomen. Benutze
 | Frische Bräune oder Sonnenbrand | Verändert Tiefe und Oberflächenton für eine Weile | Warten oder beim Vergleich berücksichtigen |
 | Nur ein Foto | Ein schlechtes Licht kann das ganze Ergebnis bestimmen | Drei Fotos machen und vergleichen |
 
-Bräune verdient eine besondere Erwähnung. Sie dunkelt deine Oberflächenfarbe eine Weile ab, aber dein Unterton, der Grundton darunter, bleibt derselbe. Wenn du zuletzt viel Sonne hattest, wiederhole das Foto ein paar Wochen später und vergleiche.
+Bräune verdient eine besondere Erwähnung. Eine frische Bräune verdunkelt deine Oberflächenfarbe eine Weile, aber dein Unterton, der Grundton darunter, bleibt derselbe. Wenn du zuletzt viel Sonne hattest, wiederhole das Foto ein paar Wochen später und vergleiche.
 
 ---
 
@@ -119,13 +119,13 @@ Diese Checks sagen vor allem etwas über den Unterton aus, nicht über die ganze
 
 ## Wenn Foto und Tests nicht übereinstimmen
 
-Abweichungen sind normal und meist weniger dramatisch, als sie sich anfühlen. Saisons liegen auf einem Spektrum nebeneinander, deshalb landen zwei Methoden oft bei Nachbarn, die ein Merkmal teilen: Soft Autumn und Soft Summer sind zum Beispiel beide gedämpft, Deep Autumn und Deep Winter beide tief.
+Abweichungen sind normal und meist weniger dramatisch, als sie sich anfühlen. Saisons liegen auf einem Spektrum nebeneinander, deshalb landen zwei Methoden oft bei Nachbarn, die ein Merkmal teilen: Sanfter Herbst (Soft Autumn) und Sanfter Sommer (Soft Summer) sind zum Beispiel beide gedämpft, Tiefer Herbst (Deep Autumn) und Tiefer Winter (Deep Winter) beide tief.
 
 Dann hilft Folgendes:
 
 1. **Such das gemeinsame Merkmal.** Sind beide Antworten gedämpft oder beide tief, ist dieses Merkmal wahrscheinlich das Stärkste an deiner Farbgebung.
 2. **Mach das Foto neu.** Bei frischem Tageslicht, an einem anderen Tag und vor sauberem Hintergrund, und schau, welche Saison wiederkommt.
-3. **Vergleiche die Nachbarn.** Unser Vergleich [Soft Autumn vs Soft Summer](/blog/soft-autumn-vs-soft-summer) zeigt, wie du zwei der am häufigsten verwechselten Saisons trennst.
+3. **Vergleiche die Nachbarn.** Unser Vergleich [Sanfter Herbst vs. Sanfter Sommer](/blog/soft-autumn-vs-soft-summer) zeigt, wie du zwei der am häufigsten verwechselten Saisons trennst.
 4. **Vertraue der Konsistenz.** Die Saison, die bei zwei oder drei unabhängigen Methoden auftaucht, ist eine sicherere Wahl als jedes Einzelergebnis.
 
 Landest du auch danach zwischen zwei Saisons, ist das ebenfalls eine nützliche Information: Deine besten Farben sind wahrscheinlich die, die beide Saisons gemeinsam haben.
@@ -154,10 +154,10 @@ Ein gutes Selfie ersetzt kein Urteilsvermögen, aber es gibt dir eine saubere, w
 
 ## Verwandte Artikel
 
-- [Wie Beleuchtung deine Farben beeinflusst](/blog/how-lighting-affects-your-colors) — Warum dasselbe Gesicht bei anderem Licht anders aussieht
-- [Farbanalyse zu Hause machen](/blog/how-to-do-color-analysis-at-home) — DIY-Anleitung Schritt für Schritt mit Draping-Tests
-- [Welcher Farbtyp bin ich? Finde deine Farbsaison](/blog/what-color-season-am-i) — Die vier Jahreszeiten und ihre 12 Untertypen erklärt
-- [Kostenlose KI-Farbanalyse online](/blog/free-ai-color-analysis-online) — Wie kostenlose KI-Farbanalyse funktioniert und was du erwarten kannst
-- [Bin ich warm oder kühl getönt? Der Unterton-Ratgeber](/blog/how-to-determine-skin-undertone) — Einfache Tests für zu Hause: warm, kühl oder neutral
-- [Kostenloses Farbsaison-Quiz](/tools/color-quiz) — Mach ein kurzes Quiz, wenn du kein Foto hochladen möchtest
-- [Farbanalyse: So findest du deinen Farbtyp](/color-analysis) — Alles, was du wissen musst, um deine besten Farben zu finden
+- [Wie Beleuchtung deine Farben beeinflusst](/blog/how-lighting-affects-your-colors) – Warum dasselbe Gesicht bei anderem Licht anders aussieht
+- [Farbanalyse zu Hause machen](/blog/how-to-do-color-analysis-at-home) – DIY-Anleitung Schritt für Schritt mit Draping-Tests
+- [Welcher Farbtyp bin ich? Finde deine Farbsaison](/blog/what-color-season-am-i) – Die vier Jahreszeiten und ihre 12 Farbtypen erklärt
+- [Kostenlose KI-Farbanalyse online](/blog/free-ai-color-analysis-online) – Wie kostenlose KI-Farbanalyse funktioniert und was du erwarten kannst
+- [Bin ich warm oder kühl getönt? Der Unterton-Ratgeber](/blog/how-to-determine-skin-undertone) – Einfache Tests für zu Hause: warm, kühl oder neutral
+- [Kostenloses Farbsaison-Quiz](/tools/color-quiz) – Mach ein kurzes Quiz, wenn du kein Foto hochladen möchtest
+- [Farbanalyse: So findest du deinen Farbtyp](/color-analysis) – Alles, was du wissen musst, um deine besten Farben zu finden

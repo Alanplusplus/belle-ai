@@ -161,8 +161,8 @@ Il make-up dovrebbe essere divertimento, non un esame che puoi fallire. Quando l
 
 ## Articoli correlati
 
-- [Migliori colori make-up per ogni stagione: tabella completa](/blog/best-makeup-colors-color-season) — Tabella a 12 stagioni per fondotinta, labbra, occhi e blush
-- [Perché il fondotinta non combacia: guida al sottotono](/blog/foundation-undertone-guide) — Correggere gli errori di base
+- [Armocromia trucco: i migliori colori make-up per ogni stagione](/blog/best-makeup-colors-color-season) — Tabella a 12 stagioni per fondotinta, labbra, occhi e blush
+- [Fondotinta e sottotono: perché la tua base non combacia mai](/blog/foundation-undertone-guide) — Correggere gli errori di base
 - [Come capire il sottotono della pelle](/blog/how-to-determine-skin-undertone) — Test semplici per caldo, freddo o neutro
 - [Rossetto rosso perfetto per il tono della pelle](/blog/perfect-red-lipstick-skin-tone) — Dal nude al rosso signature
 - [Armocromia per principianti](/color-analysis-for/beginners) — Guida iniziale senza gergo

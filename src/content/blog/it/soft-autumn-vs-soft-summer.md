@@ -207,7 +207,7 @@ Carica una foto, ottieni la stagione in 60 secondi. Nessuna registrazione.
 ## Articoli correlati
 
 - [Guida completa all'armocromia](/color-analysis) — Tutto per trovare i colori che ti valorizzano
-- [Palette Autunno: Autunno profondo, caldo e morbido](/blog/autumn-color-palettes-decoded) — Approfondimento sulle tre sottostagioni Autunno
-- [Palette Estate: Estate fredda, chiara e morbida](/blog/summer-color-palettes-decoded) — Guida completa alle tre sottostagioni Estate
+- [Armocromia Autunno: palette e sottostagioni (morbido, caldo, profondo?)](/blog/autumn-color-palettes-decoded) — Approfondimento sulle tre sottostagioni Autunno
+- [Armocromia Estate: colori e palette (chiara, fredda o morbida?)](/blog/summer-color-palettes-decoded) — Guida completa alle tre sottostagioni Estate
 - [I migliori colori di trucco per ogni stagione](/blog/best-makeup-colors-color-season) — Tabella make-up per tutte le 12 stagioni
-- [Il colore capelli giusto per la tua stagione](/blog/best-hair-color-for-color-season) — Scegliere la tinta per ogni tipo di stagione
+- [Colore capelli armocromia: la tonalità giusta per stagione](/blog/best-hair-color-for-color-season) — Scegliere la tinta per ogni tipo di stagione

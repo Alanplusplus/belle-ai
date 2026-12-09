@@ -1,5 +1,6 @@
 ---
 title: "柔秋 vs 柔夏：最容易混淆的两种色彩季型"
+seoTitle: "柔秋 vs 柔夏——如何分清你是哪一种"
 description: "分不清柔秋和柔夏？了解两者在色调、最佳用色、化妆选择上的关键差异，以及如何最终确定自己属于哪种低饱和度季型。"
 date: "2026-08-10"
 tags: ["个人色彩分析", "柔秋", "柔夏", "色彩季型", "美妆"]
@@ -193,9 +194,20 @@ image: "/images/blog/soft-autumn-vs-soft-summer.webp"
 
 这一点，值得花时间去搞清楚。
 
+## 还是不确定？让 AI 帮你定夺
+
+如果你仍在柔秋与柔夏之间摇摆，[免费 AI 色彩分析](/)能捕捉测验容易漏掉的细微底色差异。
+
+[免费 AI 色彩分析 →](/try)
+
+上传一张照片，约 60 秒即可得到季型结果，无需注册。
+
+---
+
 ## 相关文章
 
-- [秋季色彩解码：深秋 vs 真秋 vs 柔秋，你是哪一种？](/zh/blog/autumn-color-palettes-decoded) —— 三种秋季子季型完整深度解析
-- [夏季色彩全解析：冷夏 vs 真夏 vs 柔夏，你属于哪一个？](/zh/blog/summer-color-palettes-decoded) —— 三种夏季子季型完整指南
-- [各色彩季型最佳彩妆色号：完整对照表](/zh/blog/best-makeup-colors-color-season) —— 12 季化妆色完整对照表
-- [如何根据你的个人色彩季节选择最适合的发色](/zh/blog/best-hair-color-for-color-season) —— 为任意季型挑选合适发色
+- [色彩分析：完整指南](/color-analysis)——找到最适合你的颜色所需了解的一切
+- [秋季色彩解码：深秋 vs 真秋 vs 柔秋，你是哪一种？](/blog/autumn-color-palettes-decoded)——三种秋季亚型完整深度解析
+- [夏季色彩全解析：浅夏 vs 真夏 vs 柔夏，你属于哪一个？](/blog/summer-color-palettes-decoded)——三种夏季亚型完整指南
+- [各色彩季型最佳彩妆色号：完整对照表](/blog/best-makeup-colors-color-season)——12 季化妆色完整对照表
+- [如何根据你的个人色彩季节选择最适合的发色](/blog/best-hair-color-for-color-season)——为任意季型挑选合适发色

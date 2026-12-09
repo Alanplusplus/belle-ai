@@ -3,18 +3,18 @@ title: "Trouver sa saison de couleur avec une photo : les règles du selfie qui 
 seoTitle: "Analyse colorimétrique par photo : 7 règles de selfie"
 description: "Trouver votre saison de couleur avec un selfie ? Suivez 7 règles de lumière, maquillage et appareil photo, puis vérifiez le résultat avec 3 tests rapides."
 date: "2026-11-05"
-tags: ["analyse colorimétrique par photo", "analyse de couleur IA", "saison de couleur", "conseils selfie", "colorimétrie personnelle"]
+tags: ["colorimétrie par photo", "colorimétrie IA", "saison de couleur", "conseils selfie", "colorimétrie personnelle"]
 image: "/images/blog/color-season-from-photo-guide.webp"
 faq:
   - q: "Peut-on trouver sa saison de couleur à partir d'une photo ?"
     a: "Oui, une photo est un bon point de départ pour trouver votre saison de couleur, à condition qu'elle soit fidèle. Utilisez une lumière naturelle douce et indirecte, un visage sans maquillage, aucun filtre et un fond neutre. Comme une mauvaise photo est la cause la plus fréquente d'un résultat erroné, confirmez ensuite avec un test de drapage ou de sous-ton."
-  - q: "Quelle est la meilleure lumière pour un selfie d'analyse de couleur ?"
+  - q: "Quelle est la meilleure lumière pour un selfie de colorimétrie ?"
     a: "Une lumière naturelle douce et indirecte : placez-vous face à une fenêtre bien lumineuse, ou à l'ombre en plein air. Évitez le soleil direct de midi, la lumière de l'heure dorée, le flash et le mélange d'ampoules intérieures, car chacun déplace la couleur de votre peau sur l'image."
-  - q: "Faut-il être maquillée sur une photo d'analyse de couleur ?"
+  - q: "Faut-il porter du maquillage sur une photo de colorimétrie ?"
     a: "Non. Le fond de teint, le bronzer, le blush et les crèmes teintées couvrent ou modifient votre teint naturel, justement ce que l'analyse doit lire. Prenez la photo sans maquillage, ou au plus proche, avec un haut blanc ou neutre."
   - q: "Pourquoi le résultat de ma photo diffère-t-il d'un quiz ou de l'avis d'une amie ?"
     a: "Un quiz dépend de la façon dont vous décrivez vos couleurs, une photo de ce que l'appareil a enregistré, et une amie de la lumière de la pièce. Les écarts sont courants et en général faibles : les résultats tombent souvent sur des saisons voisines qui partagent un trait, comme être douces ou chaudes. Comparez deux ou trois méthodes et faites confiance à la saison qui revient."
-  - q: "Quelle est la fiabilité d'une analyse de couleur par IA à partir d'un selfie ?"
+  - q: "Quelle est la fiabilité d'une colorimétrie par IA à partir d'un selfie ?"
     a: "Une analyse par IA est un jugement visuel porté sur votre photo : sa qualité dépend de l'image et de la proximité de vos couleurs avec la frontière entre deux saisons. Considérez-la comme un solide point de départ et confirmez avec un test de sous-ton ou un drapage, surtout si deux saisons vous semblent plausibles."
 ---
 
@@ -39,11 +39,11 @@ Qu'il s'agisse d'un outil d'IA ou d'un œil entraîné, une saison de couleur re
 
 Une photo capture les quatre, mais chacune peut être déformée. Une ampoule chaude ajoute du jaune, ce qui peut simuler un sous-ton chaud. Une retouche poussée augmente la saturation, ce qui peut simuler une intensité vive. Une lumière faible aplatit le contraste. Chacune des règles ci-dessous vise à préserver ces quatre caractéristiques entre votre visage et l'image finale.
 
-Pour voir comment ces caractéristiques se répartissent sur les 12 saisons, commencez par notre [guide de l'analyse colorimétrique en 12 saisons](/color-analysis) ; notre [guide des saisons de couleur](/blog/what-color-season-am-i) les passe ensuite toutes en revue.
+Pour voir comment ces caractéristiques se répartissent sur les 12 saisons, commencez par notre [Colorimétrie en 12 saisons : le guide complet](/color-analysis) ; notre [guide des saisons de couleur](/blog/what-color-season-am-i) les passe ensuite toutes en revue.
 
 ---
 
-## Les 7 règles du selfie pour une analyse de couleur fiable
+## Les 7 règles du selfie pour une colorimétrie fiable
 
 ### 1. Photographiez-vous à la lumière naturelle douce et indirecte
 
@@ -65,7 +65,7 @@ Le mode beauté, le lissage portrait, l'« amélioration automatique » et le HD
 
 ### 5. Choisissez un fond neutre et un haut neutre
 
-Les murs et les vêtements colorés renvoient leur couleur sur votre peau, surtout autour de la mâchoire, du cou et des joues. Placez-vous devant un mur blanc ou gris clair et portez un haut blanc uni ou gris neutre. Si vous n'êtes pas sûre de ce qu'il y a sur vos épaules, couvrez-les d'une serviette ou d'un drap blanc. Cela aide aussi pour la vérification par drapage ensuite, car le blanc offre une référence propre.
+Les murs et les vêtements colorés renvoient leur couleur sur votre peau, surtout autour de la mâchoire, du cou et des joues. Placez-vous devant un mur blanc ou gris clair et portez un haut blanc uni ou gris neutre. Si vous hésitez sur ce qu'il y a sur vos épaules, couvrez-les d'une serviette ou d'un drap blanc. Cela aide aussi pour la vérification par drapage ensuite, car le blanc offre une référence propre.
 
 ### 6. Montrez vos vrais traits
 
@@ -113,19 +113,19 @@ Confirmez le résultat de la photo avec au moins une méthode indépendante. Ces
 - **Or ou argent :** Approchez de votre visage un objet doré et un objet argenté. Celui qui donne bonne mine à votre peau et rend vos yeux plus brillants indique votre sous-ton.
 - **Drapage à deux couleurs :** Tenez une couleur chaude (comme le corail ou la moutarde) sous le menton, puis une froide (comme la framboise ou le bleu marine). Choisissez celle qui rend votre visage plus net et moins ombré.
 
-Ces vérifications renseignent surtout sur le sous-ton, pas sur la saison complète : utilisez-les comme recoupement, pas comme remplacement. Si vous préférez une version guidée, notre [test de sous-ton de la peau](/tools/undertone-test) gratuit prend environ une minute, et le [guide de l'analyse de couleur à la maison](/blog/how-to-do-color-analysis-at-home) détaille le drapage complet étape par étape.
+Ces vérifications renseignent surtout sur le sous-ton, pas sur la saison complète : utilisez-les comme recoupement, pas comme remplacement. Si vous préférez une version guidée, notre [test de sous-ton](/tools/undertone-test) gratuit prend environ une minute, et le [guide de l'colorimétrie à la maison](/blog/how-to-do-color-analysis-at-home) détaille le drapage complet étape par étape.
 
 ---
 
 ## Quand votre photo et vos tests ne s'accordent pas
 
-Le désaccord est normal, et il est généralement moins dramatique qu'il n'y paraît. Les saisons se côtoient sur un spectre : deux méthodes aboutissent donc souvent à des voisines qui partagent un trait. Automne Doux et Été Doux sont par exemple toutes deux atténuées, tandis qu'Automne Profond et Hiver Profond sont toutes deux profondes.
+Le désaccord est normal, et il est généralement moins dramatique qu'il n'y paraît. Les saisons se côtoient sur un spectre : deux méthodes aboutissent donc souvent à des voisines qui partagent un trait. Automne doux (Soft Autumn) et Été doux (Soft Summer) sont par exemple toutes deux atténuées, tandis qu'Automne profond (Deep Autumn) et Hiver profond (Deep Winter) sont toutes deux profondes.
 
 Dans ce cas :
 
 1. **Cherchez le trait commun.** Si les deux réponses sont douces ou les deux profondes, ce trait est probablement le plus fort de votre colorimétrie.
 2. **Refaites la photo.** Avec une nouvelle lumière naturelle, un autre jour et un fond propre, et regardez quelle saison revient.
-3. **Comparez les voisines.** Notre guide [Automne Doux vs Été Doux](/blog/soft-autumn-vs-soft-summer) montre comment départager deux des saisons les plus souvent confondues.
+3. **Comparez les voisines.** Notre guide [Automne doux vs Été doux](/blog/soft-autumn-vs-soft-summer) montre comment départager deux des saisons les plus souvent confondues.
 4. **Faites confiance à la constance.** La saison qui ressort de deux ou trois méthodes indépendantes est un meilleur pari que n'importe quel résultat isolé.
 
 Si vous vous retrouvez entre deux saisons malgré tout cela, c'est aussi une information utile : vos meilleures couleurs sont probablement celles que les deux saisons ont en commun.
@@ -154,10 +154,10 @@ Un bon selfie ne remplace pas le jugement, mais il vous donne une base propre et
 
 ## Articles connexes
 
-- [Comment l'éclairage affecte vos couleurs](/blog/how-lighting-affects-your-colors) — Pourquoi le même visage paraît différent selon la lumière
-- [Comment faire son analyse de couleur à la maison](/blog/how-to-do-color-analysis-at-home) — Guide DIY pas à pas avec tests de drapage
-- [Quelle saison suis-je ? Trouvez votre saison de couleur](/blog/what-color-season-am-i) — Les quatre saisons et leurs 12 sous-saisons expliquées
-- [Analyse de couleur IA gratuite en ligne](/blog/free-ai-color-analysis-online) — Comment fonctionne l'analyse de couleur IA gratuite et à quoi s'attendre
-- [Sous-ton chaud ou froid ? Le guide du sous-ton](/blog/how-to-determine-skin-undertone) — Des tests simples à la maison pour le chaud, le froid ou le neutre
-- [Quiz gratuit de saison de couleur](/tools/color-quiz) — Faites un court quiz si vous préférez ne pas importer de photo
-- [Analyse colorimétrique : trouvez votre saison](/color-analysis) — Tout ce qu'il faut savoir pour trouver vos meilleures couleurs
+- [Comment l'éclairage affecte vos couleurs](/blog/how-lighting-affects-your-colors) – Pourquoi le même visage paraît différent selon la lumière
+- [Comment faire son colorimétrie à la maison](/blog/how-to-do-color-analysis-at-home) – Guide pas à pas avec tests de drapage
+- [Quelle saison suis-je ? Trouvez votre saison de couleur](/blog/what-color-season-am-i) – Les quatre saisons et leurs 12 sous-saisons expliquées
+- [Colorimétrie IA gratuite en ligne](/blog/free-ai-color-analysis-online) – Comment fonctionne la colorimétrie IA gratuite et à quoi s'attendre
+- [Sous-ton chaud ou froid ? Le guide du sous-ton](/blog/how-to-determine-skin-undertone) – Des tests simples à la maison pour le chaud, le froid ou le neutre
+- [Quiz gratuit de saison de couleur](/tools/color-quiz) – Faites un court quiz si vous préférez ne pas importer de photo
+- [Colorimétrie en 12 saisons : le guide complet](/color-analysis) – Tout ce qu'il faut savoir pour trouver vos meilleures couleurs

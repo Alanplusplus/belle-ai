@@ -188,6 +188,6 @@ Capire la luce non cambia la stagione cromatica — ma cambia quanto bene la app
 
 ## Articoli correlati
 
-- [La scienza dell'armocromia: come funziona davvero](/blog/science-behind-personal-color-analysis) — Ottica e biologia della tipizzazione stagionale
+- [Come funziona l’armocromia: la scienza dietro i colori che ti valorizzano](/blog/science-behind-personal-color-analysis) — Ottica e biologia della tipizzazione stagionale
 - [Come fare l'armocromia a casa](/blog/how-to-do-color-analysis-at-home) — Guida passo passo con consigli sull'illuminazione
-- [Armocromia AI vs consulenza professionale: confronto](/blog/ai-vs-professional-color-analysis) — Come la tecnologia gestisce diversamente la variabile luce
+- [Armocromia AI vs professionista: confronto e quando scegliere](/blog/ai-vs-professional-color-analysis) — Come la tecnologia gestisce diversamente la variabile luce

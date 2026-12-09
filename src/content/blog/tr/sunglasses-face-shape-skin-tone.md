@@ -10,13 +10,13 @@ image: "/images/blog/sunglasses-face-shape-skin-tone.webp"
 
 İnternetteki neredeyse her güneş gözlüğü rehberi aynı şeyi söyler: çerçeve şeklini yüz şeklinize göre seçin. Yuvarlak yüz mü? Köşeli çerçeveler alın. Kare çene mi? Yuvarlak formları deneyin.
 
-Bu tavsiye yanlış değil — sadece eksik.
+Bu tavsiye yanlış değil, sadece eksik.
 
 Çerçeve şekli doğru olsa bile takınca uyumsuz görünmek sık görülür: hatlar kemik yapısına oturur ama çerçeve rengi cildi soluk, cansız veya yorgun gösterir.
 
 **Eksik olan bileşen ne? Cilt alt tonunuz ve renk mevsimsiniz.**
 
-Güneş gözlüğü, vücudunuzun en dikkat çekici noktasında — yüzünüzün tam ortasında — yer alır. Çerçeve rengi cildinizle sürekli etkileşim halindedir. Sıcak bir bağa çerçeve soğuk tonlu bir ciltte ince ama gerçek bir uyumsuzluk yaratır. Soğuk siyah çerçeveler sıcak tonlu bir yüzde canlılığı tamamen söndürebilir.
+Güneş gözlüğü, vücudunuzun en dikkat çekici noktasında, yüzünüzün tam ortasında yer alır. Çerçeve rengi cildinizle sürekli etkileşim halindedir. Sıcak bir bağa çerçeve soğuk tonlu bir ciltte ince ama gerçek bir uyumsuzluk yaratır. Soğuk siyah çerçeveler sıcak tonlu bir yüzde canlılığı tamamen söndürebilir.
 
 Bu rehberde her iki yönü de ele alacağım: **yüzünüz için çerçeve şekli** ve **cildiniz için çerçeve rengi**. Sonuna kadar okuduğunuzda, bir sonraki güneş gözlüğü alışverişinizde neyi aramanız ve neden kaçınmanız gerektiğini tam olarak bileceksiniz.
 
@@ -32,17 +32,17 @@ Bu rehberde her iki yönü de ele alacağım: **yüzünüz için çerçeve şekl
 
 ### 6 Ana Yüz Şekli
 
-**Oval** — Alın çeneden biraz daha geniş, yumuşak kıvrımlarla. En dengeli yüz şekli olarak kabul edilir.
+**Oval:** Alın çeneden biraz daha geniş, yumuşak kıvrımlarla. En dengeli yüz şekli olarak kabul edilir.
 
-**Yuvarlak** — Genişlik ve uzunluk benzer, yumuşak kıvrımlar ve yuvarlak bir çene hattı. Dolgun yanaklar yaygındır.
+**Yuvarlak:** Genişlik ve uzunluk benzer, yumuşak kıvrımlar ve yuvarlak bir çene hattı. Dolgun yanaklar yaygındır.
 
-**Kare** — Güçlü, köşeli çene hattı ve yaklaşık aynı genişlikte alın. Yüzde belirgin köşeler var.
+**Kare:** Güçlü, köşeli çene hattı ve yaklaşık aynı genişlikte alın. Yüzde belirgin köşeler var.
 
-**Kalp** — Geniş alın ve elmacık kemikleri, dar ve bazen sivri bir çeneye doğru daralan.
+**Kalp:** Geniş alın ve elmacık kemikleri, dar ve bazen sivri bir çeneye doğru daralan.
 
-**Uzun (Dikdörtgen)** — Genişliğinden daha uzun, nispeten düz yanak hattı ve uzamış oranlar.
+**Uzun (Dikdörtgen):** Genişliğinden daha uzun, nispeten düz yanak hattı ve uzamış oranlar.
 
-**Elmas** — Dar alın ve çene, geniş ve belirgin elmacık kemikleri. Daha nadir ama çok ayırt edici.
+**Elmas:** Dar alın ve çene, geniş ve belirgin elmacık kemikleri. Daha nadir ama çok ayırt edici.
 
 > **Kısayol:** Daha önce yapay zeka destekli bir yüz şekli analiz aracı kullandıysanız, şeklinizi zaten biliyorsunuzdur. [aicoloranalysis.io/face-shape-analysis](/face-shape-analysis) gibi araçlar tek bir fotoğraftan saniyeler içinde olası yüz şeklinizi önerebilir.
 
@@ -50,7 +50,7 @@ Bu rehberde her iki yönü de ele alacağım: **yüzünüz için çerçeve şekl
 
 ## Adım 2: Çerçeve Şekillerini Yüzünüze Eşleştirin
 
-Temel ilke **karşıtlık yoluyla denge** — çerçeveleriniz yüzünüzün doğal geometrisini güçlendirmek yerine dengelemelidir.
+Temel ilke **karşıtlık yoluyla denge:** çerçeveleriniz yüzünüzün doğal geometrisini güçlendirmek yerine dengelemelidir.
 
 ### Oval Yüz → Neredeyse Her Şey Yakışır
 
@@ -65,7 +65,7 @@ Temel ilke **karşıtlık yoluyla denge** — çerçeveleriniz yüzünüzün do�
 Amaç, doğal olarak yumuşak hatlarınıza yapı ve uzunluk eklemektir.
 
 - **En iyi seçenekler:** Dikdörtgen çerçeveler, wayfarer, köşeli kedi gözü, browline
-- **Kaçının:** Tam yuvarlak çerçeveler, küçük dairesel camlar — yüz şeklinizi yansıtıp daha yuvarlak gösterir
+- **Kaçının:** Tam yuvarlak çerçeveler, küçük dairesel camlar; yüz şeklinizi yansıtıp daha yuvarlak gösterir
 - **İpucu:** Dış köşelerde hafif yukarı kıvrılan çerçeveler görsel bir "kaldırma" etkisi yaratır
 
 ### Kare Yüz → Daha Yumuşak, Yuvarlak Formlar
@@ -74,7 +74,7 @@ Güçlü köşeleri tamamlamalı, onlarla yarışmamalısınız.
 
 - **En iyi seçenekler:** Yuvarlak, oval, aviator, çerçevesiz, kelebek
 - **Kaçının:** Kutu şeklinde dikdörtgen çerçeveler, keskin köşeli geometrik stiller
-- **İpucu:** Büyük yuvarlak çerçeveler kare yüzlerde özellikle çarpıcı durur — çünkü kontrast dramatiktir
+- **İpucu:** Büyük yuvarlak çerçeveler kare yüzlerde özellikle çarpıcı durur, çünkü kontrast dramatiktir
 
 ### Kalp Yüz → Alt Kısmı Ağır veya Dengeli Çerçeveler
 
@@ -86,10 +86,10 @@ Amaç, geniş alnı alt kısımda genişlik ekleyen çerçevelerle dengelemektir
 
 ### Uzun Yüz → Geniş, Derinlikli Çerçeveler
 
-Genişlik eklemek ve yüzün uzunluğunu kırmak istiyorsunuz.
+Genişlik eklemek ve yüzünüzün uzunluğunu kırmak istiyorsunuz.
 
 - **En iyi seçenekler:** Büyük boy çerçeveler, geniş dikdörtgen, kalın kenarlı yuvarlak, sarmal
-- **Kaçının:** Küçük dar çerçeveler — uzun bir yüzü daha uzun gösterir
+- **Kaçının:** Küçük dar çerçeveler; uzun bir yüzü daha uzun gösterir
 - **İpucu:** Dekoratif kulakçıklı çerçeveler dikey uzunluğu dengeleyen yatay ilgi yaratır
 
 ### Elmas Yüz → Elmacık Kemiklerini Öne Çıkarın
@@ -102,18 +102,18 @@ Elmacık kemikleriniz yıldız özelliğiniz. Onlarla yarışmak yerine tamamlay
 
 ---
 
-## Adım 3: Herkesin Unuttuğu Kısım — Çerçeve Rengi ve Cilt Tonunuz
+## Adım 3: Herkesin Unuttuğu Kısım: Çerçeve Rengi ve Cilt Tonunuz
 
-Çoğu rehber burada biter — alt tonun en büyük farkı yarattığı yer de burasıdır.
+Çoğu rehber burada biter; alt tonun en büyük farkı yarattığı yer de burasıdır.
 
-Cilt alt tonunuz üç kategoriden birine girer ve her birinin cildi parlatan — ve yorgun gösteren — çerçeve renkleri vardır.
+Cilt alt tonunuz üç kategoriden birine girer ve her birinin cildi parlatan (ve yorgun gösteren) çerçeve renkleri vardır.
 
 ### Sıcak Alt Ton
 
 **Sıcak tonun işaretleri:** Altın takılar gümüşten daha iyi görünür. Damarlarınız yeşilimsi görünür. Kolayca bronzlaşırsınız ve cildinizde altın, şeftali veya zeytin sıcaklığı var.
 
 **En iyi çerçeve renkleri:**
-- Bağa (klasik sıcak seçim — bal, kehribar ve kahverengi karışımı)
+- Bağa (klasik sıcak seçim: bal, kehribar ve kahverengi karışımı)
 - Sıcak kahverengi ve karamel
 - Altın veya gül altını metal
 - Zeytin ve haki yeşil
@@ -158,7 +158,7 @@ Cilt alt tonunuz üç kategoriden birine girer ve her birinin cildi parlatan —
 - Çift tonlu metal çerçeveler
 
 **Kaçınılması gereken çerçeve renkleri:**
-- Tamamen yasak olan bir şey yok — ama aşırı doygun sıcak VEYA soğuk çerçevelerden kaçının. Süper gücünüz denge, bu yüzden orta yolda kalın.
+- Tamamen yasak olan bir şey yok, ama aşırı doygun sıcak VEYA soğuk çerçevelerden kaçının. Süper gücünüz denge, bu yüzden orta yolda kalın.
 
 ---
 
@@ -168,35 +168,35 @@ Belirli renk mevsimsinizi biliyorsanız (tam sistemde 12 alt mevsim var), çerç
 
 ### İlkbahar Mevsimleri (Sıcak + Açık/Parlak)
 
-**Açık İlkbahar:** Narin sıcak nötrler — açık bağa, şampanya altını, sıcak nude, açık mercan çerçeveler.
+**Açık İlkbahar:** Narin sıcak nötrler; açık bağa, şampanya altını, sıcak nude, açık mercan çerçeveler.
 
-**Gerçek İlkbahar:** Canlı sıcak tonlar — klasik bağa, parlak altın, sıcak şeftali, karamel kahverengi.
+**Gerçek İlkbahar:** Canlı sıcak tonlar; klasik bağa, parlak altın, sıcak şeftali, karamel kahverengi.
 
-**Parlak İlkbahar:** Yüksek kontrastlı sıcaklık — koyu bağa ile altın, berrak parlak çerçeveler, sıcak metalikler.
+**Parlak İlkbahar:** Yüksek kontrastlı sıcaklık; koyu bağa ile altın, berrak parlak çerçeveler, sıcak metalikler.
 
 ### Yaz Mevsimleri (Soğuk + Yumuşak/Açık)
 
-**Açık Yaz:** Yumuşak soğuk tonlar — açık gümüş, lavanta, yumuşak gri, pembe tonlu çerçeveler, soğuk nude.
+**Açık Yaz:** Yumuşak soğuk tonlar; açık gümüş, lavanta, yumuşak gri, pembe tonlu çerçeveler, soğuk nude.
 
-**Gerçek Yaz:** Orta soğuk tonlar — gümüş, mavi-gri, gül, yumuşak mürdüm, tozlu mavi çerçeveler.
+**Gerçek Yaz:** Orta soğuk tonlar; gümüş, mavi-gri, gül, yumuşak mürdüm, tozlu mavi çerçeveler.
 
-**Yumuşak Yaz:** Bastırılmış soğuk tonlar — mat gri, soluk gül, toprak (soğuk tonlu), yumuşak antrasit.
+**Yumuşak Yaz:** Bastırılmış soğuk tonlar; mat gri, soluk gül, toprak (soğuk tonlu), yumuşak antrasit.
 
 ### Sonbahar Mevsimleri (Sıcak + Koyu/Bastırılmış)
 
-**Yumuşak Sonbahar:** Bastırılmış sıcak tonlar — sıcak toprak, zeytin yeşili, bastırılmış bağa, fırçalanmış altın.
+**Yumuşak Sonbahar:** Bastırılmış sıcak tonlar; sıcak toprak, zeytin yeşili, bastırılmış bağa, fırçalanmış altın.
 
-**Gerçek Sonbahar:** Zengin sıcak tonlar — koyu bağa, cilalanmış altın, kızıl kahverengi, orman yeşili.
+**Gerçek Sonbahar:** Zengin sıcak tonlar; koyu bağa, cilalanmış altın, kızıl kahverengi, orman yeşili.
 
-**Koyu Sonbahar:** Karanlık sıcak tonlar — koyu kahverengi, bronz, zeytin siyahı, koyu bağa, antik altın.
+**Derin Sonbahar:** Karanlık sıcak tonlar; koyu kahverengi, bronz, zeytin siyahı, koyu bağa, antik altın.
 
 ### Kış Mevsimleri (Soğuk + Koyu/Parlak)
 
-**Parlak Kış:** Yüksek kontrastlı soğuk tonlar — keskin siyah, parlak gümüş, mücevher tonlu çerçeveler (zümrüt, safir), beyaz.
+**Parlak Kış:** Yüksek kontrastlı soğuk tonlar; keskin siyah, parlak gümüş, mücevher tonlu çerçeveler (zümrüt, safir), beyaz.
 
-**Gerçek Kış:** Saf soğuk tonlar — kapkara, buz gümüş, gerçek kırmızı, lacivert, soğuk böğürtlen.
+**Gerçek Kış:** Saf soğuk tonlar; kapkara, buz gümüş, gerçek kırmızı, lacivert, soğuk böğürtlen.
 
-**Koyu Kış:** Karanlık soğuk tonlar — mat siyah, koyu antrasit, koyu bordo, füme, koyu lacivert.
+**Derin Kış:** Karanlık soğuk tonlar; mat siyah, koyu antrasit, koyu bordo, füme, koyu lacivert.
 
 ---
 
@@ -210,7 +210,7 @@ Büyük boy kare çerçeveler 2024-2025'e damgasını vurdu, ama yuvarlak yüzle
 
 ### Hata 2: Çerçeve-Yüz Oranını Göz Ardı Etmek
 
-Güneş gözlüğünüz yaklaşık olarak yüzünüz kadar geniş olmalı. Çerçevenin üstü kaş hattınızı takip etmeli.
+Güneş gözlüğünüz yüzünüz kadar geniş olmalı, daha geniş olmamalı. Çerçevenin üst kenarı kaş hattınızı izlemeli; üstünde veya altında durmamalı.
 
 **Çözüm:** Denerken gözlerinizin her camın ortasına gelip gelmediğini (yatay ve dikey) kontrol edin.
 
@@ -218,7 +218,7 @@ Güneş gözlüğünüz yaklaşık olarak yüzünüz kadar geniş olmalı. Çer�
 
 Siyah çerçeveler güvenlidir ama herkese yakışmaz. Düşük kontrastlı sıcak tonlara (açık ilkbahar, yumuşak sonbahar) sahipseniz, siyah çerçeveler sert ve baskın görünebilir.
 
-**Çözüm:** Siyah çok sert geliyorsa, koyu kahverengi, koyu bağa veya antrasit deneyin.
+**Çözüm:** Siyah çok sert geliyorsa koyu kahverengi, koyu bağa veya antrasit deneyin. Aynı «koyu çerçeve» etkisini sıcaklık uyumsuzluğu olmadan alırsınız.
 
 ### Hata 4: Cam Rengini Unutmak
 
@@ -251,7 +251,7 @@ Saçlarınız da güneş gözlüğü gibi yüzünüzü çerçeveler. Birlikte ç
 
 Artık her şeyi yalnızca deneme yanılmayla çözmek zorunda değilsiniz.
 
-Yapay zeka yüz analizi araçları tek fotoğraftan saniyeler içinde olası yüz şeklini ve çerçeve stillerini önerebilir; bazıları cilt tonu ve renk mevsimini de okuyup çerçeve rengi önerir — örneğin «hafif yüksek elmacık kemikli oval» ve alt tona uygun stiller.
+Yapay zeka yüz analizi araçları tek fotoğraftan saniyeler içinde olası yüz şeklini ve çerçeve stillerini önerebilir; bazıları cilt tonu ve renk mevsimini de okuyup çerçeve rengi önerir (örneğin «hafif yüksek elmacık kemikli oval» ve alt tona uygun stiller).
 
 [aicoloranalysis.io](/glasses-analysis) gibi ücretsiz araçlar, yüz şekli tespitini renk analiziyle birleştirerek hem şekil hem rengi kapsayan kapsamlı bir gözlük önerisi sunar.
 
@@ -261,18 +261,18 @@ Teknoloji henüz mükemmel değil. Satın almadan önce çerçeveleri fiziksel o
 
 ## Önemli Çıkarımlar
 
-- **Yüz şekli çerçeve şeklini belirler** — karşıtlık ve dengeyi yol gösterici ilke olarak kullanın
-- **Cilt alt tonu çerçeve rengini belirler** — sıcak cilt bağa ve altını sever; soğuk cilt siyah ve gümüşü sever
-- **Renk mevsimsiniz hassasiyet ekler** — alt mevsimsinizi bilmek kahverenginin tam tonunu veya metal yüzey işlemini seçmenize yardımcı olur
-- **Varsayılan olarak siyah seçmeyin** — sıcak tonlu ve açık tenli kişiler için her zaman en iyi seçenek değildir
-- **Cam tonu da önemlidir** — bütünlük için alt ton ailenize eşleştirin
-- **Teknolojiden yararlanın** — yapay zeka yüz ve renk analizi araçları alışveriş öncesi bir başlangıç noktası sunar
+- **Yüz şekli çerçeve şeklini belirler:** karşıtlık ve dengeyi yol gösterici ilke olarak kullanın
+- **Cilt alt tonu çerçeve rengini belirler:** sıcak cilt bağa ve altını sever; soğuk cilt siyah ve gümüşü sever
+- **Renk mevsimsiniz hassasiyet ekler:** alt mevsimsinizi bilmek kahverenginin tam tonunu veya metal yüzey işlemini seçmenize yardımcı olur
+- **Varsayılan olarak siyah seçmeyin:** sıcak tonlu ve açık tenli kişiler için her zaman en iyi seçenek değildir
+- **Cam tonu da önemlidir:** bütünlük için alt ton ailenize eşleştirin
+- **Teknolojiden yararlanın:** yapay zeka yüz ve renk analizi araçları alışveriş öncesi bir başlangıç noktası sunar
 
-Mükemmel güneş gözlüğünü bulmak trendi takip etmek ya da sergileme rafından rastgele bir çift almak değildir. İki şeyi anlamaktır: yüzünüzün geometrisi ve cildinizin sıcaklığı. İkisini de doğru tutturduğunuzda, güneş gözlüğünüz sadece iyi görünmeyecek — sizin için özel tasarlanmış gibi görünecek.
+Mükemmel güneş gözlüğünü bulmak trendi takip etmek ya da sergileme rafından rastgele bir çift almak değildir. İki şeyi anlamaktır: yüzünüzün geometrisi ve cildinizin sıcaklığı. İkisini de doğru tutturduğunuzda, güneş gözlüğünüz sadece iyi görünmeyecek; sizin için özel tasarlanmış gibi görünecek.
 
 ## İlgili Yazılar
 
-- [Yüz Şeklinize VE Renk Mevsimsinize Uygun Gözlük Nasıl Seçilir](/tr/blog/glasses-face-shape-color-season) — Numaralı gözlük versiyonu rehberi
-- [Her Yüz Şekli İçin En İyi Küpe Stilleri — Görsel Rehber](/tr/blog/best-earring-styles-face-shape) — Yüz şekline dayalı bir diğer aksesuar rehberi
-- [Renk Mevsimsinize Göre Aksesuar Seçimi](/tr/blog/accessorize-by-color-season) — Mevsime göre tam aksesuar rehberi
-- [Renk Analizi: Kapsamlı Rehber](/tr/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Yüz Şeklinize VE Renk Mevsiminize Uygun Gözlük Nasıl Seçilir](/blog/glasses-face-shape-color-season) – Bu rehberin numaralı gözlük versiyonu
+- [Her Yüz Şekli İçin En İyi Küpe Modelleri: Görsel Rehber](/blog/best-earring-styles-face-shape) – Yüz şekline dayalı bir diğer aksesuar rehberi
+- [Renk Mevsiminize Göre Aksesuar Seçimi: Takı, Eşarp ve Dahası](/blog/accessorize-by-color-season) – Mevsime göre tam aksesuar rehberi
+- [Renk Analizi: Eksiksiz Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey

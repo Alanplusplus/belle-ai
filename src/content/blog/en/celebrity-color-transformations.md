@@ -95,7 +95,7 @@ The blonde spectrum perfectly illustrates why knowing your specific sub-season m
 - **Platinum/ice blonde:** Best on Light or Cool Summers — people with pink undertones and cool, ashy natural coloring
 - **Golden blonde:** Best on Light Springs and True Springs — warm, golden skin with light, warm eyes
 - **Honey/caramel blonde:** Best on Soft Autumns — muted, warm undertones with medium contrast
-- **Strawberry blonde:** Best on Warm Springs and Light Autumns — peachy or golden skin with freckles
+- **Strawberry blonde:** Best on Warm Springs and Soft Autumns — peachy or golden skin with freckles
 - **Dark ash blonde/bronde:** Best on Soft Summers — cool but muted, medium depth
 
 When celebrities get blonde "wrong," it's almost always a temperature or depth mismatch. A cool-toned person in golden blonde looks brassy. A warm-toned person in ash blonde looks grey and washed out. The chemistry of their skin creates an entirely different result than what they saw on the inspiration photo.

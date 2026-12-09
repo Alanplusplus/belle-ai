@@ -1,27 +1,40 @@
 ---
-title: "Cómo hacer análisis de color en casa: Guía DIY (sin estilista)"
-description: "Análisis de color en casa con pruebas sencillas: subtono, estación y mejores colores sin cita con un profesional."
+title: "Cómo hacer colorimetría en casa: guía DIY (sin estilista)"
+seoTitle: "Cómo hacer colorimetría en casa (guía DIY, sin estilista)"
+description: "Aprende a hacer tu propia colorimetría en casa con pruebas sencillas. Averigua tu subtono, tu estación y tus mejores colores sin acudir a un estilista."
 date: "2026-07-21"
-tags: ["análisis de color en casa", "análisis de color DIY", "autoanálisis de color", "encontrar tus colores", "test de subtono"]
+updated: "2026-11-12"
+tags: ["colorimetría en casa", "colorimetría DIY", "autocolorimetría", "encontrar tus colores", "test de subtono"]
 image: "/images/blog/color-analysis-at-home.webp"
+faq:
+  - q: "¿De verdad se puede hacer colorimetría en casa?"
+    a: "Sí. Unas pruebas sencillas (venas de la muñeca, oro frente a plata, blanco frente a crema, reacción al sol) acotan tu subtono, y comparar colores con el rostro a la luz del día ayuda a deducir profundidad y estación. Para una segunda opinión rápida puedes subir una selfie a una colorimetría con IA. Los resultados en el límite merecen confirmación con un profesional."
+  - q: "¿Qué necesito para hacer colorimetría en casa?"
+    a: "Una ventana con luz natural diurna indirecta, un espejo, elementos blancos, blanco roto, plateados y dorados (papel, tela o joyería), el rostro al natural sin maquillaje ni gafas, y la cámara del móvil. Una toalla blanca sobre los hombros también ayuda."
+  - q: "¿Cómo sé si mi resultado en casa es correcto?"
+    a: "Repite las pruebas otro día con otra luz y comprueba que coincidan. Luego contrasta el resultado con una colorimetría con IA a partir de una selfie tomada con la misma luz. Si los métodos coinciden puedes estar bastante confiado; si difieren, sospecha primero de la iluminación o de un sesgo."
+  - q: "¿El maquillaje o la luz cambian el resultado?"
+    a: "Sí, ambos. La luz artificial añade dominante de color e incluso un maquillaje ligero altera cómo interactúan los colores con tu piel, así que haz las pruebas al natural a la luz del día."
 ---
 
-## ¿Se puede hacer análisis de color en casa?
+## ¿Se puede hacer colorimetría en casa?
 
-Sí. Aunque el draping profesional presencial sigue siendo el estándar de referencia, puedes obtener resultados útiles y bastante cercanos en casa combinando pruebas de autoevaluación y una comprobación con IA. Esta guía te lleva paso a paso por todo el proceso.
+**Respuesta rápida:** Sí. En cinco pasos puedes obtener resultados útiles y sorprendentemente cercanos en casa: averiguar subtono, profundidad y croma, hacer un test de draping y acotar la subestación. El draping profesional presencial sigue siendo el estándar de referencia, así que conviene contrastar el resultado con una vista previa gratis con IA a partir de una selfie.
+
+Sí. Aunque el draping profesional presencial sigue siendo el estándar de referencia, puedes obtener resultados útiles y bastante cercanos en casa combinando pruebas de autoevaluación y una comprobación con IA. Esta guía te lleva paso a paso por todo el proceso. Si prefieres saltarte las pruebas caseras, puedes [subir una selfie para una vista previa gratis con IA](/try) en unos 60 segundos.
 
 ## Qué necesitas
 
 - Una ventana grande con luz natural diurna indirecta
 - Un espejo
-- Telas/papeles/prendas blancas, blanco roto, plateadas y doradas
+- Telas, papeles o prendas blancas, blanco roto, plateadas y doradas
 - Rostro limpio (sin maquillaje, sin gafas)
 - La cámara de tu móvil
 - Opcional: toalla blanca para envolver los hombros
 
 ## Paso 1: Determina tu subtono
 
-El subtono es la base del análisis de color. No cambia con la edad, el bronceado ni las fluctuaciones de peso.
+El subtono de piel es la base de la colorimetría. No cambia con la edad, el bronceado ni las fluctuaciones de peso.
 
 ### Test de las venas
 
@@ -39,25 +52,25 @@ Coloca joyería dorada y plateada junto a tu piel:
 
 ### Test blanco vs. crema
 
-Coloca papel blanco puro y papel crema/marfil junto a tu rostro:
+Coloca papel blanco puro y papel crema o marfil junto a tu rostro:
 - **El blanco puro te favorece** → Subtono frío (la crema te da aspecto amarillento)
-- **La crema/marfil te favorece** → Subtono cálido (el blanco te apaga)
+- **La crema o el marfil te favorecen** → Subtono cálido (el blanco te apaga)
 - **Ambos funcionan** → Subtono neutro
 
 ### Test de reacción al sol
 
 ¿Cómo reacciona normalmente tu piel al sol?
-- **Se quema primero, luego se broncea dorada** → Subtono cálido
-- **Se quema fácilmente, se broncea poco o se enrojece** → Subtono frío
-- **Se broncea fácilmente, rara vez se quema** → Cálido (posiblemente profundo)
+- **Se quema primero y luego se broncea dorada** → Subtono cálido
+- **Se quema con facilidad, se broncea poco o se enrojece** → Subtono frío
+- **Se broncea con facilidad y rara vez se quema** → Cálido (posiblemente profundo)
 
 ## Paso 2: Determina tu profundidad
 
-La profundidad indica qué tan clara u oscura es tu coloración general — piel, cabello y ojos juntos.
+La profundidad indica qué tan clara u oscura es tu coloración general: piel, cabello y ojos juntos.
 
 Párate frente al espejo y evalúa:
-- **Claro:** Piel clara + cabello rubio/castaño claro + ojos claros → Light Spring o Light Summer
-- **Oscuro:** Piel media-oscura a oscura + cabello oscuro + ojos oscuros → Deep Winter o Deep Autumn
+- **Claro:** Piel clara + cabello rubio o castaño claro + ojos claros → Primavera clara (Light Spring) o Verano claro (Light Summer)
+- **Oscuro:** Piel de tono medio-oscuro a oscuro + cabello oscuro + ojos oscuros → Invierno profundo (Deep Winter) u Otoño profundo (Deep Autumn)
 - **Medio:** Todo lo intermedio → Podría ser cualquiera de las 8 estaciones restantes
 
 ## Paso 3: Determina tu croma
@@ -66,17 +79,17 @@ La croma (también llamada claridad o saturación) mide qué tan vívida o apaga
 
 ### Test de brillo
 
-Coloca un color brillante y vívido (como azul eléctrico o rosa fucsia) junto a tu rostro, luego una versión apagada del mismo tono (azul polvo o malva):
+Coloca un color brillante y vívido (como azul eléctrico o rosa fucsia) junto a tu rostro y luego una versión apagada del mismo tono (azul polvo o malva):
 
-- **El brillante te favorece más** — Eres nítido/brillante (Bright Spring o Bright Winter)
-- **El apagado te favorece más** — Eres suave/apagado (Soft Summer o Soft Autumn)
-- **Ninguno domina** — La profundidad o la temperatura es tu rasgo dominante
+- **El brillante te favorece más:** podrías ser Primavera brillante (Bright Spring) o Invierno brillante (Bright Winter)
+- **El apagado te favorece más:** podrías ser Verano suave (Soft Summer) u Otoño suave (Soft Autumn)
+- **Ninguno domina:** la profundidad o la temperatura es tu rasgo dominante
 
 ### Evaluación visual del contraste
 
-Obsérvate sin entrecerrar los ojos:
-- **Rasgos distintos y separados** (cejas oscuras sobre piel clara, ojos brillantes) → Alto contraste/Brillante
-- **Rasgos que se funden suavemente** (cejas similares al cabello, coloración sutil) → Bajo contraste/Suave
+Obsérate sin entrecerrar los ojos:
+- **Rasgos distintos y separados** (cejas oscuras sobre piel clara, ojos brillantes) → Alto contraste o brillante
+- **Rasgos que se funden suavemente** (cejas similares al cabello, coloración sutil) → Bajo contraste o suave
 
 ## Paso 4: Test de draping casero
 
@@ -92,49 +105,49 @@ Prueba estos colores junto a tu rostro:
 
 Prueba:
 - Lavanda, rosa empolvado, azul cielo, verde azulado suave
-- Si te ves fresca y equilibrada → Tipo Verano
+- Si te ves con aspecto fresco y equilibrado → Tipo Verano
 
 ### Cálido + Oscuro = Otoño
 
 Prueba:
 - Óxido, oliva, mostaza, naranja quemado, chocolate
-- Si te sientes enriquecida y arraigada → Tipo Otoño
+- Si te sientes enriquecido y con los pies en la tierra → Tipo Otoño
 
 ### Frío + Oscuro = Invierno
 
 Prueba:
 - Rojo puro, negro, blanco, azul real, rosa fucsia
-- Si tus rasgos resaltan dramáticamente → Tipo Invierno
+- Si tus rasgos resaltan con dramatismo → Tipo Invierno
 
 ## Paso 5: Acota tu subestación
 
 Una vez identificada tu estación principal, determina tu subtipo:
 
 **Si eres Primavera:**
-- Light Spring → La claridad es lo más prominente (calidez pastel)
-- Warm Spring → La calidez es lo más prominente (dorado, tostado)
-- Bright Spring → La nitidez es lo más prominente (vívido, saturado)
+- Primavera clara → La claridad es lo más prominente (calidez pastel)
+- Primavera cálida (Warm Spring) → La calidez es lo más prominente (dorado, tostado)
+- Primavera brillante → La nitidez es lo más prominente (vívido, saturado)
 
 **Si eres Verano:**
-- Light Summer → La claridad es lo más prominente (etéreo, suave)
-- Cool Summer → La frialdad es lo más prominente (base azulada)
-- Soft Summer → La suavidad es lo más prominente (difuminado, delicado)
+- Verano claro → La claridad es lo más prominente (etéreo, suave)
+- Verano frío (Cool Summer) → La frialdad es lo más prominente (base azulada)
+- Verano suave → La suavidad es lo más prominente (difuminado, delicado)
 
 **Si eres Otoño:**
-- Soft Autumn → La suavidad es lo más prominente (apagado, terroso)
-- Warm Autumn → La calidez es lo más prominente (dorado, rico)
-- Deep Autumn → La profundidad es lo más prominente (intenso, arraigado)
+- Otoño suave → La suavidad es lo más prominente (apagado, terroso)
+- Otoño cálido (Warm Autumn) → La calidez es lo más prominente (dorado, intenso)
+- Otoño profundo → La profundidad es lo más prominente (intenso, arraigado)
 
 **Si eres Invierno:**
-- Deep Winter → La profundidad es lo más prominente (oscuro, dramático)
-- Cool Winter → La frialdad es lo más prominente (helado, azulado)
-- Bright Winter → La nitidez es lo más prominente (contraste vívido)
+- Invierno profundo → La profundidad es lo más prominente (oscuro, dramático)
+- Invierno frío (Cool Winter) → La frialdad es lo más prominente (helado, azulado)
+- Invierno brillante → La nitidez es lo más prominente (contraste vívido)
 
-## Errores comunes en el análisis de color casero
+## Errores comunes en la colorimetría casera
 
 ### Error 1: Mala iluminación
 
-La luz artificial interior tiene matices de color (amarillo cálido de incandescentes, azul frío de LED) que distorsionan todas las pruebas. Usa siempre luz natural diurna de una ventana — idealmente en día nublado o orientada al norte.
+La luz artificial interior tiene dominantes de color (amarillo cálido de incandescentes, azul frío de LED) que distorsionan todas las pruebas. Usa siempre luz natural diurna de una ventana, idealmente en día nublado o orientada al norte.
 
 ### Error 2: Llevar maquillaje
 
@@ -154,25 +167,51 @@ Usa solo colores lisos al hacer draping. Los estampados contienen varios colores
 
 ## Verifica con IA
 
-Después de tu autoevaluación, valida los resultados con análisis de IA. Sube una selfie clara con la misma luz natural que usaste en las pruebas y compara la determinación de la IA con tu autoevaluación.
+Después de tu autoevaluación, valida los resultados con colorimetría con IA. Sube una selfie clara con la misma luz natural que usaste en las pruebas y compara la determinación de la IA con tu autoevaluación.
 
-Si coinciden — genial, puedes estar muy segura.
-Si difieren — considera qué prueba pudo verse afectada por la luz o un sesgo, e inténtalo de nuevo.
+Si coinciden, genial: puedes estar muy confiado.
+Si difieren, considera qué prueba pudo verse afectada por la luz o un sesgo e inténtalo de nuevo.
 
-[Verificar con análisis de color IA gratis →](/try)
+[Verificar con colorimetría con IA →](/try)
 
 ## Próximos pasos tras encontrar tu estación
 
 1. **Captura tu paleta** y guárdala en el móvil para ir de compras
-2. **Empieza por un área** — prueba primero colores de maquillaje de tu paleta (impacto visual inmediato)
-3. **No vacíes el armario** — Anota qué prendas existentes están en tu paleta y úsalas más
-4. **Experimenta** — Prueba los colores de tu estación en pequeñas dosis (esmalte, accesorios, bufandas) antes de grandes compras
-5. **Únete a la comunidad** — Las comunidades de análisis de color en Reddit (r/coloranalysis) y redes sociales ofrecen feedback gratuito
+2. **Empieza por un área:** prueba primero colores de maquillaje de tu paleta (impacto visual inmediato)
+3. **No vacíes el armario:** anota qué prendas existentes están en tu paleta y úsalas más
+4. **Experimenta:** prueba los colores de tu estación en pequeñas dosis (esmalte, accesorios, bufandas) antes de grandes compras
+5. **Únete a la comunidad:** las comunidades de colorimetría en Reddit (r/coloranalysis) y redes sociales ofrecen feedback gratuito de otras personas
 
 ## ¿Aún con dudas? Respuesta en 60 segundos
 
-Nuestra IA valora las mismas señales cromáticas que mira un profesional — subtono, profundidad, contraste y croma — a partir de una sola selfie, como una estimación visual que puedes confirmar con un draping.
+Nuestra IA valora las mismas señales cromáticas que mira un profesional (subtono, profundidad, contraste y croma) a partir de una sola selfie, como una estimación visual que puedes confirmar con un test de draping.
 
-[Empezar análisis de color IA gratis →](/try)
+[Empezar colorimetría con IA gratis →](/try)
 
 Vista previa gratis y sin cuenta. La versión gratuita ya muestra tu estación y tu paleta completa; una compra única desbloquea los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook y el PDF.
+
+## Preguntas frecuentes
+
+### ¿De verdad se puede hacer colorimetría en casa?
+
+Sí. Unas pruebas sencillas (venas de la muñeca, oro frente a plata, blanco frente a crema, reacción al sol) acotan tu subtono, y comparar colores con el rostro a la luz del día ayuda a deducir profundidad y estación. Para una segunda opinión rápida puedes subir una selfie a una colorimetría con IA. Los resultados en el límite merecen confirmación con un profesional.
+
+### ¿Qué necesito para hacer colorimetría en casa?
+
+Una ventana con luz natural diurna indirecta, un espejo, elementos blancos, blanco roto, plateados y dorados (papel, tela o joyería), el rostro al natural sin maquillaje ni gafas, y la cámara del móvil. Una toalla blanca sobre los hombros también ayuda.
+
+### ¿Cómo sé si mi resultado en casa es correcto?
+
+Repite las pruebas otro día con otra luz y comprueba que coincidan. Luego contrasta el resultado con una colorimetría con IA a partir de una selfie tomada con la misma luz. Si los métodos coinciden puedes estar bastante confiado; si difieren, sospecha primero de la iluminación o de un sesgo.
+
+### ¿El maquillaje o la luz cambian el resultado?
+
+Sí, ambos. La luz artificial añade dominante de color e incluso un maquillaje ligero altera cómo interactúan los colores con tu piel, así que haz las pruebas al natural a la luz del día.
+
+## Artículos relacionados
+
+- [Guía completa de colorimetría](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores
+- [¿Qué es el análisis de color? Guía completa para principiantes (2026)](/blog/what-is-color-analysis) – La guía para principiantes
+- [¿Qué estación soy? Encuentra tu estación de color](/blog/what-color-season-am-i) – Encaja tus resultados con una estación
+- [Análisis de color AI gratis online: Cómo encontrar tus colores sin pagar $300](/blog/free-ai-color-analysis-online) – Contrasta tu resultado con IA
+- [Mejores apps y herramientas de colorimetría con IA (2026): comparativa honesta](/blog/best-ai-color-analysis-apps) – Comparativa honesta de las principales herramientas

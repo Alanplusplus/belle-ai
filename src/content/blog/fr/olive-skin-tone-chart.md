@@ -40,7 +40,7 @@ Olive décrit une dominante, pas une profondeur. C'est une couche verdâtre ou g
 
 Comme cette dominante masque le sous-ton, la peau olive paraît souvent « entre deux » aux tests habituels, et c'est pourquoi on la classe si souvent comme neutre. Notre [guide du sous-ton olive](/blog/olive-undertone-guide) explique d'où vient cette dominante et liste les signes qui l'indiquent.
 
-La profondeur et le sous-ton sont aussi deux des quatre critères d'une [analyse colorimétrique en 12 saisons](/color-analysis). Les deux autres sont le contraste (l'écart entre votre peau, vos cheveux et vos yeux) et l'intensité chromatique (douceur ou éclat de votre coloration). Le nuancier ne couvre que les deux premiers : il réduit les possibilités sans fixer votre saison.
+La profondeur et le sous-ton sont aussi deux des quatre critères d'une [colorimétrie en 12 saisons](/color-analysis). Les deux autres sont le contraste (l'écart entre votre peau, vos cheveux et vos yeux) et l'intensité chromatique (douceur ou éclat de votre coloration). Le nuancier ne couvre que les deux premiers : il réduit les possibilités sans fixer votre saison.
 
 ---
 
@@ -54,25 +54,25 @@ Les noms sont des libellés descriptifs créés pour ce nuancier, pas des noms d
 
 | Sous-ton | Nom de la teinte | Hex | À quoi cela ressemble au quotidien | Saison probable |
 |---|---|---|---|---|
-| Chaud | Olive sable | #E4D0A2 | Claire, avec un éclat doré tirant sur le vert. La dominante est la plus nette le long de la mâchoire et du cou à la lumière du jour. | Automne Doux |
-| Neutre | Sauge pâle | #DDD1B5 | Claire et équilibrée, avec un léger voile gris-vert plutôt qu'un rose ou un jaune franc. | Automne Doux ou Été Doux |
+| Chaud | Olive sable | #E4D0A2 | Claire, avec un éclat doré tirant sur le vert. La dominante est la plus nette le long de la mâchoire et du cou à la lumière du jour. | Automne doux |
+| Neutre | Sauge pâle | #DDD1B5 | Claire et équilibrée, avec un léger voile gris-vert plutôt qu'un rose ou un jaune franc. | Automne doux ou Été Doux |
 | Froid | Ivoire olive cendré | #DACDBD | Claire, avec une dominante gris-vert et un léger bord rosé. Paraît froide, mais un peu terne à côté du blanc. | Été Doux |
 
 ### Olive moyenne
 
 | Sous-ton | Nom de la teinte | Hex | À quoi cela ressemble au quotidien | Saison probable |
 |---|---|---|---|---|
-| Chaud | Kaki doré | #CBAE76 | Moyenne, avec un éclat chaud couleur kaki. L'aspect « classique » de l'olive, et celui qu'on qualifie le plus souvent de simplement chaud. | Automne Doux ou Automne Chaud |
-| Neutre | Olive naturel | #BFA580 | Moyenne et équilibrée. Ni l'or ni l'argent ne l'emportent nettement, et les couleurs chaudes comme froides fonctionnent « à moitié ». | Automne Doux ou Été Doux |
+| Chaud | Kaki doré | #CBAE76 | Moyenne, avec un éclat chaud couleur kaki. L'aspect « classique » de l'olive, et celui qu'on qualifie le plus souvent de simplement chaud. | Automne doux ou Automne chaud |
+| Neutre | Olive naturel | #BFA580 | Moyenne et équilibrée. Ni l'or ni l'argent ne l'emportent nettement, et les couleurs chaudes comme froides fonctionnent « à moitié ». | Automne doux ou Été Doux |
 | Froid | Olive taupe | #B39B86 | Moyenne, avec une dominante gris-brun proche du taupe. Peut paraître fatiguée avec des couleurs chaudes vives. | Été Doux |
 
 ### Olive profonde
 
 | Sous-ton | Nom de la teinte | Hex | À quoi cela ressemble au quotidien | Saison probable |
 |---|---|---|---|---|
-| Chaud | Olive ambré | #9C7440 | Profonde, avec une surface brun ambré chaud. La dominante verte est discrète et se voit surtout comme une qualité atténuée. | Automne Profond |
-| Neutre | Brun mousse profond | #85694A | Brun profond et équilibré, avec une dominante terreuse un peu atténuée. | Automne Profond ou Hiver Profond |
-| Froid | Olive expresso | #6F5847 | Brun froid et profond, avec une dominante légèrement cendrée facile à manquer. | Hiver Profond |
+| Chaud | Olive ambré | #9C7440 | Profonde, avec une surface brun ambré chaud. La dominante verte est discrète et se voit surtout comme une qualité atténuée. | Automne profond |
+| Neutre | Brun mousse profond | #85694A | Brun profond et équilibré, avec une dominante terreuse un peu atténuée. | Automne profond ou Hiver profond |
+| Froid | Olive expresso | #6F5847 | Brun froid et profond, avec une dominante légèrement cendrée facile à manquer. | Hiver profond |
 
 Une vraie peau se situe entre ces échantillons. Si vous hésitez entre deux profondeurs, retenez celle qui correspond à votre mâchoire et à votre avant-bras intérieur plutôt qu'à vos joues. Les saisons probables sont des points de départ, pas des verdicts, car le contraste et l'intensité chromatique décident du reste.
 
@@ -87,7 +87,7 @@ Les trois sous-tons se ressemblent en photo, mais se comportent différemment d�
 | Dominante à la lumière du jour | Vert doré ou kaki | Gris-vert doux, équilibré | Gris-vert avec un léger bord rosé ou cendré |
 | Or face à l'argent | L'or donne généralement meilleure mine | Les deux vont bien, aucun n'est parfait | L'argent ou l'or rose l'emporte souvent, et l'or jaune peut jaunir le teint |
 | Teintes qui vont mieux | Terracotta, vert olive, taupe chaud | Tons terreux atténués dans les deux directions | Vieux rose, bleu-vert doux, taupe froid |
-| Saisons typiques | Automne Doux, Automne Chaud, Automne Profond | Automne Doux ou Été Doux ; Automne Profond ou Hiver Profond en profondeur | Été Doux, Hiver Profond |
+| Saisons typiques | Automne doux, Automne chaud, Automne profond | Automne doux ou Été Doux ; Automne profond ou Hiver profond en profondeur | Été Doux, Hiver profond |
 
 L'olive neutre est la case la plus souvent confondue avec le neutre simple. Notre comparaison [sous-ton olive vs neutre](/blog/olive-vs-neutral-undertone) montre la différence côte à côte.
 
@@ -97,7 +97,7 @@ L'olive neutre est la case la plus souvent confondue avec le neutre simple. Notr
 
 Travaillez à la lumière du jour douce, face à une fenêtre ou à l'ombre en plein air, le visage nu et sans filtre.
 
-1. **Choisissez votre profondeur.** Regardez la mâchoire et l'intérieur de l'avant-bras, pas seulement les joues. Les joues rougissent, bronzent et portent le maquillage. Si vous êtes bronzé(e), comparez avec l'intérieur du bras et retenez la profondeur la plus proche de votre cou.
+1. **Choisissez votre profondeur.** Regardez la mâchoire et l'intérieur de l'avant-bras, pas seulement les joues. Les joues rougissent, bronzent et portent le maquillage. Si vous avez bronzé, comparez avec l'intérieur du bras et retenez la profondeur la plus proche de votre cou.
 2. **Cherchez la dominante.** Placez une feuille blanche à côté du visage. Une peau nettement jaune penche vers le chaud, nettement rose vers le froid. Si elle paraît terne, grisée ou couleur kaki, surtout le long de la mâchoire et du cou, pensez à l'olive.
 3. **Choisissez entre chaud, neutre et froid.** Posez un objet doré et un objet argenté contre la mâchoire et notez lequel donne meilleure mine. Puis placez sous le menton un tissu terracotta ou rouille, ensuite un tissu vieux rose ou bleu-vert doux. Gardez celui qui rend votre visage plus net et moins marqué par les ombres.
 4. **Recommencez un autre jour.** Si la réponse change, retenez celle qui se répète.
@@ -115,8 +115,8 @@ La plupart des mauvaises réponses viennent de quelques erreurs prévisibles.
 | Ce que vous remarquez | Pourquoi cela trompe | Quoi vérifier à la place |
 |---|---|---|
 | « Tous les tests disent que je suis neutre » | La dominante verte atténue les signaux chauds et froids, qui semblent alors s'annuler. | Cherchez la dominante gris-vert le long de la mâchoire et du cou à la lumière du jour. |
-| « Ma peau paraît jaune » | Les reflets dorés de surface peuvent masquer une dominante gris-vert, surtout aux profondeurs élevées. | L'or face à l'argent : si l'or vous jaunit, vous n'êtes probablement pas simplement chaud(e). |
-| « Je rougis facilement » | Une rougeur rosée peut se poser sur une base olive et vous faire paraître froid(e). | Observez la peau calme et nue, le long de la mâchoire, pas après le sport ni par temps froid. |
+| « Ma peau paraît jaune » | Les reflets dorés de surface peuvent masquer une dominante gris-vert, surtout aux profondeurs élevées. | L'or face à l'argent : si l'or vous jaunit, vous n'êtes probablement pas à sous-ton simplement chaud. |
+| « Je rougis facilement » | Une rougeur rosée peut se poser sur une base olive et vous faire paraître à sous-ton froid. | Observez la peau calme et nue, le long de la mâchoire, pas après le sport ni par temps froid. |
 | « Je ne vois aucun vert » | La dominante se voit moins sur une peau profonde, où elle paraît atténuée ou cendrée plutôt que verte. | Notez quelles couleurs vous rendent terne ou cireux. |
 | « Je bronze facilement » | Le bronzage change la profondeur un temps, pas le sous-ton. | Comparez avec l'intérieur du bras. |
 | « Je suis plus verte l'hiver, plus jaune l'été » | La visibilité de la dominante varie avec la saison et le bronzage. | Refaites le test dans la même lumière, à deux jours différents. |
@@ -129,9 +129,9 @@ La dominante verte se voit le mieux sur l'olive claire et le moins sur l'olive p
 
 Votre case vous donne la profondeur et le sous-ton, soit environ la moitié de ce qu'il faut pour définir une saison. Le contraste et l'intensité chromatique décident du reste : deux personnes dans la même case peuvent donc tomber dans des saisons différentes.
 
-L'effet atténuant de l'olive pousse la plupart des peaux olive vers les saisons douces et profondes : Automne Doux, Été Doux, Automne Profond et Hiver Profond, avec Automne Chaud du côté chaud. Les saisons Printemps et Claire sont rares, car elles reposent sur une clarté que la dominante olive tend à atténuer.
+L'effet atténuant de l'olive pousse la plupart des peaux olive vers les saisons douces et profondes : Automne doux, Été Doux, Automne profond et Hiver profond, avec Automne chaud du côté chaud. Les saisons Printemps et Claire sont rares, car elles reposent sur une clarté que la dominante olive tend à atténuer.
 
-Notre [guide de la saison chromatique de la peau olive](/blog/olive-skin-color-season) compare les quatre saisons principales dans un tableau et propose un test de drapé en 6 étapes. Si vous voulez des couleurs à essayer une fois votre case repérée, notre page d'[analyse colorimétrique pour peau olive](/color-analysis-for/olive-skin) en suggère. Considérez toute liste comme un point de départ et essayez les couleurs près du visage à la lumière du jour : c'est la vérification qu'aucun nuancier ne remplace.
+Notre [guide de la saison chromatique de la peau olive](/blog/olive-skin-color-season) compare les quatre saisons principales dans un tableau et propose un test de drapé en 6 étapes. Si vous voulez des couleurs à essayer une fois votre case repérée, notre page de [colorimétrie pour peau olive](/color-analysis-for/olive-skin) en suggère. Considérez toute liste comme un point de départ et essayez les couleurs près du visage à la lumière du jour : c'est la vérification qu'aucun nuancier ne remplace.
 
 ---
 
@@ -141,7 +141,7 @@ Une fois votre case identifiée, trois choses deviennent plus faciles.
 
 - **Fond de teint :** la profondeur réduit la gamme de teintes, et le sous-ton décide de la famille à essayer dans cette gamme. Testez sur la mâchoire à la lumière du jour et regardez de nouveau après quelques minutes, car certaines formules évoluent en se posant. Notre [guide du fond de teint pour peau olive](/blog/olive-skin-foundation-guide) détaille l'assortiment pas à pas.
 - **Vêtements et accessoires :** les couleurs atténuées et terreuses rendent généralement la peau olive plus nette, alors que les couleurs très saturées et les pastels glacés peuvent la griser ou la jaunir. Essayez-en deux ou trois près du visage avant d'acheter.
-- **Un deuxième avis :** prenez un selfie sans maquillage à la lumière du jour douce et passez-le dans une [analyse colorimétrique par IA](/). C'est un jugement visuel de votre photo, pas une mesure, et la lumière comme les réglages de l'appareil peuvent modifier le résultat ; confirmez-le donc avec un drapé ou le test du papier blanc. Vous pouvez [l'essayer gratuitement avec un selfie](/try) en environ une minute.
+- **Un deuxième avis :** prenez un selfie sans maquillage à la lumière du jour douce et passez-le dans une [colorimétrie par IA](/). C'est un jugement visuel de votre photo, pas une mesure, et la lumière comme les réglages de l'appareil peuvent modifier le résultat ; confirmez-le donc avec un drapé ou le test du papier blanc. Vous pouvez [l'essayer gratuitement avec un selfie](/try) en environ une minute.
 
 ---
 
@@ -159,9 +159,9 @@ Dès que vous savez nommer votre profondeur et votre sous-ton, choisir un fond d
 
 ## Articles connexes
 
-- [Analyse colorimétrique : trouvez votre saison](/color-analysis) — Fonctionnement des 12 saisons et comment trouver la vôtre
-- [Analyse colorimétrique pour peau olive](/color-analysis-for/olive-skin) — Saisons et couleurs adaptées au sous-ton olive
-- [Sous-ton olive : le teint le plus mal compris expliqué](/blog/olive-undertone-guide) — Le guide complet pour repérer et mettre en valeur la peau olive
-- [Saison chromatique peau olive : laquelle êtes-vous ?](/blog/olive-skin-color-season) — Les saisons auxquelles la peau olive appartient le plus souvent
-- [Sous-ton olive vs neutre : comment les distinguer](/blog/olive-vs-neutral-undertone) — Comment faire la différence entre les deux
-- [Nuancier des teints asiatiques : tons, noms et comment trouver le vôtre](/blog/asian-skin-tone-chart) — Un nuancier par profondeur et sous-ton pour les teints asiatiques
+- [Colorimétrie en 12 saisons : le guide complet](/color-analysis) – Fonctionnement des 12 saisons et comment trouver la vôtre
+- [Colorimétrie pour peau olive](/color-analysis-for/olive-skin) – Saisons et couleurs adaptées au sous-ton olive
+- [Sous-ton olive : le teint le plus mal compris expliqué](/blog/olive-undertone-guide) – Le guide complet pour repérer et mettre en valeur la peau olive
+- [Saison chromatique peau olive : laquelle êtes-vous ?](/blog/olive-skin-color-season) – Les saisons auxquelles la peau olive appartient le plus souvent
+- [Sous-ton olive vs neutre : comment les distinguer](/blog/olive-vs-neutral-undertone) – Comment faire la différence entre les deux
+- [Nuancier des teints asiatiques : tons, noms et comment trouver le vôtre](/blog/asian-skin-tone-chart) – Un nuancier par profondeur et sous-ton pour les teints asiatiques

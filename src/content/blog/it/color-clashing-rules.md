@@ -57,7 +57,6 @@ La forma classica di contrasto voluto, direttamente dalla ruota dei colori.
 **Perché funziona:** i complementari creano massimo contrasto visivo e rendono entrambi più vivaci. L'occhio trova soddisfacenti questi abbinamenti perché contengono tutto lo spettro caldo-freddo.
 
 **Come farlo bene:**
-
 - Tieni un colore dominante (70%) e l'altro come accento (30%)
 - Usa versioni attenuate o tonali invece dei primari saturi
 - Un top arancione ruggine con una borsa teal funziona; maglietta arancione neon e pantaloni verde kelly... richiede fiducia
@@ -81,13 +80,11 @@ Il contrasto più pratico per ogni giorno.
 **Perché funziona:** il contrasto attira l'occhio sull'accento e crea un punto focale. Evita anche l'effetto «tutto troppo abbinato» da costume.
 
 **Per palette fredde (Estate/Inverno):**
-
 - Outfit freddo con gioielli in oro caldo
 - Navy e grigio con cintura o borsa in cuoio cognac
 - Abito freddo con scarpe calde (tacchi bordeaux con abito ardesia)
 
 **Per palette calde (Primavera/Autunno):**
-
 - Toni terrosi total look con orecchini statement in argento
 - Cappotto cammello con sciarpa cashmere grigia fredda
 - Pantaloni verde oliva con top lavanda freddo
@@ -101,8 +98,7 @@ Anche i neutri hanno temperatura, e mescolarli è uno dei contrasti più facili.
 
 **Come funziona:** combina neutri caldi e freddi nello stesso outfit. Sembra banale, ma viola la regola «resta nella tua temperatura» — e funziona benissimo.
 
-**Esempi:**
-
+**Esempi reali:**
 - Pantaloni neri (freddi) con blazer cammello (caldo) — classico da fashion editor
 - Cappotto navy (freddo) con stivali in pelle marrone (caldi) — sì, navy e marrone stanno insieme
 - Abito carbone (freddo) con dolcevita crema (caldo) — sofisticazione immediata
@@ -204,6 +200,6 @@ L'armocromia ti dà la scienza. Lo stile ti dà l'arte. La magia nasce quando us
 ## Articoli correlati
 
 - [Armocromia: guida completa](/color-analysis) — Tutto per trovare i colori che ti valorizzano
-- [Teoria del colore e stile personale](/blog/color-theory-personal-style) — Perché certi abbinamenti funzionano
+- [Teoria del colore e stile personale: dalla ruota allo stile](/blog/color-theory-personal-style) — Perché certi abbinamenti funzionano
 - [Guardaroba capsula per la tua stagione](/blog/capsule-wardrobe-color-season) — Costruisci prima una base nei colori migliori
-- [Sfida 30 giorni nei colori della stagione](/blog/wearing-season-colors-30-days) — Piano settimanale per indossare solo i colori della stagione per 30 giorni
+- [Sfida 30 giorni con i colori della tua stagione: piano da seguire](/blog/wearing-season-colors-30-days) — Piano settimanale per indossare solo i colori della stagione per 30 giorni

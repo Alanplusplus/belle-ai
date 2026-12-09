@@ -20,10 +20,10 @@ Renk analizi erkeklerin gerçekten karşılaştığı soruları yanıtlar:
 
 Cinsiyetten bağımsız aynı ilkeler geçerlidir. Mevsimsel renk tipiniz şunlarla belirlenir:
 
-1. **Alt ton** — Cildinizin sıcak (altın/sarı) mı soğuk (pembe/mavi) mı eğildiği
-2. **Derinlik** — Genel renklendirmenizin ne kadar açık veya koyu olduğu
-3. **Kontrast** — Saç, cilt ve göz rengi arasındaki fark
-4. **Kroma** — Renklendirmenizin canlı/net mi soluk/yumuşak mı olduğu
+1. **Alt ton:** Cildinizin sıcak (altın/sarı) mı soğuk (pembe/mavi) mı eğildiği
+2. **Derinlik:** Genel renklendirmenizin ne kadar açık veya koyu olduğu
+3. **Kontrast:** Saç, cilt ve göz rengi arasındaki fark
+4. **Kroma:** Renklendirmenizin canlı/net mi soluk/yumuşak mı olduğu
 
 ## Erkek Mevsim Tipleri
 
@@ -39,7 +39,7 @@ Cinsiyetten bağımsız aynı ilkeler geçerlidir. Mevsimsel renk tipiniz şunla
 - **Takımlar:** Bej, deve tüyü, sıcak lacivert, haki
 - **Gömlekler:** Somon, şeftali, sıcak beyaz (krem/fildişi), adaçayı yeşili
 - **Kravatlar:** Mercan, turuncu, sıcak altın desenler, turkuaz
-- **Günlük:** Sıcak cast'li toprak tonları, sıcak denim, zeytin
+- **Günlük:** Sıcak alt tonlu toprak renkleri, sıcak denim, zeytin
 - **Metaller:** Altın saat, pirinç kemer tokası
 
 ### Yaz Erkekleri
@@ -61,7 +61,7 @@ Cinsiyetten bağımsız aynı ilkeler geçerlidir. Mevsimsel renk tipiniz şunla
 
 **Sonbahar olabilirsiniz eğer:**
 - Altın, zeytin, sıcak bronz veya bronz ten
-- Saç: Sıcak cast'li koyu kahverengi, auburn, kestane, koyu kızıl
+- Saç: Sıcak alt tonlu koyu kahverengi, kestane kızılı, kestane, koyu kızıl
 - Gözler: Koyu kahverengi, ela, sıcak yeşil, kehribar
 - Harika göründüğünüz: Zeytin, pas, çikolata kahverengi
 
@@ -75,7 +75,7 @@ Cinsiyetten bağımsız aynı ilkeler geçerlidir. Mevsimsel renk tipiniz şunla
 ### Kış Erkekleri
 
 **Kış olabilirsiniz eğer:**
-- Soğuk veya nötr-soğuk ten (zeytinden koyuya veya soğuk cast'li çok açık)
+- Soğuk veya nötr-soğuk ten (zeytinden koyuya veya soğuk alt tonlu çok açık)
 - Saç: Koyu kahverengiden siyaha veya soğuk tonlu tuz-biber
 - Gözler: Koyu kahverengi, siyah, parlak mavi veya koyu özelliklere karşı kontrastlı gri
 - Harika göründüğünüz: Siyah takımlar, saf beyaz gömlekler, cesur kravatlar
@@ -109,19 +109,19 @@ Tişört ve jeanste bile:
 
 Mevsiminiz şunları etkiler:
 - **Gözlük çerçeveleri:** Sıcak kaplumbağa (İlkbahar/Sonbahar) vs siyah veya gümüş (Yaz/Kış)
-- **Yüz tüyü:** Sakal/stubble'ın sıcak mı soğuk mu gölge yarattığını düşünün
+- **Yüz tüyü:** Sakal veya kısa tıraş izinin sıcak mı soğuk mu gölge yarattığını düşünün
 - **Saç ürünü:** Sıcak parlaklık veren pomad (İlkbahar/Sonbahar) vs mat bitiş (Yaz/Kış)
-- **Cilt bakımı:** SPF ve nemlendirici — soğuk alt tonlar daha çok yanar, sıcak alt tonlar bronzlaşır
+- **Cilt bakımı:** SPF ve nemlendirici; soğuk alt tonlar daha çok yanar, sıcak alt tonlar bronzlaşır
 
 ## Erkeklerde Yaygın Renk Hataları
 
 ### "Lacivert evrenseldir"
 
-Lacivertin sıcak laciverti (yeşilimsi cast → Sonbahar/İlkbahar için daha iyi) ve soğuk laciverti (morumsu cast → Kış/Yaz için daha iyi) vardır. Yanlış lacivert garip durabilir.
+Lacivertin sıcak laciverti (yeşilimsi alt ton → Sonbahar/İlkbahar için daha iyi) ve soğuk laciverti (morumsu alt ton → Kış/Yaz için daha iyi) vardır. Yanlış lacivert garip durabilir.
 
 ### "Beyaz gömlek herkese uyar"
 
-Saf keskin beyaz Kış rengidir. İlkbahar ve Sonbahar erkekleri krem, fildişi veya off-white'da daha iyi görünür. Yaz erkekleri neredeyse mavi tonlu yumuşak beyaza uyar.
+Saf keskin beyaz Kış rengidir. İlkbahar ve Sonbahar erkekleri krem, fildişi veya kırık beyazda daha iyi görünür. Yaz erkekleri neredeyse mavi tonlu yumuşak beyaza uyar.
 
 ### "Gri nötrdür"
 
@@ -135,13 +135,13 @@ Siyah aslında sadece Kış erkekleri için idealdir. İlkbaharda bunaltıcıdı
 
 Tahmin etmeyi bırakın ve mevsimsel tipinizi bulun. Yapay zekamız kadın ve erkek için aynı alt ton ve kontrast sinyallerine bakar; sonuç, kumaş denemesiyle doğrulayabileceğiniz bir başlangıç noktasıdır.
 
-[Ücretsiz Renk Analizine Başlayın →](/tr/try)
+[Ücretsiz Renk Analizine Başlayın →](/try)
 
 60 saniye, ücretsiz önizleme, kayıt gerekmez. Mevsiminizi ve alışveriş için pratik bir renk paletini öğrenirsiniz.
 
-Veya kısa soruları yanıtlayın: [Ücretsiz Quizi Yapın →](/tr/tools/color-quiz)
+Veya kısa soruları yanıtlayın: [Ücretsiz Quizi Yapın →](/tools/color-quiz)
 
 ## İlgili Makaleler
 
-- [Renk Analizi: Kapsamlı Rehber](/tr/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
-- [Erkekler İçin Renk Analizi – Kapsamlı Rehber](/tr/color-analysis-for/men) — Erkek renk analizi için ayrıntılı rehber
+- [Renk Analizi: Eksiksiz Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Erkekler İçin Renk Analizi – Kapsamlı Rehber](/color-analysis-for/men) – Erkek renk analizi için ayrıntılı rehber

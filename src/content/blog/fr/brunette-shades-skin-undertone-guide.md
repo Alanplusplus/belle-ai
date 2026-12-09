@@ -2,17 +2,17 @@
 title: "Guide brune : comment choisir le bon brun selon le sous-ton de votre peau"
 description: "Chocolat, châtain, moka ou brun cendré ? Profondeur, température et saison pour le brun qui vous fait rayonner ou paraître terne."
 date: "2026-10-14"
-tags: ["couleur de cheveux", "brune", "sous-ton", "analyse colorimétrique", "beauté"]
+tags: ["couleur de cheveux", "brune", "sous-ton", "colorimétrie", "beauté"]
 image: "/images/blog/brunette-shades-skin-undertone-guide.webp"
 ---
 
-## « Mets-toi juste en brun » : le conseil capillaire le plus trompeur
+## « Un joli brun, tout simplement » : le conseil capillaire le plus trompeur
 
 Le brun est censé être le choix sans risque. Pas de décoloration, pas de planning de toner, pas de démarcation racines spectaculaire. Beaucoup entrent au salon en disant à leur coloriste : « Un joli brun, voilà tout. »
 
 Quelques semaines plus tard, sous la lumière du bureau, le scénario se répète souvent : un brun cendré et une peau chaude paraissent plates, presque grisâtre à côté. Une amie avec exactement le même « joli brun » rayonnait. Même mot, résultat totalement différent.
 
-C'est la leçon que ce que les coloristes savent déjà : **le brun n'est pas une couleur. C'est un spectre avec trois réglages distincts** — profondeur, température et intensité — et « sans risque » n'arrive que lorsque les trois correspondent à votre coloration.
+C'est la leçon que les coloristes savent déjà : **le brun n'est pas une couleur. C'est un spectre avec trois réglages distincts** (profondeur, température et intensité), et « sans risque » n'arrive que lorsque les trois correspondent à votre coloration.
 
 Dans ce guide, je détaille comment lire ces réglages, les aligner sur votre sous-ton et votre saison colorimétrique, et entrer au salon avec un vocabulaire qui vous rapporte vraiment le brun que vous imaginez.
 
@@ -21,7 +21,7 @@ Dans ce guide, je détaille comment lire ces réglages, les aligner sur votre so
 - Les trois réglages qui définissent chaque nuance de brun
 - Comment le sous-ton tranche entre bruns dorés, neutres et cendrés
 - Les meilleurs bruns pour les 12 saisons colorimétriques
-- Les erreurs brune les plus fréquentes — et comment les éviter
+- Les erreurs brune les plus fréquentes, et comment les éviter
 - Comment prévisualiser un brun sur votre propre visage avant de vous engager
 
 ---
@@ -59,7 +59,7 @@ Une fois que vous savez les nommer, « un joli brun » devient « un moka neutre
 
 Votre sous-ton est la teinte permanente sous la surface de votre peau. Il ne change pas avec le bronzage ou les rougeurs, ce qui en fait le guide le plus fiable pour choisir la température des cheveux.
 
-Si vous hésitez, faites deux tests rapides à la lumière du jour : tenez de l'or et de l'argent contre votre visage et voyez lequel illumine votre peau, et regardez les veines du poignet (bleu ou violet suggère le froid, vert le chaud). Pour une méthode plus complète, consultez notre guide [comment déterminer le sous-ton de votre peau](/fr/blog/how-to-determine-skin-undertone).
+Si vous hésitez, faites deux tests rapides à la lumière du jour : tenez de l'or et de l'argent contre votre visage et voyez lequel illumine votre peau, et regardez les veines du poignet (bleu ou violet suggère le froid, vert le chaud). Pour une méthode plus complète, consultez notre guide [comment déterminer le sous-ton de votre peau](/blog/how-to-determine-skin-undertone).
 
 ### Sous-tons chauds : privilégiez doré, châtain ou caramel
 
@@ -79,7 +79,7 @@ Si l'or et l'argent vous vont tous les deux, vous êtes probablement neutre. **M
 
 ### L'exception olivâtre
 
-La peau olivâtre porte une nuance verdâtre sous la surface, ce qui casse la règle simple chaud contre froid. Les teints olivâtres sont en général plus beaux dans **des bruns neutre à froid avec une finition légèrement atténuée**, comme le moka ou un brun champignon doux. Les bruns très dorés ou rouges peuvent faire ressortir le vert. Si c'est votre cas, notre guide sur les [meilleures couleurs de cheveux pour la peau olive](/fr/blog/olive-skin-best-hair-colors) va beaucoup plus loin.
+La peau olivâtre porte une nuance verdâtre sous la surface, ce qui casse la règle simple chaud contre froid. Les teints olivâtres sont en général plus beaux dans **des bruns neutre à froid avec une finition légèrement atténuée**, comme le moka ou un brun champignon doux. Les bruns très dorés ou rouges peuvent faire ressortir le vert. Si c'est votre cas, notre guide sur les [meilleures couleurs de cheveux pour la peau olive](/blog/olive-skin-best-hair-colors) va beaucoup plus loin.
 
 ---
 
@@ -87,7 +87,7 @@ La peau olivâtre porte une nuance verdâtre sous la surface, ce qui casse la r�
 
 Le sous-ton indique la direction. **Le contraste indique l'amplitude.**
 
-Le contraste, c'est l'écart entre votre peau, vos yeux et votre chevelure naturelle. Les personnes à contraste élevé — peau claire aux yeux foncés, ou peau profonde aux yeux vifs — peuvent porter des bruns plus profonds et dramatiques comme l'espresso sans paraître dures. Les personnes à faible contraste, avec une coloration fondue, sont en général plus harmonieuses en bruns moyens, un peu plus doux.
+Le contraste, c'est l'écart entre votre peau, vos yeux et votre chevelure naturelle. Les personnes à contraste élevé (peau claire aux yeux foncés, ou peau profonde aux yeux vifs) peuvent porter des bruns plus profonds et dramatiques comme l'espresso sans paraître dures. Les personnes à faible contraste, avec une coloration fondue, sont en général plus harmonieuses en bruns moyens, un peu plus doux.
 
 Une règle simple à suivre : **restez à environ deux niveaux de votre couleur naturelle** pour un résultat crédible, et demandez un peu de clarté autour du visage si vous voulez que votre peau paraisse plus lumineuse. Descendre de trois niveaux ou plus sous votre teinte naturelle peut paraître lourd, et c'est la voie la plus rapide vers un entretien des racines constant.
 
@@ -99,20 +99,20 @@ Votre saison colorimétrique combine sous-ton, profondeur et clarté ; elle affi
 
 | Saison | Meilleurs bruns | Bruns à éviter |
 |---|---|---|
-| Light Spring | Brun doré clair, brun miel | Espresso, brun cendré |
-| True Spring | Châtain doré, caramel chaud | Champignon froid, brun cendré |
-| Bright Spring | Châtain chaud riche, brun doré brillant | Taupe atténué, brun cendré |
-| Light Summer | Brun cendré clair, beige-brun froid doux | Auburn, cuivre |
-| True Summer | Brun moyen froid, brun cendré | Caramel doré, brun rouge |
-| Soft Summer | Brun champignon, moka froid doux | Cuivre vif, espresso jais |
-| Soft Autumn | Moka chaud, châtain doré doux | Brun cendré, noir bleuté |
-| True Autumn | Châtain cuivré, brun auburn | Brun cendré, espresso froid |
+| Printemps clair | Brun doré clair, brun miel | Espresso, brun cendré |
+| Printemps vrai | Châtain doré, caramel chaud | Champignon froid, brun cendré |
+| Printemps vif | Châtain chaud riche, brun doré brillant | Taupe atténué, brun cendré |
+| Été clair | Brun cendré clair, beige-brun froid doux | Auburn, cuivre |
+| Été vrai | Brun moyen froid, brun cendré | Caramel doré, brun rouge |
+| Été doux | Brun champignon, moka froid doux | Cuivre vif, espresso jais |
+| Automne doux | Moka chaud, châtain doré doux | Brun cendré, noir bleuté |
+| Automne vrai | Châtain cuivré, brun auburn | Brun cendré, espresso froid |
 | Dark Autumn | Chocolat foncé avec profondeur rouge-or chaude | Cendré clair, brun champignon |
 | Dark Winter | Espresso froid, chocolat profond froid | Caramel doré, cuivre |
-| True Winter | Espresso bleuté, brun profond froid | Châtain, caramel, auburn |
-| Bright Winter | Brun foncé très brillant à profondeur froide | Champignon atténué, caramel chaud |
+| Hiver vrai | Espresso bleuté, brun profond froid | Châtain, caramel, auburn |
+| Hiver vif | Brun foncé très brillant à profondeur froide | Champignon atténué, caramel chaud |
 
-Si vous ne savez pas quelle saison est la vôtre, une [analyse colorimétrique personnelle](/fr/color-analysis) peut la réduire à une sous-saison précise — ce qui compte, car Soft Summer et True Summer ont besoin de bruns très différents.
+Si vous ne savez pas quelle saison est la vôtre, une [analyse colorimétrique personnelle](/color-analysis) peut la réduire à une sous-saison précise, ce qui compte : l'Été doux (Soft Summer) et l'Été vrai (True Summer) ont besoin de bruns très différents.
 
 ### Entre deux saisons ?
 
@@ -126,7 +126,7 @@ Penchez-vous vers l'option la plus proche de votre couleur naturelle et un cran 
 
 **Apportez le langage du ton, pas seulement des photos.** Au lieu d'une seule photo de célébrité, dites : « J'ai un sous-ton chaud. Je veux un châtain doré niveau 5 avec un gloss doux. » Les photos aident, mais les mots sur la profondeur et la température évitent la plupart des malentendus.
 
-**Montrez honnêtement votre couleur de départ.** La coloration n'éclaircit pas les cheveux. Si vous êtes blonde actuellement, passer au brun exige en général une étape de « remplissage » qui replace d'abord les pigments chauds manquants. La sauter, c'est comme on se retrouve avec des bruns boueux, légèrement verts.
+**Montrez honnêtement votre couleur de départ.** La coloration n'éclaircit pas les cheveux. Si vous êtes blonde actuellement, passer au brun exige en général une étape de « remplissage » qui replace d'abord les pigments chauds manquants. La sauter, c'est la façon la plus sûre d'obtenir des bruns boueux, légèrement verts.
 
 ### Au salon
 
@@ -155,7 +155,7 @@ Les cheveux poussent d'environ un centimètre et demi par mois, donc les démarc
 3. **Trop foncé pour votre niveau de contraste.** Si votre coloration est douce, un cheveu jais peut paraître sévère au lieu de riche.
 4. **Ignorer la dégradation.** Le brun en sortant du salon n'est pas celui que vous aurez dans six semaines. Planifiez votre routine autour de la couleur que vous porterez vraiment.
 
-Pour une vue d'ensemble de la façon dont sous-ton et saison orientent chaque choix capillaire, lisez notre guide complet [comment trouver la meilleure couleur de cheveux selon votre saison colorimétrique](/fr/blog/best-hair-color-for-color-season). Et si vous pensez plutôt à éclaircir, le [guide complet pour devenir blonde](/fr/blog/going-blonde-best-shade-skin-tone) couvre l'autre bout du spectre. Des organismes comme l'[Académie américaine de dermatologie](https://www.aad.org/public/everyday-care/hair-scalp-care) publient aussi des conseils utiles pour garder des cheveux colorés en bonne santé.
+Pour une vue d'ensemble de la façon dont sous-ton et saison orientent chaque choix capillaire, lisez notre guide complet [comment trouver la meilleure couleur de cheveux selon votre saison colorimétrique](/blog/best-hair-color-for-color-season). Et si vous pensez plutôt à éclaircir, le [guide complet pour devenir blonde](/blog/going-blonde-best-shade-skin-tone) couvre l'autre bout du spectre. Des organismes comme l'[Académie américaine de dermatologie](https://www.aad.org/public/everyday-care/hair-scalp-care) publient aussi des conseils utiles pour garder des cheveux colorés en bonne santé.
 
 ---
 
@@ -163,9 +163,9 @@ Pour une vue d'ensemble de la façon dont sous-ton et saison orientent chaque ch
 
 Pendant des années, choisir un brun signifiait feuilleter un nuancier en espérant que le ton vous irait. Les échantillons ne montrent pas comment une nuance interagit avec votre peau, vos yeux et votre contraste.
 
-Les outils IA peuvent désormais rendre différents bruns sur votre vraie photo, pour comparer châtain et moka, ou cendré et chocolat chaud, côte à côte — ce qui permet souvent de réduire le choix en quelques minutes avant de réserver. Des outils gratuits comme [aicoloranalysis.io](/fr/hair-color-analysis) analysent votre sous-ton et affichent les meilleures et les pires options capillaires pour votre coloration avant de dépenser de l'argent en coloration.
+Les outils IA peuvent désormais rendre différents bruns sur votre vraie photo, pour comparer châtain et moka, ou cendré et chocolat chaud, côte à côte, ce qui permet souvent de réduire le choix en quelques minutes avant de réserver. Des outils gratuits comme [aicoloranalysis.io](/hair-color-analysis) analysent votre sous-ton et affichent les meilleures et les pires options capillaires pour votre coloration avant de dépenser de l'argent en coloration.
 
-Cela ne remplace pas une coloriste compétente, qui gère toujours la chimie et la technique. Mais cela retire la plus grande variable — est-ce que la nuance vous va du tout — avant d'être au fauteuil.
+Cela ne remplace pas une coloriste compétente, qui gère toujours la chimie et la technique. Mais cela retire la plus grande variable (est-ce que la nuance vous va du tout) avant d'être au fauteuil.
 
 ---
 
@@ -174,7 +174,7 @@ Cela ne remplace pas une coloriste compétente, qui gère toujours la chimie et 
 - **Le brun a trois réglages.** Profondeur, température et intensité comptent toutes, et la température est là où la plupart des erreurs se produisent.
 - **Le sous-ton choisit la direction.** La peau chaude adore les bruns dorés, la peau froide le cendré et l'espresso, la peau neutre peut porter moka et chocolat.
 - **Le contraste choisit l'amplitude.** Restez à environ deux niveaux de votre couleur naturelle sauf si vos traits sont très contrastés.
-- **Votre saison colorimétrique affine la nuance.** Soft Summer et True Autumn peuvent vouloir du brun toutes les deux, mais des bruns très différents.
+- **Votre saison colorimétrique affine la nuance.** L'Été doux et l'Automne vrai (True Autumn) peuvent vouloir du brun toutes les deux, mais des bruns très différents.
 - **Utilisez un langage précis.** « Un moka neutre niveau 4 avec gloss » bat « un joli brun » à chaque fois.
 
 Le brun est peut-être la couleur de cheveux la plus discrète, mais le bon peut changer la façon dont votre peau, vos yeux et tout votre visage sont perçus. Une fois que vous savez quels réglages tourner, « juste du brun » cesse d'être un pari.
@@ -183,8 +183,8 @@ Le brun est peut-être la couleur de cheveux la plus discrète, mais le bon peut
 
 ## Articles connexes
 
-- [Comment Trouver la Meilleure Couleur de Cheveux Selon Votre Saison de Couleurs](/fr/blog/best-hair-color-for-color-season) — Guide complet pour choisir sa couleur de cheveux par saison
-- [Guide complet pour devenir blonde : quelle nuance de blond convient à votre teint](/fr/blog/going-blonde-best-shade-skin-tone) — L'autre bout du spectre capillaire, plus clair
-- [Les meilleures couleurs de cheveux pour la peau olive : guide complet](/fr/blog/olive-skin-best-hair-colors) — Nuances capillaires pour les sous-tons olivâtres
-- [Comment la Prévisualisation IA de Couleur de Cheveux Peut Vous Éviter une Coloration Ratée](/fr/blog/ai-hair-color-preview-guide) — Pourquoi la prévisualisation IA vaut mieux que deviner
-- [Analyse colorimétrique : Guide complet](/fr/color-analysis) — Tout ce qu'il faut savoir pour trouver vos meilleures couleurs
+- [Comment trouver la meilleure couleur de cheveux selon votre saison de couleurs](/blog/best-hair-color-for-color-season) – Guide complet pour choisir sa couleur de cheveux par saison
+- [Guide complet pour devenir blonde : quelle nuance de blond convient à votre teint](/blog/going-blonde-best-shade-skin-tone) – L'autre bout du spectre capillaire, plus clair
+- [Les meilleures couleurs de cheveux pour la peau olive : guide complet](/blog/olive-skin-best-hair-colors) – Nuances capillaires pour les sous-tons olivâtres
+- [Comment la prévisualisation IA de couleur de cheveux peut vous éviter une coloration ratée](/blog/ai-hair-color-preview-guide) – Pourquoi la prévisualisation IA vaut mieux que deviner
+- [Colorimétrie en 12 saisons : le guide complet](/color-analysis) – Tout ce qu'il faut savoir pour trouver vos meilleures couleurs

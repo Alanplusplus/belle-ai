@@ -178,6 +178,6 @@ Il punto non è che i colori siano magia. Il vincolo toglie messaggi misti dall�
 
 ## Articoli correlati
 
-- [Come costruire un guardaroba capsula per la tua stagione cromatica (passo passo)](/blog/capsule-wardrobe-color-season) — Trasforma la palette stagionale in un guardaroba quotidiano coeso
-- [Autunno morbido vs Estate morbida: le stagioni più confuse](/blog/soft-autumn-vs-soft-summer) — Perché azzeccare la sottostagione conta
-- [Psicologia del colore: perché i tuoi colori migliori aumentano la fiducia](/blog/psychology-of-color-confidence) — La scienza dietro come i colori giusti cambiano come ti senti
+- [Guardaroba capsula per la stagione cromatica: guida passo passo](/blog/capsule-wardrobe-color-season) — Trasforma la palette stagionale in un guardaroba quotidiano coeso
+- [Autunno morbido vs Estate morbida: come distinguerle](/blog/soft-autumn-vs-soft-summer) — Perché azzeccare la sottostagione conta
+- [Psicologia del colore: perché i tuoi colori migliori danno sicurezza](/blog/psychology-of-color-confidence) — La scienza dietro come i colori giusti cambiano come ti senti

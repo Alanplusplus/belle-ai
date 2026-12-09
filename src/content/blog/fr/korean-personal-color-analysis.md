@@ -1,21 +1,21 @@
 ---
-title: "Analyse de couleur personnelle coréenne : Pourquoi elle conquiert le monde"
-description: "Analyse de couleur personnelle coréenne : système à 4 saisons, lien K-beauty et où se faire analyser."
+title: "Colorimétrie personnelle coréenne (퍼스널 컬러) : pourquoi elle conquiert le monde"
+description: "Colorimétrie personnelle coréenne (퍼스널 컬러) : système à 4 saisons, lien K-beauty et où se faire analyser."
 date: "2026-07-18"
-tags: ["analyse de couleur coréenne", "couleur personnelle", "K-beauty", "beauté coréenne", "typage couleur Corée"]
+tags: ["colorimétrie coréenne", "couleur personnelle", "K-beauty", "beauté coréenne", "typage couleur Corée"]
 image: "/images/blog/korean-personal-color-analysis.webp"
 ---
 
-## Qu'est-ce que l'analyse de couleur personnelle coréenne ?
+## Qu'est-ce que la colorimétrie personnelle coréenne ?
 
-L'analyse de couleur personnelle coréenne (퍼스널 컬러 진단, « personal color jindan ») est l'adaptation coréenne de la théorie des couleurs saisonnières devenue un phénomène culturel en Corée du Sud et qui se répand désormais mondialement via la K-beauty, le K-pop et les réseaux sociaux.
+La colorimétrie personnelle coréenne (퍼스널 컬러 진단, « personal color jindan ») est l'adaptation coréenne de la théorie des couleurs saisonnières devenue un phénomène culturel en Corée du Sud et qui se répand désormais mondialement via la K-beauty, le K-pop et les réseaux sociaux.
 
 Bien que basée sur les mêmes fondements que la théorie occidentale (systèmes à 4 et 12 saisons), l'approche coréenne a des caractéristiques distinctes :
 
-- **Sous-types plus granulaires** — Les coloristes coréens utilisent souvent 16 voire 20 sous-saisons
-- **Accent sur l'harmonie du teint** — Spécifiquement calibrée pour les peaux est-asiatiques
-- **Intégrée à la K-beauty** — Directement liée aux recommandations de produits
-- **Outil social et lifestyle** — Utilisée des profils de rencontres aux photos de CV
+- **Sous-types plus granulaires :** Les coloristes coréens utilisent souvent 16 voire 20 sous-saisons
+- **Accent sur l'harmonie du teint :** Spécifiquement calibrée pour les peaux est-asiatiques
+- **Intégrée à la K-beauty :** Directement liée aux recommandations de produits
+- **Outil social et lifestyle :** Utilisée des profils de rencontres aux photos de CV
 
 ## Pourquoi la Corée est obsédée par la couleur personnelle
 
@@ -23,11 +23,11 @@ En Corée du Sud, connaître sa couleur personnelle est presque aussi courant qu
 
 ### Facteurs culturels favorisant l'adoption :
 
-1. **Culture K-beauty** — Les Coréens investissent déjà beaucoup pour être au top. L'analyse de couleur est une extension logique.
-2. **Influence K-pop** — Les fans analysent les couleurs de leurs idoles favorites, créant du contenu viral.
-3. **Réseaux sociaux** — Les vidéos avant/après de drapage performent très bien sur les plateformes coréennes.
-4. **Culture des rencontres** — De nombreux profils de rencontres coréens incluent le type de couleur personnelle.
-5. **Avantages professionnels** — Les photos d'identité et tenues d'entretien sont choisies selon la couleur personnelle.
+1. **Culture K-beauty :** Les Coréens investissent déjà beaucoup pour être au top. La colorimétrie est une extension logique.
+2. **Influence K-pop :** Les fans analysent les couleurs de leurs idoles favorites, créant du contenu viral.
+3. **Réseaux sociaux :** Les vidéos avant/après de drapage performent très bien sur les plateformes coréennes.
+4. **Culture des rencontres :** De nombreux profils de rencontres coréens incluent le type de couleur personnelle.
+5. **Avantages professionnels :** Les photos d'identité et tenues d'entretien sont choisies selon la couleur personnelle.
 
 ### Taille du marché :
 
@@ -37,7 +37,7 @@ L'industrie coréenne de la couleur personnelle est estimée à plus de 100 mill
 
 ### Base traditionnelle à 4 saisons
 
-L'analyse de couleur coréenne part des mêmes quatre saisons mais utilise la terminologie coréenne :
+La colorimétrie coréenne part des mêmes quatre saisons mais utilise la terminologie coréenne :
 
 | Coréen | Anglais | Caractéristiques |
 |--------|---------|------------------|
@@ -51,30 +51,30 @@ L'analyse de couleur coréenne part des mêmes quatre saisons mais utilise la te
 De nombreux coloristes coréens utilisent un système plus détaillé :
 
 **Printemps (봄) :**
-- Light Spring (라이트 스프링)
-- Bright Spring (브라이트 스프링)
-- Warm Spring (웜 스프링)
+- Printemps clair (라이트 스프링)
+- Printemps vif (브라이트 스프링)
+- Printemps chaud (웜 스프링)
 - Vivid Spring (비비드 스프링)
 
 **Été (여름) :**
-- Light Summer (라이트 써머)
+- Été clair (라이트 써머)
 - Bright Summer (브라이트 써머)
-- Cool Summer (쿨 써머)
-- Mute Summer (뮤트 써머)
+- Été froid (쿨 써머)
+- Été doux (뮤트 써머)
 
 **Automne (가을) :**
-- Mute Autumn (뮤트 오텀)
-- Warm Autumn (웜 오텀)
-- Deep Autumn (딥 오텀)
+- Automne doux (뮤트 오텀)
+- Automne chaud (웜 오텀)
+- Automne profond (딥 오텀)
 - Strong Autumn (스트롱 오텀)
 
 **Hiver (겨울) :**
-- Deep Winter (딥 윈터)
-- Cool Winter (쿨 윈터)
-- Bright Winter (브라이트 윈터)
+- Hiver profond (딥 윈터)
+- Hiver froid (쿨 윈터)
+- Hiver vif (브라이트 윈터)
 - Vivid Winter (비비드 윈터)
 
-## Comment l'analyse de couleur coréenne diffère de l'occidentale
+## Comment la colorimétrie coréenne diffère de l'occidentale
 
 ### Focus sur les peaux asiatiques
 
@@ -93,16 +93,16 @@ Contrairement à l'analyse occidentale qui s'arrête à « vous êtes Automne, p
 
 ### Le concept de « Best Color »
 
-L'analyse coréenne identifie votre unique « best color » (베스트 컬러) la plus forte — la teinte qui vous rend le plus vibrant. C'est souvent la couleur utilisée pour les photos d'identité ou les événements importants.
+La colorimétrie coréenne identifie votre unique « best color » (베스트 컬러) la plus forte : la teinte qui vous rend le plus éclatant. C'est souvent la couleur utilisée pour les photos d'identité ou les événements importants.
 
-## Comment obtenir une analyse de couleur de style coréen
+## Comment obtenir une colorimétrie de style coréen
 
 ### À Séoul
 
-Les salons d'analyse de couleur populaires incluent :
-- **Myday Color** (마이데이컬러) — Gangnam, à partir de 150 000 ₩
-- **Color Dear** (컬러디어) — Hongdae, à partir de 120 000 ₩
-- **Personal Tone Lab** — Apgujeong, à partir de 200 000 ₩
+Les salons de colorimétrie populaires incluent :
+- **Myday Color** (마이데이컬러) : Gangnam, à partir de 150 000 ₩
+- **Color Dear** (컬러디어) : Hongdae, à partir de 120 000 ₩
+- **Personal Tone Lab** : Apgujeong, à partir de 200 000 ₩
 
 La plupart des séances incluent :
 1. Pré-consultation (évaluation de la peau sous éclairage standard)
@@ -115,10 +115,10 @@ La plupart des séances incluent :
 ### En dehors de la Corée
 
 La tendance s'est étendue à :
-- **Japon** — Salons パーソナルカラー (couleur personnelle) à Tokyo et Osaka
-- **Chine** — Services 个人色彩诊断 dans les grandes villes
-- **Asie du Sud-Est** — Présence croissante à Bangkok, Singapour et Manille
-- **Pays occidentaux** — Analystes formés en Corée offrant des services à NYC, LA, Londres
+- **Japon :** Salons パーソナルカラー (couleur personnelle) à Tokyo et Osaka
+- **Chine :** Services 个人色彩诊断 dans les grandes villes
+- **Asie du Sud-Est :** Présence croissante à Bangkok, Singapour et Manille
+- **Pays occidentaux :** Analystes formés en Corée offrant des services à NYC, LA, Londres
 
 ### Options en ligne / IA
 
@@ -129,23 +129,27 @@ Pour ceux qui ne peuvent pas visiter un salon coréen :
 
 ## Idoles K-pop et leurs saisons de couleur
 
-L'analyse de couleur personnelle des idoles K-pop est un contenu très populaire :
+La colorimétrie personnelle des idoles K-pop est un contenu très populaire :
 
-- **IU (아이유)** — Souvent typée Light Spring ou Bright Spring
-- **Jennie (BLACKPINK)** — Couramment identifiée comme Automne (Warm ou Deep)
-- **V (BTS)** — Fréquemment typé Deep Winter ou Cool Winter
-- **Tzuyu (TWICE)** — Souvent catégorisée Cool Summer
+- **IU (아이유) :** Souvent typée Printemps clair (Light Spring) ou Printemps vif (Bright Spring)
+- **Jennie (BLACKPINK) :** Couramment identifiée comme Automne chaud (Warm Autumn) ou Automne profond (Deep Autumn)
+- **V (BTS) :** Fréquemment typé Hiver profond (Deep Winter) ou Hiver froid (Cool Winter)
+- **Tzuyu (TWICE) :** Souvent catégorisée Été froid (Cool Summer)
 
 Ces typages de célébrités stimulent l'engagement des fans et aident à identifier sa propre saison par comparaison.
 
-## Essayez l'analyse de couleur IA (typage 12 saisons style coréen)
+## Essayez la colorimétrie IA (typage 12 saisons style coréen)
 
-Notre IA utilise le même système de 12 saisons que l'analyse en salon coréen pour vous offrir un point de départ. Obtenez votre type 12 saisons, meilleures couleurs et recommandations maquillage instantanément.
+Notre IA utilise le même cadre des 12 saisons que l'analyse en salon coréen pour vous offrir un point de départ. Obtenez votre type 12 saisons, vos meilleures couleurs et des recommandations maquillage instantanément.
 
-[Lancer l'analyse de couleur gratuite →](/try)
+[Lancer la colorimétrie gratuite →](/try)
 
 60 secondes, aperçu gratuit, sans inscription. Disponible en coréen (한국어) et 8 autres langues.
 
 [한국어로 색상 분석 받기 →](/ko/try)
+
+## Articles connexes
+
+- [Colorimétrie en 12 saisons : le guide complet](/color-analysis) – Tout ce qu'il faut pour trouver vos meilleures couleurs
 
 Ou répondez à des questions rapides : [Faire le quiz couleur gratuit →](/tools/color-quiz)

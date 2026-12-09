@@ -1,14 +1,17 @@
 ---
 title: "Yüz şeklinize en uygun gözlükler: eksiksiz rehber"
-description: "Oval, yuvarlak, kare, kalp, elmas ve uzun yüzler için en iyi gözlük stilleri. Yapay zekâ çerçeve önerilerinde ikinci görüş olarak yardımcı olur."
+description: "Oval, yuvarlak, kare, kalp, elmas ve uzun yüzler için en iyi gözlük stilleri. Yapay Zeka çerçeve önerilerinde ikinci görüş olarak yardımcı olur."
 date: "2026-07-31"
+updated: "2026-11-12"
 tags: ["yüz şekli", "gözlük", "çerçeve", "stil rehberi", "yapay zeka güzellik"]
 image: "/images/blog/best-glasses-for-face-shape.webp"
 ---
 
 ## Gözlük seçerken yüz şekli neden önemli
 
-Gözlük seçmek sadece görme düzeltmesi veya güneş koruması değil — her gün yüzünüzde taktığınız en görünür aksesuarlardan biri. Doğru çerçeveler oranları dengeleyebilir, en iyi özelliklerinizi vurgulayabilir, hatta yüzünüzü daha ince veya simetrik gösterebilir. Yanlış olanlar? Hassas özellikleri bastırabilir veya vurgulamak istemediğiniz oranları öne çıkarabilir.
+**Kısa cevap:** Çerçeveler yüz şeklinizi taklit etmek yerine onunla kontrast oluşturmalıdır. Yuvarlak yüzler dikdörtgen veya kare gibi köşeli çerçevelere; kare yüzler yuvarlak veya oval çerçevelere; oval yüzler ise neredeyse her stile yakışır. Aşağıda altı yüz şeklinin en iyi çerçeveleri ve cilt tonunuza göre renk önerileri var.
+
+Gözlük seçmek sadece görme düzeltmesi veya güneş koruması değil – her gün yüzünüzde taktığınız en görünür aksesuarlardan biri. Doğru çerçeveler oranları dengeleyebilir, en iyi özelliklerinizi vurgulayabilir, hatta yüzünüzü daha ince veya simetrik gösterebilir. Yanlış olanlar? Hassas özellikleri bastırabilir veya vurgulamak istemediğiniz oranları öne çıkarabilir.
 
 Prensip basit: **çerçeveleriniz yüz şeklinizle kontrast oluşturmalı**, taklit etmemeli. Yuvarlak yüzler tanım ekleyen açılı çerçevelerden faydalanır. Açılı yüzler yuvarlak veya kavisli tasarımlarla yumuşatılır. Ama detaylar çoğu rehberin söylediğinden daha önemli.
 
@@ -18,7 +21,7 @@ Prensip basit: **çerçeveleriniz yüz şeklinizle kontrast oluşturmalı**, tak
 
 ### Oval yüz
 
-Oval yüz en çok yönlü — dengeli oranlar, hafif daha dar alın ve çene. Neredeyse her stil işe yarar, ama bazı seçimler yine de daha iyi.
+Oval yüz en çok yönlü – dengeli oranlar, hafif daha dar alın ve çene. Neredeyse her stil işe yarar, ama bazı seçimler yine de daha iyi.
 
 **En iyi çerçeveler:** Ceviz şekli, aviator, cat-eye, dikdörtgen, browline
 **Ne aramalı:** Yüzün en geniş kısmı kadar veya daha geniş çerçeveler. Doğal simetrinizi bozmayan dengeli oranlar.
@@ -29,7 +32,7 @@ Oval yüz en çok yönlü — dengeli oranlar, hafif daha dar alın ve çene. Ne
 Yuvarlak yüzler benzer genişlik ve uzunluğa sahip, alın, elmacık kemikleri ve çenede yumuşak açılar. Hedef açı eklemek ve uzatmak.
 
 **En iyi çerçeveler:** Dikdörtgen, kare, geometrik, browline, açılı cat-eye
-**Ne aramalı:** Keskin açılar ve düz çizgiler. Yüksekten geniş oranlar. Uzatmak için burnun üstünde yüksek duran çerçeve.
+**Ne aramalı:** Keskin açılar ve düz çizgiler. Yüksekten geniş oranlar. Uzatmak için burnunuzun üstünde yüksek duran çerçeve.
 **Kaçının:** Yuvarlak veya dairesel çerçeveler (şeklinizi yansıtır), yüzü büyük gösteren küçük çerçeveler, yapı katmayan rimsiz çerçeveler.
 
 ### Kare yüz
@@ -68,45 +71,45 @@ Genişlikten uzun, uzun burun ve bazen uzun çene. Hedef genişlik eklemek ve uz
 
 ## Cilt tonuna göre çerçeve rengi
 
-Şeklin yanı sıra renk önemli. Çerçeve rengi cildinizin alt tonunu tamamlamalı:
+Şeklin ötesinde renk önemli. Çerçeve rengi cildinizin alt tonunu tamamlamalı:
 
 **Sıcak alt tonlar:** Kaplumbağa kabuğu, bal, sıcak kahverengi, altın metal, krem, zeytin, sıcak kırmızı
 **Soğuk alt tonlar:** Siyah, gunmetal, gümüş, soğuk kahverengi, mavi, mor, rose gold
-**Nötr alt tonlar:** Şanslısınız — hem sıcak hem soğuk renkler uygun. Modern görünüm için şeffaf/kristal çerçeveler deneyin.
+**Nötr alt tonlar:** Şanslısınız – hem sıcak hem soğuk renkler uygun. Modern görünüm için şeffaf/kristal çerçeveler deneyin.
 
 ---
 
-## Yapay zeka gözlük eşleştirmesi nasıl çalışır
+## Yapay Zeka gözlük eşleştirmesi nasıl çalışır
 
-Geleneksel gözlük alışverişi onlarca çerçeve denemek ve tahmin etmek demek. Yapay zeka bunu değiştirir:
+Geleneksel gözlük alışverişi onlarca çerçeve denemek ve tahmin etmek demek. Yapay Zeka bunu değiştirir:
 
 1. Net bir selfie yüklersiniz
-2. Yapay zeka yüz şeklinizi ve oranlarınızı belirler
+2. Yapay Zeka yüz şeklinizi ve oranlarınızı belirler
 3. Farklı çerçeve stillerinde gerçekçi önizlemeler oluşturur
 4. Her stil özelliklerinizle uyumluluğa göre puanlanır
 
-Avantaj? Mağazada asla almayacağınız çerçevelerde kendinizi görürsünüz. Birçok kişi en iyi stilinin hiç düşünmediği bir şey olduğunu keşfeder — çünkü bilinçsizce bildiklerine yönelik alışveriş yapıyorlardı.
+Avantaj? Mağazada asla almayacağınız çerçevelerde kendinizi görürsünüz. Birçok kişi en iyi stilinin hiç düşünmediği bir şey olduğunu keşfeder – çünkü bilinçsizce bildiklerine yönelik alışveriş yapıyorlardı.
 
 ---
 
 ## Bir sonraki gözlük alışverişi için ipuçları
 
-1. **Arkadaş getirin veya yapay zeka kullanın** — reçeteli camlar olmadan çerçeveleri objektif değerlendirmek zor
-2. **Çerçeve genişliği yüz genişliğinize uymalı** — şakaktan şakağa ölçün
+1. **Arkadaş getirin veya Yapay Zeka kullanın:** reçeteli camlar olmadan çerçeveleri objektif değerlendirmek zor
+2. **Çerçeve genişliği yüz genişliğinize uymalı:** şakaktan şakağa ölçün
 3. **Gözleriniz çerçeve açıklığının ortasında** olmalı, kenarlara itilmemeli
-4. **Yaşam tarzınızı düşünün** — aktif insanlar için sportif çerçeveler, bold görünüm için statement çerçeveler
-5. **Güneş gözlüğünü unutmayın** — aynı yüz şekli kuralları geçerli, ama güneş korumasında daha bold olabilirsiniz
+4. **Yaşam tarzınızı düşünün:** aktif insanlar için sportif çerçeveler, iddialı bir görünüm için göze çarpan çerçeveler
+5. **Güneş gözlüğünü unutmayın:** aynı yüz şekli kuralları geçerli, ama güneş korumasında daha cesur seçimler yapabilirsiniz
 
 ---
 
-## Yapay zeka gözlük eşleştirmesini deneyin
+## Yapay Zeka gözlük eşleştirmesini deneyin
 
-10 optik mağazası ziyaret etmeden hangi çerçevelerin yüzünüze uyduğunu görmek ister misiniz? Yapay zeka gözlük eşleştirme özelliğimiz yüz şeklinizi analiz eder ve cilt tonunuza göre çerçeve rengi önerileri dahil gerçekçi önizlemeler gösterir.
+10 optik mağazası ziyaret etmeden hangi çerçevelerin yüzünüze uyduğunu görmek ister misiniz? Yapay Zeka gözlük eşleştirme özelliğimiz yüz şeklinizi analiz eder ve cilt tonunuza göre çerçeve rengi önerileri dahil gerçekçi önizlemeler gösterir.
 
 Fotoğrafınızı yükleyin ve saniyeler içinde mükemmel çerçevelerinizi keşfedin.
 
 ## İlgili makaleler
 
-- [Yüz şeklinize en iyi saç modeli: 7 tip görsel örneklerle (2026)](/tr/blog/face-shape-hairstyle-guide) — Flattering saç kesimiyle görünümünüzü tamamlayın
-- [Her yüz şekli için en iyi küpe stilleri — görsel rehber](/tr/blog/best-earring-styles-face-shape) — Doğru küpelerle yüz şeklinizi dengeleyin
-- [Eksiksiz yapay zeka glow-up: teknolojiyle stilinizi dönüştürün](/tr/blog/complete-ai-glow-up-guide) — Tek raporda gözlük, saç, renk ve makyaj önerileri
+- [Yüz Şeklinize En Uygun Saç Modeli: 7 Tip Görsel Örneklerle (2026)](/blog/face-shape-hairstyle-guide) – Yüzünüze yakışan saç kesimiyle görünümünüzü tamamlayın
+- [Her Yüz Şekli İçin En İyi Küpe Modelleri: Görsel Rehber](/blog/best-earring-styles-face-shape) – Doğru küpelerle yüz şeklinizi dengeleyin
+- [Eksiksiz yapay zeka glow-up: teknolojiyle stilinizi dönüştürün](/blog/complete-ai-glow-up-guide) – Tek raporda gözlük, saç, renk ve makyaj önerileri

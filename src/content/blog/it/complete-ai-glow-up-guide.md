@@ -86,6 +86,6 @@ Il Report Glow Up sceglie quattro cambiamenti dalla tua stagione cromatica (colo
 
 ## Articoli correlati
 
-- [La tua prima analisi beauty con AI: cosa aspettarti e come usare i risultati](/blog/first-ai-beauty-analysis-guide) — Come ottenere il massimo dal report di styling AI
-- [Migliori occhiali per la forma del viso: guida completa](/blog/best-glasses-for-face-shape) — Trova montature che completano i tuoi tratti
-- [Quali colori mi stanno bene? Abbinamento outfit con AI spiegato](/blog/ai-outfit-color-matching) — Scopri quali colori di abbigliamento ti fanno brillare
+- [Prima analisi beauty con AI: cosa aspettarti e come usare i risultati](/blog/first-ai-beauty-analysis-guide) — Come ottenere il massimo dal report di styling AI
+- [Occhiali in base alla forma del viso: la guida completa](/blog/best-glasses-for-face-shape) — Trova montature che completano i tuoi tratti
+- [Quali colori mi stanno bene? Abbinamento outfit con AI](/blog/ai-outfit-color-matching) — Scopri quali colori di abbigliamento ti fanno brillare

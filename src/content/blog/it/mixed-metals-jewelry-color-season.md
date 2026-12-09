@@ -172,8 +172,8 @@ I gioielli sono uno dei modi più semplici per esprimere personalità. Quando co
 
 ## Articoli correlati
 
-- [Oro, argento o oro rosa? Come scegliere i gioielli per il tono della pelle](/blog/jewelry-metals-skin-tone-guide) — Parti da qui per il metallo migliore
-- [Come abbinare accessori alla stagione cromatica: gioielli, sciarpe e altro](/blog/accessorize-by-color-season) — Hardware, occhiali, sciarpe e altro
-- [Migliori stili di orecchini per ogni forma del viso](/blog/best-earring-styles-face-shape) — Orecchini che incorniciano il viso
+- [Oro, argento o oro rosa? Gioielli in base al tono della pelle](/blog/jewelry-metals-skin-tone-guide) — Parti da qui per il metallo migliore
+- [Accessori e armocromia: gioielli, foulard e molto altro](/blog/accessorize-by-color-season) — Hardware, occhiali, sciarpe e altro
+- [Orecchini per forma del viso: guida visiva agli stili giusti](/blog/best-earring-styles-face-shape) — Orecchini che incorniciano il viso
 - [Gioielli per pelle olivastra: oro, argento o oro rosa?](/blog/olive-skin-jewelry-metals) — Guida dedicata al sottotono oliva
 - [Armocromia: la guida completa](/color-analysis) — Tutto ciò che serve per trovare i tuoi colori migliori

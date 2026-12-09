@@ -3,24 +3,27 @@ title: "Sous-ton olive : le teint le plus mal compris expliqué"
 seoTitle: "Sous-ton olive ? 5 signes révélateurs + test IA gratuit"
 description: "Ni l'or ni l'argent ne vous vont ? Fond de teint chaud trop orange, froid trop rose ? Vous avez peut-être un sous-ton olive. 5 signes clairs + test IA gratuit."
 date: "2026-07-14"
+updated: "2026-11-12"
 tags: ["sous-ton olive", "sous-ton de peau", "colorimétrie personnelle", "beauté", "maquillage"]
 image: "/images/blog/olive-undertone-guide.webp"
 faq:
   - q: "Comment savoir si j'ai un sous-ton olive ?"
     a: "Cherchez 5 signes : vos veines paraissent bleues et vertes à la fois, ni l'or ni l'argent ne vous va parfaitement, les fonds de teint chauds tirent sur l'orange et les froids sur le rose, votre peau a un reflet verdâtre ou grisâtre en lumière naturelle, et vous bronzez olive ou kaki."
   - q: "Le sous-ton olive est-il chaud ou froid ?"
-    a: "Le sous-ton olive n'est ni chaud ni froid — c'est un modificateur qui se superpose à votre sous-ton de base. Vous pouvez être olive-chaud (reflet vert-doré) ou olive-froid (reflet vert-gris). C'est pourquoi les tests standard donnent des résultats confus."
+    a: "Le sous-ton olive n'est ni chaud ni froid : c'est un modificateur qui se superpose à votre sous-ton de base. Vous pouvez être olive-chaud (reflet vert-doré) ou olive-froid (reflet vert-gris). C'est pourquoi les tests standard donnent des résultats confus."
   - q: "Quelles couleurs conviennent aux peaux olive ?"
     a: "Les peaux olive sont sublimées par des tons terreux et atténués : vert olive, terre cuite, rose poudré, taupe chaud et bleu canard profond. Évitez les néons et les pastels vifs qui peuvent ternir le teint olive."
 ---
 
 ## Pourquoi personne ne parle des sous-tons olive
 
+**Réponse rapide :** L'olive est un modificateur, pas un sous-ton à part : une dominante verte ou vert-grisée superposée à une base chaude, froide ou neutre. Les signes courants sont des veines à la fois bleues et vertes, ni l'or ni l'argent qui ne paraissent parfaits, des fonds de teint chauds qui tournent à l'orange et des froids qui tournent au rose, et un bronzage olive ou kaki. Vos meilleures couleurs sont en général sourdes et terreuses.
+
 Chaque article beauté sur internet divise les sous-tons de peau en trois catégories nettes : chaud, froid ou neutre. Vous faites le test des veines, vérifiez si l'or ou l'argent vous va mieux, et c'est terminé.
 
-Sauf que — et si ni l'or ni l'argent ne vous convient vraiment ? Et si vos veines semblent à la fois bleues et vertes ? Et si les fonds de teint chauds vous donnent un aspect orangé, mais que les froids vous donnent un aspect rosé ?
+Sauf que… et si ni l'or ni l'argent ne vous convient vraiment ? Et si vos veines semblent à la fois bleues et vertes ? Et si les fonds de teint chauds vous donnent un aspect orangé, mais que les froids vous donnent un aspect rosé ?
 
-Si cela vous parle, il y a de fortes chances que vous ayez un sous-ton olive. Et vous n'êtes pas seule — l'olive est l'un des sous-tons les plus courants dans le monde, pourtant il est à peine mentionné dans les conseils beauté standards.
+Si cela vous parle, il y a de fortes chances que vous ayez un sous-ton olive. Et vous n'êtes pas seule : l'olive est l'un des sous-tons les plus courants dans le monde, pourtant il est à peine mentionné dans les conseils beauté standards.
 
 Dans la théorie des sous-tons, les sous-tons olive sont sans conteste la caractéristique cutanée la plus mal identifiée dans le monde de la beauté. Laissez-moi vous expliquer pourquoi.
 
@@ -37,11 +40,11 @@ Voyez les choses ainsi :
 
 Cela signifie que vous pouvez être :
 
-- **Olive chaude** — votre base penche vers le jaune/doré, avec une nuance verdâtre par-dessus
-- **Olive froide** — votre base penche vers le rosé/bleu, mais le modificateur vert atténue et neutralise cette teinte
-- **Olive neutre** — votre base est assez équilibrée, avec une teinte verte/vert-grisâtre évidente
+- **Olive chaude :** votre base penche vers le jaune/doré, avec une nuance verdâtre par-dessus
+- **Olive froide :** votre base penche vers le rosé/bleu, mais le modificateur vert atténue et neutralise cette teinte
+- **Olive neutre :** votre base est assez équilibrée, avec une teinte verte/vert-grisâtre évidente
 
-La nuance verte est ce qui rend les sous-tons olive si difficiles à identifier. Elle masque votre base chaude ou froide réelle, c'est pourquoi vous pouvez tester « neutre » sur chaque quiz en ligne — les signaux chauds et froids s'annulent mutuellement, filtrés par cette couche verte.
+La nuance verte est ce qui rend les sous-tons olive si difficiles à identifier. Elle masque votre base chaude ou froide réelle, c'est pourquoi vous pouvez tester « neutre » sur chaque quiz en ligne, car les signaux chauds et froids s'annulent mutuellement, filtrés par cette couche verte.
 
 ## Comment savoir si vous avez un sous-ton olive
 
@@ -55,7 +58,7 @@ Observez les veines à l'intérieur de votre poignet en lumière naturelle. Si v
 - Parfois d'une couleur bleu-vert sourde
 - La zone autour des veines peut avoir une teinte subtile vert-grisâtre ou jaunâtre-verdâtre
 
-Si quelqu'un demande « vos veines sont-elles bleues ou vertes ? » et que votre réponse honnête est « les deux ? » — l'olive est probable.
+Si quelqu'un demande « vos veines sont-elles bleues ou vertes ? » et que votre réponse honnête est « les deux ? », l'olive est probable.
 
 ### 2. Le test du t-shirt blanc
 
@@ -86,7 +89,7 @@ Lorsque vous drapez différentes étoffes colorées près de votre visage :
 - **Les couleurs purement froides** (bleu glacé, fuchsia vif, rose froid) vous donnent un aspect gris ou fatigué
 - **Les tons sourds et terreux** (vert olive, taupe chaud, terracotta, rose poudré) rendent votre peau plus nette et plus éclatante
 
-Si les versions très saturées des couleurs chaudes et froides paraissent « décalées » mais que les versions sourdes et moyennes de l'une ou l'autre fonctionnent bien — un sous-ton olive est très probablement en jeu.
+Si les versions très saturées des couleurs chaudes et froides paraissent « décalées » mais que les versions sourdes et moyennes de l'une ou l'autre fonctionnent bien, un sous-ton olive est très probablement en jeu.
 
 ### 5. L'apparence de la peau selon l'éclairage
 
@@ -101,40 +104,40 @@ La peau olive change d'apparence plus dramatiquement selon l'éclairage que les 
 
 ## La palette de couleurs pour sous-ton olive
 
-Une fois que vous savez que vous êtes olive, tout change. Les couleurs qui vous ont toujours « simplement convenu » ont enfin du sens — et celles qui n'ont jamais fonctionné ont une explication claire.
+Une fois que vous savez que vous êtes olive, tout change. Les couleurs qui vous ont toujours « simplement convenu » ont enfin du sens, et celles qui n'ont jamais fonctionné ont une explication claire.
 
 ### Couleurs qui flattent les sous-tons olive
 
 **Les tons terreux sont votre royaume :**
 
-- **Vert olive** (oui, vraiment) — c'est essentiellement l'harmonie complémentaire de votre peau
-- **Taupe chaud et champignon** — ces neutres chauds sourds fonctionnent magnifiquement
-- **Terracotta et rouille** — chauds mais assez sourds pour s'harmoniser
-- **Terre de Sienne brûlée et cognac** — chaleur riche sans être trop vive
-- **Kaki et sauge** — verts doux qui font écho à vos tons naturels
+- **Vert olive** (oui, vraiment) : c'est essentiellement l'harmonie complémentaire de votre peau
+- **Taupe chaud et champignon :** ces neutres chauds sourds fonctionnent magnifiquement
+- **Terracotta et rouille :** chauds mais assez sourds pour s'harmoniser
+- **Terre de Sienne brûlée et cognac :** chaleur riche sans être trop vive
+- **Kaki et sauge :** verts doux qui font écho à vos tons naturels
 
 **Tons bijou qui fonctionnent :**
 
-- **Bleu-vert** — le mélange parfait de bleu et vert complète parfaitement la peau olive
-- **Bordeaux profond et vin** — assez riche pour ne pas vous ternir
-- **Vert forêt** — profond et légèrement sourd, jamais trop vif
-- **Prune** — le violet rouge-bleu qui ajoute de la profondeur
-- **Moutarde** — l'une des rares couleurs chaudes « vives » qui fonctionne réellement sur la plupart des olives
+- **Bleu-vert :** le mélange parfait de bleu et vert complète parfaitement la peau olive
+- **Bordeaux profond et vin :** assez riche pour ne pas vous ternir
+- **Vert forêt :** profond et légèrement sourd, jamais trop vif
+- **Prune :** le violet rouge-bleu qui ajoute de la profondeur
+- **Moutarde :** l'une des rares couleurs chaudes « vives » qui fonctionne réellement sur la plupart des olives
 
 **Neutres qui ne vous trahiront pas :**
 
-- **Gris chaud (greige)** — ni trop froid, ni trop chaud
-- **Brun chocolat** — profond et chaud, flatteur sur presque tous les tons olive
-- **Blanc cassé et crème** — meilleur que le blanc éclatant, qui peut rendre la peau olive grise
-- **Camel et tan** — assez chauds pour ajouter de la couleur, assez sourds pour s'harmoniser
+- **Gris chaud (greige) :** ni trop froid, ni trop chaud
+- **Brun chocolat :** profond et chaud, flatteur sur presque tous les tons olive
+- **Blanc cassé et crème :** meilleur que le blanc éclatant, qui peut rendre la peau olive grise
+- **Camel et tan :** assez chauds pour ajouter de la couleur, assez sourds pour s'harmoniser
 
 ### Couleurs à aborder avec prudence
 
-- **Néon de toute sorte** — les couleurs très saturées ont tendance à s'opposer à la qualité sourde de l'olive
-- **Rose pastel et bleu bébé** — trop clairs, trop froids, vous donneront un aspect cendré
-- **Orange vif** — écrasant sur la plupart des tons olive
-- **Blanc pur** — peut ternir la peau olive et accentuer toute nuance vert-grisâtre
-- **Gris argenté froid** — risque de vous faire paraître malade
+- **Néon de toute sorte :** les couleurs très saturées ont tendance à s'opposer à la qualité sourde de l'olive
+- **Rose pastel et bleu bébé :** trop clairs, trop froids, vous donneront un aspect cendré
+- **Orange vif :** écrasant sur la plupart des tons olive
+- **Blanc pur :** peut ternir la peau olive et accentuer toute nuance vert-grisâtre
+- **Gris argenté froid :** risque de vous faire paraître malade
 
 **La règle d'exception :** Si vous êtes olive froide, vous pourrez peut-être porter certaines teintes froides plus profondes (marine, émeraude profonde) que les olives chaudes ne peuvent pas, et vice versa. Connaître votre sous-ton de base au sein de l'olive compte.
 
@@ -156,7 +159,7 @@ La bonne nouvelle : les grandes marques rattrapent enfin leur retard sur les sou
 
 L'anti-cernes est particulièrement délicat pour la peau olive :
 
-- Évitez les anti-cernes à dominante rosée ou pêche — ils peuvent paraître crayeux
+- Évitez les anti-cernes à dominante rosée ou pêche, ils peuvent paraître crayeux
 - Recherchez des anti-cernes à base jaune-verte
 - Un anti-cernes légèrement chaud et sourd fonctionne souvent mieux qu'un illuminateur
 - Certaines personnes à teint olive trouvent qu'une fine couche de pêche clair sous un anti-cernes à base verte donne les meilleurs résultats
@@ -164,7 +167,7 @@ L'anti-cernes est particulièrement délicat pour la peau olive :
 ### Couleurs de lèvres
 
 - **Meilleurs nudes :** Beige chaud, brun-mauve, nude terracotta, rose poudré
-- **Meilleurs rouges :** Rouge brique, rouge tomate, baie chaude — évitez les rouges bleutés sauf si vous êtes olive froide
+- **Meilleurs rouges :** Rouge brique, rouge tomate, baie chaude ; évitez les rouges bleutés sauf si vous êtes olive froide
 - **Meilleurs foncés :** Brun chocolat, baie profonde, prune chaud
 - **À éviter :** Rose bonbon vif, corail néon, fuchsia froid
 
@@ -187,33 +190,44 @@ C'est souvent là que les personnes à teint olive se trompent. La solution :
 
 ## Sous-tons olive et colorimétrie saisonnière
 
-Dans le système de colorimétrie des 12 saisons, les sous-tons olive apparaissent le plus fréquemment dans :
+Dans le système de [colorimétrie des 12 saisons](/color-analysis), les sous-tons olive apparaissent le plus fréquemment dans :
 
-- **Automne Doux** — le placement olive le plus classique ; sourd, chaud, profondeur moyenne
-- **Automne Chaud** — olives plus chaudes avec des sous-tons dorés de base
-- **Automne Profond** — teints olive plus foncés avec une coloration riche et profonde
-- **Été Doux** — olives froides avec une coloration sourde et cendrée
+- **Automne doux (Soft Autumn) :** le placement olive le plus classique ; sourd, chaud, profondeur moyenne
+- **Automne chaud (Warm Autumn) :** olives plus chaudes avec des sous-tons dorés de base
+- **Automne profond (Deep Autumn) :** teints olive plus foncés avec une coloration riche et profonde
+- **Été doux (Soft Summer) :** olives froides avec une coloration sourde et cendrée
 
-Il est rare que les personnes à teint olive soient typées Printemps ou Hiver, car ces palettes sont construites autour de la clarté et de la haute saturation — des qualités qui s'opposent généralement à la sourdeur inhérente de l'olive.
+Il est rare que les personnes à teint olive soient typées Printemps ou Hiver, car ces palettes sont construites autour de la clarté et de la haute saturation, des qualités qui s'opposent généralement à la sourdeur inhérente de l'olive.
 
 Si vous avez fait un test de colorimétrie et que les résultats ne vous semblaient pas justes, votre sous-ton olive pourrait en être la raison. Les quiz standards ne tiennent pas compte du modificateur vert, ils peuvent donc vous typer dans une saison qui correspond techniquement à votre base chaude/froide mais ignore la qualité sourde que l'olive ajoute.
 
-Si vous hésitez encore, l'[analyse colorimétrique par IA](/) peut vous donner un second avis. Un modèle d'image IA examine l'ensemble de votre photo et peut repérer le reflet vert-gris que les tests basiques manquent souvent. C'est un jugement visuel, pas une mesure ; la lumière et les réglages de l'appareil photo peuvent le faire varier. Considérez-le comme un point de départ.
+Si vous hésitez encore, la [colorimétrie par IA](/) peut vous donner un second avis. Un modèle d'image IA examine l'ensemble de votre photo et peut repérer le reflet vert-gris que les tests basiques manquent souvent. C'est un jugement visuel, pas une mesure ; la lumière et les réglages de l'appareil photo peuvent le faire varier. Considérez-le comme un point de départ.
 
 ---
 
-## Points clés à retenir
+## Confirmez votre sous-ton avec l'IA
 
-- **L'olive est un modificateur, pas un sous-ton séparé** — vous pouvez être olive chaude, olive froide ou olive neutre
+Vous ne savez pas si vous êtes olive ? Notre [colorimétrie par IA gratuite](/) peut vous donner un second avis sur le fait que votre coloration penche vers l'olive, ce que les tests chaud/froid standard manquent souvent.
+
+[Colorimétrie IA gratuite →](/try)
+
+Téléversez un selfie, obtenez votre résultat en 60 secondes. Aucune inscription requise.
+
+---
+
+## À retenir
+
+- **L'olive est un modificateur, pas un sous-ton séparé :** vous pouvez être olive chaude, olive froide ou olive neutre
 - **Les tests de sous-ton standards échouent souvent** pour la peau olive car le pigment vert masque votre base chaude/froide
-- **La lutte pour le fond de teint est réelle** — recherchez des marques qui formulent spécifiquement pour les tons olive
-- **Vos meilleures couleurs sont sourdes et terreuses** — les vifs saturés et les pastels glacés ne sont généralement pas vos amis
-- **Le placement en colorimétrie saisonnière** est généralement Automne ou Été Doux pour les personnes à teint olive
+- **La lutte pour le fond de teint est réelle :** recherchez des marques qui formulent spécifiquement pour les tons olive
+- **Vos meilleures couleurs sont sourdes et terreuses :** les vifs saturés et les pastels glacés ne sont généralement pas vos amis
+- **Le placement en colorimétrie saisonnière** est généralement Automne ou Été doux pour les personnes à teint olive
 
 Comprendre votre sous-ton olive est véritablement libérateur. Une fois que vous cessez d'essayer de vous enfermer dans une case « chaud ou froid » et que vous embrassez la complexité de votre coloration, choisir des couleurs flatteuses devient intuitif plutôt que frustrant.
 
 ## Articles connexes
 
-- [Comment déterminer le sous-ton de votre peau](/fr/blog/how-to-determine-skin-undertone) — Le guide complet du sous-ton avec 7 méthodes de test
-- [Ton froid vs ton chaud : 5 tests faciles](/fr/blog/cool-tone-vs-warm-tone) — Comparer les bases chaudes et froides
-- [Les meilleures couleurs pour les sous-tons froids](/fr/blog/best-colors-for-cool-undertones) — Spécifiquement pour la peau à sous-ton froid
+- [Colorimétrie en 12 saisons : le guide complet](/color-analysis) – Tout ce qu'il faut pour trouver vos meilleures couleurs
+- [Comment déterminer le sous-ton de votre peau](/blog/how-to-determine-skin-undertone) – Le guide complet du sous-ton avec 7 méthodes de test
+- [Ton froid vs ton chaud : 5 tests faciles](/blog/cool-tone-vs-warm-tone) – Comparez les bases chaudes et froides
+- [Les meilleures couleurs pour les sous-tons froids](/blog/best-colors-for-cool-undertones) – Spécifiquement pour la peau à sous-ton froid

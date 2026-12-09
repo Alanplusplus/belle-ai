@@ -13,18 +13,18 @@ faq:
   - q: "¿Qué rojo es mejor para el Año Nuevo Lunar?"
     a: "A los subtonos cálidos les suelen favorecer el rojo tomate, el rojo ladrillo y el terracota con dorado. A los subtonos fríos les suelen sentar bien el rojo cereza, el borgoña y el rosa con blanco plateado. El rojo es el color tradicional de esta festividad, así que elegir tu propia versión mantiene la tradición y te favorece al mismo tiempo."
   - q: "¿Qué color debería llevar en San Valentín?"
-    a: "Los subtonos cálidos lucen muy bien con rojo coral, rosa melocotón y vino cálido. Los subtonos fríos destacan con frambuesa, fucsia, rosa frío y borgoña. Si no estás segura de tu subtono, un pintalabios rojo favorecedor acorde a tu subtono es una forma sencilla de llevar el color sin comprometer todo el conjunto."
+    a: "Los subtonos cálidos lucen muy bien con rojo coral, rosa melocotón y vino cálido. Los subtonos fríos destacan con frambuesa, fucsia, rosa frío y borgoña. Si no tienes claro tu subtono, un pintalabios rojo favorecedor en tu subtono es una forma sencilla de llevar el color sin cambiar todo el conjunto."
   - q: "¿Existe una herramienta de IA que cree looks de fiesta sobre mi foto?"
-    a: "Sí. Belle AI diseña looks para cuatro festividades sobre tu selfie —Navidad, Nochevieja, Año Nuevo Lunar y San Valentín— con una propuesta de ropa, peinado y maquillaje en tonos elegidos para tu subtono. Las recomendaciones escritas son gratis, y tu primera foto de resultado también es gratuita."
+    a: "Sí. Belle AI diseña looks para cuatro festividades sobre tu selfie (Navidad, Nochevieja, Año Nuevo Lunar y San Valentín), con una propuesta de ropa, peinado y maquillaje en tonos elegidos para tu subtono. Las recomendaciones escritas son gratis, y tu primera foto de resultado también es gratuita."
 ---
 
 ## El rojo que hace brillar a una persona puede apagar a otra
 
 **Respuesta rápida:** Cada color festivo tiene una versión cálida y una fría, y la adecuada para ti depende de tu subtono. Los subtonos cálidos lucen mejor con el rojo tomate o de base naranja, el verde oliva y bosque, el dorado, el champán y el coral. Los subtonos fríos destacan con el rojo de base azul, el esmeralda, el azul marino, el plateado, el frambuesa y el borgoña. Elige la versión que armonice con tu subtono y la misma celebración te sentará mucho mejor.
 
-Vestirse para las fiestas suele hacerse con prisas. Llega la invitación, las tiendas están abarrotadas y el conjunto termina siendo el mismo vestido negro seguro que llevaste el año pasado. Los colores que definen cada celebración —rojo, verde, dorado y plateado— no son un único tono. El rojo tiene una versión tomate y una versión cereza, el verde una versión oliva y una esmeralda, y elegir el equivocado puede apagar tu piel en todas las fotos.
+Vestirse para las fiestas suele hacerse con prisas. Llega la invitación, las tiendas están abarrotadas y el conjunto termina siendo el mismo vestido negro seguro que llevaste el año pasado. Los colores que definen cada celebración (rojo, verde, dorado y plateado) no son un único tono. El rojo tiene una versión tomate y una versión cereza, el verde una versión oliva y una esmeralda, y elegir el equivocado puede apagar tu piel en todas las fotos.
 
-Esta guía recorre cuatro fechas señaladas —Navidad, Nochevieja, Año Nuevo Lunar y San Valentín— y te muestra qué versión de cada color elegir. Si no estás segura de si eres cálida o fría, haz primero el [test de subtono gratuito](/tools/undertone-test) o lee [cómo determinar el subtono de tu piel](/blog/how-to-determine-skin-undertone).
+Esta guía recorre cuatro fechas señaladas (Navidad, Nochevieja, Año Nuevo Lunar y San Valentín) y te muestra qué versión de cada color elegir. Si no sabes si tu subtono es cálido o frío, haz primero el [test de subtono gratuito](/tools/undertone-test) o lee [cómo determinar el subtono de tu piel](/blog/how-to-determine-skin-undertone).
 
 ---
 
@@ -61,7 +61,7 @@ La Nochevieja gira en torno al brillo, y el metal que elijas se reflejará direc
 - **Subtonos cálidos:** champán, bronce, dorado y terciopelo chocolate o caramelo. Estos tonos se ven suntuosos sobre pieles doradas o melocotón.
 - **Subtonos fríos:** plateado, azul medianoche, negro y metálicos helados. Se ven nítidos y elegantes sobre pieles con matices rosados o azulados.
 
-La misma regla se aplica a las lentejuelas y las joyas: las pieles cálidas suelen agradecer el brillo de base dorada, mientras que las pieles frías lucen mejor con el brillo de base plateada. Si prefieres el clásico vestido negro, asegúrate de que los elementos más cercanos a tu rostro —como las joyas, el maquillaje y el color de cabello— coincidan con tu subtono.
+La misma regla se aplica a las lentejuelas y las joyas: las pieles cálidas suelen agradecer el brillo de base dorada, mientras que las pieles frías lucen mejor con el brillo de base plateada. Si prefieres el clásico vestido negro, asegúrate de que los elementos más cercanos a tu rostro, como las joyas, el maquillaje y el color de cabello, coincidan con tu subtono.
 
 ---
 
@@ -114,7 +114,7 @@ Si la fiesta es este fin de semana, sigue estos pasos en orden:
 
 Una tabla puede decirte qué colores elegir, pero no puede mostrarte cómo te quedan. La herramienta [Looks de fiesta](/holiday-outfits) de Belle AI diseña propuestas para cuatro celebraciones directamente sobre tu selfie: Navidad, Nochevieja, Año Nuevo Lunar y San Valentín. Cada propuesta incluye un conjunto, una idea de peinado y una idea de maquillaje, en tonos seleccionados para tu piel.
 
-Las propuestas escritas son gratuitas. Las fotos con el resultado del paquete completo de 4 looks cuestan 1 credit, y tu primera foto es gratis. Para un evento específico que no sea una festividad, como una entrevista o una boda, prueba [Maquillaje por ocasión](/occasion-makeup). Como ocurre con cualquier herramienta de color con IA, el resultado es una guía visual, así que compáralo siempre con lo que ves en el espejo.
+Las propuestas escritas son gratuitas. Las fotos con el resultado del paquete completo de 4 looks cuestan 1 crédito, y tu primera foto es gratis. Para un evento específico que no sea una festividad, como una entrevista o una boda, prueba [Maquillaje por ocasión](/occasion-makeup). Como ocurre con cualquier herramienta de color con IA, el resultado es una guía visual, así que compáralo siempre con lo que ves en el espejo.
 
 ---
 
@@ -138,15 +138,15 @@ Para los subtonos cálidos, el champán, el bronce, los metálicos cálidos y el
 A los subtonos cálidos les suelen favorecer el rojo tomate, el rojo ladrillo y el terracota con dorado. A los subtonos fríos les suelen sentar bien el rojo cereza, el borgoña y el rosa con blanco plateado. El rojo es el color tradicional de esta festividad, así que elegir tu propia versión mantiene la tradición y te favorece al mismo tiempo.
 
 ### ¿Qué color debería llevar en San Valentín?
-Los subtonos cálidos lucen muy bien con rojo coral, rosa melocotón y vino cálido. Los subtonos fríos destacan con frambuesa, fucsia, rosa frío y borgoña. Si no estás segura de tu subtono, un pintalabios rojo favorecedor acorde a tu subtono es una forma sencilla de llevar el color sin comprometer todo el conjunto.
+Los subtonos cálidos lucen muy bien con rojo coral, rosa melocotón y vino cálido. Los subtonos fríos destacan con frambuesa, fucsia, rosa frío y borgoña. Si no tienes claro tu subtono, un pintalabios rojo favorecedor en tu subtono es una forma sencilla de llevar el color sin cambiar todo el conjunto.
 
 ### ¿Existe una herramienta de IA que cree looks de fiesta sobre mi foto?
-Sí. Belle AI diseña looks para cuatro festividades sobre tu selfie —Navidad, Nochevieja, Año Nuevo Lunar y San Valentín— con una propuesta de ropa, peinado y maquillaje en tonos elegidos para tu subtono. Las recomendaciones escritas son gratis, y tu primera foto de resultado también es gratuita.
+Sí. Belle AI diseña looks para cuatro festividades sobre tu selfie (Navidad, Nochevieja, Año Nuevo Lunar y San Valentín), con una propuesta de ropa, peinado y maquillaje en tonos elegidos para tu subtono. Las recomendaciones escritas son gratis, y tu primera foto de resultado también es gratuita.
 
 ## Artículos relacionados
 
-- [Herramienta Looks de fiesta](/holiday-outfits) — Mira cuatro looks festivos sobre tu propia foto
-- [Los mejores colores para subtonos cálidos](/blog/best-colors-for-warm-undertones) — La paleta completa para subtonos cálidos
-- [Los mejores colores para subtonos fríos](/blog/best-colors-for-cool-undertones) — La paleta completa para subtonos fríos
-- [¿Tengo subtono cálido o frío?](/blog/how-to-determine-skin-undertone) — Descubre primero tu subtono
-- [Ideas de looks por estación según tu estación de color](/blog/seasonal-outfit-ideas-color-season) — Vístete en tus colores durante todo el año
+- [Herramienta Looks de fiesta](/holiday-outfits) – Mira cuatro looks festivos sobre tu propia foto
+- [Los mejores colores para subtonos cálidos](/blog/best-colors-for-warm-undertones) – La paleta completa para subtonos cálidos
+- [Los mejores colores para subtonos fríos](/blog/best-colors-for-cool-undertones) – La paleta completa para subtonos fríos
+- [¿Tengo subtono cálido o frío?](/blog/how-to-determine-skin-undertone) – Descubre primero tu subtono
+- [Ideas de looks por estación según tu estación de color](/blog/seasonal-outfit-ideas-color-season) – Vístete en tus colores durante todo el año

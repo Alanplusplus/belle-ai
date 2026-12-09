@@ -8,14 +8,14 @@ image: "/images/blog/how-to-determine-skin-undertone.webp"
 
 ## Hızlı Cevap
 
-Hızlı bir sonuç istiyorsanız: doğal gün ışığında bilek damarlarınıza bakın. Mavi/mor = soğuk. Yeşil = sıcak. İkisinin karışımı = nötr. Ancak doğruluk için birden fazla yöntem kullanmalısınız — bu rehber tam olarak bunu kapsıyor.
+Hızlı bir sonuç istiyorsanız: doğal gün ışığında bilek damarlarınıza bakın. Mavi/mor = soğuk. Yeşil = sıcak. İkisinin karışımı = nötr. Ancak doğruluk için birden fazla yöntem kullanmalısınız; bu rehber tam olarak bunu kapsıyor.
 
 ## "Sıcak veya Soğuk Tonlu" Gerçekte Ne Anlama Gelir?
 
 Cildinizin alt tonu, yüzeyin altındaki kalıcı renktir. Bronzlaşma, kızarıklık veya mevsimsel değişim ne olursa olsun asla değişmez. Bunu anlamak şunların temelidir:
 
-- Yüz güzelleştirici makyaj tonları seçmek
-- Size ışıltı katan bir gardırop oluşturmak
+- Size yakışan makyaj tonları seçmek
+- Size ışıltı katan bir gardırop kurmak
 - Teninizi tamamlayan saç renkleri seçmek
 - Kişisel renk mevsiminizi anlamak
 
@@ -60,9 +60,9 @@ Saf beyaz bir tişört giyin ve doğal ışıkta aynada yüzünüze bakın:
 
 Aynı rengin sıcak ve soğuk versiyonlarını yüzünüzün yanına tutun:
 
-- **Gerçek turuncu ve fuşya** — hangisi yüzünüzü aydınlatıyor?
-- **Zeytin yeşili ve deniz mavisi** — hangisi daha doğal görünüyor?
-- **Şeftali ve lavanta** — hangisi daha çok yakışıyor?
+- **Gerçek turuncu ve fuşya:** hangisi yüzünüzü aydınlatıyor?
+- **Zeytin yeşili ve deniz mavisi:** hangisi daha doğal görünüyor?
+- **Şeftali ve lavanta:** hangisi daha çok yakışıyor?
 
 Sıcak tonlar kazanıyorsa → Sıcak. Soğuk tonlar kazanıyorsa → Soğuk.
 
@@ -90,9 +90,9 @@ Fondöten kullanıyorsanız, hangi alt ton etiketinin size en iyi uyduğunu kont
 
 Birçok kişi alt tonunu yıllarca fondöten deneme yanılmasıyla keşfeder.
 
-### Yöntem 7: Yapay Zekâ Renk Analizi
+### Yöntem 7: Yapay Zeka Renk Analizi
 
-Hızlı bir ikinci görüş. Belle AI gibi yapay zekâ araçları, alt tonunuzu bir fotoğraftan değerlendirmek için bir yapay zeka görüntü modeli kullanır. Sonuç bir ölçüm değil, görsel bir değerlendirmedir; ışık, kamera ayarları ve makyaj sonucu yine de değiştirebilir.
+Hızlı bir ikinci görüş. Belle AI gibi yapay zeka araçları, alt tonunuzu bir fotoğraftan değerlendirmek için bir yapay zeka görüntü modeli kullanır. Sonuç bir ölçüm değil, görsel bir değerlendirmedir; ışık, kamera ayarları ve makyaj sonucu yine de değiştirebilir.
 
 - En iyi doğal ışık ve makyajsız çalışır
 - Cildinize, gözlerinize ve saçınıza birlikte bakar
@@ -105,10 +105,10 @@ Hızlı bir ikinci görüş. Belle AI gibi yapay zekâ araçları, alt tonunuzu 
 |--------|-----------|-----------|
 | En iyi metaller | Gümüş, platin, beyaz altın | Altın, rose gold, pirinç |
 | En iyi beyazlar | Parlak beyaz, mavi-beyaz | Krem, fildişi, kırık beyaz |
-| En iyi nötrler | Gri, lacivert, taupe | Bej, deve tüyü, zeytin yeşili |
+| En iyi nötrler | Gri, lacivert, kül beji | Bej, deve tüyü, zeytin yeşili |
 | En iyi kırmızılar | Bordo, şarap, fuşya | Mercan, domates, pas rengi |
 | En iyi pembeler | Tozlu gül kurusu, eflatun, magenta | Şeftali, somon, kayısı |
-| En iyi yeşiller | Zümrüt, deniz mavisi, nane | Zeytin, adaçayı, chartreuse |
+| En iyi yeşiller | Zümrüt, deniz mavisi, nane | Zeytin, adaçayı, açık sarı-yeşil |
 | En iyi maviler | Kraliyet, lacivert, menekşe mavisi | Turkuaz, deniz mavisi, petrol mavisi |
 
 ## Özel Durum: Nötr Alt Ton
@@ -120,15 +120,15 @@ Birçok kişi nötr alt tona sahiptir. Nötr olduğunuzun işaretleri:
 - Hem sıcak hem soğuk renkleri garip görünmeden giyebiliyorsunuz
 - Damarlarınız mavi-yeşil görünüyor
 
-**Nötrün avantajı:** En geniş yüz güzelleştirici renk yelpazesine ve makyaj ile gardırop seçimlerinde en fazla esnekliğe sahipsiniz.
+**Nötrün avantajı:** Size yakışan renkler açısından en geniş yelpazeye ve makyaj ile gardırop seçimlerinde en fazla esnekliğe sahipsiniz.
 
 ## Yanlış Sonuçlara Yol Açan Yaygın Hatalar
 
-1. **Yapay ışıkta test etmek** — LED ve floresan ampuller kendi renk tonlarını ekler
-2. **Yalnızca bir yöntem denemek** — Onay için en az 3 yöntem kullanın
-3. **Bronzlaşmayı alt tonla karıştırmak** — Derin bir bronzlaşma alt tonunuzu soğuktan sıcağa değiştirmez
-4. **Etnik köken = alt ton varsayımı** — Her etnik kökende tüm alt ton tipleri vardır
-5. **Nötrü seçenek olarak görmezden gelmek** — Kafanız karışıksa muhtemelen cevap nötrdür
+1. **Yapay ışıkta test etmek:** LED ve floresan ampuller kendi renk tonlarını ekler
+2. **Yalnızca bir yöntem denemek:** Onay için en az 3 yöntem kullanın
+3. **Bronzlaşmayı alt tonla karıştırmak:** Derin bir bronzlaşma alt tonunuzu soğuktan sıcağa değiştirmez
+4. **Etnik köken = alt ton varsayımı:** Her etnik kökende tüm alt ton tipleri vardır
+5. **Nötrü seçenek olarak görmezden gelmek:** Kafanız karışıksa muhtemelen cevap nötrdür
 
 ## Alt Tonunuzu Belirledikten Sonra Ne Yapmalısınız?
 
@@ -138,10 +138,11 @@ Alt tonunuz sıcaklığı (sıcak ve soğuk) söyler; mevsiminiz ayrıca şunlar
 - **Derinlik:** En iyi renklerinizin ne kadar açık veya koyu olduğu
 - **Kroma:** En iyi renklerinizin ne kadar parlak veya soluk olduğu
 
-Kapsamlı bir analiz için [Belle AI kişisel renk analizi](/tr/personal-color-analysis) özelliğini deneyin — tek bir fotoğraftan 60 saniyede tam 12 tip mevsimsel sınıflandırmanızı belirler. Veya [ücretsiz renk testimizle](/tr/tools/color-quiz) başlayın.
+Kapsamlı bir analiz için [Belle AI kişisel renk analizi](/personal-color-analysis) özelliğini deneyin; tek bir fotoğraftan yaklaşık 60 saniyede 12 tip mevsimsel sınıflandırmanızı önerir. Veya [ücretsiz renk testimizle](/tools/color-quiz) başlayın.
 
 ## İlgili Makaleler
 
-- [Soğuk Ton mu Sıcak Ton mu: 5 Kolay Test](/tr/blog/cool-tone-vs-warm-tone) — Alt tonunuzu doğrulamak için hızlı testler
-- [Soğuk Alt Tonlar İçin En İyi Renkler](/tr/blog/best-colors-for-cool-undertones) — Soğuk tonluysanız kapsamlı stil rehberi
-- [Kişisel Renk Analizi: 12 Tip Açıklanıyor](/tr/blog/personal-color-analysis-guide) — Tam mevsimsel renk sistemini anlayın
+- [Renk Analizi: Kapsamlı Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Soğuk Ton mu Sıcak Ton mu: 5 Kolay Test](/blog/cool-tone-vs-warm-tone) – Alt tonunuzu doğrulamak için hızlı testler
+- [Soğuk Alt Tonlar İçin En İyi Renkler](/blog/best-colors-for-cool-undertones) – Soğuk tonluysanız kapsamlı stil rehberi
+- [Kişisel Renk Analizi: 12 Tip Açıklanıyor](/blog/personal-color-analysis-guide) – Tam mevsimsel renk sistemini anlayın

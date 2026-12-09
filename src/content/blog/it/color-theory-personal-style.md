@@ -266,7 +266,7 @@ La ruota cromatica esiste da secoli. È ora che il tuo armadio la recuperi.
 
 ## Articoli correlati
 
-- [La scienza dietro l’armocromia: come funziona](/blog/science-behind-personal-color-analysis) — La scienza ottica dietro i colori che valorizzano certe persone
-- [Come costruire un guardaroba capsula per la tua stagione cromatica](/blog/capsule-wardrobe-color-season) — Metti in pratica la teoria del colore
-- [Autunno morbido vs Estate morbida: le stagioni più confuse](/blog/soft-autumn-vs-soft-summer) — Due stagioni dove la saturazione fa la differenza
+- [Come funziona l’armocromia: la scienza dietro i colori che ti valorizzano](/blog/science-behind-personal-color-analysis) — La scienza ottica dietro i colori che valorizzano certe persone
+- [Guardaroba capsula per la stagione cromatica: guida passo passo](/blog/capsule-wardrobe-color-season) — Metti in pratica la teoria del colore
+- [Autunno morbido vs Estate morbida: come distinguerle](/blog/soft-autumn-vs-soft-summer) — Due stagioni dove la saturazione fa la differenza
 - [Armocromia: guida completa](/color-analysis) — Tutto per trovare i tuoi colori migliori

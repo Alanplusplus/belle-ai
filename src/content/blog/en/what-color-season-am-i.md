@@ -6,7 +6,24 @@ date: "2026-07-20"
 updated: "2026-10-17"
 tags: ["what season am I", "color season", "spring summer autumn winter", "seasonal color type", "color analysis quiz"]
 image: "/images/blog/what-color-season-am-i.webp"
+faq:
+  - q: "How do I find my color season myself?"
+    a: "In daylight and without makeup, judge three things: your undertone (warm or cool), your overall depth from skin, hair and eyes (light or deep) and your chroma (clear and high-contrast, or soft and muted). Undertone and depth point to one of the four seasons, and chroma narrows it to a sub-season. To check, hold colored fabrics up to your face and watch which colors make your skin look fresh instead of dull."
+  - q: "What color seasons are there?"
+    a: "Classically there are four: Spring (warm, light, clear), Summer (cool, light, soft), Autumn (warm, deep, muted) and Winter (cool, deep, clear). The finer 12-season system splits each season into three sub-seasons, for example Cool Summer and Soft Summer within Summer."
+  - q: "Am I warm or cool?"
+    a: "Your undertone decides, not your hair color. If gold jewelry and warm colors like peach or terracotta look fresh on you, you're probably warm. If silver and cool colors like lavender or raspberry suit you better, you're probably cool. The wrist vein test is only a hint, because it depends on the light."
+  - q: "What's the difference between the 4-season and 12-season systems?"
+    a: "The 4-season system only distinguishes undertone and depth. The 12-season system also considers how clear or muted your coloring is, which separates, for example, Soft Summer from Cool Summer. The 4-season system is enough to start; for everyday color choices the 12-season system is more precise."
+  - q: "How much does a color analysis cost?"
+    a: "An in-person color analysis typically costs about $100–$400 depending on location and the analyst's credentials. Free alternatives include a self-test with fabrics, an online quiz or an AI analysis from a selfie. These don't fully replace an individual consultation with draping, but they give you a useful starting point."
+  - q: "Can AI determine my color season?"
+    a: "AI can estimate undertone, contrast and chroma from a selfie taken in daylight and suggest a likely season. The result is a visual estimate, not a measurement, and quality depends heavily on the photo: good daylight, no makeup, no filters."
 ---
+
+**In short:** You find your color season from three features of your natural coloring: your **undertone** (warm or cool), your **depth** (light or deep) and your **chroma** (bright or soft). Together they point to one of the four classic seasons, **Spring, Summer, Autumn or Winter**, and, in a finer split, to one of twelve sub-seasons.
+
+This page gives you a three-step quick finder, the signs and sub-seasons of all four seasons, and the most common mistakes that skew the result. If you'd like a second opinion, you can also have AI read a selfie.
 
 ## What Does "Color Season" Mean?
 
@@ -20,6 +37,15 @@ In personal color analysis, your "season" refers to the group of colors that har
 Your season is determined by three factors: your undertone (warm or cool), your depth (light or deep), and your chroma (bright/clear or soft/muted).
 
 ## Quick Season Finder
+
+**How to prepare:**
+
+- Stand by a window in daylight, out of direct sun. Yellow-tinted indoor light distorts your undertone.
+- Skip the makeup and pull your hair back from your face.
+- Wear a white or neutral top.
+- Dyed hair misleads: go by your natural hair color, your roots or your eyebrows.
+
+No single test is conclusive on its own. What matters is whether several of them point in the same direction. If you have olive skin, the greenish cast can be misleading; the [olive undertone guide](/blog/olive-undertone-guide) explains how to read it. For undertone in general, see [How to Determine Your Skin Undertone](/blog/how-to-determine-skin-undertone).
 
 Answer these three questions to get a fast estimate:
 
@@ -72,6 +98,8 @@ Look at the contrast between your features:
 
 **Celebrity examples:** Emma Stone, Amy Adams, Blake Lively, Jennifer Lawrence
 
+Learn more: [Spring: colors, sub-types and styling](/blog/spring-color-palettes-decoded)
+
 ### Summer
 
 **You might be a Summer if:**
@@ -89,6 +117,8 @@ Look at the contrast between your features:
 - **Soft Summer:** Cool-neutral with very muted coloring. Low contrast. Best in dusty, grayed tones.
 
 **Celebrity examples:** Cate Blanchett, Kate Middleton, Jennifer Aniston, Taylor Swift
+
+Learn more: [Summer: Light vs True vs Soft Summer](/blog/summer-color-palettes-decoded)
 
 ### Autumn
 
@@ -108,6 +138,8 @@ Look at the contrast between your features:
 
 **Celebrity examples:** Jessica Alba, Drew Barrymore, Beyoncé, Julia Roberts
 
+Learn more: [Autumn: colors, sub-types and styling](/blog/autumn-color-palettes-decoded)
+
 ### Winter
 
 **You might be a Winter if:**
@@ -126,6 +158,8 @@ Look at the contrast between your features:
 
 **Celebrity examples:** Lupita Nyong'o, Anne Hathaway, Lily Collins, Fan Bingbing
 
+Learn more: [Winter: colors, sub-types and styling](/blog/winter-color-palettes-decoded)
+
 ## What If I'm Between Two Seasons?
 
 It's very common to fall between two seasons. This usually happens when:
@@ -136,6 +170,22 @@ It's very common to fall between two seasons. This usually happens when:
 - **Light Spring vs. Light Summer** — You're neutral-toned with very light coloring
 
 If you're between seasons, you can often wear colors from both palettes. Focus on the shared characteristics (both Soft seasons share muted tones; both Bright seasons share vivid tones) and experiment with the borderline colors.
+
+## 4 or 12 Seasons: Which System Fits?
+
+The **4-season system** is the classic and plenty for getting started. It tells you which direction your colors lean: warm or cool, light or deep.
+
+The **12-season system** splits each season into three sub-seasons and also takes chroma into account, which makes color choices more precise. A Soft Summer and a Cool Summer are both Summers, but they wear different colors.
+
+Our tip: determine your season first, then check which sub-season fits best. Sub-season names vary by source; for example, Cool Winter is often also called True Winter.
+
+## Common Mistakes When Finding Your Season
+
+1. **Poor lighting:** Artificial light and filtered photos distort your undertone. Use daylight.
+2. **Dyed hair:** Colored hair steers you toward the wrong coloring. Your natural coloring is what counts.
+3. **Tan or makeup:** Self-tanner, a suntan and foundation shift the impression.
+4. **Relying on one test:** The vein test alone isn't enough. Look for several signs that agree.
+5. **Confusing favorite colors with your season:** A color you love doesn't automatically suit you. Check whether it makes your skin look fresh or sallow.
 
 ## Take the Free Quiz
 
@@ -151,9 +201,41 @@ For a quick second opinion, upload a clear selfie and let AI suggest your 12-sea
 
 No signup needed to preview. Your season appears in about 60 seconds; the free version already shows your full palette, and a one-time purchase unlocks the makeup, hair and styling chapters, your Lookbook photos and the PDF.
 
+The result is a visual estimate based on your photo, not a measurement, and no substitute for in-person draping. For how to take a photo that gives a reliable result, see [How to Find Your Color Season From a Photo: The Selfie Rules](/blog/color-season-from-photo-guide).
+
+**Privacy:** Your photo is only used for your report, stored privately and deleted on request. More in the [Privacy Policy](/privacy).
+
+## Color Season: Frequently Asked Questions
+
+### How do I find my color season myself?
+
+In daylight and without makeup, judge three things: your undertone (warm or cool), your overall depth from skin, hair and eyes (light or deep) and your chroma (clear and high-contrast, or soft and muted). Undertone and depth point to one of the four seasons, and chroma narrows it to a sub-season. To check, hold colored fabrics up to your face and watch which colors make your skin look fresh instead of dull.
+
+### What color seasons are there?
+
+Classically there are four: Spring (warm, light, clear), Summer (cool, light, soft), Autumn (warm, deep, muted) and Winter (cool, deep, clear). The finer 12-season system splits each season into three sub-seasons, for example Cool Summer and Soft Summer within Summer.
+
+### Am I warm or cool?
+
+Your undertone decides, not your hair color. If gold jewelry and warm colors like peach or terracotta look fresh on you, you're probably warm. If silver and cool colors like lavender or raspberry suit you better, you're probably cool. The wrist vein test is only a hint, because it depends on the light.
+
+### What's the difference between the 4-season and 12-season systems?
+
+The 4-season system only distinguishes undertone and depth. The 12-season system also considers how clear or muted your coloring is, which separates, for example, Soft Summer from Cool Summer. The 4-season system is enough to start; for everyday color choices the 12-season system is more precise.
+
+### How much does a color analysis cost?
+
+An in-person color analysis typically costs about $100–$400 depending on location and the analyst's credentials. Free alternatives include a self-test with fabrics, an online quiz or an AI analysis from a selfie. These don't fully replace an individual consultation with draping, but they give you a useful starting point.
+
+### Can AI determine my color season?
+
+AI can estimate undertone, contrast and chroma from a selfie taken in daylight and suggest a likely season. The result is a visual estimate, not a measurement, and quality depends heavily on the photo: good daylight, no makeup, no filters.
+
 ## Related Articles
 
 - [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [What Is Color Analysis?](/blog/what-is-color-analysis) — The beginner's guide to seasonal color theory
 - [Free AI Color Analysis Online](/blog/free-ai-color-analysis-online) — Find your season from a selfie
 - [How to Do Color Analysis at Home](/blog/how-to-do-color-analysis-at-home) — Simple tests you can run yourself
+- [Am I Warm or Cool Toned? The Definitive Undertone Guide (2026)](/blog/how-to-determine-skin-undertone)
+- [Find Your Color Season From a Photo: The Selfie Rules That Actually Work](/blog/color-season-from-photo-guide)

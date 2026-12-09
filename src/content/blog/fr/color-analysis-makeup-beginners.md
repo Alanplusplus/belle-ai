@@ -1,5 +1,5 @@
 ---
-title: "Analyse Colorimétrique pour Débutantes en Maquillage : Un Guide Sans Prise de Tête"
+title: "Analyse colorimétrique pour débutantes en maquillage : un guide sans prise de tête"
 description: "Débutante en maquillage ? Votre saison transforme une trousse chaotique en routine 5 produits : teint, blush, lèvres, yeux et sourcils."
 date: "2026-11-03"
 tags: ["maquillage pour débutantes", "colorimétrie personnelle", "saison de couleurs", "maquillage", "beauté"]
@@ -8,11 +8,11 @@ image: "/images/blog/color-analysis-makeup-beginners.webp"
 
 ## Quand votre tiroir maquillage ne vous correspond pas
 
-Il est facile d'accumuler des dizaines de produits — rouges à lèvres, blushs, palettes et un fond de teint « pour tout le monde » — tout en n'en utilisant que quelques-uns au quotidien.
+Il est facile d'accumuler des dizaines de produits (rouges à lèvres, blushs, palettes et un fond de teint « pour tout le monde ») tout en n'en utilisant que quelques-uns au quotidien.
 
 Le reste s'achète souvent dans l'optimisme : soldes, tutoriels, recommandations. Ce ne sont pas de mauvais produits, mais ils ne conviennent pas forcément à *votre* coloration. Vous essayez, vous regardez dans le miroir, quelque chose cloche sans que vous sachiez pourquoi, et vous achetez encore.
 
-Le problème n'est souvent pas la technique, mais l'absence de méthode pour choisir. Utiliser votre saison de couleurs comme filtre permet de réduire votre stock à une petite trousse cohérente.
+Le problème n'est souvent pas la technique, mais l'absence de méthode pour choisir. Utiliser votre saison de couleurs comme filtre permet de réduire votre stock à une petite trousse cohérente et de rendre le maquillage du quotidien plus intentionnel.
 
 Si vous débutez en maquillage et que tout vous semble écrasant, ce guide est fait pour vous.
 
@@ -44,7 +44,7 @@ La colorimétrie semble technique, mais pour le maquillage, vous n'avez besoin q
 
 Votre sous-ton est la nuance subtile qui se cache sous la couleur apparente de votre peau. Les sous-tons **chauds** tirent vers le doré, le pêche ou le jaune. Les sous-tons **froids** tirent vers le rose, le rosé ou le bleuté. Les sous-tons **neutres** sont un équilibre des deux.
 
-C'est le facteur le plus important pour le maquillage. Un fond de teint qui correspond à votre profondeur mais pas à votre sous-ton paraîtra gris, orangé ou cendré, quelle que soit la qualité de votre estompage. Si vous n'êtes pas sûre du vôtre, notre guide [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/fr/blog/how-to-determine-skin-undertone) passe en revue des vérifications simples à faire chez soi.
+C'est le facteur le plus important pour le maquillage. Un fond de teint qui correspond à votre profondeur mais pas à votre sous-ton paraîtra gris, orangé ou cendré, quelle que soit la qualité de votre estompage. Si vous n'êtes pas sûre du vôtre, notre guide [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/blog/how-to-determine-skin-undertone) passe en revue des vérifications simples à faire chez soi.
 
 ### 2. La profondeur : claire, moyenne ou foncée
 
@@ -72,10 +72,10 @@ Voici l'aide-mémoire pour bien démarrer. Trouvez la famille la plus proche de 
 Quelques précisions pour que cela ne devienne pas un règlement :
 
 - Les **sous-tons neutres** peuvent emprunter à la famille voisine. Si vous vous situez entre l'Été et l'Automne, par exemple, les beiges rosés doux et les terracottas atténués fonctionnent souvent bien.
-- Les **saisons douces** (Été Doux, Automne Doux) sont à leur avantage avec des textures estompables : blush crème, eye-liner estompé, rouge à lèvres satiné.
-- Les **saisons éclatantes** (Printemps Vif, Hiver Vif) peuvent assumer une définition nette : un contour de lèvres précis, un blush franc, un eye-liner graphique.
+- Les **saisons douces** (Été doux, Automne doux) sont à leur avantage avec des textures estompables : blush crème, trait d'yeux estompé, rouge à lèvres satiné.
+- Les **saisons éclatantes** (Printemps vif, Hiver vif) peuvent assumer une définition nette : un contour de lèvres précis, un blush franc, un trait d'yeux graphique.
 
-Si vous voulez la version complète des 12 saisons, notre [tableau complet des couleurs de maquillage par saison](/fr/blog/best-makeup-colors-color-season) détaille chaque sous-saison.
+Si vous voulez la version complète des 12 saisons, notre [tableau complet des couleurs de maquillage par saison](/blog/best-makeup-colors-color-season) détaille chaque sous-saison.
 
 ---
 
@@ -87,7 +87,7 @@ C'est ici que le système fait ses preuves. Au lieu d'acheter toute une collecti
 
 Choisissez d'abord selon le sous-ton, ensuite selon la profondeur. Testez trois teintes en bandes le long de la mâchoire et vérifiez-les à la lumière naturelle. La bonne se fond dans le cou ; la mauvaise laisse une ligne visible. Quand on débute, un teint léger est plus indulgent qu'un fond de teint haute couvrance. Pour comprendre un peu comment sont formulés les produits de teint, [l'article de Wikipédia sur le fond de teint](https://en.wikipedia.org/wiki/Foundation_(cosmetics)) est une introduction étonnamment claire.
 
-C'est dans le fond de teint que les erreurs de sous-ton se voient le plus ; si le vôtre ne convient jamais tout à fait, lisez notre article [Pourquoi votre fond de teint ne correspond jamais : plongée dans les sous-tons](/fr/blog/foundation-undertone-guide).
+C'est dans le fond de teint que les erreurs de sous-ton se voient le plus ; si le vôtre ne convient jamais tout à fait, lisez notre article [Pourquoi votre fond de teint ne correspond jamais : plongée dans les sous-tons](/blog/foundation-undertone-guide).
 
 ### 2. Blush crème
 
@@ -126,9 +126,9 @@ Inutile de faire toutes les étapes tous les jours. Bien des jours, blush, sourc
 
 ## 6 erreurs de débutante qui font gaspiller le plus d'argent
 
-Ce sont les pièges les plus fréquents chez les débutantes — et comment les éviter.
+Ce sont les pièges les plus fréquents chez les débutantes, et comment les éviter.
 
-- **Acheter d'après le swatch sur le dos de la main.** La peau de la main a souvent un sous-ton différent de celui du visage. Testez plutôt sur la mâchoire ou la joue.
+- **Acheter d'après l'échantillon sur le dos de la main.** La peau de la main a souvent un sous-ton différent de celui du visage. Testez plutôt sur la mâchoire ou la joue.
 - **Choisir le fond de teint qui s'accorde au cou sous l'éclairage du magasin.** Vérifiez-le à la lumière du jour avant de partir ou demandez des échantillons.
 - **Copier un tutoriel à la lettre.** Un mannequin d'une autre saison portera une couleur autrement que vous. Gardez la technique, pas les teintes.
 - **Choisir les couleurs que vous « adorez » dans la palette.** Une teinte peut être magnifique et vous donner pourtant l'air fatiguée. Faites confiance à ce que vous voyez sur vous, pas dans la palette.
@@ -143,7 +143,7 @@ La partie la plus difficile de ce système est la première étape : connaître 
 
 C'est là que les outils d'IA sont devenus vraiment utiles. Téléversez un selfie sans maquillage à la lumière naturelle, et un bon outil d'analyse lit votre sous-ton, votre profondeur et votre chroma, puis les traduit en teintes de maquillage. Des outils gratuits comme [aicoloranalysis.io](/makeup-analysis) peuvent suggérer des familles de fond de teint, rouge à lèvres et blush avant les achats. Ils ne remplacent pas le test du miroir, mais aident à éviter les décalages évidents.
 
-Si vous souhaitez une introduction plus large et sans jargon à tout cela, il existe un [guide de colorimétrie pour débutantes](/fr/color-analysis-for/beginners) qui explique les bases pas à pas.
+Si vous souhaitez une introduction plus large et sans jargon à tout cela, il existe un [guide de colorimétrie pour débutantes](/color-analysis-for/beginners) qui explique les bases pas à pas.
 
 ---
 
@@ -161,9 +161,9 @@ Le maquillage est censé être un plaisir, pas un examen que l'on peut rater. Qu
 
 ## Articles connexes
 
-- [Les Meilleures Couleurs de Maquillage pour Chaque Saison : Guide Complet avec Tableau](/fr/blog/best-makeup-colors-color-season) — Le tableau complet des 12 saisons pour le teint, les lèvres, les yeux et le blush
-- [Pourquoi votre fond de teint ne correspond jamais : plongée dans les sous-tons](/fr/blog/foundation-undertone-guide) — Corrigez les erreurs de sous-ton dans votre teint
-- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/fr/blog/how-to-determine-skin-undertone) — Des tests simples à faire chez soi pour chaud, froid ou neutre
-- [Comment trouver le rouge à lèvres parfait pour votre teint (Guide 2026)](/fr/blog/perfect-red-lipstick-skin-tone) — Passez des lèvres nude à votre rouge signature
-- [L'analyse colorimétrique pour débutantes](/fr/color-analysis-for/beginners) — Un guide d'initiation sans jargon
-- [Analyse colorimétrique : le guide complet](/fr/color-analysis) — Tout ce qu'il faut pour trouver vos meilleures couleurs
+- [Les meilleures couleurs de maquillage pour chaque saison : guide complet avec tableau](/blog/best-makeup-colors-color-season) – Le tableau complet des 12 saisons pour le teint, les lèvres, les yeux et le blush
+- [Pourquoi votre fond de teint ne correspond jamais : plongée dans les sous-tons](/blog/foundation-undertone-guide) – Corrigez les erreurs de sous-ton dans votre teint
+- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/blog/how-to-determine-skin-undertone) – Des tests simples à faire chez soi pour chaud, froid ou neutre
+- [Comment trouver le rouge à lèvres parfait pour votre teint (Guide 2026)](/blog/perfect-red-lipstick-skin-tone) – Passez des lèvres nude à votre rouge signature
+- [L'analyse colorimétrique pour débutantes](/color-analysis-for/beginners) – Un guide d'initiation sans jargon
+- [Analyse colorimétrique : le guide complet](/color-analysis) – Tout ce qu'il faut pour trouver vos meilleures couleurs

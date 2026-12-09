@@ -1,9 +1,9 @@
 ---
-title: "Guide des lèvres peau olive : meilleurs rouges à lèvres pour subton olive"
-seoTitle: "Meilleures couleurs de lèvres peau olive — pourquoi le rouge classique échoue (+ ce qui marche)"
-description: "Rouge qui ternit, nude gris, corail capricieux sur peau olive ? Baie, mauve, brique et nude chaud pour votre subton."
+title: "Guide des lèvres peau olive : meilleurs rouges à lèvres pour sous-ton olive"
+seoTitle: "Meilleures couleurs de lèvres peau olive : pourquoi le rouge classique échoue"
+description: "Rouge qui ternit, nude gris, corail capricieux sur peau olive ? Baie, mauve, brique et nude chaud pour votre sous-ton."
 date: "2026-09-18"
-tags: ["subton olive", "maquillage", "couleur des lèvres", "conseils beauté", "analyse colorimétrique"]
+tags: ["sous-ton olive", "maquillage", "couleur des lèvres", "conseils beauté", "colorimétrie"]
 image: "/images/blog/olive-skin-lip-color-guide.webp"
 ---
 
@@ -11,35 +11,35 @@ image: "/images/blog/olive-skin-lip-color-guide.webp"
 
 Dans les discussions sur la peau olive, le fond de teint monopolise l’attention, mais la déception la plus vive concerne souvent le rouge à lèvres.
 
-Vous avez peut-être essayé un rouge éclatant sur une amie chaude — et sur vos lèvres il devient orange, boueux, ou jaunit les dents. Un rose froid paraît plat et gris sur la peau. Un « nude universel » disparaît, ou ressemble à du correcteur sur la bouche.
+Vous avez peut-être essayé un rouge éclatant sur une amie chaude, et sur vos lèvres il devient orange, boueux, ou jaunit les dents. Un rose froid paraît plat et gris sur la peau. Un « nude universel » disparaît, ou ressemble à du correcteur sur la bouche.
 
-Le subton olive lit le pigment des lèvres à travers le modificateur vert-gris. Les teintes équilibrées pour chaud ou froid « pur » rencontrent cette dominante et dérivent d’une façon que la nuancier ne promettait pas. Ce guide parcourt les familles qui harmonisent vraiment, les teintes à éviter, et comment monter une garde-robe de cinq rouges pour toute l’année.
+Le sous-ton olive lit le pigment des lèvres à travers le modificateur vert-gris. Les teintes équilibrées pour chaud ou froid « pur » rencontrent cette dominante et dérivent d’une façon que la nuancier ne promettait pas. Ce guide parcourt les familles qui harmonisent vraiment, les teintes à éviter, et comment monter une garde-robe de cinq rouges pour toute l’année.
 
 ---
 
 ## Pourquoi les rouges classiques ratent sur peau olive
 
-Le rouge à lèvres classique — rouge bleuté, rouge éclatant, cramoisi pur — est souvent formulé pour des subtons froids à base rosée. Sur peau olive, le rouge bleuté heurte la dominante verte. Au lieu d’un rouge net et vibrant, on obtient souvent un rendu boueux ou gris-violet.
+Le rouge à lèvres classique (rouge bleuté, rouge éclatant, cramoisi pur) est souvent formulé pour des sous-tons froids à base rosée. Sur peau olive, le rouge bleuté heurte la dominante verte. Au lieu d’un rouge net et vibrant, on obtient souvent un rendu boueux ou gris-violet.
 
 Les rouges chauds ne sont pas un refuge sûr non plus. Orange-rouge et tomate peuvent être jolis dans le tube mais ternissent ou sur-orangeillent la peau olive, surtout olive chaude. La chaleur du rouge amplifie le jaune de la base cutanée tandis que le vert crée cet effet « presque bon mais pas tout à fait ».
 
-**La famille rouge amie de l’olive, c’est le rouge brique** — un rouge atténué, tirant le brun, assez chaud pour illuminer et assez profond pour s’accorder au subton vert. Pensez terracotta, rouille et baie-rouge chaude, plutôt que cramoisi pur ou orange-rouge.
+**La famille rouge amie de l’olive, c’est le rouge brique**, un rouge atténué, tirant le brun, assez chaud pour illuminer et assez profond pour s’accorder au sous-ton vert. Pensez terracotta, rouille et baie-rouge chaude, plutôt que cramoisi pur ou orange-rouge.
 
 | Type de rouge | Attente | Souvent sur peau olive |
 | --- | --- | --- |
 | Bleu-rouge / cramoisi | Rouge Hollywood classique | Boueux, gris-violet, cendré |
 | Orange-rouge / tomate | Rouge ensoleillé | Terne, trop orange, dents jaunes |
-| Brique / terracotta | Rouge discret mais marquant | Harmonie — un vrai rouge sur vous |
+| Brique / terracotta | Rouge discret mais marquant | Harmonie : un vrai rouge sur vous |
 
 ---
 
 ## Meilleures familles de couleurs pour lèvres olive
 
-Ces quatre familles couvrent l’essentiel du quotidien. Ce sont les points de départ les plus fiables pour les subtons olive.
+Ces quatre familles couvrent l’essentiel du quotidien. Ce sont les points de départ les plus fiables pour les sous-tons olive.
 
 ### Baie
 
-Les couleurs baie — framboise, canneberge, cerise foncée, mûre — comptent parmi les plus flatteuses. Elles ont assez de profondeur bleu-violet sans la froideur extrême qui grise les lèvres.
+Les couleurs baie (framboise, canneberge, cerise foncée, mûre) comptent parmi les plus flatteuses. Elles ont assez de profondeur bleu-violet sans la froideur extrême qui grise les lèvres.
 
 **Teintes baie à tester :**
 
@@ -67,7 +67,7 @@ Le mauve est idéal au quotidien : il structure sans crier « rouge à lèvres �
 
 ### Brique
 
-Rouges brique et terracotta semblent faits pour la peau olive. La chaleur brun-rouge complète le subton vert au lieu de le combattre.
+Rouges brique et terracotta semblent faits pour la peau olive. La chaleur brun-rouge complète le sous-ton vert au lieu de le combattre.
 
 **Teintes brique :**
 
@@ -77,7 +77,7 @@ Rouges brique et terracotta semblent faits pour la peau olive. La chaleur brun-r
 - Brique chaude
 - Rouge cannelle
 
-Votre couleur de puissance pour les événements : un rouge qui, sur vous, se lit enfin comme rouge — pas orange, rose ou boueux.
+Votre couleur de puissance pour les événements : un rouge qui, sur vous, se lit enfin comme rouge, pas orange, rose ou boueux.
 
 ### Nude chaud
 
@@ -87,11 +87,11 @@ Le secret du nude olive : assez de profondeur et de chaleur pour rester visible.
 
 - Nude caramel
 - Nude amande grillée
-- Beige chaud à subton brun
+- Beige chaud à sous-ton brun
 - Nude terracotta
 - Nude cannelle
 
-Votre nude idéal est souvent un ou deux tons plus foncé que prévu — « un peu trop foncé » dans le tube peut être parfait sur les lèvres.
+Votre nude idéal est souvent un ou deux tons plus foncé que prévu : « un peu trop foncé » dans le tube peut être parfait sur les lèvres.
 
 | Famille | Ambiance | Pourquoi ça flatte l’olive |
 | --- | --- | --- |
@@ -112,13 +112,13 @@ Le corail divise sur peau olive. Magnifique sur certaines, jaune et malade sur d
 - **Olive automne doux :** corail-terracotta atténué s’harmonise avec une coloration chaude et douce.
 - **Profondeur moyenne à hâlée :** mieux quand le contraste lèvre-peau est suffisant.
 
-**Coraux plus sûrs :** corail atténué, corail-terracotta, rose saumon — pas corail orange vif.
+**Coraux plus sûrs :** corail atténué, corail-terracotta, rose saumon, pas corail orange vif.
 
 ### Quand éviter le corail
 
 - **Olive froide :** corail vif paraît orange et terne.
 - **Olive claire :** corail saturé peut écraser les teints clairs.
-- **Corail néon ou très orange :** presque jamais — choc avec la qualité naturellement atténuée de l’olive.
+- **Corail néon ou très orange :** presque jamais, car cela entre en choc avec la qualité naturellement atténuée de l’olive.
 
 **Test rapide :** en lumière naturelle, approchez un corail-terracotta atténué du visage. Peau plus claire et plus chaude = corail probablement oui. Jaune ou gris = restez sur baie et mauve.
 
@@ -133,12 +133,14 @@ Le corail divise sur peau olive. Magnifique sur certaines, jaune et malade sur d
 
 ## Couleurs de lèvres à éviter
 
-- **Bleu-rouge ou cramoisi pur** — boueux ou gris-violet
-- **Rose bonbon vif** — cendré, effet rayé
-- **Corail néon et orange vif** — écrasant et jaunissant
-- **Fuchsia froid** — combat le vert, déconnecté de la peau
-- **Nude pêche pâle** — disparaît ou correcteur
-- **Brun trop gris** — lèvres ternes
+Économisez votre budget et évitez ces pièges courants :
+
+- **Bleu-rouge ou cramoisi pur :** boueux ou gris-violet
+- **Rose bonbon vif :** cendré, effet rayé
+- **Corail néon et orange vif :** écrasant et jaunissant
+- **Fuchsia froid :** combat le vert, déconnecté de la peau
+- **Nude pêche pâle :** disparaît ou correcteur
+- **Brun trop gris :** lèvres ternes
 
 ---
 
@@ -148,31 +150,31 @@ Pas besoin de vingt tubes. Cinq teintes réfléchies couvrent quotidien, travail
 
 ### 1. Votre nude parfait (mauve-brun)
 
-Mauve-brun ou beige chaud qui sublime la lèvre naturelle.
+Mauve-brun ou beige chaud qui sublime la lèvre naturelle. C’est votre nuance du quotidien, effet sans maquillage apparent.
 
 *Cherchez :* mauve rose poudré, bois de rose, nude caramel
 
 ### 2. Votre baie (profondeur moyenne)
 
-Travail, sorties, couleur sans drame.
+Une teinte baie pour le travail, les sorties décontractées et chaque fois que vous voulez de la couleur sans en faire trop.
 
 *Cherchez :* framboise, canneberge, mûre
 
 ### 3. Votre rouge (brique ou terracotta)
 
-Le rouge événement — celui qui se lit vraiment rouge sur vous.
+Le rouge événement, celui qui se lit vraiment rouge sur vous.
 
 *Cherchez :* rouge brique, terracotta, rouille
 
 ### 4. Votre profond (prune ou chocolat)
 
-Soir, automne-hiver, intensité.
+Une teinte foncée pour le soir, l’automne et l’hiver, ou quand vous voulez plus d’intensité.
 
 *Cherchez :* prune profonde, brun chocolat, baie foncée
 
 ### 5. Votre joker saisonnier
 
-Un ton qui pousse un peu hors zone — corail atténué si olive chaude, vin doux si froide.
+Une nuance qui sort légèrement de votre zone habituelle : peut-être un corail atténué si vous êtes olive chaude, ou un bordeaux doux si vous êtes olive froide.
 
 *Cherchez :* corail-terracotta (chaude) ou vin atténué (froide)
 
@@ -196,7 +198,7 @@ Profondeur, fraîcheur subtile :
 
 ### Lèvres olive neutre
 
-Grande flexibilité — testez chaud et froid :
+Grande flexibilité : testez chaud et froid.
 
 - Rose poudré, bois de rose, baie moyenne, brique douce, mauve-brun
 
@@ -210,27 +212,29 @@ Grande flexibilité — testez chaud et froid :
 
 ## Conseils d’application lèvres olive
 
-- **Évitez le crayon épais très contrasté** — accentue le décalage lèvre-peau.
-- **Tamponnez et réappliquez** — la couleur peut migrer en séchant ; tamponner stabilise.
-- **Accordez le blush** — lèvres baie avec blush rose poudré.
+De petits ajustements de technique comptent une fois que vous avez la bonne famille :
+
+- **Évitez le crayon épais très contrasté :** cela accentue le décalage lèvre-peau.
+- **Tamponnez et réappliquez :** la couleur peut migrer en séchant ; tamponner stabilise.
+- **Accordez le blush :** lèvres baie avec blush rose poudré.
 - **Testez sur les lèvres, pas la main.**
-- **Essayez les teintes baie en tint** — souvent plus naturel que les mats très opaques.
+- **Essayez les teintes baie en teinture à lèvres :** elles paraissent souvent plus naturelles sur peau olive que les mats très opaques.
 
 ---
 
 ## À retenir
 
-- **Bleu-rouges et orange-rouges classiques échouent souvent** — brique, terracotta, baie chaude sont des « rouges » plus sûrs.
+- **Bleu-rouges et orange-rouges classiques échouent souvent ;** brique, terracotta, baie chaude sont des « rouges » plus sûrs.
 - **Baie, mauve, brique, nude chaud = socle.**
-- **Corail surtout pour olive chaude atténuée** — testez en lumière naturelle.
+- **Corail surtout pour olive chaude atténuée :** testez en lumière naturelle.
 - **Cinq rouges** suffisent (nude, baie, rouge, profond, joker).
-- **Votre subtype** choisit la nuance gagnante dans chaque famille.
+- **Votre sous-type d’olive** détermine quelles nuances dans chaque famille vous vont le mieux.
 
-Quand vous connaissez votre famille lèvres, les achats deviennent simples — et le « rouge universel » cesse d’être une blague personnelle.
+Quand vous connaissez votre famille lèvres, les achats deviennent simples, et le « rouge universel » cesse d’être une blague personnelle.
 
 ## Trouvez vos meilleures couleurs de lèvres
 
-Entre baie chaude et prune froide, une analyse colorimétrique par IA peut suggérer un subtype olive probable et proposer des lèvres harmonieuses — pas des best-sellers génériques.
+Entre baie chaude et prune froide, une analyse colorimétrique par IA peut suggérer un sous-type olive probable et proposer des lèvres harmonieuses, plutôt que des best-sellers génériques.
 
 [Essayer l’analyse colorimétrique IA gratuite →](/try)
 
@@ -238,7 +242,7 @@ Entre baie chaude et prune froide, une analyse colorimétrique par IA peut sugg�
 
 ## Articles connexes
 
-- [Analyse colorimétrique : guide complet](/fr/color-analysis) — Tout pour trouver vos meilleures couleurs
-- [Guide du subton olive](/fr/blog/olive-undertone-guide) — Identifier et habiller la peau olive
-- [Guide fond de teint peau olive](/fr/blog/olive-skin-foundation-guide) — Le bon fond de teint pour subton olive
-- [Olive vs subton chaud](/fr/blog/olive-vs-warm-undertone) — Pourquoi la peau olive n’est pas juste chaude ou froide
+- [Analyse colorimétrique : guide complet](/color-analysis) – Tout pour trouver vos meilleures couleurs
+- [Guide du sous-ton olive](/blog/olive-undertone-guide) – Identifier et habiller la peau olive
+- [Guide fond de teint peau olive](/blog/olive-skin-foundation-guide) – Le bon fond de teint pour sous-ton olive
+- [Olive vs sous-ton chaud](/blog/olive-vs-warm-undertone) – Pourquoi la peau olive n’est pas juste chaude ou froide

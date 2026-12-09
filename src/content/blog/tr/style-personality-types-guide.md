@@ -8,89 +8,91 @@ image: "/images/blog/style-personality-types-guide.webp"
 
 ## Renk Mevsiminin Ötesinde: Stil Kişiliğiniz
 
-Kişisel renk analizi HANGİ renklerin yakıştığını söyler. Stil kişiliği analizi NASIL giyineceğinizi — siluetler, dokular, desenler ve genel estetik — doğal özellikleriniz ve enerjinizle uyumlu olanı gösterir.
+Kişisel renk analizi HANGİ renklerin size yakıştığını söyler. Stil kişiliği analizi NASIL giyineceğinizi (siluetler, dokular, desenler ve genel estetik) doğal özellikleriniz ve enerjinizle uyumlu olanı gösterir.
 
-Düşünün: iki kişi aynı renk mevsiminde (ör. Soft Summer) olabilir ama tamamen farklı görünebilir. Biri romantik akan kumaşlar ve yumuşak dalgalarla iyi durur. Diğeri yapılandırılmış minimal outfitler ve sleek saçla daha iyi görünür. Bu farkı stil kişiliği açıklar.
+Düşünün: iki kişi aynı renk mevsiminde (ör. Yumuşak Yaz) olabilir ama tamamen farklı görünebilir. Biri romantik akan kumaşlar ve yumuşak dalgalarla iyi durur. Diğeri yapılandırılmış minimal kıyafetler ve parlak, düz saçla daha iyi görünür. Bu farkı stil kişiliği açıklar.
 
 ---
 
 ## 8 Stil Kişiliği Arketipi
 
 ### 1. Romantik
-**Öz:** Yumuşak, feminen, sensual, sıcak
+**Öz:** Yumuşak, feminen, şehvetli, sıcak
 **Özellikler:** Yuvarlak yüz, dolgun dudaklar, yumuşak elmacık kemikleri, ceylan gözleri, akan saç
-**En iyi:** Draped kumaşlar, yumuşak dokular (ipek, kaşmir, dantel), yuvarlak yakalar, body-conscious siluetler, sıcak renkler, çiçekli
-**Kaçının:** Keskin tailoring, geometrik desenler, sert kumaşlar, aşırı minimal look
+**En iyi:** Dökümlü kumaşlar, yumuşak dokular (ipek, kaşmir, dantel), yuvarlak yakalar, vücuda oturan siluetler, sıcak renkler, çiçekli desenler
+**Kaçının:** Keskin terzilik, geometrik desenler, sert kumaşlar, aşırı minimal görünümler
 
 ### 2. Dramatik
-**Öz:** Bold, çarpıcı, angular, güçlü
-**Özellikler:** Keskin kemik yapısı, belirgin çene, angular özellikler, güçlü kaşlar, uzun veya commanding presence
-**En iyi:** Yapılandırılmış siluetler, bold desenler, monokrom, keskin omuzlar, sleek saç, statement aksesuarlar
-**Kaçının:** Aşırı fussy detaylar, delicate takılar, yumuşak pastel, busy florals
+**Öz:** Cesur, çarpıcı, köşeli, güçlü
+**Özellikler:** Keskin kemik yapısı, belirgin çene, köşeli özellikler, güçlü kaşlar, uzun boy veya etkileyici bir duruş
+**En iyi:** Yapılandırılmış siluetler, cesur desenler, monokrom görünümler, keskin omuzlar, parlak düz saç, dikkat çeken aksesuarlar
+**Kaçının:** Aşırı süslü detaylar, narin takılar, yumuşak pastel (cesur kombinasyonlar hariç), yoğun çiçek desenleri
 
 ### 3. Klasik
-**Öz:** Zamansız, dengeli, rafine, polished
-**Özellikler:** Simetrik yüz, ılımlı özellikler, dengeli oranlar, eşit coloring
-**En iyi:** Tailored parçalar, kaliteli basic, yapılandırılmış çantalar, inci, temiz çizgiler, ılımlı kontrast, neutral + accent
-**Kaçının:** Trend için trend, aşırı siluetler, çok casual, çok karışık desen
+**Öz:** Zamansız, dengeli, rafine, kusursuz
+**Özellikler:** Simetrik yüz, ılımlı özellikler (aşırı uç noktalar yok), dengeli oranlar, eşit renklendirme
+**En iyi:** Terzilikli parçalar, kaliteli temel parçalar, yapılandırılmış çantalar, inci, temiz çizgiler, ılımlı kontrast, nötr palet + tek vurgu rengi
+**Kaçının:** Sadece trend için trend, aşırı siluetler, aşırı gündelik görünümler, çok karışık desen
 
 ### 4. Doğal
-**Öz:** Rahat, earthy, ulaşılabilir, effortless
-**Özellikler:** Güçlü kemik yumuşak kenarlar, wide-set özellikler, natural beauty
-**En iyi:** Relaxed fit, doğal kumaşlar (keten, pamuk, süet), earth tone, dokulu parçalar, minimal takı, tousled saç
-**Kaçının:** Aşırı structured/formal, ağır makyaj, fussy aksesuar, «too done»
+**Öz:** Rahat, topraksı, ulaşılabilir, zahmetsiz
+**Özellikler:** Güçlü kemik yapısı yumuşak kenarlarla, geniş aralıklı özellikler, çok makyaja ihtiyaç duymayan doğal güzellik
+**En iyi:** Rahat kesimler, doğal kumaşlar (keten, pamuk, süet), toprak tonları, dokulu parçalar, minimal takı, dağınık saç
+**Kaçının:** Aşırı yapılandırılmış veya resmi parçalar, ağır makyaj, süslü aksesuarlar, «fazla yapılmış» görünüm
 
 ### 5. Gamine
-**Öz:** Oyuncu, genç, petite, enerjik
-**Özellikler:** Küçük/petite oranlar, mixed features, genç kalite
-**En iyi:** Cropped uzunluklar, fitted, color blocking, playful desenler, kısa/pixie saç, küçük ölçekli bold aksesuar
-**Kaçının:** Uzun akan giysiler, her yerde oversized, ağır kumaşlar, ultra formal evening wear
+**Öz:** Oyuncu, genç, küçük yapılı, enerjik
+**Özellikler:** Küçük veya petite oranlar, karışık özellikler (ör. küçük yüzde büyük gözler), yaşa bakılmaksızın genç bir hava
+**En iyi:** Kısaltılmış boylar, vücuda oturan parçalar, renk blokları, oyuncu desenler, kısa saç veya pixie kesim, küçük ölçekli cesur aksesuarlar
+**Kaçının:** Uzun akan giysiler, her yerde oversize, ağır kumaşlar, ultra resmi gece kıyafetleri
 
 ### 6. Ethereal
-**Öz:** Delicate, luminous, diğer dünyadan, airy
-**Özellikler:** Elongated özellikler, açık coloring, ince kemik, fairy-like kalite
-**En iyi:** Hafif kumaşlar (şifon, organza, tül), lavanta/buz/inci, delicate takı, akan siluetler, yumuşak dalgalar, minimal makyaj
-**Kaçının:** Ağır koyu renkler, chunky aksesuar, sert yapı, aşırı sporty
+**Öz:** Narin, ışıltılı, diğer dünyadan, havadar
+**Özellikler:** Uzun yüz hatları, açık renklendirme, ince kemik yapısı, peri masalı benzeri bir hava, büyük açık renkli gözler
+**En iyi:** Hafif kumaşlar (şifon, organza, tül), lavanta/buz/inci renkleri, ince takılar, akan siluetler, yumuşak dalgalar, minimal makyaj
+**Kaçının:** Ağır koyu renkler, kalın aksesuarlar, sert yapılı parçalar, aşırı spor görünümler
 
 ### 7. Yaratıcı
-**Öz:** Eclectic, sanatsal, alışılmadık, deneysel
-**Özellikler:** İlginç/asimetrik özellikler, yüksek kontrast, distinctive coloring
-**En iyi:** Karışık desenler, beklenmedik renk kombinasyonları, vintage, sanatsal takı, unique saç, layering
-**Kaçının:** Aşırı basic/generic, head-to-toe matching, trendleri aynen takip
+**Öz:** Seçkin karışım, sanatsal, alışılmadık, deneysel
+**Özellikler:** İlginç veya asimetrik özellikler, yüksek kontrast, ayırt edici renklendirme, «sanatsal» bir hava
+**En iyi:** Karışık desenler, beklenmedik renk kombinasyonları, vintage parçalar, sanatsal takılar, özgün saç stilleri, katmanlama
+**Kaçının:** Aşırı sade veya jenerik kombinler, baştan ayağa birebir eşleşme, trendleri aynen takip etmek
 
 ### 8. Sensual
-**Öz:** Confident, magnetic, sophisticated, polished
-**Özellikler:** Güçlü kemik + feminen eğriler, defined özellikler, yüksek kontrast, magnetic presence
-**En iyi:** Body-conscious kesimler, luxe kumaşlar, deep renkler, statement parçalar, sleek saç, bold lip
-**Kaçının:** Aşırı casual/sloppy, çok competing element, juvenile desenler
+**Öz:** Kendinden emin, manyetik, sofistike, kusursuz
+**Özellikler:** Güçlü kemik yapısı ile feminen eğriler, belirgin özellikler, yüksek kontrast renklendirme, manyetik bir duruş
+**En iyi:** Vücuda oturan kesimler, lüks kumaşlar, derin renkler, dikkat çeken parçalar, parlak düz saç, cesur dudak
+**Kaçının:** Aşırı gündelik veya dağınık görünümler, çok fazla yarışan unsur, çocuksu desenler
 
 ---
 
 ## Tipinizi Nasıl Belirlersiniz
 
-1. **Yüz geometrisi** — angular vs rounded
-2. **Vücut oranları** — petite, elongated, balanced, curved
-3. **Coloring kontrastı** — yüksek vs düşük
-4. **Genel «enerji»** — konuşmadan önce izlenim
+Stil kişiliğiniz şunlarla belirlenir:
 
-Çoğu kişi iki tipin blend'i (primary + secondary). Örnek: Klasik + Dramatik = clean lines power dressing.
+1. **Yüz geometrisi:** köşeli mi yuvarlak mı, keskin mi yumuşak mı
+2. **Vücut oranları:** küçük yapılı, uzun, dengeli, kıvrımlı
+3. **Renk kontrastı:** yüksek kontrast (koyu saç / açık ten) ile düşük kontrast (her yerde benzer derinlik)
+4. **Genel «enerji»:** konuşmadan önce verdiğiniz izlenim
+
+Çoğu kişi iki tipin karışımıdır (birincil ve ikincil); bu da benzersiz stil DNA'nızı oluşturur. Örnek: Klasik + Dramatik = temiz çizgilerle güçlü giyim. Doğal + Romantik = boho-feminen zahmetsizlik.
 
 ---
 
 ## Alışverişte Neden Önemli
 
-Stil kişiliği askıda veya başkasında harika ama sizde flat olan şeyleri almanızı engeller.
+Stil kişiliğinizi bilmek, askıda veya başkasında harika görünüp sizde cansız kalan parçaları almanızı engeller. Belirli trendlerin ne kadar popüler olursa olsun neden «yanlış» hissettirdiğini açıklar; bazı parçaları üzerinize geçirdiğiniz anda sizmiş gibi hissettirdiğini de.
 
 ---
 
-## AI Stil Kişiliği Analizini Deneyin
+## Yapay Zeka Stil Kişiliği Analizini Deneyin
 
-AI yüz özellikleri, coloring ve oranları analiz ederek arketip belirler. Visual moodboard, signature look preview, actionable keyword'ler.
+Yapay zekamız yüz özelliklerinizi, renklendirmenizi ve oranlarınızı analiz ederek stil kişiliği arketipinizi belirler. Sosyal medyada paylaşılmaya uygun bir görsel moodboard, imza görünüm önizlemesi ve uygulanabilir stil anahtar kelimeleri alırsınız.
 
-60 saniyede Style DNA'nızı keşfedin.
+60 saniyede Stil DNA'nızı keşfedin.
 
 ## İlgili Yazılar
 
-- [Tam AI glow-up: teknolojiyle stilinizi dönüştürün](/tr/blog/complete-ai-glow-up-guide)
-- [Color season için capsule wardrobe oluşturma](/tr/blog/capsule-wardrobe-color-season)
-- [Hangi ünlü sizin color season'ınızda?](/tr/blog/celebrity-color-season-style-twin)
+- [Eksiksiz yapay zeka glow-up: teknolojiyle stilinizi dönüştürün](/blog/complete-ai-glow-up-guide) – Stil kişiliğini renk mevsimi, yüz şekli ve daha fazlasıyla birleştirin
+- [Renk Mevsimize Göre Kapsül Gardırop Nasıl Oluşturulur (Adım Adım Rehber)](/blog/capsule-wardrobe-color-season) – Küratörlü bir paletle estetiğinize göre giyinin
+- [Hangi Ünlü Sizin Renk Mevsiminde? Stil İkizinizi Bul](/blog/celebrity-color-season-style-twin) – Benzer stil kişiliklerini ünlülerin nasıl ifade ettiğini görün

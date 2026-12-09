@@ -2,7 +2,7 @@
 title: "15 colori migliori per sottotono caldo (2026)"
 description: "Le tonalità migliori per sottotono caldo in abbigliamento, trucco e capelli. Scelte per pelle dorata, pesca e olivastra. Prova gratis l’armocromia AI."
 date: "2026-07-28"
-updated: "2026-11-12"
+updated: "2026-11-29"
 tags: ["sottotono caldo", "colori per sottotono caldo", "palette colori", "armocromia", "moda"]
 image: "/images/blog/best-colors-for-warm-undertones.webp"
 ---
@@ -34,6 +34,23 @@ Con un colore a base blu fredda, accade il contrario. La luce blu riflessa dal t
 - Ti abbronzi facilmente e raramente ti scotti rosso vivo
 - Il lato caldo del confronto bianco vs crema sul draping ti sta meglio
 - Descrivono il tuo incarnato come «dorato», «miele» o «pesca»
+
+---
+
+## Colori per sottotono caldo a colpo d’occhio
+
+**I colori per sottotono caldo** sono sfumature con base gialla, dorata, arancione o rossa. Questa tabella riassume cosa valorizza il sottotono caldo e cosa evitare o ammorbidire; le sezioni seguenti approfondiscono ogni categoria. Non sei sicura di essere calda? Inizia dal [test del sottotono gratuito](/tools/undertone-test).
+
+| Categoria | Colori adatti al sottotono caldo | Evita o ammorbidisci |
+|---|---|---|
+| Neutri | Crema, avorio, cammello, marrone cioccolato, tortora calda | Bianco brillante, grigio freddo |
+| Rossi e arancioni | Corallo, rosso pomodoro, terracotta, ruggine, arancio bruciato | Rosso blu, vino, fucsia, berry |
+| Gialli e ori | Senape, miele, zafferano, calendula, giallo dorato | Raramente un problema; preferisci il dorato alle tonalità ghiacciate |
+| Verdi | Oliva, muschio, salvia calda, kaki, verde bosco | Menta, smeraldo, verde ghiacciato |
+| Blu | Teal, turchese, navy caldo, blu pavone, blu petrolio | Blu ghiacciato, azzurro polvere, cobalto, pervinca |
+| Rosa | Pesca, salmone, rosa corallo, albicocca, rosa caldo | Fucsia, rosa shocking, malva, rosa polveroso |
+| Viola | Prugna calda, melanzana, rosso-viola, orchidea calda | Viola a base blu fredda; tieni il viola come accento |
+| Metalli | Oro giallo, oro rosa, ottone, rame, bronzo | Argento, platino |
 
 ---
 

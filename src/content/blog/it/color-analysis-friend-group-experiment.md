@@ -155,7 +155,7 @@ Se l'armocromia era sulla tua lista, recluta qualche amica, bloccate un pomerigg
 
 ## Articoli correlati
 
-- [Sfida 30 giorni colori di stagione: un piano da seguire](/blog/wearing-season-colors-30-days) — Piano settimana per settimana per indossare solo i colori della stagione per 30 giorni
+- [Sfida 30 giorni con i colori della tua stagione: piano da seguire](/blog/wearing-season-colors-30-days) — Piano settimana per settimana per indossare solo i colori della stagione per 30 giorni
 - [Come costruire un guardaroba capsula per la stagione cromatica](/blog/capsule-wardrobe-color-season) — Costruzione pratica del guardaroba con i colori stagionali
-- [La scienza dietro l'armocromia personale: come funziona davvero](/blog/science-behind-personal-color-analysis) — La scienza del colore che rende tutto questo efficace
+- [Come funziona l’armocromia: la scienza dietro i colori che ti valorizzano](/blog/science-behind-personal-color-analysis) — La scienza del colore che rende tutto questo efficace
 - [Armocromia: la guida completa](/color-analysis) — Tutto ciò che serve per trovare i tuoi colori migliori

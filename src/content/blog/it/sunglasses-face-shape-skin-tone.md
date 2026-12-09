@@ -272,7 +272,7 @@ Trovare gli occhiali giusti non significa seguire un trend o prendere il primo d
 
 ## Articoli correlati
 
-- [Come scegliere occhiali da vista che valorizzano forma del viso e stagione](/blog/glasses-face-shape-color-season) — La versione per occhiali da interno di questa guida
-- [Migliori stili di orecchini per ogni forma del viso — guida visiva](/blog/best-earring-styles-face-shape) — Un'altra guida accessori in base alla forma del viso
+- [Occhiali: forma del viso e stagione cromatica insieme](/blog/glasses-face-shape-color-season) — La versione per occhiali da interno di questa guida
+- [Orecchini per forma del viso: guida visiva agli stili giusti](/blog/best-earring-styles-face-shape) — Un'altra guida accessori in base alla forma del viso
 - [Come abbinare gli accessori alla stagione cromatica](/blog/accessorize-by-color-season) — Guida completa agli accessori per stagione
 - [Armocromia: guida completa](/color-analysis) — Tutto ciò che serve per trovare i tuoi colori migliori

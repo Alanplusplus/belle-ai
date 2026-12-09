@@ -18,11 +18,11 @@ faq:
     a: "Evet. Belle AI bir selfie'den renk mevsiminizi okur, en iyi renklerinizden (her mevsim için bir tane olmak üzere) 4 kombin oluşturur, bunları üzerinizde gösterir ve bir kapsül gardırop listesi ekler. Yazılı plan ve liste ücretsizdir, ayrıca ilk sonuç fotoğrafı da ücretsizdir."
 ---
 
-## İki Tür "Mevsim" — ve Gardırobunuz Neden İkisine de İhtiyaç Duyar?
+## İki Tür "Mevsim" ve Gardırobunuz Neden İkisine de İhtiyaç Duyar?
 
-**Hızlı cevap:** Renk mevsiminiz (Yumuşak Sonbahar, Derin Kış vb.) asla değişmez, ancak hava mevsimleri değişir. Her mevsim kendi renklerinizle giyinmek için paletinizi sabit tutun ve üç şeyi ayarlayın: kumaş ağırlığı, katmanlama ve ton derinliği. Kışın en derin ve zengin tonlarınızı, ilkbaharda daha açık ve ferah versiyonlarını, yazın en açık ve havadar olanlarını, sonbaharda ise iki veya üç tonla katmanlanmış en sıcak ve yumuşak tonlarınızı giyin.
+**Hızlı cevap:** Renk mevsiminiz (Yumuşak Sonbahar (Soft Autumn), Derin Kış (Deep Winter) vb.) asla değişmez, ancak hava mevsimleri değişir. Her mevsim kendi renklerinizle giyinmek için paletinizi sabit tutun ve üç şeyi ayarlayın: kumaş ağırlığı, katmanlama ve ton derinliği. Kışın en derin ve zengin tonlarınızı, ilkbaharda daha açık ve ferah versiyonlarını, yazın en açık ve havadar olanlarını, sonbaharda ise iki veya üç tonla katmanlanmış en sıcak ve yumuşak tonlarınızı giyin.
 
-"Mevsim" kelimesi renk analizinde çifte görev üstlenir ve çoğu insanın takıldığı yer tam olarak burasıdır. Renk analizinizi yaptırdıysanız **renk mevsiminizi** bilirsiniz: Açık İlkbahar veya Soğuk Yaz gibi cildinize, saçınıza ve gözlerinize en çok yakışan renkleri tanımlayan bir etiket. Sonra aralık ayı gelir, dolabın karşısına geçersiniz ve o etiket size dondurucu bir ocak gününde veya sıcak bir temmuz ayında ne giyeceğinizi söylemez.
+"Mevsim" kelimesi renk analizinde çifte görev üstlenir ve çoğu insanın takıldığı yer tam olarak burasıdır. Renk analizinizi yaptırdıysanız **renk mevsiminizi** bilirsiniz: Açık İlkbahar (Light Spring) veya Soğuk Yaz (Cool Summer) gibi cildinize, saçınıza ve gözlerinize en çok yakışan renkleri tanımlayan bir etiket. Sonra aralık ayı gelir, dolabınızın karşısına geçersiniz ve o etiket size dondurucu bir ocak gününde veya sıcak bir temmuz ayında ne giyeceğinizi söylemez.
 
 İkinci soru **takvim mevsimi** ile ilgilidir ve bu farklı bir konudur. Bir palet size hangi renkleri giyeceğinizi söyler. Onları yünlü mü yoksa keten olarak mı, kaban mı yoksa askılı bluz olarak mı giyeceğinizi söylemez. Bu rehber, tek bir paletin sizi on iki ay boyunca taşıyabilmesi için bu iki kavramı birbirine bağlıyor.
 
@@ -53,8 +53,8 @@ Bu tablo, tek bir paletin nasıl 4 kombine dönüştüğünü gösterir. Formül
 |---|---|---|
 | Kış | İç katmanın üzerine kaban veya kalın triko, atkı, bot | Kaban üzerinde en derin, en zengin tonlarınız; yüzünüze en yakın yerde size en çok yakışan renk |
 | İlkbahar | Gömlek veya tişört üzerine hafif bir trençkot veya hırka, rahat pantolonlar | Net bir vurgu rengiyle paletinizin daha ferah, daha açık versiyonları |
-| Yaz | Nefes alan keten veya pamuklu kumaşlar, elbise veya hafif alt-üst parçalar, sandaletler | Paletinizin en açık, en havadar tonları; yüzün yakınında ağır koyu renklerden kaçının |
-| Sonbahar | Triko üzerine blazer veya süet ceket, katmanlı tonlar, bilekte botlar | İki veya üç ton halinde katmanlanmış en sıcak ve en yumuşak (muted) tonlarınız |
+| Yaz | Nefes alan keten veya pamuklu kumaşlar, elbise veya hafif alt-üst parçalar, sandaletler | Paletinizin en açık, en havadar tonları; yüzünüzün yakınında ağır koyu renklerden kaçının |
+| Sonbahar | Triko üzerine blazer veya süet ceket, katmanlı tonlar, bilekte botlar | İki veya üç ton halinde katmanlanmış en sıcak ve en yumuşak tonlarınız |
 
 ### Kış: Dışarıda derinlik, yüz çevresinde en iyi renginiz
 
@@ -62,7 +62,7 @@ Soğuk hava sizi kaban, bot ve kalın triko gibi büyük, koyu renkli parçalara
 
 ### İlkbahar: Aynı renklerin daha açık versiyonları
 
-İlkbahar, hafif katmanların mevsimidir: bir trençkot, bir hırka, bir gömlek. Paletinizi daha ferah ve açık ucuna doğru kaydırın ve fular ya da çanta gibi net bir vurgu ekleyin. Paletiniz yumuşak veya mat (muted) ise, bu ferahlığı neon yerine zarif tonlarda tutun.
+İlkbahar, hafif katmanların mevsimidir: bir trençkot, bir hırka, bir gömlek. Paletinizi daha ferah ve açık ucuna doğru kaydırın ve fular ya da çanta gibi net bir vurgu ekleyin. Paletiniz yumuşak veya mat ise, bu ferahlığı neon yerine zarif tonlarda tutun.
 
 ### Yaz: Paletinizin en açık, en havadar ucu
 
@@ -89,7 +89,7 @@ Bunlar kural değil, başlangıç noktalarıdır. Kendi sonucunuz daha spesifikt
 
 ---
 
-## Tüm Yıl İşe Yarayan 8-Piece Kapsül Gardırop Oluşturun
+## Tüm Yıl İşe Yarayan 8 Parçalı Kapsül Gardırop Oluşturun
 
 Her mevsim için yeni bir gardıroba ihtiyacınız yok. Renkleri kontrol edilmiş, çok yönlü parçalardan oluşan kısa bir liste, katmanlama yaptığınızda yılın çoğunu kurtarır. İyi bir başlangıç noktası 8 parçadır:
 
@@ -102,7 +102,7 @@ Her mevsim için yeni bir gardıroba ihtiyacınız yok. Renkleri kontrol edilmi�
 7. Kabanınızla uyum sağlayan nötr bir tonda **kumaş pantolon**
 8. Temmuzda sandaletlerle, ocak ayında ise bot ve külotlu çorapla giyilebilen **bir elbise veya etek**
 
-Her parçayı paletinizdeki bir tondan seçin ve mağazada gördüklerinizle karşılaştırabilmek için tam adını veya renk kodunu not edin. Daha büyük bir adım atmaya hazır olduğunuzda, [30-piece kapsül gardırop rehberi](/blog/capsule-wardrobe-color-season) bunu altı ay içinde nasıl oluşturacağınızı gösterir.
+Her parçayı paletinizdeki bir tondan seçin ve mağazada gördüklerinizle karşılaştırabilmek için tam adını veya renk kodunu not edin. Daha büyük bir adım atmaya hazır olduğunuzda, [30 parçalı kapsül gardırop rehberi](/blog/capsule-wardrobe-color-season) bunu altı ay içinde nasıl oluşturacağınızı gösterir.
 
 ---
 
@@ -114,7 +114,7 @@ Her parçayı paletinizdeki bir tondan seçin ve mağazada gördüklerinizle kar
 
 **3. Havaya göre paleti değiştirmek.** Renkleriniz sabittir. Kumaş, katmanlar ve ton derinliği ise değişkenlerdir.
 
-**4. Dokuyu göz ardı etmek.** Özellikle yumuşak (muted) paletlerde doku, parlak renklerin başka yerlerde kattığı zenginliği sağlar.
+**4. Dokuyu göz ardı etmek.** Özellikle yumuşak paletlerde doku, parlak renklerin başka yerlerde kattığı zenginliği sağlar.
 
 **5. Tek bir parça yerine tam bir kombin satın almak.** Diğer altı parçayla eşleşen tek bir kaban, yalnızca bir kez giyebileceğiniz kusursuz bir kombinden çok daha iyidir.
 
@@ -122,9 +122,9 @@ Her parçayı paletinizdeki bir tondan seçin ve mağazada gördüklerinizle kar
 
 ## Dört Kombini de Kendi Fotoğrafınızda Görün
 
-Kombin formülleri hakkında okumak faydalıdır ancak bir tonun üzerinizde nasıl duracağını hayal etmek zordur. Belle AI [Mevsimlik Kombinler](/seasonal-outfits) aracı bu kısmı sizin için yapar. Bir selfie yüklediğinizde renk mevsiminizi okur, yalnızca en iyi renklerinizden (her mevsim için bir tane olmak üzere) 4 kombin oluşturur ve her birini üzerinizde gösterir. Ayrıca alışveriş yaparken kopyalayabileceğiniz renk adlarını ve kodlarını içeren 8-piece bir kapsül gardırop listesi ekler.
+Kombin formülleri hakkında okumak faydalıdır ancak bir tonun üzerinizde nasıl duracağını hayal etmek zordur. Belle AI [Mevsimlik Kombinler](/seasonal-outfits) aracı bu kısmı sizin için yapar. Bir selfie yüklediğinizde renk mevsiminizi okur, yalnızca en iyi renklerinizden (her mevsim için bir tane olmak üzere) 4 kombin oluşturur ve her birini üzerinizde gösterir. Ayrıca alışveriş yaparken kopyalayabileceğiniz renk adlarını ve kodlarını içeren 8 parçalı bir kapsül gardırop listesi ekler.
 
-Yazılı kombin planı ve kapsül listesi ücretsizdir. 4 kombinden oluşan tam setin sonuç fotoğrafları 1 credit değerindedir ve ilk fotoğrafınız ücretsizdir. Her AI renk aracında olduğu gibi, sonuç görsel bir değerlendirmedir; bu nedenle sonucu aynada gördüğünüzle karşılaştırın.
+Yazılı kombin planı ve kapsül listesi ücretsizdir. 4 kombinden oluşan tam setin sonuç fotoğrafları 1 kredi değerindedir ve ilk fotoğrafınız ücretsizdir. Her yapay zeka renk aracında olduğu gibi, sonuç görsel bir değerlendirmedir; bu nedenle sonucu aynada gördüğünüzle karşılaştırın.
 
 ---
 
@@ -156,8 +156,8 @@ Evet. Belle AI bir selfie'den renk mevsiminizi okur, en iyi renklerinizden (her 
 
 ## İlgili Yazılar
 
-- [Mevsimlik Kombinler aracı](/seasonal-outfits) — Her mevsim için bir tane olmak üzere 4 kombini kendi fotoğrafınızda görün
-- [Renk Mevsiminize Göre Kapsül Gardırop Nasıl Oluşturulur?](/blog/capsule-wardrobe-color-season) — Adım adım 30-piece versiyonu
-- [Renk Mevsimim Ne?](/blog/what-color-season-am-i) — Önce kendi mevsiminizi bulun
-- [Renk Mevsimine Göre İş Görüşmesi Kombin Renkleri](/blog/job-interview-outfit-colors-color-season) — Önemli bir gün için paletinizi devreye sokun
-- [Renk Mevsimine Göre Online Alışveriş](/blog/online-shopping-color-season) — Satın almadan önce renkleri kontrol edin
+- [Mevsimlik Kombinler aracı](/seasonal-outfits) – Her mevsim için bir tane olmak üzere 4 kombini kendi fotoğrafınızda görün
+- [Renk Mevsiminize Göre Kapsül Gardırop Nasıl Oluşturulur?](/blog/capsule-wardrobe-color-season) – Adım adım 30 parçalı versiyon
+- [Renk Mevsimim Ne?](/blog/what-color-season-am-i) – Önce kendi mevsiminizi bulun
+- [Renk Mevsimine Göre İş Görüşmesi Kombin Renkleri](/blog/job-interview-outfit-colors-color-season) – Önemli bir gün için paletinizi devreye sokun
+- [Renk Mevsimine Göre Online Alışveriş](/blog/online-shopping-color-season) – Satın almadan önce renkleri kontrol edin

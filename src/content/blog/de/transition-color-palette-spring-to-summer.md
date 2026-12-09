@@ -8,9 +8,9 @@ image: "/images/blog/transition-color-palette-spring-to-summer.webp"
 
 ## Die Kleiderschrank-Krise, die jeden Juni zurückkommt
 
-Gegen Ende Mai bricht oft die Frühlings-Garderobe-Momentum ab. Stücke in warmem Pfirsich, Koralle und Goldgelb, die im April noch strahlend wirkten, fühlen sich plötzlich zu schwer, zu warm, zu *viel* an. Das Licht hat sich verändert. Die Luft fühlt sich anders an — und dieselben Farben können im Juni auf der Haut leicht gerötet wirken.
+Gegen Ende Mai bricht oft die Frühlings-Garderobe-Momentum ab. Stücke in warmem Pfirsich, Koralle und Goldgelb, die im April noch strahlend wirkten, fühlen sich plötzlich zu schwer, zu warm, zu *viel* an. Das Licht hat sich verändert. Die Luft fühlt sich anders an, und dieselben Farben können im Juni auf der Haut leicht gerötet wirken.
 
-Wenn du jemals das Gefühl hattest, dass deine Garderobe einfach nicht mehr funktioniert, wenn das Wetter umschlägt, bildest du dir das nicht ein. Der Übergang vom Frühling zum Sommer ist nicht nur eine Temperaturänderung — es ist eine Lichtänderung. Und dieser Wechsel im natürlichen Licht beeinflusst wirklich, wie Farben mit deiner Haut interagieren.
+Wenn du jemals das Gefühl hattest, dass deine Garderobe einfach nicht mehr funktioniert, wenn das Wetter umschlägt, bildest du dir das nicht ein. Der Übergang vom Frühling zum Sommer ist nicht nur eine Temperaturänderung, sondern auch eine Lichtänderung. Und dieser Wechsel im natürlichen Licht beeinflusst wirklich, wie Farben mit deiner Haut interagieren.
 
 Es geht nicht darum, deine Frühlingsgarderobe wegzuwerfen und eine neue zu kaufen. Es geht darum, die Überschneidung zwischen Frühlings- und Sommerpaletten zu verstehen, deine Brückenstücke zu identifizieren und strategische kleine Ergänzungen zu machen, die dich durch den Übergang tragen.
 
@@ -18,11 +18,11 @@ Es geht nicht darum, deine Frühlingsgarderobe wegzuwerfen und eine neue zu kauf
 
 ## Warum sich saisonales Licht darauf auswirkt, wie Farben an dir wirken
 
-Etwas, das die meisten Farbanalyse-Guides überspringen: Dein Farbtyp ändert sich nicht mit dem Kalender. Ein True Spring ist im Januar und im August ein True Spring. Aber das *Umgebungslicht* um dich herum verschiebt sich absolut — und das verändert, wie die Farben deiner Palette in der Realität an deiner Haut wirken.
+Etwas, das die meisten Farbanalyse-Guides überspringen: Dein Farbtyp ändert sich nicht mit dem Kalender. Ein Echter Frühling (True Spring) ist im Januar und im August ein Echter Frühling. Aber das *Umgebungslicht* um dich herum verschiebt sich absolut, und das verändert, wie die Farben deiner Palette in der Realität an deiner Haut wirken.
 
 Frühlingslicht fällt in flacherem Winkel, ist wärmer in der Farbtemperatur und weicher. Es schmeichelt warmen, klaren Tönen von Natur aus. Sommerlicht fällt steiler, ist kühler und diffuser (besonders in feuchten Klimazonen). Farben, die im goldenen Frühlingslicht leuchteten, können unter dem kühleren, helleren Sommerhimmel leicht grell wirken.
 
-Deshalb greifen viele Menschen im Sommer intuitiv zu weicheren, kühleren Stücken, auch wenn ihr Farbtyp technisch warm ist. Sie kompensieren den Lichtwechsel — und das ist tatsächlich smartes Styling, kein Verstoß gegen die Farbanalyse.
+Deshalb greifen viele Menschen im Sommer intuitiv zu weicheren, kühleren Stücken, auch wenn ihr Farbtyp technisch warm ist. Damit kompensieren sie den Lichtwechsel, und das ist tatsächlich smartes Styling, kein Verstoß gegen die Farbanalyse.
 
 Der Trick ist, es *bewusst* zu tun, statt durch frustriertes Ausprobieren.
 
@@ -30,7 +30,7 @@ Der Trick ist, es *bewusst* zu tun, statt durch frustriertes Ausprobieren.
 
 ## Die Frühling-Sommer-Überschneidungszone: Farben, die in beiden funktionieren
 
-Die gute Nachricht: Frühlings- und Sommerpaletten sind keine Gegensätze. Sie teilen überraschend viele Farben in der Mitte — besonders wenn man sich auf die *Brücken-Untertypen* konzentriert: Light Spring und Light Summer.
+Die gute Nachricht: Frühlings- und Sommerpaletten sind keine Gegensätze. Beide teilen überraschend viele Farben in der Mitte, besonders wenn man sich auf die *Brücken-Farbtypen* konzentriert: Heller Frühling (Light Spring) und Heller Sommer (Light Summer).
 
 **Farben, die in beiden Saisons funktionieren:**
 
@@ -39,10 +39,10 @@ Die gute Nachricht: Frühlings- und Sommerpaletten sind keine Gegensätze. Sie t
 - **Warmes Lavendel** → Sommer-Signatur, aber die wärmeren Varianten harmonieren noch mit Frühlingshaut
 - **Salbeigrün** → genau zwischen den warmen Frühlingsgrüns und den kühlen Sommerteals
 - **Champagner / weiches Gold** → funktioniert als Neutralton für warme und kühl-angelehnte Paletten
-- **Puderblau** → Light Springs sekundäres Blau überschneidet sich mit der Sommer-Kernpalette
+- **Puderblau** → das sekundäre Blau des Hellen Frühlings überschneidet sich mit der Sommer-Kernpalette
 - **Weiches Aqua** → der Sweet Spot zwischen Frühlings-Türkis und Sommer-Seafoam
 
-Das sind deine **Brückenfarben** — Stücke, die ihren Platz im Kleiderschrank verdienen, weil sie im Übergang funktionieren, ohne in keiner der beiden Saisons-Lichter fehl am Platz zu wirken.
+Das sind deine **Brückenfarben:** Stücke, die ihren Platz im Kleiderschrank verdienen, weil sie im Übergang funktionieren, ohne in keiner der beiden Saisons-Lichter fehl am Platz zu wirken.
 
 ---
 
@@ -80,7 +80,7 @@ Wenn du nur 10 Teile kaufen könntest, um die Lücke zwischen deiner Frühlings-
 |---|-------|-------|----------------------|
 | 1 | Seidentop | Staubiges Rosa | Warm genug für den Frühling, kühl genug für den Sommer |
 | 2 | Leinenblazer | Weiches Salbei | Die saisonneutralste Farbe der Natur |
-| 3 | Baumwoll-T-Shirt | Puderblau | Light Spring und Light Summer beanspruchen beide diese Farbe |
+| 3 | Baumwoll-T-Shirt | Puderblau | Heller Frühling und Heller Sommer beanspruchen beide diese Farbe |
 | 4 | Weite Hose | Kühles Taupe | Neutralton, der zum Sommer tendiert, ohne mit dem Frühling zu kollidieren |
 | 5 | Midirock | Champagner | Verbindet warmes und kühles Metall-Territorium |
 | 6 | Strickcardigan | Warmes Lavendel | Sommerfarbe mit genug Wärme für Frühlingshaut |
@@ -89,7 +89,7 @@ Wenn du nur 10 Teile kaufen könntest, um die Lücke zwischen deiner Frühlings-
 | 9 | Canvas-Sneaker | Off-White | Passt zu jeder Brückenfarbe |
 | 10 | Umhängetasche | Weiches Aqua | Statement-Stück, das beide Paletten überspannt |
 
-Der Schlüssel ist, Farben in der *gedämpften Mitte* zu wählen — nicht die leuchtendste Frühlingsversion, nicht die kühlste Sommerversion, sondern die weiche Zone, in der sie sich treffen.
+Der Schlüssel ist, Farben in der *gedämpften Mitte* zu wählen: nicht die leuchtendste Frühlingsversion, nicht die kühlste Sommerversion, sondern die weiche Zone, in der sie sich treffen.
 
 ---
 
@@ -97,31 +97,31 @@ Der Schlüssel ist, Farben in der *gedämpften Mitte* zu wählen — nicht die l
 
 ### Fehler 1: Zu schnell zu kühl werden
 
-Wenn du ein Frühlingstyp bist, wird dich ein Sprung direkt zu eisigem Lavendel oder Stahlblau auswaschen, unabhängig von der Saison. Der Übergang sollte schrittweise sein — gedämpft warm → neutral → gedämpft kühl. Direkt ans kühle Ende springen, und du wirkst, als trügst du die Farben von jemand anderem.
+Wenn du ein Frühlingstyp bist, wird dich ein Sprung direkt zu eisigem Lavendel oder Stahlblau auswaschen, unabhängig von der Saison. Der Übergang sollte schrittweise sein: gedämpft warm → neutral → gedämpft kühl. Direkt ans kühle Ende springen, und du wirkst, als trügst du die Farben von jemand anderem.
 
 ### Fehler 2: Kontraststufe ignorieren
 
-Frühlingspaletten haben tendenziell mittelhohen Kontrast (warm + klar). Sommerpaletten tendieren zu niedrigerem Kontrast (kühl + gedämpft). Wenn du nur den Farbton, aber nicht die Kontraststufe tauschst, wirkt das Outfit immer noch falsch. Beim Übergang zum Sommer senke den Kontrast deiner Outfits insgesamt — weichere Farbkombinationen, weniger dramatische Hell-Dunkel-Kombinationen.
+Frühlingspaletten haben tendenziell mittelhohen Kontrast (warm + klar). Sommerpaletten tendieren zu niedrigerem Kontrast (kühl + gedämpft). Wenn du nur den Farbton, aber nicht die Kontraststufe tauschst, wirkt das Outfit immer noch falsch. Beim Übergang zum Sommer senke den Kontrast deiner Outfits insgesamt: weichere Farbkombinationen, weniger dramatische Hell-Dunkel-Kombinationen.
 
 ### Fehler 3: Metalltöne vergessen
 
-Dein Schmuck sollte sich ebenfalls anpassen. Der Frühling bevorzugt warmes Gold. Der Sommer bevorzugt Silber oder Roségold. Während des Übergangs ist Roségold dein bester Freund — es hat Wärme, aber auch kühle rosa Untertöne, die beide Saisons perfekt verbinden.
+Dein Schmuck sollte sich ebenfalls anpassen. Der Frühling bevorzugt warmes Gold. Der Sommer bevorzugt Silber oder Roségold. Während des Übergangs ist Roségold dein bester Freund; es hat Wärme, aber auch kühle rosa Untertöne, die beide Saisons perfekt verbinden.
 
 ### Fehler 4: Alles auf einmal ändern
 
-Die stilvollsten saisonalen Übergänge sind die, die niemand bemerkt. Wenn du deine gesamte Farbpalette über Nacht änderst, wirkt es ruckartig — für dich und für alle um dich herum. Kleine, schrittweise Verschiebungen über 4–6 Wochen wirken natürlich und geben dir Zeit zu beurteilen, was wirklich funktioniert.
+Die stilvollsten saisonalen Übergänge sind die, die niemand bemerkt. Wenn du deine gesamte Farbpalette über Nacht änderst, wirkt es ruckartig, für dich und für alle um dich herum. Kleine, schrittweise Verschiebungen über 4–6 Wochen wirken natürlich und geben dir Zeit zu beurteilen, was wirklich funktioniert.
 
 ---
 
-## Was, wenn du zwischen Saisons liegst? (Die Light Spring / Light Summer Frage)
+## Was, wenn du zwischen Saisons liegst? (Heller Frühling und Heller Sommer)
 
-Manche Menschen entdecken durch Farbanalyse, dass sie genau an der Frühling-Sommer-Grenze liegen. Light Spring und Light Summer sind die beiden engsten Untertypen über die Frühling-Sommer-Grenze hinweg — sie teilen Leichtigkeit und Weichheit und unterscheiden sich hauptsächlich in der Wärme des Untertons.
+Manche Menschen entdecken durch Farbanalyse, dass sie genau an der Frühling-Sommer-Grenze liegen. Heller Frühling und Heller Sommer sind die beiden engsten Farbtypen über die Frühling-Sommer-Grenze hinweg; sie teilen Leichtigkeit und Weichheit und unterscheiden sich hauptsächlich in der Wärme des Untertons.
 
-Wenn du ein Light Spring bist, kannst du in den warmen Monaten die meisten Light-Summer-Farben bequem tragen. Wenn du ein Light Summer bist, funktionieren viele Light-Spring-Töne für dich in den kühleren Monaten. Du hast im Grunde eine eingebaute Übergangspalette.
+Wenn du vom Typ Heller Frühling bist, kannst du in den warmen Monaten die meisten Farben des Hellen Sommers bequem tragen. Bist du Heller Sommer, funktionieren viele Töne des Hellen Frühlings für dich in den kühleren Monaten. Du hast im Grunde eine eingebaute Übergangspalette.
 
-Die Herausforderung für Grenztypen ist, deine *Ankerfarben* zu finden — die 2–3 Nuancen, die das ganze Jahr über funktionieren, unabhängig von Lichtveränderungen. Für Light Spring sind das meist weicher Pfirsich und warmes Elfenbein. Für Light Summer ist es meist staubiges Rosa und weiches Blaugrau.
+Die Herausforderung für Grenztypen ist, deine *Ankerfarben* zu finden, die 2–3 Nuancen, die das ganze Jahr über funktionieren, unabhängig von Lichtveränderungen. Für den Hellen Frühling sind das meist weicher Pfirsich und warmes Elfenbein. Für den Hellen Sommer ist es meist staubiges Rosa und weiches Blaugrau.
 
-Wenn du nicht sicher bist, auf welcher Seite der Grenze du liegst, können KI-Farbanalyse-Tools helfen. Moderne Apps betrachten den Unterton deiner Haut, die Kontraststufe und Chroma, um einen wahrscheinlichen Untertyp vorzuschlagen — und viele zeigen dir jetzt die spezifischen Farben in deiner Palette, die sich mit benachbarten Saisons überschneiden, genau die Information, die du für nahtlose Übergänge brauchst.
+Wenn du nicht sicher bist, auf welcher Seite der Grenze du liegst, können KI-Farbanalyse-Tools helfen. Moderne Apps betrachten den Hautunterton, die Kontraststufe und Chroma, um einen wahrscheinlichen Farbtyp vorzuschlagen, und viele zeigen dir jetzt die spezifischen Farben in deiner Palette, die sich mit benachbarten Saisons überschneiden, genau die Information, die du für nahtlose Übergänge brauchst.
 
 ---
 
@@ -139,20 +139,20 @@ Jeder Übergang folgt demselben Muster: zuerst dämpfen, dann Unterton verschieb
 
 ## Das Wichtigste in Kürze
 
-- Dein Farbtyp ändert sich nicht, aber das Umgebungslicht schon — und deine Palette an saisonale Lichtwechsel anzupassen ist smartes Styling
+- Dein Farbtyp ändert sich nicht, aber das Umgebungslicht schon, und deine Palette an saisonale Lichtwechsel anzupassen ist smartes Styling
 - Die Frühling-Sommer-Überschneidungszone umfasst weiches Koralle, staubiges Rosa, Salbei, warmes Lavendel und Puderblau
 - Übergang schrittweise über 4–6 Wochen: zuerst dämpfen, kühle Neutraltöne hinzufügen, dann Sommer-Akzente einführen
 - Dein Make-up kann deine saisonale Wirkung schneller verschieben als deine Garderobe
-- Wenn du ein Grenztyp bist (Light Spring / Light Summer), hast du einen natürlichen Vorteil — nutze ihn
-- KI-Farbanalyse kann einen wahrscheinlichen Untertyp vorschlagen und zeigen, welche Farben in benachbarte Saisons übergehen
+- Wenn du ein Grenztyp bist (Heller Frühling / Heller Sommer), hast du einen natürlichen Vorteil; nutze ihn
+- KI-Farbanalyse kann einen wahrscheinlichen Farbtyp vorschlagen und zeigen, welche Farben in benachbarte Saisons übergehen
 
-Die best gekleideten Menschen kämpfen nicht gegen den saisonalen Wechsel an — sie reiten mit. Und das Geheimnis ist, dass es weit weniger neue Stücke braucht, als du denkst. Der Großteil des Übergangs passiert durch *wie* du kombinierst, was du bereits besitzt.
+Die best gekleideten Menschen kämpfen nicht gegen den saisonalen Wechsel an, sie reiten mit. Und das Geheimnis ist, dass es weit weniger neue Stücke braucht, als du denkst. Der Großteil des Übergangs passiert durch *wie* du kombinierst, was du bereits besitzt.
 
 ---
 
 ## Verwandte Artikel
 
-- [Frühlings-Farbpaletten entschlüsselt: Bright Spring vs. True Spring vs. Light Spring](/de/blog/spring-color-palettes-decoded) — Die vollständige Aufschlüsselung aller drei Frühlings-Untertypen
-- [Sommertyp: Farben, Subtypen und Styling – Cool, True oder Soft Summer?](/de/blog/summer-color-palettes-decoded) — Alles, was du über die Sommer-Subtypen wissen musst
-- [Capsule Wardrobe nach Farbtyp erstellen: Eine Schritt-für-Schritt-Anleitung](/de/blog/capsule-wardrobe-color-season) — Baue eine vielseitige Garderobe rund um deine saisonale Palette auf
-- [Farbanalyse: Der vollständige Leitfaden](/de/color-analysis) — Alles, was du wissen musst, um deine besten Farben zu finden
+- [Frühlingstyp: Farben, Subtypen & Styling – Leuchtender, Echter oder Heller Frühling?](/blog/spring-color-palettes-decoded) – Die vollständige Aufschlüsselung aller drei Frühlings-Farbtypen
+- [Sommertyp: Heller Sommer vs. Echter Sommer vs. Sanfter Sommer](/blog/summer-color-palettes-decoded) – Alles, was du über die Sommer-Farbtypen wissen musst
+- [Capsule Wardrobe nach Farbtyp erstellen: Eine Schritt-für-Schritt-Anleitung](/blog/capsule-wardrobe-color-season) – Baue eine vielseitige Garderobe rund um deine saisonale Palette auf
+- [Farbanalyse: Der vollständige Leitfaden](/color-analysis) – Alles, was du wissen musst, um deine besten Farben zu finden

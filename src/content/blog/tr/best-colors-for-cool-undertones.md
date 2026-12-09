@@ -12,7 +12,7 @@ faq:
   - q: "Soğuk alt tonlar siyah giyebilir mi?"
     a: "Çoğu zaman evet, özellikle renklendirmeniz yüksek kontrastlıysa (Kış tipleri). Renklendirmeniz yumuşak veya açıksa saf siyah yüze yakın sert durabilir; antrasit, lacivert veya mavi-gri genelde daha yumuşaktır."
   - q: "Soğuk alt tonlar altın takı takabilir mi?"
-    a: "Gümüş, platin ve beyaz altın genelde en kolay seçeneklerdir. Daha yumuşak soğuk tipler fırçalı veya mat altın ile rose gold'u sık sık taşıyabilir. Parlak sarı altın, yüze en yakın noktada genelde en zor olandır."
+    a: "Gümüş, platin ve beyaz altın genelde en kolay seçeneklerdir. Daha yumuşak soğuk tipler fırçalı veya mat altın ile gül altınını sık sık taşıyabilir. Parlak sarı altın, yüze en yakın noktada genelde en zor olandır."
   - q: "Soğuk alt tonlar turuncu veya deve tüyü gibi sıcak renkler giyebilir mi?"
     a: "Bunlar genelde pantolon, etek, ayakkabı veya çantada, yani daha aşağıda en iyi durur. Yüze yakın sıcak renkler gri gölgeleri veya kızarıklığı öne çıkarabilir. Sıcak renk ile yüzünüz arasına atkı, yaka veya yakın bir soğuk renk koymak çoğu zaman işe yarar."
   - q: "Soğuk alt ton, Yaz olmakla aynı şey midir?"
@@ -27,7 +27,7 @@ Soğuk alt tonlar genelde mavi tabanlı, mor tabanlı ve soğuk-nötr renklerde 
 
 - **Maviler:** lacivert, kobalt, safir, arduvaz, pudra mavisi
 - **Pembe ve kırmızılar:** ahududu, kızılcık, gül, fuşya, mavi-kırmızı
-- **Morlar:** erik, menekşe, lavanta, heather
+- **Morlar:** erik, menekşe, lavanta, sütlü lavanta
 - **Yeşiller:** zümrüt, camgöbeği, çam, soğuk adaçayı, mavi-nane
 - **Nötrler:** antrasit, soğuk gri, lacivert, keskin veya yumuşak beyaz
 - **Metaller:** gümüş, platin, beyaz altın
@@ -44,22 +44,22 @@ Alt ton, cildinizin yüzeyinin altındaki ince renk tonudur. Bronzlaştığını
 - Gün ışığında düz beyaz kağıdın yanında cildiniz altın yerine pembe veya gül kurusu görünür.
 - Bilek damarlarınız mavi veya mor görünür (üç ipucunun en az güvenilir olanı).
 
-İpuçları çelişiyorsa nötr veya zeytin olabilirsiniz. [Soğuk Ton mu Sıcak Ton mu: 5 Kolay Test](/tr/blog/cool-tone-vs-warm-tone) yazısına bakın, [ücretsiz alt ton testini](/tr/tools/undertone-test) deneyin veya [nötr alt ton rehberi](/tr/blog/neutral-undertone-guide) ile [zeytin alt ton rehberine](/tr/blog/olive-undertone-guide) göz atın.
+İpuçları çelişiyorsa nötr veya zeytin alt tonlu olabilirsiniz. [Soğuk Ton mu Sıcak Ton mu: 5 Kolay Test](/blog/cool-tone-vs-warm-tone) yazısına bakın, [ücretsiz alt ton testini](/tools/undertone-test) deneyin veya [nötr alt ton rehberi](/blog/neutral-undertone-guide) ile [zeytin alt ton rehberine](/blog/olive-undertone-guide) göz atın.
 
 ## Soğuk alt ton tek bir palet değildir
 
-«Soğuk», en iyi renklerinizin sıcaklığını tanımlar; ne kadar açık, yumuşak veya canlı olmaları gerektiğini söylemez. 12 mevsim sisteminde soğuğa yönelen altı tip vardır: üç Yaz ve üç Kış.
+«Soğuk», en iyi renklerinizin sıcaklığını tanımlar; ne kadar açık, yumuşak veya canlı olmaları gerektiğini söylemez. 12 mevsim sisteminde soğuğa yönelen altı tür vardır: üç Yaz ve üç Kış.
 
-- [Açık Yaz](/tr/color-palette/light-summer): çok açık, narin, düşük kontrast
-- [Soğuk Yaz (Gerçek Yaz)](/tr/color-palette/cool-summer): orta derinlik, orta kontrast, hafif soluk
-- [Yumuşak Yaz](/tr/color-palette/soft-summer): soluk ve tozlu, düşük kontrast
-- [Soğuk Kış (Gerçek Kış)](/tr/color-palette/cool-winter): cesur ve net, orta-koyu
-- [Derin Kış](/tr/color-palette/deep-winter): çok koyu ve zengin, yüksek kontrast
-- [Parlak Kış](/tr/color-palette/bright-winter): en canlı, en yüksek kontrast
+- [Açık Yaz](/color-palette/light-summer): çok açık, narin, düşük kontrast
+- [Soğuk Yaz (Gerçek Yaz)](/color-palette/cool-summer): orta derinlik, orta kontrast, hafif soluk
+- [Yumuşak Yaz](/color-palette/soft-summer): soluk ve tozlu, düşük kontrast
+- [Soğuk Kış (Gerçek Kış)](/color-palette/cool-winter): cesur ve net, orta-koyu
+- [Derin Kış](/color-palette/deep-winter): çok koyu ve zengin, yüksek kontrast
+- [Parlak Kış](/color-palette/bright-winter): en canlı, en yüksek kontrast
 
 Yumuşak Yaz, Derin Kış ve Parlak Kış paletlerimizde sıcaklık aralığının ortasına daha yakın oturduğu için genelde Soğuk Yaz veya Soğuk Kış'ın taşıyamadığı birkaç tonu da kaldırabilir.
 
-Altısından hangisi sizin olduğundan emin değil misiniz? [Soğuk Alt Ton: Yaz mı Kış mısınız?](/tr/blog/cool-undertone-summer-or-winter) yazısını okuyun. Yukarıdaki her palet sayfasında hex kodlarıyla tam renk listesi vardır.
+Altısından hangisi sizin olduğundan emin değil misiniz? [Soğuk Alt Ton: Yaz mı Kış mısınız?](/blog/cool-undertone-summer-or-winter) yazısını okuyun. Yukarıdaki her palet sayfasında hex kodlarıyla tam renk listesi vardır.
 
 ## Renk ailesine göre soğuk alt tonlar için en iyi renkler
 
@@ -69,19 +69,19 @@ Her ailede ilk tonla başlayın, kontrastınıza uyması için daha yumuşak vey
 
 **Pembe ve kırmızılar.** Rengin tabanına bakın. Kiraz, kızılcık, ahududu ve şarap maviye yönelir. Domates, tuğla, somon ve turuncu-mercan sarıya yönelir. Daha yumuşak: tozlu gül, mor-pembe. Daha net: kiraz, fuşya, gerçek kırmızı.
 
-**Morlar.** Neredeyse her mor soğuğa yönelir. Erik, triko ve ceketler için pratik bir koyu vurgudur. Lavanta ve heather yumuşak renklendirmeye; net menekşe güçlü kontrasta uyar.
+**Morlar.** Neredeyse her mor soğuğa yönelir. Erik, triko ve ceketler için pratik bir koyu vurgudur. Lavanta ve sütlü lavanta yumuşak renklendirmeye; net menekşe güçlü kontrasta uyar.
 
 **Yeşiller.** Camgöbeği ve zümrüt, mavi ile yeşil arasında durdukları için genelde iyi çalışır. Sarı-nane yerine mavi-nane, zeytin yerine çam, yosun yerine soğuk adaçayı seçin.
 
-**Sarılar.** Çoğu sarı sıcaktır. Bir tane istiyorsanız yüzden uzakta vurgu olarak soğuk limon veya açık primrose deneyin.
+**Sarılar.** Çoğu sarı sıcaktır. Bir tane istiyorsanız yüzden uzakta vurgu olarak soğuk limon veya açık primula sarısı deneyin.
 
 ## Nötrler ve metaller
 
 - **Beyaz:** keskin beyaz yüksek kontrastlı renklendirmeye uyar. Yumuşak beyaz, yumuşak renklendirmede daha kolaydır. Krem ve fildişi soğuk cildin yanında sık sık sarımsı görünür.
 - **Siyah:** Kış tipleri için iyi çalışır. Açık Yaz, Soğuk Yaz ve Yumuşak Yaz için saf siyah yerine genelde antrasit, lacivert veya mavi-gri daha yumuşaktır.
 - **Gri:** soğuk gri, antrasit, güvercin grisi ve mavi-gri her soğuk tip için güvenlidir.
-- **Bej ve deve tüyü:** sarı tabanlı bej ve deve tüyü solgun gösterebilir. Sıcağa yönelen nötr istiyorsanız gri cast taşıyan soğuk taupe veya mantar deneyin.
-- **Metaller:** gümüş, platin ve beyaz altın neredeyse her soğuk tipe uyar. Yumuşak Yaz fırçalı veya mat altın ile rose gold'u da taşıyabilir. Bkz. [renk mevsimine göre metal karıştırma](/tr/blog/mixed-metals-jewelry-color-season).
+- **Bej ve deve tüyü:** sarı tabanlı bej ve deve tüyü solgun gösterebilir. Sıcağa yönelen nötr istiyorsanız gri alt tonlu soğuk kül beji veya mantar rengini deneyin.
+- **Metaller:** gümüş, platin ve beyaz altın neredeyse her soğuk tipe uyar. Yumuşak Yaz fırçalı veya mat altın ile gül altınını da taşıyabilir. Bkz. [renk mevsimine göre metal karıştırma](/blog/mixed-metals-jewelry-color-season).
 
 ## Kontrast ve derinliğe göre ayarlama
 
@@ -92,7 +92,7 @@ Her ailede ilk tonla başlayın, kontrastınıza uyması için daha yumuşak vey
 - **Açık renklendirme:** pudra mavisi, buz pembesi ve lavanta gibi soğuk pastel tonlar genelde ağır, çok koyu renklerden daha iyi çalışır.
 - **Koyu renklendirme:** gece laciverti, koyu erik, zümrüt ve şarap gibi daha koyu, daha zengin soğuk tonlar genelde daha doğal durur.
 
-**Koyu tende soğuk alt ton.** Alt ton derinlikten ayrıdır; koyu ten soğuk olabilir. Mücevher tonları, mavi tabanlı kırmızılar ve gümüş sık sık iyi sonuç verir. Bkz. [koyu ten için renk analizi](/tr/blog/color-analysis-for-dark-skin).
+**Koyu tende soğuk alt ton.** Alt ton derinlikten ayrıdır; koyu ten soğuk olabilir. Mücevher tonları, mavi tabanlı kırmızılar ve gümüş sık sık iyi sonuç verir. Bkz. [koyu ten için renk analizi](/blog/color-analysis-for-dark-skin).
 
 ## Soğuk renklendirme ile çelişen renkler (yine de giymek istiyorsanız)
 
@@ -106,21 +106,21 @@ Seviyorsanız:
 
 ## Soğuk alt tonlar için makyaj
 
-- **Fondöten:** soğuk, pembe veya gül kurusu etiketli tonlara bakın. Markalar farklı etiketler kullanır; gün ışığında çene hattında swatch yapın ve boyuna karıştığını kontrol edin.
-- **Dudak:** yumuşak görünüm için mor-pembe, tozlu gül, böğürtlen ve erik. Cesur görünüm için mavi-kırmızı, ahududu ve fuşya. Turuncuya yönelen mercan, şeftali ve sıcak nude soğuk ciltle genelde çelişir.
+- **Fondöten:** soğuk, pembe veya gül kurusu etiketli tonlara bakın. Markalar farklı etiketler kullanır; gün ışığında çene hattında deneyip boyuna karıştığını kontrol edin.
+- **Dudak:** yumuşak görünüm için mor-pembe, tozlu gül, böğürtlen ve erik. Cesur görünüm için mavi-kırmızı, ahududu ve fuşya. Turuncuya yönelen mercan, şeftali ve sıcak ten tonu soğuk ciltle genelde çelişir.
 - **Allık:** yumuşak pembe, gül, böğürtlen veya soğuk erik. Şeftali, kayısı ve terracotta genelde ters durur.
-- **Göz:** griye yönelen taupe, erik, mor-pembe, gümüş, lacivert ve arduvaz. Sıcak altın, bakır ve pas genelde çarpışır.
+- **Göz:** griye yönelen kül beji, erik, mor-pembe, gümüş, lacivert ve arduvaz. Sıcak altın, bakır ve pas genelde çarpışır.
 - **Bronzer:** turuncu-kahve çamurlu görünebilir; gri-kahve kontur tonu seçin.
 
-Mevsime göre daha fazla ton fikri: [renk mevsiminiz için en iyi makyaj renkleri](/tr/blog/best-makeup-colors-color-season).
+Mevsime göre daha fazla ton fikri: [renk mevsiminiz için en iyi makyaj renkleri](/blog/best-makeup-colors-color-season).
 
 ## Soğuk alt tonlar için saç rengi
 
-- **Genelde yakışan:** kül sarısı, soğuk veya kül kahve, mantar kahve, yüksek kontrast için espresso veya mavi-siyah; burgundy, şarap ve erik tonları.
+- **Genelde yakışan:** kül sarısı, soğuk veya kül kahve, mantar kahve, yüksek kontrast için espresso veya mavi-siyah; bordo, şarap ve erik tonları.
 - **Genelde daha zor:** altın sarısı, bakır, karamel ve bal.
 - **Platin:** tipinize bağlıdır. Açık Yaz yumuşak platine uyar; Kış tipleri doğal kontrastları izin verdiğinde buz gibi platin taşıyabilir; Yumuşak Yaz genelde daha yumuşak kül tonlarında daha iyi durur.
 
-Mevsim özel tonlar için bkz. [renk mevsiminiz için en iyi saç rengi](/tr/blog/best-hair-color-for-color-season).
+Mevsim özel tonlar için bkz. [renk mevsiminiz için en iyi saç rengi](/blog/best-hair-color-for-color-season).
 
 ## Gün ışığında 2 dakikada yapabileceğiniz test
 
@@ -129,11 +129,11 @@ Mevsim özel tonlar için bkz. [renk mevsiminiz için en iyi saç rengi](/tr/blo
 3. Gözlerinize, altındaki gölgelere ve cildinizin ne kadar eşit göründüğüne bakın. İyi renk cildi eşit, gözleri net gösterir. Kötü olan sarı, gri veya kızarık gösterebilir.
 4. Kazanan rengi alın; tozlu gül ile fuşya veya arduvaz ile kobalt gibi daha yumuşak ve daha net bir sürümle karşılaştırın. Doğal yoğunluğunuza uyan sürüm yumuşak (Yaz) mı net (Kış) mı eğildiğinizi söyler.
 
-Bu bir görsel yargıdır; aydınlatma gördüklerinizi değiştirir. Sonuçlar sürekli değişiyorsa [aydınlatma renklerinizi nasıl etkiler](/tr/blog/how-lighting-affects-your-colors) yazısını okuyun.
+Bu bir görsel yargıdır; aydınlatma gördüklerinizi değiştirir. Sonuçlar sürekli değişiyorsa [aydınlatma renklerinizi nasıl etkiler](/blog/how-lighting-affects-your-colors) yazısını okuyun.
 
 ## Yapay zeka analizi nereye oturur?
 
-Belle AI, tek bir selfieden renk mevsiminizi tahmin eder. Bu, bir fotoğrafa dair yapay zekânın görsel yargısıdır; ölçüm değildir; aydınlatma, kamera ayarları ve makyaj sonucu değiştirebilir. Başlangıç noktası olarak kullanın, ardından yukarıdaki kumaş testiyle doğrulayın. Neleri yapıp yapamayacağını [Yapay zeka renk analizi ne kadar doğru?](/tr/ai-color-analysis-accuracy) yazısında açıklıyoruz. Denemek için [yapay zeka renk analizi](/) ile başlayın.
+Belle AI, tek bir selfieden renk mevsiminizi tahmin eder. Bu, bir fotoğrafa dair Yapay Zekanın görsel yargısıdır; ölçüm değildir; aydınlatma, kamera ayarları ve makyaj sonucu değiştirebilir. Başlangıç noktası olarak kullanın, ardından yukarıdaki kumaş testiyle doğrulayın. Neleri yapıp yapamayacağını [Yapay Zeka renk analizi ne kadar doğru?](/ai-color-analysis-accuracy) yazısında açıklıyoruz. Denemek için [Yapay Zeka renk analizi](/) ile başlayın.
 
 ## Sık Sorulan Sorular
 
@@ -144,7 +144,7 @@ Mavi tabanlı, mor tabanlı ve soğuk-nötr renkler genelde en iyi sonucu verir:
 Çoğu zaman evet, özellikle renklendirmeniz yüksek kontrastlıysa (Kış tipleri). Renklendirmeniz yumuşak veya açıksa saf siyah yüze yakın sert durabilir; antrasit, lacivert veya mavi-gri genelde daha yumuşaktır.
 
 **Soğuk alt tonlar altın takı takabilir mi?**
-Gümüş, platin ve beyaz altın genelde en kolay seçeneklerdir. Daha yumuşak soğuk tipler fırçalı veya mat altın ile rose gold'u sık sık taşıyabilir. Parlak sarı altın, yüze en yakın noktada genelde en zor olandır.
+Gümüş, platin ve beyaz altın genelde en kolay seçeneklerdir. Daha yumuşak soğuk tipler fırçalı veya mat altın ile gül altınını sık sık taşıyabilir. Parlak sarı altın, yüze en yakın noktada genelde en zor olandır.
 
 **Soğuk alt tonlar turuncu veya deve tüyü gibi sıcak renkler giyebilir mi?**
 Bunlar genelde pantolon, etek, ayakkabı veya çantada, yani daha aşağıda en iyi durur. Yüze yakın sıcak renkler gri gölgeleri veya kızarıklığı öne çıkarabilir. Sıcak renk ile yüzünüz arasına atkı, yaka veya yakın bir soğuk renk koymak çoğu zaman işe yarar.
@@ -157,8 +157,8 @@ Evet. Alt ton, cildinizin ne kadar açık veya koyu olduğundan ayrıdır. Soğu
 
 ## İlgili Makaleler
 
-- [Soğuk Alt Ton: Yaz mı Kış mısınız?](/tr/blog/cool-undertone-summer-or-winter): Soğuk mevsimleri nasıl ayıracağınız
-- [Renk Analizi: Kapsamlı Rehber](/tr/color-analysis): En iyi renklerinizi bulmak için bilmeniz gereken her şey
-- [Soğuk Ton mu Sıcak Ton mu: 5 Kolay Test](/tr/blog/cool-tone-vs-warm-tone): Gerçekten soğuk tonlu olup olmadığınızı doğrulayın
-- [Sıcak mı Soğuk mu Tonluyum? 7 Yöntem](/tr/blog/how-to-determine-skin-undertone): Alt ton için kapsamlı rehber
-- [Kişisel Renk Analizi: 12 Tip Açıklanıyor](/tr/blog/personal-color-analysis-guide): 12 mevsimsel tipin tamamını anlayın
+- [Soğuk Alt Ton: Yaz mı Kış mısınız?](/blog/cool-undertone-summer-or-winter): Soğuk mevsimleri nasıl ayıracağınız
+- [Renk Analizi: Kapsamlı Rehber](/color-analysis): En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Soğuk Ton mu Sıcak Ton mu: 5 Kolay Test](/blog/cool-tone-vs-warm-tone): Gerçekten soğuk tonlu olup olmadığınızı doğrulayın
+- [Sıcak mı Soğuk mu Tonluyum? 7 Yöntem](/blog/how-to-determine-skin-undertone): Alt ton için kapsamlı rehber
+- [Kişisel Renk Analizi: 12 Tip Açıklanıyor](/blog/personal-color-analysis-guide): 12 mevsimsel tipin tamamını anlayın

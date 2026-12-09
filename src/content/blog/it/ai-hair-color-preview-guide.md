@@ -165,7 +165,7 @@ Il colore capelli è uno dei cambiamenti più impattanti sull'aspetto. È anche 
 
 ## Articoli correlati
 
-- [Come trovare il miglior colore capelli in base alla stagione cromatica](/blog/best-hair-color-for-color-season) — Guida completa alle tonalità lusinghiere per tutte le 12 stagioni
+- [Colore capelli armocromia: la tonalità giusta per stagione](/blog/best-hair-color-for-color-season) — Guida completa alle tonalità lusinghiere per tutte le 12 stagioni
 - [Armocromia AI vs professionale: confronto](/blog/ai-vs-professional-color-analysis) — Come si confrontano tool AI e draping tradizionale
 - [Come la luce influenza i tuoi colori](/blog/how-lighting-affects-your-colors) — Perché sembri diversa nelle foto rispetto alla vita reale
 - [La scienza dietro l'armocromia](/blog/science-behind-personal-color-analysis) — La scienza del colore che alimenta la tipizzazione stagionale  

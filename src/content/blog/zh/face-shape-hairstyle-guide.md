@@ -90,7 +90,7 @@ image: "/images/blog/face-shape-hairstyle-guide.webp"
 
 **刘海：** 法式刘海或长侧分刘海，柔化额头宽度。
 
-**避免：** 头顶或太阳穴处过于蓬松的造型，以及强调尖下巴的超短 pixie。
+**避免：** 头顶或太阳穴处过于蓬松的造型，以及强调尖下巴的超短精灵短发。
 
 ### 5. 长脸（矩形脸）
 
@@ -105,7 +105,7 @@ image: "/images/blog/face-shape-hairstyle-guide.webp"
 - 侧分
 - 两侧有蓬松感的造型
 
-**刘海：** 饱满齐刘海是好朋友 — 能在视觉上缩短脸长。
+**刘海：** 饱满齐刘海是好朋友——能在视觉上缩短脸长。
 
 **避免：** 无层次的长直发、增加头顶高度的造型、过长脸配中分。
 
@@ -137,7 +137,7 @@ image: "/images/blog/face-shape-hairstyle-guide.webp"
 - 顶部有层次、有提升感的剪裁
 - 侧分并带蓬松感
 - 齐下巴或更短的长度
-- 有纹理的 pixie
+- 有纹理的精灵短发
 
 **刘海：** 饱满蓬松刘海或侧分刘海，在额头处增加宽度。
 
@@ -167,6 +167,6 @@ image: "/images/blog/face-shape-hairstyle-guide.webp"
 
 ## 相关文章
 
-- [个人色彩分析：12 种季型详解](/zh/blog/personal-color-analysis-guide) — 找到脸型后再找最适合的颜色
-- [冷皮暖皮怎么判断？5 个简单自测方法](/zh/blog/cool-tone-vs-warm-tone) — 判断底调，方便选发色冷暖
-- [我是暖皮还是冷皮？](/zh/blog/how-to-determine-skin-undertone) — 选对发色色温的指南
+- [个人色彩分析：12 种季型详解](/blog/personal-color-analysis-guide)——找到脸型后再找最适合的颜色
+- [冷皮暖皮怎么判断？5 个简单自测方法](/blog/cool-tone-vs-warm-tone)——判断底色，方便选发色冷暖
+- [我是暖皮还是冷皮？](/blog/how-to-determine-skin-undertone)——选对发色色温的指南

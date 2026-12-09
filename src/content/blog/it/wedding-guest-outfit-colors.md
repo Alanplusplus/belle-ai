@@ -164,6 +164,6 @@ Il prossimo invito a un matrimonio non deve scatenare panico da shopping. Conosc
 ## Articoli correlati
 
 - [Come creare un guardaroba capsula per la stagione cromatica](/blog/capsule-wardrobe-color-season) — Applica i colori stagionali al guardaroba quotidiano
-- [Migliori colori make-up per ogni stagione cromatica: tabella completa](/blog/best-makeup-colors-color-season) — Completa il look da invitata con il make-up giusto
-- [Come fare shopping online per la stagione cromatica (senza sbagliare)](/blog/online-shopping-color-season) — Compra i colori giusti online con sicurezza
+- [Armocromia trucco: i migliori colori make-up per ogni stagione](/blog/best-makeup-colors-color-season) — Completa il look da invitata con il make-up giusto
+- [Shopping online e stagione cromatica: come non sbagliare colore](/blog/online-shopping-color-season) — Compra i colori giusti online con sicurezza
 - [Armocromia: guida completa](/color-analysis) — Tutto ciò che serve per trovare i tuoi colori migliori

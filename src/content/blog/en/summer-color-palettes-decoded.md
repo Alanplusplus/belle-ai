@@ -1,11 +1,35 @@
 ---
-title: "Summer Color Palettes Decoded: Cool Summer vs True Summer vs Soft Summer"
-seoTitle: "Cool vs True vs Soft Summer — Which Summer Are You? (Side-by-Side)"
-description: "Can't tell Cool, True, and Soft Summer apart? All 3 sub-seasons compared side by side — key differences, best colors, what to avoid, and a free AI quiz."
+title: "Summer Color Palettes Decoded: Light Summer vs True Summer vs Soft Summer"
+seoTitle: "Light vs True vs Soft Summer — Which Summer Are You? (Side-by-Side)"
+description: "Can't tell Light, True (Cool), and Soft Summer apart? All 3 sub-seasons compared side by side — key differences, best colors, what to avoid, and a free AI quiz."
 date: "2026-07-30"
 tags: ["personal color analysis", "summer color palette", "color season", "beauty", "style guide"]
 image: "/images/blog/summer-color-palettes-decoded.webp"
+faq:
+  - q: "What colors suit a Summer?"
+    a: "Summers look best in cool, muted colors: lavender, powder blue, dusty rose, sage, dove gray and rosy beige. Pure black, orange and warm golds quickly look harsh or sallow on them. How soft or cool the colors should be depends on your sub-season."
+  - q: "What are the 3 types of Summer?"
+    a: "Light Summer (light and delicate, borders Spring), True Summer (medium depth and distinctly cool, called Cool Summer on our palette pages) and Soft Summer (extremely muted, borders Autumn). All three have a cool or cool-neutral undertone and low to medium contrast."
+  - q: "Can a Summer wear black?"
+    a: "Pure black is too harsh for most Summers and makes the skin look sallow. Charcoal, navy, blue-gray or a deep taupe work better. True Summer (Cool Summer) handles medium-deep cool darks best, while Light Summer and Soft Summer should be especially careful with black."
+  - q: "What jewelry suits a Summer?"
+    a: "Cool metals such as silver, white gold and platinum. Light Summer wears polished silver and pearls, True Summer (Cool Summer) bright silver or white gold, and Soft Summer antique or brushed silver. Cool rose gold can work, but yellow gold clashes with every Summer."
+  - q: "What is the difference between a Summer and a Winter?"
+    a: "Both have a cool undertone. A Summer has low to medium contrast and a soft, muted coloring, while a Winter has high contrast and a clear, saturated coloring. If pure white and jet black look too harsh on you but medium-light to medium-deep cool colors suit you, you are more likely a Summer than a Winter. We explain the Winter type and its three sub-seasons in Winter Color Palettes Decoded."
 ---
+
+**Summer in a nutshell:** Summer has a cool or cool-neutral undertone, low to medium contrast and a soft, muted coloring. There are three sub-seasons: **Light Summer** (light and delicate, borders Spring), **True Summer** (medium depth and distinctly cool, called Cool Summer on our palette pages) and **Soft Summer** (extremely muted, borders Autumn). All three wear cool, soft colors, and the difference lies in depth and intensity.
+
+## Are You a Summer? The Key Signs
+
+- Your skin has a cool, rosy or neutral-cool undertone.
+- There is only low to medium contrast between your skin, hair and eyes.
+- Your natural hair is ash blonde, ash brown or mousy brown, without golden or red highlights.
+- Your eyes are gray-blue, gray-green, soft blue or cool brown.
+- Lavender, dusty rose and slate blue make you look fresh.
+- Orange, mustard and warm golds quickly make you look sallow.
+
+If several of these fit, you're probably a Summer. For a reliable answer, take the quick test in [What Season Am I?](/blog/what-color-season-am-i).
 
 ## You're a Summer — But Which One?
 
@@ -13,9 +37,9 @@ You've gotten your color analysis result and it confirms what you suspected: you
 
 But here's the catch — there are **three distinct Summer sub-seasons** in the 12-season color analysis system, and mixing them up can mean the difference between looking luminous and looking washed out.
 
-Many people spend years buying "cool pastels" because they know they're Summers, only to realize they've been reaching for Cool Summer shades when they're actually Soft Summers. The undertone was right, but the intensity was completely wrong.
+Many people spend years buying "cool pastels" because they know they're Summers, only to realize they've been reaching for crisp True Summer shades when they're actually Soft Summers, or heavy jewel tones when they're actually Light Summers. The undertone was right, but the depth or the intensity was off.
 
-In this guide, I'll break down **Cool Summer**, **True Summer**, and **Soft Summer** — their defining traits, their best and worst colors, and exactly how to tell which one you are.
+In this guide, I'll break down **Light Summer**, **True Summer** (called Cool Summer on our palette pages), and **Soft Summer** — their defining traits, their best and worst colors, and exactly how to tell which one you are.
 
 ---
 
@@ -27,58 +51,58 @@ Every Summer shares these characteristics:
 
 - **Cool undertone** — your skin has a pinkish, bluish, or neutral-cool quality
 - **Low to medium contrast** — your features don't have the dramatic contrast of Winters
-- **Muted or softened coloring** — there's a gentle, dusty quality rather than high saturation
+- **Softened coloring** — there's a gentle, slightly dusty quality rather than high saturation
 - **Eyes in cool tones** — gray-blue, soft blue, cool hazel, cool brown, or gray-green
 - **Hair with ashy tones** — from ash blonde to mousy brown to ash brown (no golden highlights naturally)
 
-Think of the color energy of a summer twilight: lavender skies, soft ocean blues, dusty roses, cool silvery greens. Summer palettes mirror that quality — they're cool, muted, and elegant.
+Think of the color energy of a summer twilight: lavender skies, soft ocean blues, dusty roses, cool silvery greens. Summer palettes mirror that quality — they're cool, soft, and elegant.
 
 The three sub-seasons differ based on their **secondary characteristic**:
 
 | Sub-Season | Primary Quality | Secondary Quality | Think Of It As... |
 |-----------|----------------|-------------------|-------------------|
-| Cool Summer | Cool | Extra coolness | Summer meets Winter |
-| True Summer | Cool | Medium softness | The most "typical" Summer |
+| Light Summer | Cool | Lightness | Summer meets Spring |
+| True Summer | Cool | Medium depth, clear coolness | The most "typical" Summer |
 | Soft Summer | Cool | High mutedness | Summer meets Autumn |
 
 Let's break each one down.
 
 ---
 
-## Cool Summer: The Icy Elegance
+## Light Summer: The Delicate Pastel
 
 ### Who They Are
 
-Cool Summers sit at the border between Summer and Winter. They're still Summers — their coloring is still fundamentally muted rather than vivid — but they can handle slightly more intensity and cooler temperatures than other Summers.
+Light Summers sit at the border between Summer and Spring. They're still cool-toned, but they're the lightest and most delicate of the Summer family — fair, airy, and low in contrast, with a pink or rosy glow to the skin. They look best in light, cool, slightly muted colors that flatter their gentle coloring without washing them out.
 
 **Physical characteristics:**
 
-- Skin: Porcelain, rose-beige, or neutral with obvious cool/pink undertones
-- Eyes: Clear blue, blue-gray, cool violet-blue, or icy gray-green
-- Hair: Ash brown, dark ash blonde, or cool medium brown (never warm or golden)
-- Overall impression: Cool, clear, and slightly more contrasted than other Summers
+- Skin: Fair and delicate with pink or rosy undertones; often a slightly translucent look
+- Eyes: Light blue, soft gray-blue, light cool green, or soft gray
+- Hair: Ash blonde, light ash brown, soft platinum, cool strawberry blonde, or light mushroom brown
+- Overall impression: Light, cool, and ethereal — skin, hair, and eyes sit close together in lightness
 
 ### Best Colors
 
-Cool Summer's palette is built around **blue-based, cool-toned colors with moderate depth**:
+Light Summer's palette is built around **light, cool pastels with a soft luminosity**:
 
-- **Blues:** Periwinkle, cornflower blue, navy (not too dark), steel blue
-- **Pinks:** Raspberry, cool rose, orchid pink, fuchsia (softer versions)
-- **Purples:** Lavender, plum, amethyst, cool violet
-- **Greens:** Blue-green, teal (muted), mint, emerald (softened)
-- **Neutrals:** Cool gray, charcoal (not black), blue-gray, silver, icy white
+- **Blues:** Powder blue, light periwinkle, soft cornflower, soft aqua
+- **Pinks:** Rose pink, icy pink, light raspberry
+- **Purples:** Soft lavender, misty mauve
+- **Greens:** Cool mint, soft aqua-green
+- **Neutrals:** Cool gray, soft white, light taupe, dove gray
 
 ### Colors to Avoid
 
-- Orange, warm coral, peach
-- Warm browns, camel, tan
-- Olive green, mustard, rust
-- True black (too harsh — charcoal is better)
-- Warm whites and ivory (opt for cool white instead)
+- Orange, warm coral, and golden yellow
+- Mustard, rust, and olive green
+- Black and other heavy darks (cool gray is a softer alternative)
+- Warm browns and camel
+- Yellow gold, which turns the skin sallow
 
-### Cool Summer vs True Winter
+### Light Summer vs True Summer
 
-People often confuse these two. The difference: Cool Summers still have that Summer softness. True Winters have dramatic, high-contrast coloring with vivid clarity. If pure white and jet black look too stark on you but deep cool colors feel right, you're likely Cool Summer.
+People often confuse these two, because both are cool. The difference is depth: Light Summers are lighter and more delicate, while True Summers carry medium-depth cool colors with ease. If steel blue and deep plum feel heavy on you, but powder blue and soft lavender make your skin glow, you're likely Light Summer.
 
 ---
 
@@ -86,36 +110,36 @@ People often confuse these two. The difference: Cool Summers still have that Sum
 
 ### Who They Are
 
-True Summer (sometimes called Pure Summer) represents the most balanced Summer type. They're cool-toned and soft, without leaning toward Winter's intensity or Autumn's warmth. They're the textbook Summers — the ones who look ethereal in dusty pastels and muted blues.
+True Summer (called Cool Summer on our palette pages) is the purest expression of the Summer season. Their coloring is distinctly cool, with medium depth and moderate contrast. They're cool-toned and composed, without leaning toward Spring's lightness or Autumn's warmth. They're the textbook Summers — skin with blue or pink undertones, ashy hair, and cool-toned eyes.
 
 **Physical characteristics:**
 
-- Skin: Light to medium with pink or neutral-cool undertones; may have rosacea or flush easily
-- Eyes: Soft blue, gray-blue, cool gray, medium blue, or muted green-blue
-- Hair: Ash brown, medium ash blonde, mousy brown — the hair color that's hard to describe because it has no warmth
-- Overall impression: Soft, cool, and medium contrast — nothing about their coloring screams for attention
+- Skin: Light to medium with distinct blue or pink undertones; may flush easily
+- Eyes: Blue, gray-blue, cool gray, soft blue-green, or cool hazel
+- Hair: Ash brown, cool dark blonde, mocha, or cool medium brown — never warm or golden
+- Overall impression: Cool, composed, and medium in depth, with a noticeable coolness and moderate contrast
 
 ### Best Colors
 
-True Summer's palette is the quintessential **cool and muted** collection:
+True Summer's palette is the quintessential **cool, medium-depth** collection:
 
-- **Blues:** Powder blue, sky blue, slate blue, medium blue
-- **Pinks:** Dusty rose, mauve pink, rose quartz, soft raspberry
-- **Purples:** Lavender, soft plum, cool lilac, wisteria
-- **Greens:** Sage, eucalyptus, soft teal, blue-gray green
-- **Neutrals:** Dove gray, cocoa (cool-toned), rose-beige, off-white with a cool cast
+- **Blues:** Steel blue, dusty blue, sage blue, soft navy
+- **Pinks:** Cool rose, raspberry, cool berry
+- **Purples:** Orchid, cool plum
+- **Greens:** Teal, blue-green
+- **Neutrals:** Cool gray, navy, blue-gray, cool cocoa
 
 ### Colors to Avoid
 
-- All warm colors: orange, golden yellow, warm red
-- High-saturation colors: electric blue, hot pink, neon anything
-- Heavy darks: black, very dark brown, deep olive
-- Earth tones: khaki, terracotta, rust, caramel
-- Warm metallics: gold jewelry and brass
+- Orange and warm coral
+- Golden or warm yellow
+- Rust, terracotta, and other earthy tones
+- Warm browns, camel, and caramel
+- Yellow gold and brass
 
 ### True Summer vs Soft Summer
 
-This is the most commonly confused pairing. True Summers can wear slightly brighter, slightly more saturated cool colors than Soft Summers. Soft Summers need everything dialed back to whisper-level softness. If medium-intensity cool colors (like a true lavender) look perfect on you without being too much, you're likely True Summer.
+This is the most commonly confused pairing. True Summers can wear clearer, slightly more saturated cool colors than Soft Summers. Soft Summers need everything dialed back to a dusty, whisper-soft level. If a medium-intensity cool color like steel blue or raspberry looks perfect on you without being too much, you're likely True Summer.
 
 ---
 
@@ -136,11 +160,11 @@ Soft Summers live at the border between Summer and Autumn. Their coloring is sti
 
 Soft Summer's palette is built on **ultra-muted, cool-neutral tones**:
 
-- **Blues:** Dusty blue, steel blue (light), blue-gray, weathered denim
-- **Pinks:** Dusty rose, muted mauve, rose-taupe, blush with gray
-- **Purples:** Grayed lavender, dusty purple, muted plum
-- **Greens:** Sage, soft olive (cool-leaning), eucalyptus, muted jade
-- **Neutrals:** Taupe, greige, mushroom, stone, medium gray with warmth
+- **Blues:** Dusty blue, blue-gray, weathered denim
+- **Pinks:** Dusty rose, muted raspberry, rose-taupe
+- **Purples:** Soft mauve, heather, soft plum
+- **Greens:** Sage, muted teal, soft jade, soft olive (cool-leaning)
+- **Neutrals:** Taupe, greige, mushroom, muted gray
 
 ### Colors to Avoid
 
@@ -160,11 +184,11 @@ Soft Summers often struggle because their best colors don't "pop" — they whisp
 
 Still not sure? Here are three practical tests:
 
-### Test 1: The Saturation Test
+### Test 1: The Blue Test
 
 Hold up three blue fabrics:
-- A medium-bright periwinkle (Cool Summer)
-- A true powder blue (True Summer)  
+- A light, airy powder blue (Light Summer)
+- A medium-depth steel blue (True Summer)
 - A dusty, grayed blue-gray (Soft Summer)
 
 Which one makes your skin look clearest and your eyes come alive?
@@ -172,34 +196,34 @@ Which one makes your skin look clearest and your eyes come alive?
 ### Test 2: The Neutral Test
 
 Try these neutrals next to your face:
-- Cool charcoal (Cool Summer)
-- Dove gray (True Summer)
-- Taupe/greige (Soft Summer)
+- Soft white or dove gray (Light Summer)
+- Cool gray or navy (True Summer)
+- Taupe or greige (Soft Summer)
 
 Your best neutral will make your skin look even and healthy rather than washed out or ruddy.
 
-### Test 3: The Depth Test
+### Test 3: The Depth and Intensity Test
 
-Look at how much color weight you can carry:
-- Can you wear medium-deep colors without looking overpowered? → **Cool Summer**
-- Do medium-light colors in cool tones feel most natural? → **True Summer**
-- Do you need the lightest, most muted versions of everything? → **Soft Summer**
+Look at how much color weight and intensity you can carry:
+- Do light, airy pastels glow on you while anything medium-deep feels heavy? → **Light Summer**
+- Do clear, medium-depth cool colors feel most natural? → **True Summer**
+- Do you need the most muted, dusty versions of everything? → **Soft Summer**
 
 ---
 
 ## Practical Styling Tips by Sub-Season
 
-### Cool Summer Wardrobe Strategy
+### Light Summer Wardrobe Strategy
 
-Build your wardrobe on a base of **cool gray, navy, and charcoal**. Your accent colors are berry tones, cool pinks, and blue-greens. Silver jewelry is your best friend. For makeup, lean into cool-toned roses, berry lips, and gray-toned eyeshadows.
+Build your wardrobe on a base of **soft white, cool gray, and light taupe**. Your accent colors are powder blue, rose pink, and soft lavender, worn in light tones that match your coloring. Silver and pearls are your best friends. For makeup, lean into cool pink lips, soft rose blush, and light gray or lavender eyeshadow.
 
 ### True Summer Wardrobe Strategy
 
-Your base should be **soft gray, rose-beige, and slate blue**. Keep everything medium in depth — not too light, not too dark. Your accent colors are soft pinks, lavender, and muted teal. For makeup, dusty rose lips, soft mauve blush, and cool-toned nude eyeshadows work beautifully.
+Your base should be **navy, cool gray, and blue-gray**. Keep everything cool and medium in depth. Your accent colors are cool berry, teal, and plum. For makeup, raspberry or berry lips, cool pink blush, and cool gray or soft plum eyeshadow work beautifully.
 
 ### Soft Summer Wardrobe Strategy
 
-Build on **taupe, greige, and stone**. These muted neutrals are your foundation, and your accent colors are the softest versions of rose, sage, and dusty blue. Soft Summer makeup should be barely-there: nude-mauve lips, soft plum blush, and neutral-cool eyeshadows with no shimmer.
+Build on **taupe, greige, and mushroom**. These muted neutrals are your foundation, and your accent colors are the softest versions of rose, sage, and dusty blue. Soft Summer makeup should be barely-there: nude-mauve lips, soft plum blush, and neutral-cool eyeshadows with no shimmer.
 
 ---
 
@@ -209,8 +233,8 @@ All Summers look best in cool metals, but the specific shade varies:
 
 | Sub-Season | Best Metal | Also Works |
 |-----------|-----------|------------|
-| Cool Summer | Bright silver, white gold | Platinum |
-| True Summer | Matte silver, pewter | Rose gold (cool-toned) |
+| Light Summer | Polished silver, white gold | Platinum, pearls |
+| True Summer | Bright silver, white gold | Platinum, pewter |
 | Soft Summer | Antique silver, brushed metal | Soft rose gold |
 
 Gold can work for Soft Summers in its most muted, rose-toned form, but yellow gold will clash with all Summer types.
@@ -227,11 +251,33 @@ Tools like [AI color analysis](/) use an AI image model to judge the same undert
 
 ## Key Takeaways
 
-- **Cool Summer:** The most intense of the Summers. Can handle deeper, cooler colors. Borders Winter.
-- **True Summer:** The balanced center. Medium-depth, clearly cool, softly muted. The classic Summer.
-- **Soft Summer:** The most muted of all 12 seasons. Ultra-gentle, cool-neutral, whisper-soft colors.
-- All Summers share cool undertones and muted qualities — the difference is degree.
-- When in doubt, try the saturation test: your sub-season is revealed by how much color intensity your skin can handle.
+- **Light Summer:** The lightest and most delicate of the Summers. Light, cool pastels. Borders Spring.
+- **True Summer:** The balanced center. Medium-depth, distinctly cool, the classic Summer.
+- **Soft Summer:** The most muted of the Summers. Ultra-gentle, cool-neutral, whisper-soft colors. Borders Autumn.
+- All Summers share cool undertones and a softened quality — the difference is depth and degree.
+- When in doubt, try the blue test: your sub-season is revealed by how much depth and intensity your skin can handle.
+
+## Summer Color Season: Frequently Asked Questions
+
+### What colors suit a Summer?
+
+Summers look best in cool, muted colors: lavender, powder blue, dusty rose, sage, dove gray and rosy beige. Pure black, orange and warm golds quickly look harsh or sallow on them. How soft or cool the colors should be depends on your sub-season.
+
+### What are the 3 types of Summer?
+
+Light Summer (light and delicate, borders Spring), True Summer (medium depth and distinctly cool, called Cool Summer on our palette pages) and Soft Summer (extremely muted, borders Autumn). All three have a cool or cool-neutral undertone and low to medium contrast.
+
+### Can a Summer wear black?
+
+Pure black is too harsh for most Summers and makes the skin look sallow. Charcoal, navy, blue-gray or a deep taupe work better. True Summer (Cool Summer) handles medium-deep cool darks best, while Light Summer and Soft Summer should be especially careful with black.
+
+### What jewelry suits a Summer?
+
+Cool metals such as silver, white gold and platinum. Light Summer wears polished silver and pearls, True Summer (Cool Summer) bright silver or white gold, and Soft Summer antique or brushed silver. Cool rose gold can work, but yellow gold clashes with every Summer.
+
+### What is the difference between a Summer and a Winter?
+
+Both have a cool undertone. A Summer has low to medium contrast and a soft, muted coloring, while a Winter has high contrast and a clear, saturated coloring. If pure white and jet black look too harsh on you but medium-light to medium-deep cool colors suit you, you are more likely a Summer than a Winter. We explain the Winter type and its three sub-seasons in [Winter Color Palettes Decoded](/blog/winter-color-palettes-decoded).
 
 ## Find Your Summer Sub-Season
 
@@ -245,7 +291,9 @@ Still unsure which Summer you are? Our [free AI color analysis](/) can suggest y
 
 - [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Light Summer Color Palette](/color-palette/light-summer) — Full palette, makeup & wardrobe guide
-- [Cool Summer Color Palette](/color-palette/cool-summer) — Full palette, makeup & wardrobe guide
+- [Cool Summer Color Palette](/color-palette/cool-summer) — Full palette, makeup & wardrobe guide (True Summer)
 - [Soft Summer Color Palette](/color-palette/soft-summer) — Full palette, makeup & wardrobe guide
+- [Light Summer vs Cool Summer](/compare/light-summer-vs-cool-summer) — Side-by-side comparison
+- [Cool Summer vs Soft Summer](/compare/cool-summer-vs-soft-summer) — Side-by-side comparison
 - [Cool Undertone: Are You a Summer or a Winter?](/blog/cool-undertone-summer-or-winter) — How to tell the cool seasons apart
 

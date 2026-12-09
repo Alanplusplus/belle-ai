@@ -5,7 +5,29 @@ description: "Know you're a Winter but not which kind? Compare Deep, True, and B
 date: "2026-08-06"
 tags: ["personal color analysis", "winter color palette", "color season", "beauty", "style guide"]
 image: "/images/blog/winter-color-palettes-decoded.webp"
+faq:
+  - q: "What colors suit a Winter?"
+    a: "Winters look best in cool, clear, high-contrast colors: pure white, black, navy and bold jewel tones such as emerald, sapphire blue or ruby red. Muted, earthy colors and warm tones look \"wrong\" on them."
+  - q: "What are the 3 types of Winter?"
+    a: "Deep Winter (very deep, borders Autumn), True Winter (also called Cool Winter, purely cool with maximum contrast) and Bright Winter (cool and vivid, borders Spring). All three have a cool skin undertone and high contrast."
+  - q: "Can a Winter wear black?"
+    a: "Yes. Pure white, black and jewel tones are among a Winter's strengths. The high contrast of that combination matches a Winter's high-contrast coloring."
+  - q: "What is the difference between a Winter and a Summer?"
+    a: "Both have a cool skin undertone. A Winter has high contrast and a clear, saturated coloring, while a Summer has low to medium contrast and a soft, muted coloring. If pure white and jet black look too harsh on you but deep cool colors suit you, you are more likely a Cool Summer (True Summer) than a Winter. More in Summer Color Palettes Decoded."
 ---
+
+**Winter in a nutshell:** Winter has a cool undertone, high contrast and a clear coloring. There are three sub-seasons: **Deep Winter** (very deep), **True Winter** (also called Cool Winter, purely cool with maximum contrast) and **Bright Winter** (cool with extremely high clarity). All three are cool and high-contrast, and the difference lies in depth, purity and brightness.
+
+## Are You a Winter? The Key Signs
+
+- Your skin has a cool or neutral-cool undertone.
+- There is high contrast between your skin, hair and eyes.
+- Your natural hair is dark brown to black.
+- Your eyes are dark, or strikingly light against your skin.
+- Pure white, black and jewel tones make you look powerful.
+- Muted, earthy colors look "wrong" on you.
+
+If several of these fit, you're probably a Winter. For a reliable answer, take the quick test in [What Season Am I?](/blog/what-color-season-am-i).
 
 ## You're a Winter — But Which One?
 
@@ -240,6 +262,24 @@ AI-powered color analysis tools have made this much more accessible. Platforms l
 
 Knowing your specific Winter sub-season changes everything about how you shop, do your makeup, and put outfits together. You're not just "a Winter wearing dark colors" — you're a specific flavor of cool drama, and dressing for your exact type is the difference between looking good and looking *magnetic*.
 
+## Winter Color Season: Frequently Asked Questions
+
+### What colors suit a Winter?
+
+Winters look best in cool, clear, high-contrast colors: pure white, black, navy and bold jewel tones such as emerald, sapphire blue or ruby red. Muted, earthy colors and warm tones look "wrong" on them.
+
+### What are the 3 types of Winter?
+
+Deep Winter (very deep, borders Autumn), True Winter (also called Cool Winter, purely cool with maximum contrast) and Bright Winter (cool and vivid, borders Spring). All three have a cool skin undertone and high contrast.
+
+### Can a Winter wear black?
+
+Yes. Pure white, black and jewel tones are among a Winter's strengths. The high contrast of that combination matches a Winter's high-contrast coloring.
+
+### What is the difference between a Winter and a Summer?
+
+Both have a cool skin undertone. A Winter has high contrast and a clear, saturated coloring, while a Summer has low to medium contrast and a soft, muted coloring. If pure white and jet black look too harsh on you but deep cool colors suit you, you are more likely a Cool Summer (True Summer) than a Winter. More in [Summer Color Palettes Decoded](/blog/summer-color-palettes-decoded).
+
 ## Find Your Winter Sub-Season
 
 Descriptions aren't enough? Our [free AI color analysis](/) suggests your likely Winter sub-season from a selfie — in 60 seconds, no signup.
@@ -255,7 +295,7 @@ Descriptions aren't enough? Our [free AI color analysis](/) suggests your likely
 - [Cool Winter Color Palette](/color-palette/cool-winter) — Full palette, makeup & wardrobe guide
 - [Bright Winter Color Palette](/color-palette/bright-winter) — Full palette, makeup & wardrobe guide
 - [Autumn Color Palettes Decoded: Deep Autumn vs True Autumn vs Soft Autumn](/blog/autumn-color-palettes-decoded) — The warm counterpart to this guide
-- [Summer Color Palettes Decoded: Cool Summer vs True Summer vs Soft Summer](/blog/summer-color-palettes-decoded) — The other cool-season family decoded
+- [Summer Color Palettes Decoded: Light Summer vs True Summer vs Soft Summer](/blog/summer-color-palettes-decoded) — The other cool-season family decoded
 - [Spring Color Palettes Decoded: Bright Spring vs True Spring vs Light Spring](/blog/spring-color-palettes-decoded) — Bright Winter's warm neighbor
 - [Deep Winter Color Palette: Your Complete Style Guide](/blog/deep-winter-color-palette-guide) — An even deeper dive into Deep Winter specifically
 - [Cool Undertone: Are You a Summer or a Winter?](/blog/cool-undertone-summer-or-winter) — How to tell the cool seasons apart

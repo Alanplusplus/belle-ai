@@ -10,15 +10,15 @@ image: "/images/blog/glasses-face-shape-color-season.webp"
 
 İşte çoğu gözlük rehberinin söylemediği şey: doğru gözlük seçmek **iki adımlı bir süreçtir**, tek adımlı değil.
 
-Birinci adım herkesin bildiği kısım — çerçeve şeklini yüz şeklinizle eşleştirmek. Köşeli yüzler için yuvarlak çerçeveler. Yuvarlak yüzler için köşeli çerçeveler. Bu tavsiyeyi yüzlerce kez duydunuz.
+Birinci adım herkesin bildiği kısım; çerçeve şeklini yüz şeklinizle eşleştirmek. Köşeli yüzler için yuvarlak çerçeveler. Yuvarlak yüzler için köşeli çerçeveler. Bu tavsiyeyi yüzlerce kez duydunuz.
 
 Peki ikinci adım? Neredeyse hiç kimse bundan bahsetmiyor.
 
-**Renk mevsiminiz, hangi çerçeve renklerinin ve malzemelerinin cildinizi gerçekten güzelleştirdiğini belirler.** Yanlış renkte bir çerçeve, günde 16 saat yüzünüzde durduğunda sizi soluk, yorgun veya «tuhaf» gösterebilir — şekil mükemmel olsa bile.
+**Renk mevsiminiz, hangi çerçeve renklerinin ve malzemelerinin cildinizi gerçekten güzelleştirdiğini belirler.** Yanlış renkte bir çerçeve, günde 16 saat yüzünüzde durduğunda sizi soluk, yorgun veya «tuhaf» gösterebilir; şekil mükemmel olsa bile.
 
-Çerçeve şekli doğru seçilip yine de gözlüklerde «yanlış» görünmek sık görülür. Neredeyse her seferinde sebep renk uyumsuzluğudur — sıcak altın yerine soğuk gümüş veya mat kaplumbağa kabuğu cildi parlatacakken parlak siyah.
+Çerçeve şekli doğru seçilip yine de gözlüklerde «yanlış» görünmek sık görülür. Neredeyse her seferinde sebep renk uyumsuzluğudur; sıcak altın yerine soğuk gümüş veya mat kaplumbağa kabuğu cildi parlatacakken parlak siyah.
 
-Bu rehberde ikisini de nasıl doğru yapacağınızı göstereceğim — gözlükleriniz sadece yüzünüze uymakla kalmayıp tüm görünümünüzü güçlendirsin.
+Bu rehberde ikisini de nasıl doğru yapacağınızı göstereceğim; gözlükleriniz sadece yüzünüze uymakla kalmayıp tüm görünümünüzü güçlendirsin.
 
 ---
 
@@ -28,7 +28,7 @@ Bu rehberde ikisini de nasıl doğru yapacağınızı göstereceğim — gözlü
 
 ### Oval Yüz
 
-Oval yüzlerde alın ve çene hafif daha dar, oranlar dengeli. «En çok yönlü» yüz şeklisiniz — çoğu çerçeve uygun ama bazıları yine de daha iyi.
+Oval yüzlerde alın ve çene hafif daha dar, oranlar dengeli. «En çok yönlü» yüz şeklisiniz; çoğu çerçeve uygun ama bazıları yine de daha iyi.
 
 **En iyi çerçeveler:** ceviz şeklinde, aviator, cat-eye, dikdörtgen, browline
 **Kaçının:** doğal dengeyi bozan çok dar veya aşırı büyük çerçevelerden
@@ -72,7 +72,7 @@ Dar alın ve çene, geniş elmacık kemikleri. Gözleri ve kaş hattını vurgul
 
 ## Bölüm 2: Renk Mevsimine Göre Çerçeve Rengi (Kimsenin Konuşmadığı Kısım)
 
-Şimdi oyunu değiştiren kısım. Çerçeve rengi doğrudan cildinize, gözlerinizin yanına, yüzünüzü çerçeveliyor — kelimenin tam anlamıyla. Doğru renk ten renginizi güçlendirir. Yanlış renk onunla savaşır.
+Şimdi oyunu değiştiren kısım. Çerçeve rengi doğrudan cildinize, gözlerinizin yanına, yüzünüzü çerçeveliyor; kelimenin tam anlamıyla. Doğru renk ten renginizi güçlendirir. Yanlış renk onunla savaşır.
 
 ### Çerçeve Rengi Neden Bu Kadar Önemli
 
@@ -86,7 +86,7 @@ Gözlük çerçeveniz **yüzünüzdeki en kalıcı aksesuardır**. Herhangi bir 
 
 **En iyi çerçeve renkleri:**
 - Altın veya sıcak tonlu metaller (pirinç, bakır, rose gold)
-- Kaplumbağa kabuğu (klasik sıcak ton — sıcak mevsimler için yaratılmış)
+- Kaplumbağa kabuğu (klasik sıcak ton; sıcak mevsimler için yaratılmış)
 - Sıcak kahverengi, bal, karamel, kehribar
 - Zeytin yeşili, sıcak kırmızı, mercan vurgular
 - Krem veya fildişi (parlak beyaz yerine)
@@ -117,15 +117,15 @@ Soğuk mevsimlerde mavi veya pembe alt ton vardır. Gümüş, soğuk metaller ve
 - Sıcak kaplumbağa kabuğu (soğuk gri-kaplumbağa veya mavi-kaplumbağa tercih edin)
 - Turuncu tonlu kahverengiler, sıcak kırmızılar
 
-**Yaz tipleri özellikle:** yumuşak, muted soğuk tonlara yönelin. Pembe tonlu çerçeveler, yumuşak lavanta, tozlu mauve, açık soğuk gri. Çok cesur veya kontrastlı değil — mevsiminiz sade zarafetle ilgili.
+**Yaz tipleri özellikle:** yumuşak, soluk soğuk tonlara yönelin. Pembe tonlu çerçeveler, yumuşak lavanta, tozlu mauve, açık soğuk gri. Çok cesur veya kontrastlı değil; mevsiminiz sade zarafetle ilgili.
 
 **Kış tipleri özellikle:** yüksek kontrast ve cesur seçimler kaldırabilirsiniz. Jet siyah, parlak gümüş, derin lacivert, keskin siyah-beyaz desenler. Mevsiminiz dram ve hassasiyetle gelişir.
 
-### Nötr Alt Ton — Joker Kart
+### Nötr Alt Ton: Joker Kart
 
 Nötr (veya zeytin) iseniz en çok özgürlüğe sahipsiniz. Hem sıcak hem soğuk metaller, kaplumbağa kabuğu ve soğuk gri çerçeveler uyabilir.
 
-**En iyi yaklaşım:** hafif sıcak-nötr mü soğuk-nötr mü eğildiğinize bakın, seçimlerinizi o yöne kaydırın. Veya özgürce deneyin — gerçekten karıştırabilen az kişiden birisiniz.
+**En iyi yaklaşım:** hafif sıcak-nötr mü soğuk-nötr mü eğildiğinize bakın, seçimlerinizi o yöne kaydırın. Veya özgürce deneyin; gerçekten karıştırabilen az kişiden birisiniz.
 
 ---
 
@@ -151,15 +151,15 @@ Nötr (veya zeytin) iseniz en çok özgürlüğe sahipsiniz. Hem sıcak hem soğ
 
 **En iyi:** derinlik katmak için. Metal köprü/ saplar ve asetat çerçeveler en iyi nötr metalinizi ve vurgu renginizi birleştirmenizi sağlar.
 
-**İpucu:** tam renkten emin değilseniz karışık malzemeli çerçeve ile başlayın — metal en iyi tonunuzda, çerçeveler güvenli nötrde.
+**İpucu:** tam renkten emin değilseniz karışık malzemeli çerçeve ile başlayın; metal en iyi tonunuzda, çerçeveler güvenli nötrde.
 
 ### Titanyum / Rimsiz
 
-**En iyi:** minimalistler ve gözlüklerin «kaybolmasını» isteyenler. Renk seçimi küçük metal parçalarda — sıcak/soğuk yönünüze uyduğundan emin olun.
+**En iyi:** minimalistler ve gözlüklerin «kaybolmasını» isteyenler. Renk seçimi küçük metal parçalarda; sıcak/soğuk yönünüze uyduğundan emin olun.
 
 ---
 
-## Bölüm 4: Hepsini Birleştirmek — Gözlük Formülünüz
+## Bölüm 4: Hepsini Birleştirmek: Gözlük Formülünüz
 
 Basit karar çerçevesi:
 
@@ -173,44 +173,44 @@ Basit karar çerçevesi:
 
 | Renk Mevsimi | En İyi Metal | En İyi Asetat Renkleri | En İyi Desen |
 |---|---|---|---|
-| Light Spring | Açık altın, rose gold | Bal, açık kaplumbağa, mercan | Sarı kaplumbağa |
-| Warm Spring | Sıcak altın | Altın kahverengi, sıcak turuncu, teal | Klasik kaplumbağa |
-| Bright Spring | Parlak altın | Şeffaf, parlak sıcak renkler | Sıcak tonlu cesur desenler |
-| Light Summer | Soğuk gümüş | Yumuşak pembe, lavanta, açık gri | İnce soğuk desenler |
-| Cool Summer | Gümüş, pewter | Mauve, tozlu mavi, yumuşak erik | Soğuk gri kaplumbağa |
-| Soft Summer | Fırçalanmış gümüş | Muted soğuk kahve, adaçayı, tozlu gül | Muted, düşük kontrast desenler |
-| Warm Autumn | Antik altın, bakır | Zengin kaplumbağa, zeytin, kehribar | Derin sıcak kaplumbağa |
-| Deep Autumn | Koyu altın, bronz | Koyu kahve, orman yeşili, bordo | Koyu kaplumbağa, oxblood |
-| Soft Autumn | Mat altın | Muted kahve, sıcak taupe, adaçayı | Muted sıcak desenler |
-| Cool Winter | Parlak gümüş | Jet siyah, buzlu şeffaf, koyu lacivert | Yüksek kontrast, temiz çizgiler |
-| Deep Winter | Gunmetal, koyu gümüş | Siyah, derin erik, kömür grisi | Cesur koyu desenler |
-| Bright Winter | Cilalı gümüş | Parlak kırmızı, kobalt mavisi, keskin siyah | Canlı, yüksek kontrast desenler |
+| Açık İlkbahar | Açık altın, rose gold | Bal, açık kaplumbağa, mercan | Sarı kaplumbağa |
+| Gerçek İlkbahar | Sıcak altın | Altın kahverengi, sıcak turuncu, teal | Klasik kaplumbağa |
+| Parlak İlkbahar | Parlak altın | Şeffaf, parlak sıcak renkler | Sıcak tonlu cesur desenler |
+| Açık Yaz | Soğuk gümüş | Yumuşak pembe, lavanta, açık gri | İnce soğuk desenler |
+| Gerçek Yaz | Gümüş, kalay grisi | Mor-pembe, tozlu mavi, yumuşak erik | Soğuk gri kaplumbağa |
+| Yumuşak Yaz | Fırçalanmış gümüş | Soluk soğuk kahve, adaçayı, tozlu gül | Soluk, düşük kontrast desenler |
+| Gerçek Sonbahar | Antik altın, bakır | Zengin kaplumbağa, zeytin, kehribar | Derin sıcak kaplumbağa |
+| Derin Sonbahar | Koyu altın, bronz | Koyu kahve, orman yeşili, bordo | Koyu kaplumbağa, bordo |
+| Yumuşak Sonbahar | Mat altın | Soluk kahve, sıcak taupe, adaçayı | Soluk sıcak desenler |
+| Gerçek Kış | Parlak gümüş | Jet siyah, buzlu şeffaf, koyu lacivert | Yüksek kontrast, temiz çizgiler |
+| Derin Kış | Gunmetal, koyu gümüş | Siyah, derin erik, kömür grisi | Cesur koyu desenler |
+| Parlak Kış | Cilalı gümüş | Parlak kırmızı, kobalt mavisi, keskin siyah | Canlı, yüksek kontrast desenler |
 
 ---
 
 ## Teknoloji Bunu Nasıl Kolaylaştırır
 
-Hem yüz şeklini hem renk mevsimini belirlemek eskiden iki ayrı danışmanlık gerektiriyordu — biri optisyen, biri renk analisti. Birlikte kolayca 300–500 dolar ve saatler alabiliyordu.
+Hem yüz şeklini hem renk mevsimini belirlemek eskiden iki ayrı danışmanlık gerektiriyordu; biri optisyen, biri renk analisti. Birlikte kolayca 300–500 dolar ve saatler alabiliyordu.
 
 Bugün yapay zeka destekli araçlar tek bir fotoğraftan [yüz şeklinizi](/face-shape-analysis) ve [renk mevsiminizi](/personal-color-analysis) yaklaşık 60 saniyede analiz edebilir. Bazıları benzersiz oranlarınıza göre [gözlük çerçevesi önerileri](/glasses-analysis) bile sunuyor.
 
-Teknoloji fiziksel çerçeveleri denemeyi değiştirmez — burun ve kulaklarda nasıl hissettirdiğini yine kontrol etmelisiniz. Ama arayacağınız şekil ve renklerin kısa listesini verir, optik mağazada amaçsız gezinmekten saatler kazandırır.
+Teknoloji fiziksel çerçeveleri denemeyi değiştirmez; burun ve kulaklarda nasıl hissettirdiğini yine kontrol etmelisiniz. Ama arayacağınız şekil ve renklerin kısa listesini verir, optik mağazada amaçsız gezinmekten saatler kazandırır.
 
 ---
 
 ## Yaygın Gözlük Hataları (ve Nasıl Düzeltilir)
 
 **Hata 1: «Güvenli» diye siyah çerçeveye yönelmek**
-Siyah Kış tiplerine uyar. Diğerleri için sert olabilir. Sıcak mevsimler koyu kahve veya kaplumbağa kabuğunda daha iyi. Cool Summer kömür grisi veya lacivert.
+Siyah Kış tiplerine uyar. Diğerleri için sert olabilir. Sıcak mevsimler koyu kahve veya kaplumbağa kabuğunda daha iyi. Gerçek Yaz kömür grisi veya lacivert.
 
 **Hata 2: Saç rengine uygun çerçeve seçmek**
 Çerçeveler cildinizi tamamlamalı, saçınızla eşleşmemeli. Saç rengi değişir; alt ton değişmez.
 
 **Hata 3: Rimsiz seçerken çerçeve rengini görmezden gelmek**
-Rimsiz gözlüklerde bile metal parçalar vardır. Burun köprüsündeki ince tel önemli — metal sıcaklığının doğru olduğundan emin olun.
+Rimsiz gözlüklerde bile metal parçalar vardır. Burun köprüsündeki ince tel önemli; metal sıcaklığının doğru olduğundan emin olun.
 
 **Hata 4: Yüz şeklinizle savaşan moda çerçeveler almak**
-Trendler gelir geçer. Kemik yapınız geçmez. Yuvarlak yüzünüz varken oversized yuvarlak çerçeveler modaysa atlayın — veya en azından yuvarlak-kare bir orta yol seçin.
+Trendler gelir geçer. Kemik yapınız geçmez. Yuvarlak yüzünüz varken oversized yuvarlak çerçeveler modaysa atlayın; veya en azından yuvarlak-kare bir orta yol seçin.
 
 **Hata 5: Çerçevelerin makyajla etkileşimini hiç düşünmemek**
 Çerçeveler ve makyaj birlikte çalışır. Gözlük günlük takıyorsanız far, eyeliner ve hatta allık yerleşimi yüzünüzdeki çerçeveyi hesaba katmalı.
@@ -233,7 +233,7 @@ Gözlükler sahip olduğunuz en görünür aksesuardır. Hem şekil hem renk do�
 
 ## İlgili Makaleler
 
-- [Yüz şeklinize en uygun gözlükler: eksiksiz rehber](/tr/blog/best-glasses-for-face-shape) — Her yüz tipi için çerçeve şekillerine derinlemesine bakış
-- [Renk Mevsiminize Göre Aksesuar Seçimi: Takı, Eşarp ve Dahası](/tr/blog/accessorize-by-color-season) — Renk paletiniz için eksiksiz aksesuar rehberi
-- [Her Yüz Şekli İçin En İyi Küpe Modelleri — Görsel Rehber](/tr/blog/best-earring-styles-face-shape) — Başka bir derinlemesine inceleme: yüz şekli × aksesuar
-- [Renk Analizi: Kapsamlı Rehber](/tr/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Yüz şeklinize en uygun gözlükler: eksiksiz rehber](/blog/best-glasses-for-face-shape) – Her yüz tipi için çerçeve şekillerine derinlemesine bakış
+- [Renk Mevsiminize Göre Aksesuar Seçimi: Takı, Eşarp ve Dahası](/blog/accessorize-by-color-season) – Renk paletiniz için eksiksiz aksesuar rehberi
+- [Her Yüz Şekli İçin En İyi Küpe Modelleri: Görsel Rehber](/blog/best-earring-styles-face-shape) – Başka bir derinlemesine inceleme: yüz şekli × aksesuar
+- [Renk Analizi: Kapsamlı Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey

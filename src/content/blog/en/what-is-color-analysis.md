@@ -6,7 +6,20 @@ date: "2026-07-24"
 updated: "2026-10-17"
 tags: ["color analysis", "what is color analysis", "seasonal color analysis", "beginner guide", "color theory"]
 image: "/images/blog/what-is-color-analysis.webp"
+faq:
+  - q: "What is a color analysis?"
+    a: "A color analysis determines which colors suit you best. It assesses the undertone, depth, chroma and contrast of your natural coloring from skin, hair and eyes. The result is a season with a matching color palette for clothing, makeup, hair and jewelry."
+  - q: "How much does a color analysis cost?"
+    a: "An in-person color analysis with a trained analyst typically costs about $200–$500. Online video consultations are usually cheaper. Free alternatives include a quiz, a self-test with fabric swatches and an AI analysis from a selfie."
+  - q: "How does a color analysis work?"
+    a: "Four dimensions are assessed: undertone (warm, cool or neutral), depth (light or deep), chroma (clear or muted) and the contrast between skin, hair and eyes. Together they point to one of the four seasons, Spring, Summer, Autumn or Winter, and more finely to one of 12 sub-seasons."
+  - q: "Can I do a color analysis at home?"
+    a: "Yes. In daylight and without makeup you can check your undertone and contrast, hold colored fabrics up to your face, take an online quiz or have AI read a selfie. Our guide How to Do Color Analysis at Home walks you through it step by step."
+  - q: "Is a color analysis worth it?"
+    a: "If you know your best colors, you shop more deliberately, combine clothes more easily and avoid mistakes with makeup and hair color. The result is guidance, not a strict rule: you can still wear favorite colors outside your palette, for example farther from your face."
 ---
+
+**In short:** A color analysis (also called personal color analysis or seasonal color analysis) finds out which colors suit your natural coloring. It assesses the undertone, depth, chroma and contrast of your skin, hair and eyes and assigns you to one of four seasons: Spring, Summer, Autumn or Winter. The finer 12-season system distinguishes three sub-seasons per season.
 
 ## What Is Color Analysis?
 
@@ -151,6 +164,30 @@ Where it may be less precise:
 - Very unusual color combinations
 
 For best results, use a clear photo in natural daylight, no makeup, and face the camera directly.
+
+Our guide [How to Find Your Color Season From a Photo](/blog/color-season-from-photo-guide) explains exactly how to take the photo.
+
+## Color Analysis: Frequently Asked Questions
+
+### What is a color analysis?
+
+A color analysis determines which colors suit you best. It assesses the undertone, depth, chroma and contrast of your natural coloring from skin, hair and eyes. The result is a season with a matching color palette for clothing, makeup, hair and jewelry.
+
+### How much does a color analysis cost?
+
+An in-person color analysis with a trained analyst typically costs about $200–$500. Online video consultations are usually cheaper. Free alternatives include a quiz, a self-test with fabric swatches and an AI analysis from a selfie.
+
+### How does a color analysis work?
+
+Four dimensions are assessed: undertone (warm, cool or neutral), depth (light or deep), chroma (clear or muted) and the contrast between skin, hair and eyes. Together they point to one of the four seasons, Spring, Summer, Autumn or Winter, and more finely to one of 12 sub-seasons.
+
+### Can I do a color analysis at home?
+
+Yes. In daylight and without makeup you can check your undertone and contrast, hold colored fabrics up to your face, take an online quiz or have AI read a selfie. Our guide [How to Do Color Analysis at Home](/blog/how-to-do-color-analysis-at-home) walks you through it step by step.
+
+### Is a color analysis worth it?
+
+If you know your best colors, you shop more deliberately, combine clothes more easily and avoid mistakes with makeup and hair color. The result is guidance, not a strict rule: you can still wear favorite colors outside your palette, for example farther from your face.
 
 ## Get Your Free Color Analysis
 

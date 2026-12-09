@@ -22,7 +22,7 @@ El subtono de tu piel (el color bajo la superficie) determina tu compatibilidad 
 
 **Subtono frío:** La piel tiene tonos base rosados, azulados o rojizos. Las venas se ven azul/moradas. La plata y el platino se ven naturales y favorecedores.
 
-**Subtono neutro:** Una mezcla de indicadores cálidos y fríos. Tanto el oro como la plata funcionan — qué suerte.
+**Subtono neutro:** Una mezcla de indicadores cálidos y fríos. Tanto el oro como la plata funcionan; qué suerte.
 
 ---
 
@@ -40,7 +40,7 @@ El subtono de tu piel (el color bajo la superficie) determina tu compatibilidad 
 
 ### Subtonos neutros
 - **Mejor:** Oro rosa (el metal neutro perfecto), piezas bicolor
-- **Bien:** Todo — oro, plata y platino funcionan
+- **Bien:** Todo: oro, plata y platino funcionan
 - **Consejo:** Combina el metal con la ocasión en lugar de quedarte con uno solo
 
 ---
@@ -62,7 +62,7 @@ Las gemas también interactúan con tu coloración. El principio: las piedras qu
 Además del color del metal, la FORMA del pendiente importa:
 
 **Rostro redondo:** Pendientes largos, formas angulares/geométricas, líneas verticales que alargan
-**Rostro ovalado:** Casi todo funciona — studs, aros, drops, chandeliers
+**Rostro ovalado:** Casi todo funciona: studs, aros, drops, chandeliers
 **Rostro cuadrado:** Aros redondos, drops curvos, formas de lágrima que suavizan ángulos
 **Rostro corazón:** Diseños chandelier o con peso inferior que añaden anchura en la mandíbula
 **Rostro diamante:** Studs, drops cortos o pendientes en abanico que no compiten con los pómulos
@@ -93,10 +93,10 @@ Tu joyería ideal combina:
 
 ## Prueba el análisis de joyería con IA
 
-Nuestra IA analiza el subtono de tu piel, la forma de tu rostro y tu coloración general para generar un tablero completo de recomendaciones de joyería — incluyendo tonos metálicos, estilos de pendientes, longitudes de collares y compatibilidad con gemas. Ve vistas previas realistas de diferentes joyas en tu foto real.
+Nuestra IA analiza el subtono de tu piel, la forma de tu rostro y tu coloración general para generar un tablero completo de recomendaciones de joyería, incluyendo tonos metálicos, estilos de pendientes, longitudes de collares y compatibilidad con gemas. Ve vistas previas realistas de diferentes joyas en tu foto real.
 
 ## Artículos relacionados
 
-- [Cómo combinar accesorios según tu estación de color: joyas, bufandas y más](/es/blog/accessorize-by-color-season) — Combina metales y gemas con tu paleta estacional
-- [Los mejores estilos de pendientes para cada forma de rostro — Guía visual](/es/blog/best-earring-styles-face-shape) — Elige formas de pendientes que favorezcan tu rostro
-- [Tono frío vs tono cálido: 5 pruebas fáciles para encontrar tu subtono (con fotos)](/es/blog/cool-tone-vs-warm-tone) — Confirma si el oro o la plata te favorecen más
+- [Cómo elegir accesorios según tu estación de color: joyería, bufandas y más](/blog/accessorize-by-color-season) – Combina metales y gemas con tu paleta estacional
+- [Los mejores pendientes para cada forma de rostro: guía visual](/blog/best-earring-styles-face-shape) – Elige formas que favorezcan tu rostro
+- [Tono frío vs. tono cálido: 5 pruebas sencillas para descubrir tu subtono (con fotos)](/blog/cool-tone-vs-warm-tone) – Confirma si el oro o la plata te favorece más

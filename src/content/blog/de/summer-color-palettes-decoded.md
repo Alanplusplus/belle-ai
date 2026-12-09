@@ -1,7 +1,7 @@
 ---
-title: "Sommertyp: Farben, Subtypen & Styling – Cool, True oder Soft Summer?"
-seoTitle: "Sommertyp: Beste Farben & Subtypen (Cool, True, Soft Summer)"
-description: "Bist du ein Sommertyp? Cool, True und Soft Summer im Vergleich: beste Farben, Make-up, Schmuck und Tests, die deinen Subtyp zeigen."
+title: "Sommertyp: Heller Sommer vs. Echter Sommer vs. Sanfter Sommer"
+seoTitle: "Heller vs. Echter vs. Sanfter Sommer: Welcher bist du?"
+description: "Heller, Echter (Kühler) und Sanfter Sommer im Vergleich: Unterschiede, beste Farben, No-Gos und ein kostenloses KI-Quiz als Einstieg."
 date: "2026-07-30"
 updated: "2026-12-08"
 tags: ["Sommertyp", "Farbanalyse", "Sommer-Farbpalette", "Farbsaison", "Beauty", "Stilratgeber"]
@@ -10,16 +10,16 @@ faq:
   - q: "Welche Farben stehen dem Sommertyp?"
     a: "Dem Sommertyp stehen kühle, gedämpfte Farben: Lavendel, Puderblau, Staubrosa, Salbei, Taubengrau und Rosébeige. Reines Schwarz, Orange und warme Goldtöne wirken an ihm schnell hart oder fahl. Wie weich oder kühl die Farben genau sein sollten, hängt vom Subtyp ab."
   - q: "Welche 3 Sommertypen gibt es?"
-    a: "Cool Summer (Kühler Sommer, deutlich kühl und etwas kontrastreicher, grenzt an den Winter), True Summer (Echter Sommer, die ausgewogene Mitte aus kühl und weich) und Soft Summer (Sanfter Sommer, extrem gedämpft, grenzt an den Herbst). Alle drei haben einen kühlen oder kühl-neutralen Unterton und niedrigen bis mittleren Kontrast."
+    a: "Heller Sommer (hell, zart, grenzt an den Frühling), Echter Sommer (mittlere Tiefe, deutlich kühl; auf den Paletten-Seiten Kühler Sommer) und Sanfter Sommer (extrem gedämpft, grenzt an den Herbst). Alle drei haben einen kühlen oder kühl-neutralen Unterton und niedrigen bis mittleren Kontrast."
   - q: "Darf ein Sommertyp Schwarz tragen?"
-    a: "Reines Schwarz ist für die meisten Sommertypen zu hart und lässt die Haut fahl wirken. Besser funktionieren Anthrazit, Marine, Blaugrau oder ein dunkles Taupe. Am ehesten verträgt der Cool Summer tiefe kühle Töne, der Soft Summer sollte besonders vorsichtig mit Schwarz sein."
+    a: "Reines Schwarz ist für die meisten Sommertypen zu hart und lässt die Haut fahl wirken. Besser funktionieren Anthrazit, Marine, Blaugrau oder ein dunkles Taupe. Am ehesten verträgt Echter Sommer (Kühler Sommer) mitteltiefe kühle Dunkeltöne; Heller Sommer und Sanfter Sommer sollten besonders vorsichtig mit Schwarz sein."
   - q: "Welcher Schmuck steht dem Sommertyp?"
-    a: "Kühle Metalle wie Silber, Weißgold und Platin. Der Cool Summer trägt glänzendes Silber, der True Summer mattes Silber, der Soft Summer antikes oder gebürstetes Silber. Kühles Roségold kann funktionieren, Gelbgold kollidiert dagegen mit allen Sommertypen."
+    a: "Kühle Metalle wie Silber, Weißgold und Platin. Heller Sommer trägt poliertes Silber und Perlen, Echter Sommer (Kühler Sommer) glänzendes Silber oder Weißgold, Sanfter Sommer antikes oder gebürstetes Silber. Kühles Roségold kann funktionieren, Gelbgold kollidiert dagegen mit allen Sommertypen."
   - q: "Was ist der Unterschied zwischen Sommertyp und Wintertyp?"
-    a: "Beide haben einen kühlen Unterton. Der Sommertyp hat aber niedrigen bis mittleren Kontrast und eine weiche, gedämpfte Färbung, der Wintertyp hohen Kontrast und eine klare, gesättigte Färbung. Wirken reines Weiß und Tiefschwarz an dir zu hart, tiefe kühle Farben aber passen, bist du eher ein Cool Summer als ein Wintertyp."
+    a: "Beide haben einen kühlen Unterton. Der Sommertyp hat aber niedrigen bis mittleren Kontrast und eine weiche, gedämpfte Färbung, der Wintertyp hohen Kontrast und eine klare, gesättigte Färbung. Wirken reines Weiß und Tiefschwarz an dir zu hart, passen aber mittelhelle bis mitteltiefe kühle Farben, bist du eher Sommertyp als Wintertyp."
 ---
 
-**Sommertyp in Kürze:** Der Sommertyp hat einen kühlen oder kühl-neutralen Unterton, niedrigen bis mittleren Kontrast und eine weiche, gedämpfte Färbung. Es gibt drei Subtypen: **Cool Summer** (Kühler Sommer, deutlich kühl, grenzt an den Winter), **True Summer** (Echter Sommer, die ausgewogene Mitte) und **Soft Summer** (Sanfter Sommer, extrem gedämpft, grenzt an den Herbst). Alle drei tragen kühle, weiche Farben. Der Unterschied liegt in Intensität und Tiefe.
+**Sommertyp in Kürze:** Der Sommertyp hat einen kühlen oder kühl-neutralen Unterton, niedrigen bis mittleren Kontrast und eine weiche, gedämpfte Färbung. Es gibt drei Subtypen: **Heller Sommer** (hell und zart, grenzt an den Frühling), **Echter Sommer** (mittlere Tiefe, deutlich kühl; auf den Paletten-Seiten Kühler Sommer) und **Sanfter Sommer** (extrem gedämpft, grenzt an den Herbst). Alle drei tragen kühle, weiche Farben. Der Unterschied liegt in Tiefe und Intensität.
 
 ## Bin ich ein Sommertyp? Die wichtigsten Anzeichen
 
@@ -30,19 +30,19 @@ faq:
 - Lavendel, Staubrosa und Schieferblau lassen dich frisch wirken.
 - Orange, Senf und warme Goldtöne wirken an dir schnell fahl.
 
-Treffen mehrere Punkte zu, bist du vermutlich ein Sommertyp. Sicherheit gibt dir der Schnelltest in [Farbtyp bestimmen: Welcher Farbtyp bin ich?](/de/blog/what-color-season-am-i).
+Treffen mehrere Punkte zu, bist du vermutlich ein Sommertyp. Sicherheit gibt dir der Schnelltest in [Farbtyp bestimmen: Welcher Farbtyp bin ich?](/blog/what-color-season-am-i).
 
-## Du bist ein Sommertyp – aber welcher?
+## Du bist ein Sommertyp, aber welcher?
 
 Deine Farbanalyse hat bestätigt, was du vermutet hast: Du bist ein Sommertyp. Dein Teint ist kühl, deine Züge haben eine natürliche Weichheit, und Farben, die an einen nebligen Morgen am Meer erinnern, stehen dir.
 
 Aber hier wird es kompliziert: Im 12-Typen-System gibt es **drei verschiedene Sommer-Subtypen**, und sie zu verwechseln kann den Unterschied zwischen strahlend und fahl ausmachen.
 
-Viele Menschen kaufen jahrelang „kühle Pastelle“, weil sie wissen, dass sie Sommertypen sind. Erst später merken sie, dass sie Cool-Summer-Töne gegriffen haben, obwohl sie eigentlich Soft Summer sind. Der Unterton stimmte, die Intensität war völlig daneben.
+Viele Menschen kaufen jahrelang „kühle Pastelle“, weil sie wissen, dass sie Sommertypen sind. Erst später merken sie, dass sie kräftige Töne des Echten Sommers gegriffen haben, obwohl sie eigentlich Sanfter Sommer sind, oder zu schwere, tiefe Farben, obwohl sie Heller Sommer sind. Der Unterton stimmte, Tiefe oder Intensität waren völlig daneben.
 
-In diesem Guide erkläre ich **Cool Summer**, **True Summer** und **Soft Summer**: ihre prägenden Merkmale, beste und schlechteste Farben und wie du erkennst, welcher du bist.
+In diesem Guide erkläre ich **Heller Sommer**, **Echter Sommer** (auf den Paletten-Seiten Kühler Sommer) und **Sanfter Sommer**: ihre prägenden Merkmale, beste und schlechteste Farben und wie du erkennst, welcher du bist.
 
-**Hinweis zu den Namen:** Je nach Quelle heißt der mittlere, ausgewogene Sommer True Summer oder Cool Summer. Auf unseren Paletten-Seiten findest du die Sommertypen als [Light Summer](/de/color-palette/light-summer), [Cool Summer](/de/color-palette/cool-summer) und [Soft Summer](/de/color-palette/soft-summer).
+**Hinweis zu den Namen:** Echter Sommer (True Summer) ist der ausgewogene, mitteltiefe Sommer. Auf unseren Paletten-Seiten heißt dieser Subtyp Kühler Sommer. Daneben gibt es Heller Sommer und Sanfter Sommer (jeweils eigene Farbpalette auf der Website).
 
 ---
 
@@ -64,93 +64,93 @@ Die drei Subtypen unterscheiden sich durch ihre **zweite Eigenschaft**:
 
 | Subtyp | Erste Eigenschaft | Zweite Eigenschaft | Denk an … |
 |--------|-------------------|--------------------|-----------|
-| Cool Summer | Kühl | Besonders kühl | Sommer trifft Winter |
-| True Summer | Kühl | Mittlere Weichheit | Der typischste Sommer |
-| Soft Summer | Kühl | Hohe Gedämpftheit | Sommer trifft Herbst |
+| Heller Sommer | Kühl | Helligkeit | Sommer trifft Frühling |
+| Echter Sommer | Kühl | Mittlere Tiefe, klare Kühle | Der typischste Sommer |
+| Sanfter Sommer | Kühl | Hohe Gedämpftheit | Sommer trifft Herbst |
 
 Schauen wir uns jeden genauer an.
 
 ---
 
-## Cool Summer: Eisige Eleganz
+## Heller Sommer: Das zarte Pastell
 
 ### Wer er ist
 
-Cool Summers stehen an der Grenze zwischen Sommer und Winter. Sie sind weiterhin Sommertypen, ihre Färbung ist grundsätzlich gedämpft und nicht leuchtend. Sie vertragen aber etwas mehr Intensität und kühlere Töne als andere Sommertypen.
+Menschen vom Typ Heller Sommer stehen an der Grenze zwischen Sommer und Frühling. Der Unterton bleibt kühl, doch diese Typen sind die hellsten und zartesten der Sommer-Familie: hell, luftig, mit niedrigem Kontrast und oft einem rosigen Schimmer auf der Haut. Am besten stehen ihnen helle, kühle, leicht gedämpfte Farben, die die sanfte Färbung betonen, ohne sie auszuwaschen.
 
 **Typische Merkmale:**
 
-- Haut: Porzellan, Rosébeige oder neutral mit deutlich kühlem, rosigem Unterton
-- Augen: klares Blau, Blaugrau, kühles Violettblau oder eisiges Graugrün
-- Haare: Aschbraun, dunkles Aschblond oder kühles Mittelbraun, niemals warm oder golden
-- Gesamteindruck: kühl, klar und etwas kontrastreicher als bei anderen Sommertypen
+- Haut: hell und fein mit rosa oder rosigen Untertönen, oft mit leicht durchscheinender Wirkung
+- Augen: helles Blau, weiches Graublau, helles kühles Grün oder sanftes Grau
+- Haare: Aschblond, helles Aschbraun, weiches Platinblond, kühles Erdbeerblond oder helles Pilzbraun
+- Gesamteindruck: hell, kühl und ätherisch; Haut, Haare und Augen liegen in der Helligkeit nah beieinander
 
 ### Beste Farben
 
-Die Palette des Cool Summer baut auf **blaubasierten, kühlen Farben mit mittlerer Tiefe**:
+Die Palette des Hellen Sommers baut auf **hellen, kühlen Pastellen mit sanfter Leuchtkraft**:
 
-- **Blautöne:** Periwinkle, Kornblumenblau, Marine (nicht zu dunkel), Stahlblau
-- **Rosatöne:** Himbeere, kühles Rosa, Orchideenrosa, Fuchsia in weicheren Varianten
-- **Violetttöne:** Lavendel, Pflaume, Amethyst, kühles Violett
-- **Grüntöne:** Blaugrün, gedämpftes Petrol, Minze, weicheres Smaragd
-- **Neutrale:** kühles Grau, Anthrazit (statt Schwarz), Blaugrau, Silber, eisiges Weiß
+- **Blautöne:** Puderblau, helles Periwinkle, weiches Kornblumenblau, weiches Aqua
+- **Rosatöne:** Rosenrosa, eisiges Rosa, helle Himbeere
+- **Violetttöne:** weiches Lavendel, nebliges Mauve
+- **Grüntöne:** kühle Minze, weiches Aqua-Grün
+- **Neutrale:** kühles Grau, weiches Weiß, helles Taupe, Taubengrau
 
 ### Farben, die du meiden solltest
 
-- Orange, warmes Korall, Pfirsich
-- Warme Brauntöne, Kamel, Tan
-- Olivgrün, Senf, Rost
-- Reines Schwarz (zu hart, Anthrazit ist besser)
-- Warmes Weiß und Elfenbein (besser kühles Weiß)
+- Orange, warmes Korall und Goldgelb
+- Senf, Rost und Olivgrün
+- Schwarz und andere schwere Dunkeltöne (kühles Grau ist die weichere Alternative)
+- warme Brauntöne und Kamel
+- Gelbgold, das den Teint fahl wirken lässt
 
-### Cool Summer vs. Winter
+### Heller Sommer vs. Echter Sommer
 
-Diese beiden werden oft verwechselt. Der Unterschied: Cool Summers haben weiterhin die Sommer-Weichheit. Wintertypen haben dramatische, kontrastreiche Färbung mit leuchtender Klarheit. Wenn reines Weiß und Tiefschwarz zu hart wirken, tiefe kühle Farben aber passen, bist du wahrscheinlich Cool Summer. Mehr zum Vergleich: [Wintertyp: Farben, Subtypen und Styling](/de/blog/winter-color-palettes-decoded).
+Diese beiden werden oft verwechselt, weil beide kühl sind. Der Unterschied ist die Tiefe: Heller Sommer ist heller und zarter, Echter Sommer trägt mitteltiefe kühle Farben mühelos. Wirken Stahlblau und tiefe Pflaume schwer auf dir, Puderblau und weiches Lavendel aber lassen deine Haut leuchten, bist du wahrscheinlich Heller Sommer.
 
 ---
 
-## True Summer: Der klassische Sommer
+## Echter Sommer: Der klassische Sommer
 
 ### Wer er ist
 
-True Summer (manchmal Pure Summer genannt) ist der ausgewogenste Sommertyp: kühl und weich, ohne in die Intensität des Winters oder die Wärme des Herbstes abzudriften. Er ist der Lehrbuch-Sommertyp, der in staubigen Pastellen und gedämpften Blautönen ätherisch wirkt.
+Echter Sommer (auf den Paletten-Seiten Kühler Sommer) ist der reinste Ausdruck der Sommersaison. Die Färbung ist deutlich kühl, mit mittlerer Tiefe und moderatem Kontrast: kühl und ausgeglichen, ohne in die Helligkeit des Frühlings oder die Wärme des Herbstes abzudriften. Das sind die Lehrbuch-Sommertypen mit blauen oder rosa Untertönen, aschigem Haar und kühlen Augen.
 
 **Typische Merkmale:**
 
-- Haut: hell bis mittel mit rosa oder neutral-kühlem Unterton, kann leicht erröten
-- Augen: sanftes Blau, Graublau, kühles Grau, mittleres Blau oder gedämpftes Grünblau
-- Haare: Aschbraun, mittleres Aschblond, Mausbraun, schwer zu beschreiben, weil ohne Wärme
-- Gesamteindruck: weich, kühl, mittlerer Kontrast; nichts an der Färbung schreit nach Aufmerksamkeit
+- Haut: hell bis mittel mit ausgeprägten blauen oder rosa Untertönen, kann leicht erröten
+- Augen: Blau, Graublau, kühles Grau, sanftes Blaugrün oder kühles Haselnuss
+- Haare: Aschbraun, kühles Dunkelblond, Mokka oder kühles Mittelbraun, niemals warm oder golden
+- Gesamteindruck: kühl, gefasst und mittel in der Tiefe, mit spürbarer Kühle und moderatem Kontrast
 
 ### Beste Farben
 
-Die Palette des True Summer ist die klassische **kühle und gedämpfte** Sammlung:
+Die Palette des Echten Sommers ist die klassische **kühle Sammlung mittlerer Tiefe**:
 
-- **Blautöne:** Puderblau, Himmelblau, Schieferblau, mittleres Blau
-- **Rosatöne:** Staubrosa, Mauve-Rosa, Rosenquarz, sanfte Himbeere
-- **Violetttöne:** Lavendel, weiche Pflaume, kühles Flieder, Glyzinie
-- **Grüntöne:** Salbei, Eukalyptus, weiches Petrol, blaugraues Grün
-- **Neutrale:** Taubengrau, kühles Kakao, Rosébeige, Off-White mit kühlem Stich
+- **Blautöne:** Stahlblau, staubiges Blau, Salbeiblau, weiche Marine
+- **Rosatöne:** kühles Rosa, Himbeere, kühle Beerentöne
+- **Violetttöne:** Orchidee, kühle Pflaume
+- **Grüntöne:** Petrol, Blaugrün
+- **Neutrale:** kühles Grau, Marine, Blaugrau, kühles Kakao
 
 ### Farben, die du meiden solltest
 
-- Alle warmen Farben: Orange, Goldgelb, warmes Rot
-- Hoch gesättigte Farben: Elektroblau, Knallrosa, Neon in allen Varianten
-- Schwere Dunkeltöne: Schwarz, sehr dunkles Braun, tiefes Oliv
-- Erdtöne: Khaki, Terrakotta, Rost, Karamell
-- Warme Metalle: Goldschmuck und Messing
+- Orange und warmes Korall
+- Goldgelb und warmes Gelb
+- Rost, Terrakotta und andere Erdtöne
+- warme Brauntöne, Kamel und Karamell
+- Gelbgold und Messing
 
-### True Summer vs. Soft Summer
+### Echter Sommer vs. Sanfter Sommer
 
-Das ist das am häufigsten verwechselte Paar. True Summers können etwas hellere, etwas gesättigtere kühle Farben tragen als Soft Summers. Soft Summers brauchen alles auf Flüster-Weichheit zurückgedreht. Wenn mittelintensive kühle Farben wie echtes Lavendel perfekt wirken, ohne zu viel zu sein, bist du wahrscheinlich True Summer.
+Das ist das am häufigsten verwechselte Paar. Menschen vom Typ Echter Sommer können klarere, etwas gesättigtere kühle Farben tragen als Menschen vom Typ Sanfter Sommer. Menschen vom Typ Sanfter Sommer brauchen alles auf staubige, flüsterweiche Intensität zurückgedreht. Wirken mittelintensive kühle Farben wie Stahlblau oder Himbeere perfekt, ohne zu viel zu sein, bist du wahrscheinlich Echter Sommer.
 
 ---
 
-## Soft Summer: Stille Raffinesse
+## Sanfter Sommer: Stille Raffinesse
 
 ### Wer er ist
 
-Soft Summers leben an der Grenze zwischen Sommer und Herbst. Ihre Färbung ist grundsätzlich kühl, aber so gedämpft und sanft, dass sie sich manchmal beim weicheren Ende des Herbstes bedienen können. Sie sind die Chamäleons der Sommer-Familie.
+Menschen vom Typ Sanfter Sommer leben an der Grenze zwischen Sommer und Herbst. Die Färbung ist grundsätzlich kühl, aber so gedämpft und sanft, dass sich diese Typen manchmal vom weicheren Ende des Herbstes bedienen können. Das sind die Chamäleons der Sommer-Familie.
 
 **Typische Merkmale:**
 
@@ -161,7 +161,7 @@ Soft Summers leben an der Grenze zwischen Sommer und Herbst. Ihre Färbung ist g
 
 ### Beste Farben
 
-Die Palette des Soft Summer baut auf **ultra-gedämpften, kühl-neutralen Tönen**:
+Die Palette des Sanften Sommers baut auf **ultra-gedämpften, kühl-neutralen Tönen**:
 
 - **Blautöne:** Staubblau, helles Stahlblau, Blaugrau, verwaschenes Denim
 - **Rosatöne:** Staubrosa, gedämpftes Mauve, Rosé-Taupe, Rouge mit Grauanteil
@@ -175,15 +175,11 @@ Die Palette des Soft Summer baut auf **ultra-gedämpften, kühl-neutralen Tönen
 - Reines Weiß (zu hart) oder Tiefschwarz (zu schwer)
 - Lebendige Primärfarben: echtes Rot, Königsblau, Sonnengelb
 - Neon- oder Fluoreszenztöne
-- Sehr warme oder sehr kühle Extreme, denn Soft Summers brauchen die Mitte
+- Sehr warme oder sehr kühle Extreme, denn Menschen vom Typ Sanfter Sommer brauchen die Mitte
 
-### Cool Summer vs. Soft Summer
+### Die Superkraft des Sanften Sommers
 
-Beide sind kühl, aber unterschiedlich intensiv. Der Cool Summer verträgt klare, tiefere Kühle und kommt mit Marine, Himbeere und Smaragd zurecht. Der Soft Summer wirkt darin schnell überladen und braucht abgetönte, graustichige Varianten derselben Farben. Wirkt Marine an dir edel, bist du eher Cool Summer. Wirkt es hart und Blaugrau steht dir besser, bist du eher Soft Summer.
-
-### Die Superkraft des Soft Summer
-
-Soft Summers haben oft das Gefühl, ihre besten Farben würden nicht „knallen“: Sie flüstern. Aber wenn ein Soft Summer die richtige Palette trägt, passiert etwas Besonderes. Statt der Kleidung fällt **die Person** auf. Die gedämpften Töne schaffen eine harmonische Bühne für die natürliche Färbung.
+Menschen vom Typ Sanfter Sommer haben oft das Gefühl, die besten Farben würden nicht „knallen“: sie flüstern nur. Trägst du als Sanfter Sommer die richtige Palette, passiert etwas Besonderes: Statt der Kleidung fällt **du** auf. Die gedämpften Töne schaffen eine harmonische Bühne für deine natürliche Färbung.
 
 ---
 
@@ -191,13 +187,13 @@ Soft Summers haben oft das Gefühl, ihre besten Farben würden nicht „knallen�
 
 Immer noch unsicher? Drei praktische Tests bei Tageslicht und ohne Make-up:
 
-### Test 1: Der Sättigungstest
+### Test 1: Der Blautest
 
 Halte drei blaue Stoffe an dein Gesicht:
 
-- ein mittelhelles Periwinkle (Cool Summer)
-- ein echtes Puderblau (True Summer)
-- ein staubiges, graues Blaugrau (Soft Summer)
+- ein helles, luftiges Puderblau (Heller Sommer)
+- ein mitteltiefes Stahlblau (Echter Sommer)
+- ein staubiges, graues Blaugrau (Sanfter Sommer)
 
 Welches lässt deine Haut am klarsten und deine Augen am lebendigsten wirken?
 
@@ -205,35 +201,35 @@ Welches lässt deine Haut am klarsten und deine Augen am lebendigsten wirken?
 
 Probiere diese Neutralfarben neben deinem Gesicht:
 
-- kühles Anthrazit (Cool Summer)
-- Taubengrau (True Summer)
-- Taupe oder Greige (Soft Summer)
+- weiches Weiß oder Taubengrau (Heller Sommer)
+- kühles Grau oder Marine (Echter Sommer)
+- Taupe oder Greige (Sanfter Sommer)
 
 Dein bestes Neutral lässt die Haut ebenmäßig und gesund wirken, nicht ausgewaschen oder rötlich.
 
-### Test 3: Der Tiefentest
+### Test 3: Tiefe- und Intensitätstest
 
-Schau, wie viel Farbgewicht du tragen kannst:
+Schau, wie viel Farbgewicht und Intensität du tragen kannst:
 
-- Mitteltiefe Farben, ohne überwältigt zu wirken? → **Cool Summer**
-- Mittelhelle kühle Töne fühlen sich am natürlichsten an? → **True Summer**
-- Du brauchst die hellsten, gedämpftesten Versionen von allem? → **Soft Summer**
+- Leuchten helle, luftige Pastelle auf dir, wirkt alles Mitteltiefe schwer? → **Heller Sommer**
+- Fühlen sich klare, mitteltiefe kühle Farben am natürlichsten an? → **Echter Sommer**
+- Brauchst du die gedämpftesten, staubigsten Versionen von allem? → **Sanfter Sommer**
 
-Wenn du nicht einmal sicher bist, ob du überhaupt ein Sommertyp bist, hilft dir [Farbtyp bestimmen: Welcher Farbtyp bin ich?](/de/blog/what-color-season-am-i) bei der Einordnung in alle vier Farbtypen.
+Wenn du nicht einmal sicher bist, ob du überhaupt ein Sommertyp bist, hilft dir der Artikel [Farbtyp bestimmen: Welcher Farbtyp bin ich?](/blog/what-color-season-am-i) bei der Einordnung in alle vier Farbtypen.
 
 ---
 
 ## Praktische Styling-Tipps nach Subtyp
 
-### Garderobe für den Cool Summer
+### Garderobe für den Hellen Sommer
 
-Baue auf **kühlem Grau, Marine und Anthrazit**. Akzente setzen Beerentöne, kühle Rosatöne und Blaugrün. Silberschmuck ist dein bester Freund. Beim Make-up passen kühle Rosen, Beerentöne auf den Lippen und grau getönte Lidschatten.
+Baue auf **weichem Weiß, kühlem Grau und hellem Taupe**. Akzentfarben sind Puderblau, Rosenrosa und weiches Lavendel, in hellen Tönen passend zu deiner Färbung. Silber und Perlen sind deine besten Freunde. Beim Make-up passen kühle rosa Lippen, weiches Rosenrouge und heller grauer oder lavendelfarbener Lidschatten.
 
-### Garderobe für den True Summer
+### Garderobe für den Echten Sommer
 
-Deine Basis: **weiches Grau, Rosébeige und Schieferblau**. Alles in mittlerer Tiefe, nicht zu hell und nicht zu dunkel. Akzente: sanftes Rosa, Lavendel, gedämpftes Petrol. Beim Make-up passen staubige Rosen auf den Lippen, sanftes Mauve-Rouge und kühle Nude-Lidschatten.
+Deine Basis: **Marine, kühles Grau und Blaugrau**. Alles kühl und mittel in der Tiefe. Akzente: kühle Beerentöne, Petrol und Pflaume. Beim Make-up wirken Himbeer- oder Beerentöne auf den Lippen, kühles Rosa als Rouge und kühler Grau- oder Pflaumenton als Lidschatten besonders gut.
 
-### Garderobe für den Soft Summer
+### Garderobe für den Sanften Sommer
 
 Baue auf **Taupe, Greige und Stein**. Diese gedämpften Neutralfarben sind dein Fundament, Akzente sind die weichsten Versionen von Rose, Salbei und staubigem Blau. Das Make-up ist kaum sichtbar: Nude-Mauve auf den Lippen, weiches Pflaumen-Rouge, neutral-kühle Lidschatten ohne Schimmer.
 
@@ -245,11 +241,11 @@ Alle Sommertypen stehen am besten in kühlen Metallen, der genaue Ton variiert a
 
 | Subtyp | Bestes Metall | Funktioniert auch |
 |--------|---------------|-------------------|
-| Cool Summer | Glänzendes Silber, Weißgold | Platin |
-| True Summer | Mattes Silber, Zinn | Kühles Roségold |
-| Soft Summer | Antikes Silber, gebürstetes Metall | Weiches Roségold |
+| Heller Sommer | Poliertes Silber, Weißgold | Platin, Perlen |
+| Echter Sommer | Glänzendes Silber, Weißgold | Platin, Zinn |
+| Sanfter Sommer | Antikes Silber, gebürstetes Metall | Weiches Roségold |
 
-Gold kann für Soft Summers in seiner gedämpftesten, rosigsten Form funktionieren. Gelbgold kollidiert dagegen mit allen Sommertypen.
+Gold kann für Menschen vom Typ Sanfter Sommer in seiner gedämpftesten, rosigsten Form funktionieren. Gelbgold kollidiert dagegen mit allen Sommertypen.
 
 ---
 
@@ -263,11 +259,11 @@ Eine [KI-Farbanalyse](/) beurteilt per Bildmodell dieselben Unterton- und Kontra
 
 ## Das Wichtigste auf einen Blick
 
-- **Cool Summer:** der intensivste Sommer. Verträgt tiefere, kühlere Farben und grenzt an den Winter.
-- **True Summer:** die ausgewogene Mitte. Mittlere Tiefe, klar kühl, sanft gedämpft. Der klassische Sommer.
-- **Soft Summer:** der gedämpfteste aller 12 Farbtypen. Ultra-sanft, kühl-neutral, flüsternde Farben.
-- Alle Sommertypen teilen kühle Untertöne und eine gedämpfte Qualität, der Unterschied ist der Grad.
-- Im Zweifel hilft der Sättigungstest: Dein Subtyp zeigt sich daran, wie viel Farbintensität deine Haut verträgt.
+- **Heller Sommer:** der hellste und zarteste Sommer. Helle, kühle Pastelle. Grenzt an den Frühling.
+- **Echter Sommer:** die ausgewogene Mitte. Mittlere Tiefe, deutlich kühl, der klassische Sommer (Paletten-Seite: Kühler Sommer).
+- **Sanfter Sommer:** der gedämpfteste der Sommer. Ultra-sanft, kühl-neutral, flüsternde Farben. Grenzt an den Herbst.
+- Alle Sommertypen teilen kühle Untertöne und eine gedämpfte Qualität, der Unterschied ist Tiefe und Grad.
+- Im Zweifel hilft der Blautest: Dein Subtyp zeigt sich daran, wie viel Tiefe und Intensität deine Haut verträgt.
 
 ## Häufige Fragen zum Sommertyp
 
@@ -277,35 +273,34 @@ Dem Sommertyp stehen kühle, gedämpfte Farben: Lavendel, Puderblau, Staubrosa, 
 
 ### Welche 3 Sommertypen gibt es?
 
-Cool Summer (Kühler Sommer, deutlich kühl und etwas kontrastreicher, grenzt an den Winter), True Summer (Echter Sommer, die ausgewogene Mitte aus kühl und weich) und Soft Summer (Sanfter Sommer, extrem gedämpft, grenzt an den Herbst). Alle drei haben einen kühlen oder kühl-neutralen Unterton und niedrigen bis mittleren Kontrast.
+Heller Sommer (hell, zart, grenzt an den Frühling), Echter Sommer (mittlere Tiefe, deutlich kühl; auf den Paletten-Seiten Kühler Sommer) und Sanfter Sommer (extrem gedämpft, grenzt an den Herbst). Alle drei haben einen kühlen oder kühl-neutralen Unterton und niedrigen bis mittleren Kontrast.
 
 ### Darf ein Sommertyp Schwarz tragen?
 
-Reines Schwarz ist für die meisten Sommertypen zu hart und lässt die Haut fahl wirken. Besser funktionieren Anthrazit, Marine, Blaugrau oder ein dunkles Taupe. Am ehesten verträgt der Cool Summer tiefe kühle Töne, der Soft Summer sollte besonders vorsichtig mit Schwarz sein.
+Reines Schwarz ist für die meisten Sommertypen zu hart und lässt die Haut fahl wirken. Besser funktionieren Anthrazit, Marine, Blaugrau oder ein dunkles Taupe. Am ehesten verträgt Echter Sommer (Kühler Sommer) mitteltiefe kühle Dunkeltöne; Heller Sommer und Sanfter Sommer sollten besonders vorsichtig mit Schwarz sein.
 
 ### Welcher Schmuck steht dem Sommertyp?
 
-Kühle Metalle wie Silber, Weißgold und Platin. Der Cool Summer trägt glänzendes Silber, der True Summer mattes Silber, der Soft Summer antikes oder gebürstetes Silber. Kühles Roségold kann funktionieren, Gelbgold kollidiert dagegen mit allen Sommertypen.
+Kühle Metalle wie Silber, Weißgold und Platin. Heller Sommer trägt poliertes Silber und Perlen, Echter Sommer (Kühler Sommer) glänzendes Silber oder Weißgold, Sanfter Sommer antikes oder gebürstetes Silber. Kühles Roségold kann funktionieren, Gelbgold kollidiert dagegen mit allen Sommertypen.
 
 ### Was ist der Unterschied zwischen Sommertyp und Wintertyp?
 
-Beide haben einen kühlen Unterton. Der Sommertyp hat aber niedrigen bis mittleren Kontrast und eine weiche, gedämpfte Färbung, der Wintertyp hohen Kontrast und eine klare, gesättigte Färbung. Wirken reines Weiß und Tiefschwarz an dir zu hart, tiefe kühle Farben aber passen, bist du eher ein Cool Summer als ein Wintertyp. Mehr dazu: [Wintertyp: Farben und Subtypen](/de/blog/winter-color-palettes-decoded).
+Beide haben einen kühlen Unterton. Der Sommertyp hat aber niedrigen bis mittleren Kontrast und eine weiche, gedämpfte Färbung, der Wintertyp hohen Kontrast und eine klare, gesättigte Färbung. Wirken reines Weiß und Tiefschwarz an dir zu hart, passen aber mittelhelle bis mitteltiefe kühle Farben, bist du eher Sommertyp als Wintertyp. Den Wintertyp und seine drei Subtypen erklären wir im passenden Blog-Artikel.
 
 ## Finde deinen Sommer-Subtyp
 
-Aus Beschreibungen allein nicht sicher? Unsere [kostenlose KI-Farbanalyse](/de/try) kann anhand eines Selfies einen wahrscheinlichen Sommer-Subtyp vorschlagen. Das Ergebnis ist eine visuelle Einschätzung, am besten mit Tüchern bei Tageslicht gegengeprüft. Die Vorschau dauert etwa 60 Sekunden und braucht keine Anmeldung.
+Immer noch unsicher, welcher Sommertyp du bist? Unsere [kostenlose KI-Farbanalyse](/) kann anhand eines Selfies einen wahrscheinlichen Sommer-Subtyp vorschlagen: etwa 60 Sekunden, keine Anmeldung für die Vorschau.
 
-[Kostenlose KI-Farbanalyse starten →](/de/try)
+[Kostenlose KI-Farbanalyse starten →](/try)
 
 ---
 
 ## Verwandte Artikel
 
-- [Farbanalyse: Der komplette Guide](/de/color-analysis): Alles, was du über deine besten Farben wissen musst
-- [Farbtyp bestimmen: Welcher Farbtyp bin ich?](/de/blog/what-color-season-am-i): Schnelltest und Anleitung für alle vier Farbtypen
-- [Wintertyp: Farben, Subtypen und Styling](/de/blog/winter-color-palettes-decoded): Die andere kühle Farbfamilie im Vergleich
-- [Herbsttyp: Farben, Subtypen und Styling](/de/blog/autumn-color-palettes-decoded): Das warme Gegenstück mit dem Soft Autumn als Nachbarn des Soft Summer
-- [Frühlingstyp: Farben, Subtypen und Styling](/de/blog/spring-color-palettes-decoded): Der warme Nachbar des Sommertyps
-- [Light Summer Farbpalette](/de/color-palette/light-summer): Volle Palette, Make-up- und Garderobe-Guide
-- [Cool Summer Farbpalette](/de/color-palette/cool-summer): Volle Palette, Make-up- und Garderobe-Guide
-- [Soft Summer Farbpalette](/de/color-palette/soft-summer): Volle Palette, Make-up- und Garderobe-Guide
+- [Farbanalyse: Der komplette Guide](/color-analysis): Alles, was du über deine besten Farben wissen musst
+- [Heller Sommer Farbpalette](/color-palette/light-summer): Volle Palette, Make-up- und Garderobe-Guide
+- [Kühler Sommer Farbpalette](/color-palette/cool-summer): Volle Palette, Make-up- und Garderobe-Guide (Echter Sommer)
+- [Sanfter Sommer Farbpalette](/color-palette/soft-summer): Volle Palette, Make-up- und Garderobe-Guide
+- [Heller Sommer vs. Kühler Sommer](/compare/light-summer-vs-cool-summer): Direkter Vergleich
+- [Kühler Sommer vs. Sanfter Sommer](/compare/cool-summer-vs-soft-summer): Direkter Vergleich
+- [Kühler Unterton: Sommer oder Winter? So erkennst du es](/blog/cool-undertone-summer-or-winter): So trennst du die kühlen Saisons voneinander

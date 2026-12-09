@@ -3,7 +3,7 @@ title: "Qué llevar a una entrevista de trabajo según tu estación de color"
 description: "El azul marino no siempre es seguro. Mejores colores de entrevista para las 12 estaciones y tonos que pueden ir en tu contra."
 date: "2026-10-21"
 updated: "2026-11-12"
-tags: ["atuendo para entrevista", "estación de color", "análisis de color", "estilo profesional", "estilo por ocasión"]
+tags: ["atuendo para entrevista", "estación de color", "colorimetría", "estilo profesional", "estilo por ocasión"]
 image: "/images/blog/job-interview-outfit-colors-color-season.webp"
 ---
 
@@ -13,9 +13,9 @@ image: "/images/blog/job-interview-outfit-colors-color-season.webp"
 
 Seguramente has seguido el consejo estándar: chaqueta azul marino, camisa blanca, pulcro y profesional. En el espejo antes de la llamada parece acertado. En una captura del vídeo, la piel se ve amarillenta, las ojeras dominan y el blanco puro junto al rostro apaga todo lo demás. No es ropa inadecuada: son colores «correctos» que luchan con tu coloración.
 
-El azul marino no está mal para todo el mundo, pero un azul *frío, oscuro y de alto contraste* no encaja con todas las estaciones cerca del rostro. El mismo traje puede hacer brillar a una candidata y cansar a otra.
+El azul marino no está mal para todo el mundo, pero un azul *frío, oscuro y de alto contraste* no encaja con todas las estaciones cerca del rostro. El mismo traje puede hacer brillar a una persona y cansar a otra.
 
-En una entrevista tienes unos minutos para parecer creíble, alerta y preparada. El color es una de las señales más rápidas que puedes controlar. En esta guía te muestro cómo usarlo.
+En una entrevista tienes unos minutos para parecer creíble, alerta y preparado. El color es una de las señales más rápidas que puedes controlar. En esta guía te muestro cómo usarlo.
 
 **Lo que aprenderás:**
 
@@ -41,7 +41,7 @@ Por eso el consejo estándar de «lleva azul marino, gris o negro» está incomp
 
 ## Repaso rápido de estaciones de color
 
-El análisis de color personal clasifica la coloración en 12 estaciones, según tres rasgos:
+La colorimetría personal clasifica la coloración en 12 estaciones, según tres rasgos:
 
 - **Temperatura:** cálida (subtono dorado) o fría (subtono rosado o azulado)
 - **Profundidad:** clara u oscura
@@ -54,7 +54,7 @@ Esos rasgos se agrupan en cuatro familias:
 - **Otoño:** cálida, oscura y suave
 - **Invierno:** fría, oscura y nítida
 
-Si aún no tienes clara tu estación, empieza por nuestra guía sobre [cómo encontrar tu estación de color](/es/blog/what-color-season-am-i). El resto de este artículo asume que tienes al menos una idea aproximada.
+Si aún no tienes clara tu estación, empieza por nuestra guía sobre [cómo encontrar tu estación de color](/blog/what-color-season-am-i). El resto de este artículo asume que tienes al menos una idea aproximada.
 
 ---
 
@@ -76,18 +76,18 @@ Aquí está la tabla completa. Para cada estación he indicado un neutro base, u
 
 | Estación | Neutro base | Color junto al rostro | Acento | Evitar cerca del rostro |
 | --- | --- | --- | --- | --- |
-| **Light Spring** | Beige camel suave, gris claro cálido | Melocotón, aguamarina claro | Oro suave | Negro puro |
-| **True Spring** | Bronce dorado, azul marino cálido | Coral, turquesa | Oro amarillo | Gris cenizo |
-| **Bright Spring** | Azul marino nítido, carbón cálido | Blanco cálido, verde azulado brillante | Oro pulido | Topo apagado |
-| **Light Summer** | Gris azulado suave, pizarra clara | Azul polvo, rosa suave | Plata u oro rosa | Negro, naranja |
-| **True Summer** | Pizarra, gris azul medio | Azul polvoriento, frambuesa | Plata | Camel dorado |
-| **Soft Summer** | Azul marino grisáceo, carbón suave | Malva, verde salvia-azulado | Plata cepillada | Negro y blanco de alto contraste |
-| **Soft Autumn** | Topo cálido, oliva suave | Crema, verde azulado apagado | Oro envejecido | Negro puro |
-| **True Autumn** | Marrón chocolate, oliva | Marfil, verde azulado profundo | Oro cálido | Gris frío, rosa helado |
-| **Deep Autumn** | Espresso, verde bosque oscuro | Crema, verde azulado profundo | Oro intenso | Pasteles |
-| **Deep Winter** | Negro, azul marino profundo | Blanco nítido, esmeralda | Plata u oro blanco | Beige apagado |
-| **True Winter** | Azul marino, carbón | Blanco puro, azul rey | Plata | Naranja, bronce dorado |
-| **Bright Winter** | Negro, azul marino profundo | Blanco óptico, verde azulado brillante | Plata | Tonos tierra apagados |
+| **Primavera clara** | Beige camel suave, gris claro cálido | Melocotón, aguamarina claro | Oro suave | Negro puro |
+| **Primavera verdadera** | Bronce dorado, azul marino cálido | Coral, turquesa | Oro amarillo | Gris cenizo |
+| **Primavera brillante** | Azul marino nítido, carbón cálido | Blanco cálido, verde azulado brillante | Oro pulido | Topo apagado |
+| **Verano claro** | Gris azulado suave, pizarra clara | Azul polvo, rosa suave | Plata u oro rosa | Negro, naranja |
+| **Verano verdadero** | Pizarra, gris azul medio | Azul empolvado, frambuesa | Plata | Camel dorado |
+| **Verano suave** | Azul marino grisáceo, carbón suave | Malva, verde salvia-azulado | Plata cepillada | Negro y blanco de alto contraste |
+| **Otoño suave** | Topo cálido, oliva suave | Crema, verde azulado apagado | Oro envejecido | Negro puro |
+| **Otoño verdadero** | Marrón chocolate, oliva | Marfil, verde azulado profundo | Oro cálido | Gris frío, rosa helado |
+| **Otoño profundo** | Espresso, verde bosque oscuro | Crema, verde azulado profundo | Oro intenso | Pasteles |
+| **Invierno profundo** | Negro, azul marino profundo | Blanco nítido, esmeralda | Plata u oro blanco | Beige apagado |
+| **Invierno verdadero** | Azul marino, carbón | Blanco puro, azul rey | Plata | Naranja, bronce dorado |
+| **Invierno brillante** | Negro, azul marino profundo | Blanco óptico, verde azulado brillante | Plata | Tonos tierra apagados |
 
 Vamos a ver cómo se traduce esto en la práctica, familia por familia.
 
@@ -97,7 +97,7 @@ La coloración Primavera luce mejor en tonos nítidos y cálidos. La trampa clá
 
 ### Verano: serena, fría y creíble
 
-La coloración Verano es delicada, así que pierde frente al contraste agresivo. Una chaqueta de traje pizarra o gris azulado suave con una prenda superior azul polvoriento o rosa suave transmite compostura y confianza. Evita el naranja brillante y el camel dorado; aplastan la suavidad de un Verano y pueden hacer que la piel se vea rosada o irregular.
+La coloración Verano es delicada, así que pierde frente al contraste agresivo. Una chaqueta de traje pizarra o gris azulado suave con una prenda superior azul empolvado o rosa suave transmite compostura y confianza. Evita el naranja brillante y el camel dorado; aplastan la suavidad de un Verano y pueden hacer que la piel se vea rosada o irregular.
 
 ### Otoño: cálida, rica y arraigada
 
@@ -113,9 +113,9 @@ La coloración Invierno es de alto contraste, lo que la convierte en el hogar na
 
 Algunos colores tienen una reputación profesional que no toda tez se ha ganado. Cuidado con estos:
 
-- **Negro cerca de un rostro suave o cálido.** El negro es fuerte y puede «tragarse» Light Spring, Light Summer y las estaciones Soft. Si te encanta el negro, llévalo en pantalón o falda, lejos del rostro.
-- **Camisas blanco puro.** El blanco puro favorece a Invierno y a estaciones Bright. En coloración cálida o suave puede verse duro; crema, marfil o blanco suave es más amable y a menudo se ve más caro.
-- **Beige y tonos «nude».** Son los colores que más probablemente se funden con tu piel y te hacen ver apagada. Asegúrate de que el beige tenga el subtono y la profundidad correctos.
+- **Negro cerca de un rostro suave o cálido.** El negro es fuerte y puede «tragarse» a quien lleva Primavera clara (Light Spring), Verano claro (Light Summer) o estaciones suaves. Si te encanta el negro, llévalo en pantalón o falda, lejos del rostro.
+- **Camisas blanco puro.** El blanco puro favorece a Invierno y a las estaciones brillantes. En coloración cálida o suave puede verse duro; crema, marfil o blanco suave es más amable y a menudo se ve más caro.
+- **Beige y tonos «nude».** Son los colores que más probablemente se fundan con tu piel y te hacen ver apagado. Asegúrate de que el beige tenga el subtono y la profundidad correctos.
 - **Gris con la temperatura equivocada.** Un gris cálido en un rostro frío, o un gris frío en uno cálido, puede dejar la piel opaca. Ajusta el gris a tu temperatura.
 - **Azul marino «seguro» con la profundidad equivocada.** El azul marino profundo puede aplastar una tez clara, y un azul marino grisáceo suave puede verse desvaído en una de alto contraste.
 
@@ -131,9 +131,9 @@ Ninguno está prohibido. Solo necesitan la ubicación correcta, el tono adecuado
 
 **Sectores creativos.** Tienes más margen. Usa tu color de acento con confianza, o pon un tono más intenso de tu paleta en la posición junto al rostro.
 
-**Maquillaje y cabello.** Mantén el maquillaje también en los tonos de tu estación. Un labial que choca con tu atuendo atrae más atención que la propia ropa. Si quieres más orientación aquí, nuestra [guía de maquillaje por ocasión](/es/blog/occasion-makeup-guide-by-event) recorre estilos para eventos desde entrevistas hasta citas.
+**Maquillaje y cabello.** Mantén el maquillaje también en los tonos de tu estación. Un labial que choca con tu atuendo atrae más atención que la propia ropa. Si quieres más orientación aquí, nuestra [guía de maquillaje por ocasión](/blog/occasion-makeup-guide-by-event) recorre estilos para eventos desde entrevistas hasta citas.
 
-**Prueba antes del día.** Pruébate el atuendo a luz natural unos días antes y hazte una foto. Si tu rostro se ve luminoso y descansado, listo. Si te ves cansada, cambia la pieza más cercana a la cara.
+**Prueba antes del día.** Pruébate el atuendo a luz natural unos días antes y hazte una foto. Si tu rostro se ve luminoso y descansado, listo. Si te ves agotado, cambia la pieza más cercana a la cara.
 
 ---
 
@@ -147,7 +147,7 @@ No sustituye probarse la ropa, pero reduce el campo para no adivinar en el proba
 
 ## Conclusiones clave
 
-- **El color forma parte de tu primera impresión.** Afecta a lo despierta, saludable y preparada que pareces.
+- **El color forma parte de tu primera impresión.** Afecta a lo despierto, saludable y preparado que pareces.
 - **Usa la fórmula 60-30-10.** Una base neutra favorecedora, un color junto al rostro que ilumine tu piel y un acento pequeño.
 - **La pieza junto a tu rostro es la que más importa.** Si la prenda superior falla, una chaqueta de traje perfecta no lo salvará.
 - **Los colores «seguros» no son seguros para todo el mundo.** Azul marino, negro, blanco, gris y beige vienen en tonos que favorecen o pelean con tu coloración.
@@ -159,8 +159,8 @@ No puedes controlar cada parte de una entrevista, pero sí cómo te ves al entra
 
 ## Artículos relacionados
 
-- [Los Mejores Colores de Outfit para Invitadas a Bodas Según tu Estación de Color](/es/blog/wedding-guest-outfit-colors) — Otra ocasión, vestida según tu estación de color
-- [Cómo Crear un Armario Cápsula Según tu Estación de Color (Paso a Paso)](/es/blog/capsule-wardrobe-color-season) — Monta un guardarropa de trabajo que siempre te favorezca
-- [Guía de maquillaje por ocasión: el look adecuado para cada evento](/es/blog/occasion-makeup-guide-by-event) — Maquillaje acorde a la ocasión
-- [La Psicología del Color: Por Qué Vestir Tus Mejores Colores Aumenta la Confianza](/es/blog/psychology-of-color-confidence) — El lado de la confianza del color
-- [Análisis de color: Guía completa](/es/color-analysis) — Todo lo que necesitas saber para encontrar tus mejores colores
+- [Los mejores colores de outfit para invitadas a bodas según tu estación de color](/blog/wedding-guest-outfit-colors) – Otra ocasión, vestida según tu estación de color
+- [Cómo crear un armario cápsula según tu estación de color (paso a paso)](/blog/capsule-wardrobe-color-season) – Monta un guardarropa de trabajo que siempre te favorezca
+- [Guía de maquillaje por ocasión: el look adecuado para cada evento](/blog/occasion-makeup-guide-by-event) – Maquillaje acorde a la ocasión
+- [La psicología del color: por qué vestir tus mejores colores aumenta la confianza](/blog/psychology-of-color-confidence) – El lado de la confianza del color
+- [Colorimetría de 12 estaciones: la guía completa](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores

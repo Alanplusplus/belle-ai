@@ -6,11 +6,11 @@ tags: ["iş görüşmesi kıyafeti", "renk mevsimi", "renk analizi", "kariyer st
 image: "/images/blog/job-interview-outfit-colors-color-season.webp"
 ---
 
-## «Güvenli» mülakat kıyafeti ters teptiğinde
+## «Güvenli» Mülakat Kıyafeti Ters Teptiğinde
 
-Muhtemelen standart tavsiyeyi uyguladınız: lacivert blazer, beyaz gömlek — profesyonel ve düzenli. Arama öncesi aynada doğru görünür; video ekran görüntüsünde cilt soluk, göz altları öne çıkar, yüzün yanındaki beyaz her şeyi soldurur. Kıyafet yetersizliği değil; renklerinizle kavga eden «doğru» renkler.
+Muhtemelen standart tavsiyeyi izlediniz: lacivert blazer, beyaz gömlek, cilalı ve profesyonel. Görüşme öncesi aynada doğru hissettirir. Sonra videodan bir kare farklı bir hikâye anlatır, cilt soluk görünür, göz altı gölgeleri öne çıkar, yüzünüzün yanındaki sert beyaz geri kalanı mat gösterir. Yetersiz giyinmediniz; renklendirmenizle *kavga eden*, sözde «doğru» renkleri takıyordunuz.
 
-Lacivert herkes için yanlış değildir ama *soğuk, koyu, yüksek kontrastlı* lacivert her renk mevsimine yüz yakınında uygun değildir. Aynı takım birini keskin, birini yorgun gösterebilir.
+Lacivert herkes için yanlış değildir; ama *soğuk, koyu, yüksek kontrastlı* bir lacivert her alt tona yüz yakınında uygun değildir. Kişisel renk mevsiminizi hesaba kattığınızda keskin duran aynı takım elbise, başka bir adayda yorgun gösterebilir.
 
 Bir görüşmede güvenilir, uyanık ve hazır görünmek için birkaç dakikanız vardır. Renk, kontrol edebileceğiniz en hızlı sinyallerden biridir. Bu rehberde onu nasıl kullanacağınızı anlatacağım.
 
@@ -30,7 +30,7 @@ Görüşmeciler izlenimlerini hızla oluşturur ve kıyafet o ilk okumanın par�
 
 Renk bir katman daha ekler. Temel [renk psikolojisi](https://en.wikipedia.org/wiki/Color_psychology) mavileri güvenle, koyu yeşilleri istikrarla, bordo tonlarını özgüvenle ilişkilendirir. Bu bağlantılar gevşektir ve kültüre göre değişir; kural değil, hafif bir yönlendirme olarak düşünmek yeterli. Daha ölçülebilir olan başka bir şeydir: **rengin yüzünüzü nasıl etkilediği.**
 
-Görüşmeciler ceketinize bakmaz; yüzünüze bakar ve yanındaki renk ya teninizi destekler ya da onunla yarışır. Renklendirmenize uyan bir ton cildi eşit, gözleri parlak gösterir; bu da sağlıklı, uyanık ve enerjik okunur. Renklendirmenizle çatışan bir ton tam tersini yapar — kağıt üzerinde ne kadar profesyonel olursa olsun.
+Görüşmeciler ceketinize bakmaz; yüzünüze bakar ve yanındaki renk ya teninizi destekler ya da onunla yarışır. Renklendirmenize uyan bir ton cildi eşit, gözleri parlak gösterir; bu da sağlıklı, uyanık ve enerjik okunur. Renklendirmenizle çatışan bir ton tam tersini yapar, kağıt üzerinde ne kadar profesyonel olursa olsun.
 
 Bu yüzden «lacivert, gri veya siyah giyin» standart tavsiyesi eksiktir. Bunlar *kategorilerdir*. Her birinin içinde onlarca alt ton ve derinlik vardır ve yalnızca bir kısmı size aittir.
 
@@ -51,7 +51,7 @@ Bu özellikler dört ailede toplanır:
 - **Sonbahar:** sıcak, derin ve yumuşak
 - **Kış:** soğuk, derin ve net
 
-Mevsiminizden henüz emin değilseniz [renk mevsiminizi nasıl bulacağınız](/tr/blog/what-color-season-am-i) rehberimizle başlayın. Bu yazının geri kalanı en azından kabaca bir fikriniz olduğunu varsayar.
+Mevsiminizden henüz emin değilseniz [renk mevsiminizi nasıl bulacağınız](/blog/what-color-season-am-i) rehberimizle başlayın. Bu yazının geri kalanı en azından kabaca bir fikriniz olduğunu varsayar.
 
 ---
 
@@ -128,7 +128,7 @@ Bunların hiçbiri yasak değildir. Doğru yerleşim, doğru ton veya yüzünüz
 
 **Yaratıcı sektörler.** Daha fazla alanınız vardır. Aksan renginizi güvenle kullanın veya paletinizden daha güçlü bir tonu yüz konumuna koyun.
 
-**Makyaj ve saç.** Makyajı da mevsiminizin tonlarında tutun. Kıyafetle çatışan bir ruj, kıyafetten daha fazla dikkat çeker. Burada daha fazla rehber istiyorsanız [etkinliğe göre makyaj rehberimiz](/tr/blog/occasion-makeup-guide-by-event) görüşmelerden randevu gecelerine kadar görünümleri anlatır.
+**Makyaj ve saç.** Makyajı da mevsiminizin tonlarında tutun. Kıyafetle çatışan bir ruj, kıyafetten daha fazla dikkat çeker. Burada daha fazla rehber istiyorsanız [etkinliğe göre makyaj rehberimiz](/blog/occasion-makeup-guide-by-event) görüşmelerden randevu gecelerine kadar görünümleri anlatır.
 
 **Gününden önce test edin.** Kıyafeti birkaç gün önce doğal ışıkta deneyin ve fotoğraf çekin. Yüzünüz parlak ve dinlenmiş görünüyorsa hazırsınız. Yorgun görünüyorsanız yüzünüze en yakın parçayı değiştirin.
 
@@ -136,7 +136,7 @@ Bunların hiçbiri yasak değildir. Doğru yerleşim, doğru ton veya yüzünüz
 
 ## Modern Yaklaşım: Satın Almadan Önce Renkleri Test Edin
 
-Mevsiminizi bulmak eskiden profesyonel bir kumaş deneme seansı demekti. Bugün yapay zeka bir fotoğrafı analiz edip hangi tonların alt tonunuzu yakıştırdığını, hangilerinin sizi soldurduğunu söyleyebilir — çoğu zaman bir dakikadan kısa sürede temel, yüz ve aksan renk listesiyle. [aicoloranalysis.io](/outfit-color-analysis) gibi ücretsiz araçlar yeni bir takım ceketi için para harcamadan önce hangi kıyafet renklerinin teninizi aydınlattığını gösterebilir.
+Mevsiminizi bulmak eskiden profesyonel bir draping seansı demekti. Bugün Yapay Zeka bir fotoğrafı analiz edip hangi tonların alt tonunuzu yakıştırdığını, hangilerinin sizi soldurduğunu söyleyebilir, çoğu zaman bir dakikadan kısa sürede temel, yüz ve aksan renkleriyle. [aicoloranalysis.io](/outfit-color-analysis) gibi ücretsiz araçlar yeni bir takım ceketi almadan önce hangi kıyafet renklerinin teninizi aydınlattığını gösterebilir.
 
 Giysiyi denemenin yerini tutmaz ama alanı daraltır; deneme kabininde tahmin yürütmezsiniz.
 
@@ -156,8 +156,8 @@ Bir görüşmenin her parçasını kontrol edemezsiniz ama içeri girerken nası
 
 ## İlgili Yazılar
 
-- [Her Renk Mevsimi İçin En İyi Düğün Konuğu Kıyafet Renkleri](/tr/blog/wedding-guest-outfit-colors) — Başka bir özel gün, renk mevsimine göre giyinmek
-- [Renk Mevsimize Göre Kapsül Gardırop Nasıl Oluşturulur (Adım Adım Rehber)](/tr/blog/capsule-wardrobe-color-season) — Her zaman yakıştıran bir iş gardırobu oluşturun
-- [Etkinliğe Göre Makyaj Rehberi: Her Etkinlik İçin Doğru Görünüm](/tr/blog/occasion-makeup-guide-by-event) — Etkinliğe uygun makyaj
-- [Renk Psikolojisi: En İyi Renklerinizi Giymek Neden Özgüveni Artırır](/tr/blog/psychology-of-color-confidence) — Rengin özgüven tarafı
-- [Renk Analizi: Eksiksiz Rehber](/tr/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Her Renk Mevsimi İçin En İyi Düğün Konuğu Kıyafet Renkleri](/blog/wedding-guest-outfit-colors) – Başka bir özel gün, renk mevsimine göre giyinmek
+- [Renk Mevsimize Göre Kapsül Gardırop Nasıl Oluşturulur (Adım Adım Rehber)](/blog/capsule-wardrobe-color-season) – Her zaman yakıştıran bir iş gardırobu oluşturun
+- [Etkinliğe Göre Makyaj Rehberi: Her Etkinlik İçin Doğru Görünüm](/blog/occasion-makeup-guide-by-event) – Etkinliğe uygun makyaj
+- [Renk Psikolojisi: En İyi Renklerinizi Giymek Neden Özgüveni Artırır](/blog/psychology-of-color-confidence) – Rengin özgüven tarafı
+- [Renk Analizi Rehberi: Mevsiminizi ve Renklerinizi Bulun](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey

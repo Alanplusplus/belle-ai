@@ -136,9 +136,9 @@ La moda ruota i colori in continuazione e non ogni tendenza è nella tua palette
 
 Una tipizzazione corretta conta: anche una palette simile ma sbagliata ti fa sembrare leggermente «off».
 
-### Inverno profondo vs Inverno freddo (True Winter)
+### Inverno profondo vs Inverno freddo
 
-- **Inverno freddo** è più freddo e ghiacciato. I colori migliori sono limpidi e ad altissimo contrasto (effetto Biancaneve — capelli neri, pelle chiara, labbra rosse).
+- **Inverno freddo (True Winter)** è più freddo e ghiacciato. I colori migliori sono limpidi e ad altissimo contrasto (effetto Biancaneve — capelli neri, pelle chiara, labbra rosse).
 - **Inverno profondo** è più scuro e ricco. Reggi più profondità e un filo di calore rispetto all’Inverno freddo, ma meno brillantezza.
 - **Il test:** Se i pastelli ghiaccio ti stanno benissimo → probabilmente Inverno freddo. Se ti spengono ma i jewel tone profondi ti illuminano → Inverno profondo.
 

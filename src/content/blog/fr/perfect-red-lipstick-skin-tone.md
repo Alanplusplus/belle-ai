@@ -1,8 +1,8 @@
 ---
-title: "Comment trouver le rouge à lèvres parfait pour votre teint (Guide 2026)"
+title: "Comment trouver le rouge à lèvres parfait pour votre teint (guide 2026)"
 description: "Quel rouge à lèvres pour vous ? Associez les rouges à votre sous-ton chaud, froid ou neutre, avec idées par type de peau."
 date: "2026-07-29"
-tags: ["rouge à lèvres", "sous-ton de peau", "conseils maquillage", "analyse des couleurs", "beauté"]
+tags: ["rouge à lèvres", "sous-ton de peau", "conseils maquillage", "colorimétrie", "beauté"]
 image: "/images/blog/perfect-red-lipstick-skin-tone.webp"
 ---
 
@@ -20,11 +20,11 @@ Ce guide décrypte la science, vous propose des recommandations de teintes préc
 
 La plupart des conseils sur le rouge à lèvres commencent par « peau claire = ceci, peau foncée = cela ». Ce cadre est incomplet au mieux, et trompeur au pire.
 
-Deux personnes avec la même profondeur de peau — disons, moyenne — peuvent avoir un rendu totalement différent avec le même rouge à lèvres. L'une rayonne. L'autre a l'air « bizarre ». La différence, c'est le sous-ton : la teinte chaude, froide ou neutre qui se cache sous la surface de votre peau.
+Deux personnes avec la même profondeur de peau, disons moyenne, peuvent avoir un rendu totalement différent avec le même rouge à lèvres. L'une rayonne. L'autre a l'air « bizarre ». La différence, c'est le sous-ton : la teinte chaude, froide ou neutre qui se cache sous la surface de votre peau.
 
 Les **sous-tons chauds** ont une base dorée, jaune ou pêche. Ils s'harmonisent avec les rouges qui tirent vers l'orange ou la tomate. Les **sous-tons froids** penchent vers le rose, le rouge ou le bleu sous la surface. Ils s'accordent avec les rouges aux sous-tons bleu ou framboise. Les **sous-tons neutres** se situent entre les deux et peuvent porter un plus large éventail, mais restent les plus flatteurs dans les rouges purs ou équilibrés.
 
-Pensez-y comme à la théorie des couleurs en peinture. Quand le sous-ton de votre rouge à lèvres complète celui de votre peau, le résultat est harmonieux. Quand ils entrent en conflit, quelque chose paraît « bizarre » — même si vous ne savez pas l'expliquer.
+Pensez-y comme à la théorie des couleurs en peinture. Quand le sous-ton de votre rouge à lèvres complète celui de votre peau, le résultat est harmonieux. Quand ils entrent en conflit, quelque chose paraît « bizarre », même si vous ne savez pas l'expliquer.
 
 ---
 
@@ -41,7 +41,7 @@ Tenez un bijou doré et un bijou argenté près de votre visage, l'un après l'a
 **Le test du papier blanc :**
 Tenez une feuille de papier blanc éclatant près de votre visage. Si votre peau paraît jaunâtre en comparaison, vous êtes chaude. Si elle paraît rosée, vous êtes froide. Si elle paraît grisâtre ou que vous ne pouvez pas trancher, vous êtes probablement neutre ou olivâtre.
 
-Aucun test isolé n'est définitif. Utilisez les trois ensemble pour un résultat plus précis. Et si vous voulez un second avis, les [outils d'analyse des couleurs par IA](/) peuvent suggérer votre sous-ton à partir d'un selfie en quelques secondes — un point de départ utile, bien que la lumière puisse encore faire varier le résultat.
+Aucun test isolé n'est définitif. Utilisez les trois ensemble pour un résultat plus précis. Et si vous voulez un second avis, les [outils de colorimétrie par IA](/) peuvent suggérer votre sous-ton à partir d'un selfie en quelques secondes : un point de départ utile, bien que la lumière puisse encore faire varier le résultat.
 
 ---
 
@@ -54,11 +54,11 @@ Voici la partie que vous attendiez. Voici un décryptage des rouges qui convienn
 Si vous avez des sous-tons chauds, vos meilleurs rouges contiennent des pigments orange ou jaune qui font écho à la chaleur naturelle de votre peau. Ces rouges rendent votre teint radieux plutôt que terne.
 
 **Vos meilleures teintes de rouge :**
-- **Rouge tomate** — le rouge chaud classique, vibrant sans être fluo
-- **Rouge brique** — terreux et sophistiqué, idéal au quotidien
-- **Rouge corail** — plus clair et plus ludique, parfait pour le printemps/été
-- **Rouge coquelicot** — éclatant et chaud, idéal pour marquer les esprits
-- **Rouge rouille** — atténué et chaud, flatteur pour les peaux chaudes plus foncées
+- **Rouge tomate :** le rouge chaud classique, vibrant sans être fluo
+- **Rouge brique :** terreux et sophistiqué, idéal au quotidien
+- **Rouge corail :** plus clair et plus ludique, parfait pour le printemps/été
+- **Rouge coquelicot :** éclatant et chaud, idéal pour marquer les esprits
+- **Rouge rouille :** atténué et chaud, flatteur pour les peaux chaudes plus foncées
 
 **Ce qu'il faut éviter :** Les rouges à base bleue et les teintes framboise froides. Ils entreront en conflit avec votre sous-ton doré et peuvent donner un aspect grisâtre à votre peau.
 
@@ -69,11 +69,11 @@ Si vous avez des sous-tons chauds, vos meilleurs rouges contiennent des pigments
 Les sous-tons froids s'épanouissent avec les rouges qui intègrent des pigments bleu, rose ou violet. Ces teintes complètent la base rose-bleue de votre peau et créent un contraste saisissant.
 
 **Vos meilleures teintes de rouge :**
-- **Rouge à base bleue** — le « rouge Hollywood » par excellence, audacieux et intemporel
-- **Rouge cerise** — profond avec une nuance violette froide, universellement flatteur pour les peaux froides
-- **Canneberge** — riche et sophistiqué, excellent pour l'automne/hiver
-- **Rouge vin** — profond et élégant, magnifique sur les peaux froides plus foncées
-- **Rouge framboise** — éclatant avec un sous-ton rose, jeune et énergique
+- **Rouge à base bleue :** le « rouge Hollywood » par excellence, audacieux et intemporel
+- **Rouge cerise :** profond avec une nuance violette froide, universellement flatteur pour les peaux froides
+- **Canneberge :** riche et sophistiqué, excellent pour l'automne/hiver
+- **Rouge vin :** profond et élégant, magnifique sur les peaux froides plus foncées
+- **Rouge framboise :** éclatant avec un sous-ton rose, jeune et énergique
 
 **Ce qu'il faut éviter :** Les rouges orange et les corails chauds. Ils donneront un aspect terne ou inégal à votre teint froid.
 
@@ -81,14 +81,14 @@ Les sous-tons froids s'épanouissent avec les rouges qui intègrent des pigments
 
 ### Sous-tons neutres : rouges purs et teintes équilibrées
 
-Les sous-tons neutres ont le plus large choix. Votre peau mélange chaleur et fraîcheur, vous pouvez donc pencher dans les deux directions. Mais les rouges les plus harmonieux sont ceux qui se situent au centre — ni trop orange, ni trop bleu.
+Les sous-tons neutres ont le plus large choix. Votre peau mélange chaleur et fraîcheur, vous pouvez donc pencher dans les deux directions. Mais les rouges les plus harmonieux sont ceux qui se situent au centre, ni trop orange ni trop bleu.
 
 **Vos meilleures teintes de rouge :**
-- **Rouge pur** — rouge sans forte nuance chaude ou froide, le choix le plus sûr
-- **Rouge classique** — la teinte que la plupart imaginent en pensant au « rouge à lèvres »
-- **Écarlate** — légèrement chaud mais toujours équilibré, vibrant et universellement flatteur
-- **Rouge rose** — plus doux avec une pointe de rose, élégant pour le jour
-- **Bordeaux** — profond et équilibré, un rouge foncé sophistiqué qui convient aux neutres
+- **Rouge pur :** rouge sans forte nuance chaude ou froide, le choix le plus sûr
+- **Rouge classique :** la teinte que la plupart imaginent en pensant au « rouge à lèvres »
+- **Écarlate :** légèrement chaud mais toujours équilibré, vibrant et universellement flatteur
+- **Rouge rose :** plus doux avec une pointe de rose, élégant pour le jour
+- **Bordeaux :** profond et équilibré, un rouge foncé sophistiqué qui convient aux neutres
 
 **Astuce teinte :** Testez le rouge à lèvres sur le dos de la main. S'il ressemble à « juste du rouge » sans nuance orange ou rose évidente, c'est probablement un rouge pur qui vous conviendra.
 
@@ -102,7 +102,7 @@ Le sous-ton détermine le *type* de rouge. La profondeur de peau détermine l'*i
 
 **Peau moyenne :** Vous avez le plus large éventail. Les rouges vifs et atténués conviennent tous les deux. C'est là que le rouge tomate brille vraiment sur les peaux chaudes moyennes, et que le rouge bleu classique est magnifique sur les peaux froides moyennes.
 
-**Peau foncée :** Les rouges riches et saturés sont votre superpouvoir. N'hésitez pas devant les pigments intenses — les rouges plus clairs peuvent paraître ternes sur une peau plus foncée. Brique et rouille pour les peaux chaudes foncées, vin et bordeaux sang pour les peaux froides foncées.
+**Peau foncée :** Les rouges riches et saturés sont votre superpouvoir. N'hésitez pas devant les pigments intenses : les rouges plus clairs peuvent paraître ternes sur une peau plus foncée. Brique et rouille pour les peaux chaudes foncées, vin et bordeaux sang pour les peaux froides foncées.
 
 **Astuce universelle :** Quelle que soit votre profondeur de peau, un rouge qui correspond à votre sous-ton paraîtra toujours plus « juste » qu'un rouge choisi uniquement selon la profondeur.
 
@@ -130,7 +130,7 @@ Tester sur le dos de la main ne vous apprend presque rien. Le teint et la textur
 
 Essayez plutôt ceci : appliquez le rouge à lèvres sur l'intérieur de votre poignet, exactement là où vous avez vérifié vos veines. Cette zone se rapproche davantage du teint de votre visage et vous donne un aperçu plus fidèle.
 
-Encore mieux : appliquez-le directement sur vos lèvres (utilisez un applicateur jetable ou désinfectez le testeur). Regardez-vous à la lumière naturelle — pas sous l'éclairage chaud du magasin, qui flatte tout.
+Encore mieux : appliquez-le directement sur vos lèvres (utilisez un applicateur jetable ou désinfectez le testeur). Regardez-vous à la lumière naturelle, pas sous l'éclairage chaud du magasin, qui flatte tout.
 
 Si le rouge fait ressortir vos yeux et donne un aspect plus blanc à vos dents, c'est la bonne teinte. Si votre peau paraît terne ou vos dents jaunes, passez à autre chose.
 
@@ -140,7 +140,7 @@ Si le rouge fait ressortir vos yeux et donne un aspect plus blanc à vos dents, 
 
 Les sous-tons olivâtres méritent une mention spéciale car ils sont souvent mal identifiés. La peau olivâtre a un modificateur verdâtre-grisé par-dessus des sous-tons chauds ou froids, ce qui modifie l'apparence des rouges.
 
-**Olivâtre-chaude :** Privilégiez les rouges riches et terreux — pensez rouge terre cuite, sienne brûlée ou corail profond. Évitez tout ce qui est trop vif ou trop bleu.
+**Olivâtre-chaude :** Privilégiez les rouges riches et terreux, par exemple rouge terre cuite, sienne brûlée ou corail profond. Évitez tout ce qui est trop vif ou trop bleu.
 
 **Olivâtre-froide :** Les rouges framboise profonds et les rouges prune sont magnifiques. La profondeur équilibre le modificateur vert. Évitez les pastels et les corails clairs.
 
@@ -152,9 +152,9 @@ Les sous-tons olivâtres méritent une mention spéciale car ils sont souvent ma
 
 L'accord des couleurs exigeait autrefois une visite chez une conseillère formée ou des heures d'essais en comptoir beauté. Les outils d'IA modernes ont changé la donne.
 
-Des applications comme [Belle AI](/) peuvent observer une photo de votre visage et suggérer votre sous-ton selon les mêmes indices de couleur que ceux qu'examinent les professionnels — chaude, froide ou neutre, et une saison probable. Une fois votre saison connue, trouver le bon rouge devient presque un jeu d'enfant.
+Des applications comme [Belle AI](/) peuvent observer une photo de votre visage et suggérer votre sous-ton selon les mêmes indices de couleur que ceux qu'examinent les professionnels : chaude, froide ou neutre, et une saison probable. Une fois votre saison connue, trouver le bon rouge devient presque un jeu d'enfant.
 
-Faire analyser un selfie avec un outil d'analyse des couleurs par IA peut indiquer votre sous-ton et une saison probable avec les mêmes indices que les professionnels — utile quand les corails ratent toujours et que les rouges framboise atténués fonctionnent enfin.
+Faire analyser un selfie avec un outil de colorimétrie par IA peut indiquer votre sous-ton et une saison probable avec les mêmes indices que les professionnels, utile quand les corails ratent toujours et que les rouges framboise atténués fonctionnent enfin.
 
 ---
 
@@ -163,6 +163,12 @@ Faire analyser un selfie avec un outil d'analyse des couleurs par IA peut indiqu
 - **C'est le sous-ton, pas la profondeur de peau, qui détermine votre meilleur rouge.** Les sous-tons chauds s'accordent aux rouges orange, les sous-tons froids aux rouges bleu, les sous-tons neutres aux rouges purs.
 - **Utilisez ensemble les tests des veines, des bijoux et du papier blanc** pour identifier votre sous-ton avant de faire vos achats.
 - **La profondeur de peau ajuste l'intensité, pas la teinte.** Peau claire = saturation plus légère, peau foncée = saturation riche, peau moyenne = plus large éventail.
-- **Les sous-tons olivâtres ont besoin de rouges atténués et profonds** — pas de teintes vives ou pastel.
+- **Les sous-tons olivâtres ont besoin de rouges atténués et profonds**, pas de teintes vives ou pastel.
 - **Testez sur l'intérieur du poignet ou les lèvres, pas sur la main.** Et vérifiez toujours à la lumière naturelle.
+
+## Articles connexes
+
+- [Les meilleures couleurs de maquillage pour chaque saison : guide complet avec tableau](/blog/best-makeup-colors-color-season) – Teintes de lèvres, yeux et blush selon votre type saisonnier
+- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/blog/how-to-determine-skin-undertone) – Confirmez votre sous-ton avant de choisir un rouge
+- [Les meilleures couleurs pour les sous-tons chauds : votre guide de style complet (2026)](/blog/best-colors-for-warm-undertones) – Palette garde-robe complète pour les peaux à sous-ton chaud
 

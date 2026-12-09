@@ -1,6 +1,6 @@
 ---
-title: "Zeytuni Ten Tonu Tablosu: Açıktan Derine 9 Ton ve Kendi Tonunuzu Bulma"
-seoTitle: "Zeytuni Ten Tonu Tablosu: 9 Ton, İsim ve Hex Kodları"
+title: "Zeytin Ten Tonu Tablosu: Açıktan Derine 9 Ton ve Kendi Tonunuzu Bulma"
+seoTitle: "Zeytin Ten Tonu Tablosu: 9 Ton, İsim ve Hex Kodları"
 description: "Zeytin ten tonu tablosunda yerinizi bulun: açıktan derine 9 ton, isimler, hex kodları ve mevsim eğilimi; ayrıca gün ışığında basit bir test."
 date: "2026-11-29"
 tags: ["zeytin alt tonu", "cilt tonu tablosu", "cilt alt tonu", "cilt tonu", "kişisel renk analizi"]
@@ -13,12 +13,12 @@ faq:
   - q: "Zeytin ten sıcak mı soğuk mu?"
     a: "Varsayılan olarak ikisi de değildir. Zeytin, sıcak, soğuk veya nötr bir alt tonun üzerine binen yeşilimsi ya da gri-yeşil bir kasttır; yani sıcak zeytin, soğuk zeytin ya da nötr zeytin olabilirsiniz. Bu yüzden olağan “sıcak mı soğuk mu” testleri zeytin ciltlerde sık sık kafa karıştırıcı veya çelişkili sonuç verir."
   - q: "Hangi zeytin tonu olduğumu nasıl anlarım?"
-    a: "Yumuşak gün ışığında, makyajsız çalışın. Çene hattı ve iç kolunuzla derinliği seçin, beyaz bir kağıdın yanında gri-yeşil kastı arayın, ardından altın–gümüş karşılaştırması ve iki renkli bir drapeyle sıcak, nötr veya soğuk arasında karar verin. Başka bir gün tekrarlayın ve tekrar eden cevabı seçin."
+    a: "Yumuşak gün ışığında, makyajsız çalışın. Çene hattı ve iç kolunuzla derinliği seçin, beyaz bir kağıdın yanında gri-yeşil kastı arayın, ardından altın–gümüş karşılaştırması ve iki renkli bir draping testiyle sıcak, nötr veya soğuk arasında karar verin. Başka bir gün tekrarlayın ve tekrar eden cevabı seçin."
   - q: "Zeytin ten çok açık ya da çok derin olabilir mi?"
     a: "Evet. Zeytin her derinlikte görülür. Açık ciltte gri-yeşil kast en kolay fark edilir; derin ciltte ise belirgin bir yeşilden çok soluk, hafif küllü veya bronz bir nitelik olarak görünür. Net bir yeşil görmemek zeytin olasılığını ortadan kaldırmaz."
 ---
 
-## Zeytuni Ten Tonu Tablosu: Açıktan Derine 9 Ton
+## Zeytin Ten Tonu Tablosu: Açıktan Derine 9 Ton
 
 **Kısa cevap:** Zeytin ten tonu, sıcak, soğuk veya nötr bir alt tonun üzerinde soluk yeşilimsi ya da gri-yeşil bir kast taşıyan cilttir. Aşağıdaki tablo üç derinliği (açık, orta, derin) üç alt tonla eşleştirerek 9 referans ton sunar; isimler, hex kodları ve mevsim eğilimleri de yanındadır. Önce derinliğinizi seçin, sonra kastı gün ışığında kontrol edin.
 
@@ -131,7 +131,7 @@ Hücreniz size derinliği ve tabanı verir; bu, bir mevsim için gereken bilgini
 
 Zeytinin sönükleştirici etkisi, zeytin ciltlerin çoğunu yumuşak ve derin mevsimlere iter: Yumuşak Sonbahar, Yumuşak Yaz, Derin Sonbahar ve Derin Kış; sıcak uçta ise Sıcak Sonbahar. İlkbahar ve Parlak mevsimler nadirdir, çünkü zeytin kastının sönükleştirmeye eğilimli olduğu bir berraklığa dayanırlar.
 
-[Zeytin teni renk sezonu rehberimiz](/blog/olive-skin-color-season) dört ana mevsimi tek bir tabloda karşılaştırır ve 6 adımlı bir drape testi sunar. Hücrenizi öğrendikten sonra denemek için renk isterseniz [zeytin ten için renk analizi](/color-analysis-for/olive-skin) sayfamızda öneriler bulabilirsiniz. Her listeyi bir başlangıç noktası olarak görün ve renkleri gün ışığında yüzünüzün yanında deneyin; hiçbir tablonun yerini tutamayacağı kontrol budur.
+[Zeytin teni renk sezonu rehberimiz](/blog/olive-skin-color-season) dört ana mevsimi tek bir tabloda karşılaştırır ve 6 adımlı bir draping testi sunar. Hücrenizi öğrendikten sonra denemek için renk isterseniz [zeytin ten için renk analizi](/color-analysis-for/olive-skin) sayfamızda öneriler bulabilirsiniz. Her listeyi bir başlangıç noktası olarak görün ve renkleri gün ışığında yüzünüzün yanında deneyin; hiçbir tablonun yerini tutamayacağı kontrol budur.
 
 ---
 
@@ -141,7 +141,7 @@ Hücrenizi öğrendiğinizde üç şey kolaylaşır.
 
 - **Fondöten:** Derinliğiniz ton aralığını daraltır, tabanınız ise bu aralıkta hangi ailenin deneneceğine karar verir. Gün ışığında çene hattında deneyin ve birkaç dakika sonra yeniden bakın; bazı formüller oturdukça değişir. [Zeytin ten fondöten rehberimiz](/blog/olive-skin-foundation-guide) eşleştirmeyi adım adım anlatır.
 - **Giyim ve aksesuar:** Soluk, topraksı renkler zeytin teni genellikle daha temiz gösterir; yüksek doygunluklu parlak renkler ve buz gibi pastel tonlar ise cildi gri veya solgun gösterebilir. Satın almadan önce iki üç rengi yüzünüzün yanında deneyin.
-- **İkinci bir görüş:** Yumuşak gün ışığında makyajsız bir selfie çekin ve [yapay zekâ renk analizi](/) ile değerlendirin. Bu, fotoğrafınıza dair görsel bir değerlendirmedir, ölçüm değildir; ışık ve kamera ayarları sonucu değiştirebilir, bu yüzden drape veya beyaz kağıt testiyle doğrulayın. Yaklaşık bir dakikada [tek selfie ile ücretsiz deneyebilirsiniz](/try).
+- **İkinci bir görüş:** Yumuşak gün ışığında makyajsız bir selfie çekin ve [yapay zeka renk analizi](/) ile değerlendirin. Bu, fotoğrafınıza dair görsel bir değerlendirmedir, ölçüm değildir; ışık ve kamera ayarları sonucu değiştirebilir, bu yüzden kumaş draping veya beyaz kağıt testiyle doğrulayın. Yaklaşık bir dakikada [tek selfie ile ücretsiz deneyebilirsiniz](/try).
 
 ---
 
@@ -159,9 +159,9 @@ Derinliğinizi ve tabanınızı adlandırabildiğinizde fondöten ve renk seçme
 
 ## İlgili Makaleler
 
-- [Renk Analizi: Mevsiminizi Bulun](/color-analysis) — 12 mevsimin nasıl çalıştığı ve kendi mevsiminizi nasıl bulacağınız
-- [Zeytin Ten İçin Renk Analizi](/color-analysis-for/olive-skin) — Zeytin alt tonlara uygun mevsimler ve renk önerileri
-- [Zeytin Alt Tonu: En Yanlış Anlaşılan Cilt Tonu Açıklanıyor](/blog/olive-undertone-guide) — Zeytin teni tanımanın ve stillendirmenin eksiksiz rehberi
-- [Zeytin teni renk sezonu: hangi sezonsunuz?](/blog/olive-skin-color-season) — Zeytin tenin en sık hangi mevsimlere ait olduğu
-- [Zeytin vs nötr alt ton: farkı nasıl anlarsınız](/blog/olive-vs-neutral-undertone) — İkisi arasındaki farkı nasıl görürsünüz
-- [Asya Cilt Tonu Tablosu: Tonlar, İsimler ve Kendinizi Nasıl Bulursunuz?](/blog/asian-skin-tone-chart) — Asya cilt tonları için derinlik ve alt tona göre bir tablo
+- [Renk Analizi: Mevsiminizi Bulun](/color-analysis) – 12 mevsimin nasıl çalıştığı ve kendi mevsiminizi nasıl bulacağınız
+- [Zeytin Ten İçin Renk Analizi](/color-analysis-for/olive-skin) – Zeytin alt tonlara uygun mevsimler ve renk önerileri
+- [Zeytin Alt Tonu: En Yanlış Anlaşılan Cilt Tonu Açıklanıyor](/blog/olive-undertone-guide) – Zeytin teni tanımanın ve stillendirmenin eksiksiz rehberi
+- [Zeytin teni renk sezonu: hangi sezonsunuz?](/blog/olive-skin-color-season) – Zeytin tenin en sık hangi mevsimlere ait olduğu
+- [Zeytin vs nötr alt ton: farkı nasıl anlarsınız](/blog/olive-vs-neutral-undertone) – İkisi arasındaki farkı nasıl görürsünüz
+- [Asya Cilt Tonu Tablosu: Tonlar, İsimler ve Kendinizi Nasıl Bulursunuz?](/blog/asian-skin-tone-chart) – Asya cilt tonları için derinlik ve alt tona göre bir tablo

@@ -1,16 +1,16 @@
 ---
-title: "8 Stil-Persönlichkeitstypen: Welcher sind Sie?"
-description: "8 Stil-Persönlichkeitstypen vom Romantischen bis Dramatischen: Welcher zu Ihren Gesichtszügen passt und wie Sie danach kleiden."
+title: "8 Stil-Persönlichkeitstypen: Welcher bist du?"
+description: "Acht Stil-Persönlichkeitstypen vom Romantischen bis zum Dramatischen: Welcher zu deinen Gesichtszügen passt und wie du danach kleidest."
 date: "2026-07-29"
 tags: ["Stil-Persönlichkeit", "Stil-DNA", "Mode", "Schönheit", "persönlicher Stil"]
 image: "/images/blog/style-personality-types-guide.webp"
 ---
 
-## Jenseits der Farbtyp-Saison: Ihre Stil-Persönlichkeit
+## Jenseits der Farbtyp-Saison: deine Stil-Persönlichkeit
 
-Persönliche Farbanalyse sagt Ihnen, WELCHE Farben Ihnen stehen. Stil-Persönlichkeits-Analyse sagt Ihnen, WIE Sie sie tragen — die Silhouetten, Texturen, Muster und Gesamtästhetik, die zu Ihren natürlichen Gesichtszügen und Energie passen.
+Persönliche Farbanalyse verrät dir, WELCHE Farben dir stehen. Die Stil-Persönlichkeits-Analyse sagt dir, WIE du sie trägst: die Silhouetten, Texturen, Muster und Gesamtästhetik, die zu deinen natürlichen Gesichtszügen und deiner Energie passen.
 
-Denken Sie darüber nach: Zwei Menschen können dieselbe Farbtyp-Saison sein (sagen wir Soft Summer), aber völlig anders aussehen. Einer passt zu romantischen, fließenden Stoffen und soften Wellen. Der andere sieht besser in strukturierten, minimalistischen Outfits mit glattem Haar aus. Das erklärt die Stil-Persönlichkeit.
+Denk mal darüber nach: Zwei Menschen können dieselbe Farbtyp-Saison haben (sagen wir Sanfter Sommer, engl. Soft Summer) und trotzdem völlig unterschiedlich wirken. Der eine steht in romantischen, fließenden Stoffen und soften Wellen. Der andere sieht besser in strukturierten, minimalistischen Outfits mit glattem Haar aus. Genau das erklärt die Stil-Persönlichkeit.
 
 ---
 
@@ -66,33 +66,33 @@ Denken Sie darüber nach: Zwei Menschen können dieselbe Farbtyp-Saison sein (sa
 
 ---
 
-## Wie Sie Ihren Typ bestimmen
+## So bestimmst du deinen Typ
 
-Ihre Stil-Persönlichkeit wird bestimmt durch:
+Deine Stil-Persönlichkeit hängt ab von:
 
-1. **Gesichtsgeometrie** — eckig vs. rund, scharf vs. weich
-2. **Körperproportionen** — petite, elongiert, ausgewogen, kurvig
-3. **Färbungs-Kontrast** — hoher Kontrast (dunkles Haar/helle Haut) vs. niedriger Kontrast (ähnliche Tiefe überall)
-4. **Gesamt-„Energie“** — der Eindruck, den Sie geben, bevor Sie sprechen
+1. **Gesichtsgeometrie:** eckig vs. rund, scharf vs. weich
+2. **Körperproportionen:** petite, elongiert, ausgewogen, kurvig
+3. **Färbungs-Kontrast:** hoher Kontrast (dunkles Haar/helle Haut) vs. niedriger Kontrast (ähnliche Tiefe überall)
+4. **Gesamt-„Energie“:** der Eindruck, den du machst, bevor du ein Wort sagst
 
 Die meisten sind eine Mischung aus zwei Typen (primär und sekundär), die ihre einzigartige Stil-DNA schafft. Beispiel: Klassisch + Dramatisch = Power Dressing mit clean lines. Natürlich + Romantisch = Boho-feminine Mühelosigkeit.
 
 ---
 
-## Warum das für Shopping wichtig ist
+## Warum das fürs Shopping wichtig ist
 
-Ihre Stil-Persönlichkeit zu kennen, stoppt Sie davor, Dinge zu kaufen, die am Bügel oder an jemand anderem großartig aussehen — aber bei Ihnen flach wirken. Es erklärt, warum bestimmte Trends „off“ wirken, egal wie populär, und warum manche Stücke sich anfühlen wie Sie, sobald Sie sie anziehen.
+Wenn du deine Stil-Persönlichkeit kennst, kaufst du weniger Dinge, die am Bügel oder an anderen großartig aussehen, bei dir aber flach wirken. Es erklärt, warum manche Trends „off“ wirken, egal wie populär, und warum manche Stücke sich anfühlen, als wärst du darin, sobald du sie anziehst.
 
 ---
 
 ## KI-Stil-Persönlichkeits-Analyse ausprobieren
 
-Unsere KI analysiert Ihre Gesichtszüge, Färbung und Proportionen, um Ihren Stil-Persönlichkeits-Archetyp zu bestimmen. Sie erhalten ein visuelles Moodboard, Signature-Look-Vorschau und umsetzbare Stil-Keywords — designed zum Teilen in Social Media.
+Unsere KI analysiert deine Gesichtszüge, Färbung und Proportionen, um deinen Stil-Persönlichkeits-Archetyp zu bestimmen. Du bekommst ein visuelles Moodboard, eine Signature-Look-Vorschau und umsetzbare Stil-Keywords zum Teilen in Social Media.
 
-Entdecken Sie Ihre Stil-DNA in 60 Sekunden.
+Entdecke deine Stil-DNA in 60 Sekunden.
 
 ## Verwandte Artikel
 
-- [Der komplette KI-Glow-Up: Wie Sie Ihren Stil mit Technologie transformieren](/de/blog/complete-ai-glow-up-guide) — Stil-Persönlichkeit mit Farbtyp-Saison, Gesichtsform und mehr kombinieren
-- [Eine Capsule Wardrobe für Ihre Farbtyp-Saison aufbauen (Schritt für Schritt)](/de/blog/capsule-wardrobe-color-season) — Für Ihre Ästhetik mit kuratierter Palette kleiden
-- [Welcher Prominente hat Ihre Farbtyp-Saison? Finden Sie Ihren Stil-Zwilling](/de/blog/celebrity-color-season-style-twin) — Sehen Sie, wie Prominente ähnliche Stil-Persönlichkeiten ausdrücken
+- [Der komplette KI-Glow-Up: Stil mit Technologie transformieren](/blog/complete-ai-glow-up-guide) – Stil-Persönlichkeit mit Farbtyp-Saison, Gesichtsform und mehr kombinieren
+- [Capsule Wardrobe nach Farbtyp erstellen: Eine Schritt-für-Schritt-Anleitung](/blog/capsule-wardrobe-color-season) – Für deine Ästhetik mit kuratierter Palette kleiden
+- [Welcher Promi hat deine Farbsaison? Finde deinen Style-Zwilling](/blog/celebrity-color-season-style-twin) – Sieh, wie Prominente ähnliche Stil-Persönlichkeiten ausdrücken

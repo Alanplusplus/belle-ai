@@ -1,18 +1,33 @@
 ---
 title: "Renk Analizi Nedir? Eksiksiz Başlangıç Rehberi (2026)"
-description: "Renk analizi ne işe yarar, nasıl çalışır? 4 ve 12 mevsim sistemleri, alt tonunuz ve ücretsiz yapay zekâ aracıyla en iyi renklerinizi keşfedin."
+seoTitle: "Renk Analizi Nedir? Eksiksiz Rehber (2026)"
+description: "Renk analizi ne işe yarar, nasıl çalışır? 4 ve 12 mevsim sistemleri, alt tonunuz ve ücretsiz yapay zeka aracıyla en iyi renklerinizi keşfedin."
 date: "2026-07-24"
+updated: "2026-10-17"
 tags: ["renk analizi", "renk analizi nedir", "mevsimsel renk analizi", "başlangıç rehberi", "renk teorisi"]
 image: "/images/blog/what-is-color-analysis.webp"
+faq:
+  - q: "Renk analizi nedir?"
+    a: "Renk analizi size en çok yakışan renkleri belirler. Cilt, saç ve gözlerden doğal renklendirmenizin alt tonunu, derinliğini, kromasını ve kontrastını değerlendirir. Sonuç, kıyafet, makyaj, saç ve takı için uyumlu bir renk paletiyle birlikte bir mevsimdir."
+  - q: "Renk analizi ne kadar tutar?"
+    a: "Eğitimli bir analistle yüz yüze renk analizi genelde yaklaşık 200–500 $ tutar. Çevrimiçi görüntülü danışmanlıklar çoğu zaman daha ucuzdur. Ücretsiz alternatifler arasında quiz, kumaş örnekleriyle kendi kendinize test ve selfie ile yapay zeka analizi vardır."
+  - q: "Renk analizi nasıl çalışır?"
+    a: "Dört boyut değerlendirilir: alt ton (sıcak, soğuk veya nötr), derinlik (açık veya koyu), kroma (berrak veya soluk) ve cilt, saç ile gözler arasındaki kontrast. Birlikte dört mevsimden birine, İlkbahar, Yaz, Sonbahar veya Kış'a, daha incede 12 alt mevsimden birine işaret ederler."
+  - q: "Renk analizini evde yapabilir miyim?"
+    a: "Evet. Gün ışığında ve makyajsız alt tonunuzu ve kontrastınızı kontrol edebilir, yüzünüze renkli kumaşlar tutabilir, çevrimiçi quiz çözebilir veya bir selfie'yi yapay zekaya okutabilirsiniz. Evde Renk Analizi Nasıl Yapılır: DIY Rehber (Stilist Gerekmez) rehberimiz adım adım anlatıyor."
+  - q: "Renk analizi buna değer mi?"
+    a: "En iyi renklerinizi bildiğinizde daha bilinçli alışveriş yapar, kıyafetleri daha kolay birleştirir, makyaj ve saç renginde hata riskini azaltırsınız. Sonuç rehberliktir, katı kural değil: paletinizin dışındaki sevdiğiniz renkleri, örneğin yüzünüzden uzakta, yine giyebilirsiniz."
 ---
+
+**Kısaca:** Renk analizi (kişisel renk analizi veya mevsimsel renk analizi de denir), doğal renklendirmenize hangi renklerin yakıştığını bulur. Cildinizin, saçınızın ve gözlerinizin alt tonunu, derinliğini, kromasını ve kontrastını değerlendirir ve sizi dört mevsimden birine yerleştirir: İlkbahar, Yaz, Sonbahar veya Kış. Daha ince 12 mevsim sistemi her mevsimde üç alt mevsimi ayırır.
 
 ## Renk Analizi Nedir?
 
-Renk analizi, doğal renklerinize göre hangi renklerin size en çok yakıştığını belirleyen bir sistemdir. Cilt alt tonu, saç derinliği ve göz rengi olmak üzere üç temel faktörü dikkate alır. Doğal pigmentasyonunuzla uyumlu renkler giydiğinizde cildiniz daha berrak, gözleriniz daha parlak ve genel görünümünüz daha canlı olur.
+Renk analizi (İngiliz İngilizcesinde colour analysis yazılır), doğal renklerinize göre hangi renklerin size en çok yakıştığını belirleyen bir sistemdir. Cilt alt tonu, saç derinliği ve göz rengi olmak üzere üç temel faktörü dikkate alır. Doğal pigmentasyonunuzla uyumlu renkler giydiğinizde cildiniz daha berrak, gözleriniz daha parlak ve genel görünümünüz daha canlı olur.
 
 Uygulama 1920'lerde sanatçı Johannes Itten ile başladı; öğrencilerinin doğal renkleriyle eşleşen paletlere yöneldiğini fark etti. 1980'lerde Carole Jackson'ın *Color Me Beautiful* kitabıyla popülerleşti ve dünya çapında profesyonel stilistler, makyaj sanatçıları ve moda danışmanları tarafından kullanılan gelişmiş bir sisteme dönüştü.
 
-Bugün renk analizi, sosyal medya (özellikle TikTok ve Kore güzellik kültürü) ve herkese profesyonel düzeyde analiz sunan yapay zekâ teknolojisi sayesinde büyük bir yeniden doğuş yaşıyor.
+Bugün renk analizi, sosyal medya (özellikle TikTok ve Kore güzellik kültürü) ve herkese profesyonel düzeyde analiz sunan yapay zeka teknolojisi sayesinde büyük bir yeniden doğuş yaşıyor.
 
 ## Renk Analizi Nasıl Çalışır?
 
@@ -79,12 +94,12 @@ Renk analizinin en basit hali insanları mevsimlere göre dört kategoriye ayır
 
 | Mevsim | Alt tipler | Baskın özellik |
 |--------|-----------|---------------|
-| İlkbahar | Light Spring, Warm Spring, Bright Spring | Açık, sıcak veya parlak |
-| Yaz | Light Summer, Cool Summer, Soft Summer | Açık, soğuk veya yumuşak |
-| Sonbahar | Soft Autumn, Warm Autumn, Deep Autumn | Yumuşak, sıcak veya koyu |
-| Kış | Deep Winter, Cool Winter, Bright Winter | Koyu, soğuk veya parlak |
+| İlkbahar | Açık İlkbahar, Sıcak İlkbahar, Parlak İlkbahar | Açık, sıcak veya parlak |
+| Yaz | Açık Yaz, Soğuk Yaz, Yumuşak Yaz | Açık, soğuk veya yumuşak |
+| Sonbahar | Yumuşak Sonbahar, Sıcak Sonbahar, Derin Sonbahar | Yumuşak, sıcak veya koyu |
+| Kış | Derin Kış, Soğuk Kış, Parlak Kış | Koyu, soğuk veya parlak |
 
-Bugün çoğu profesyonel renk uzmanının kullandığı sistem budur ve yapay zekâ analizimiz bu sistem üzerine kuruludur.
+Bugün çoğu profesyonel renk uzmanının kullandığı sistem budur ve yapay zeka analizimiz bu sistem üzerine kuruludur.
 
 ## Renk Mevsiminizi Nasıl Bulursunuz?
 
@@ -94,13 +109,13 @@ Renk mevsiminizi belirlemenin birkaç yolu vardır:
 
 Eğitimli bir renk uzmanı kumaş örneklerini yüzünüze tutar ve her rengin cildinizle nasıl etkileştiğini gözlemler. Altın standarttır ama 200–500$ tutar ve randevu gerektirir.
 
-### Yöntem 2: Yapay zekâ fotoğraf analizi
+### Yöntem 2: Yapay zeka fotoğraf analizi
 
-Doğal ışıkta net bir selfie yükleyin; yapay zekâ cilt alt tonunuzu, kontrastınızı ve derinliğinizi analiz ederek mevsiminizi belirler. Hızlıdır (60 saniye), ücretsiz veya düşük maliyetlidir ve giderek daha doğrudur. [Ücretsiz yapay zekâ renk analizimizi deneyin →](/tr/try)
+Doğal ışıkta net bir selfie yükleyin; yapay zeka cilt alt tonunuzu, kontrastınızı ve derinliğinizi analiz ederek mevsiminizi belirler. Hızlıdır (yaklaşık 60 saniye), düşük maliyetlidir ve giderek daha isabetli hale gelmektedir; yine de kesin hüküm yerine başlangıç noktası olarak görün. [Yapay zeka renk analizimizi deneyin →](/)
 
 ### Yöntem 3: Öz değerlendirme quizi
 
-Özellikleriniz hakkında soruları yanıtlayın (damar rengi, bronzlaşma, hangi metaller size yakışıyor) ve mevsiminizi daraltın. Yapay zekâ veya profesyonel analizden daha az doğru ama fotoğraf gerektirmez. [Ücretsiz renk quizimizi yapın →](/tr/tools/color-quiz)
+Özellikleriniz hakkında soruları yanıtlayın (damar rengi, bronzlaşma, hangi metaller size yakışıyor) ve mevsiminizi daraltın. Yapay zeka veya profesyonel analizden daha az doğru ama fotoğraf gerektirmez. [Ücretsiz renk quizimizi yapın →](/tools/color-quiz)
 
 ## Renk Analizi Neden Önemli?
 
@@ -123,22 +138,22 @@ Renk analizi pahalı saç rengi hatalarını önler. Sıcak mı (altın sarı, b
 
 ### Takı ve aksesuarlar için
 
-Altın mı gümüş mü, gül altını mı platin mi — mevsiminiz bu kararı basitleştirir.
+Altın mı gümüş mü, gül altını mı platin mi: mevsiminiz bu kararı basitleştirir.
 
-## Yapay Zekâ Renk Analizi: Modern Yaklaşım
+## Yapay Zeka Renk Analizi: Modern Yaklaşım
 
-Geleneksel renk analizi pahalı yüz yüze randevu gerektiriyordu. Bugün yapay zekâ, tek bir fotoğraftan iyi bir başlangıç noktası sunabilir.
+Geleneksel renk analizi pahalı yüz yüze randevu gerektiriyordu. Bugün yapay zeka, tek bir fotoğraftan iyi bir başlangıç noktası sunabilir.
 
-### Yapay zekâ renk analizi nasıl çalışır
+### Yapay zeka renk analizi nasıl çalışır
 
-1. **Selfie yükleyin** — makyajsız, filtresiz, doğal gün ışığında çekilmiş
-2. **Bilgisayarlı görü** cilt, saç ve gözlerinizden piksel düzeyinde renk verisi çıkarır
-3. **Makine öğrenimi** renk profilinizi 12 mevsim çerçevesiyle karşılaştırır
-4. **Anında sonuç** — mevsiminiz, paletiniz ve stil önerileriniz 60 saniyenin altında
+1. **Selfie yükleyin:** makyajsız, filtresiz, doğal gün ışığında çekilmiş
+2. **Bir yapay zeka görüntü modeli** fotoğraftaki cildinize, saçınıza ve gözlerinize bakar
+3. **Yapay zeka** gördüklerini 12 mevsim çerçevesiyle karşılaştırır
+4. **Anında sonuç:** mevsiminiz, paletiniz ve stil önerileri 60 saniyenin altında
 
-### Yapay zekâ doğru mu?
+### Yapay zeka doğru mu?
 
-Yapay zekâ renk analizi faydalı bir başlangıç noktasıdır, ancak sonuçlar yüz yüze danışmanlıktan farklı olabilir. Özellikle güçlü olduğu alanlar:
+Yapay zeka renk analizi faydalı bir başlangıç noktasıdır, ancak sonuçlar yüz yüze danışmanlıktan farklı olabilir. Özellikle güçlü olduğu alanlar:
 - Alt ton belirleme (sıcak vs. soğuk)
 - Kontrast seviyesi ölçümü
 - Derinlik/değer belirleme
@@ -150,14 +165,42 @@ Daha az hassas olabileceği durumlar:
 
 En iyi sonuç için doğal gün ışığında net bir fotoğraf, makyajsız yüz ve doğrudan kameraya bakın.
 
+[Fotoğraftan renk mevsimini bulma: gerçekten işe yarayan selfie kuralları](/blog/color-season-from-photo-guide) rehberimiz fotoğrafı tam olarak nasıl çekmeniz gerektiğini anlatıyor.
+
+## Renk analizi: sık sorulan sorular
+
+### Renk analizi nedir?
+
+Renk analizi size en çok yakışan renkleri belirler. Cilt, saç ve gözlerden doğal renklendirmenizin alt tonunu, derinliğini, kromasını ve kontrastını değerlendirir. Sonuç, kıyafet, makyaj, saç ve takı için uyumlu bir renk paletiyle birlikte bir mevsimdir.
+
+### Renk analizi ne kadar tutar?
+
+Eğitimli bir analistle yüz yüze renk analizi genelde yaklaşık 200–500 $ tutar. Çevrimiçi görüntülü danışmanlıklar çoğu zaman daha ucuzdur. Ücretsiz alternatifler arasında quiz, kumaş örnekleriyle kendi kendinize test ve selfie ile yapay zeka analizi vardır.
+
+### Renk analizi nasıl çalışır?
+
+Dört boyut değerlendirilir: alt ton (sıcak, soğuk veya nötr), derinlik (açık veya koyu), kroma (berrak veya soluk) ve cilt, saç ile gözler arasındaki kontrast. Birlikte dört mevsimden birine, İlkbahar, Yaz, Sonbahar veya Kış'a, daha incede 12 alt mevsimden birine işaret ederler.
+
+### Renk analizini evde yapabilir miyim?
+
+Evet. Gün ışığında ve makyajsız alt tonunuzu ve kontrastınızı kontrol edebilir, yüzünüze renkli kumaşlar tutabilir, çevrimiçi quiz çözebilir veya bir selfie'yi yapay zekaya okutabilirsiniz. [Evde Renk Analizi Nasıl Yapılır: DIY Rehber (Stilist Gerekmez)](/blog/how-to-do-color-analysis-at-home) rehberimiz adım adım anlatıyor.
+
+### Renk analizi buna değer mi?
+
+En iyi renklerinizi bildiğinizde daha bilinçli alışveriş yapar, kıyafetleri daha kolay birleştirir, makyaj ve saç renginde hata riskini azaltırsınız. Sonuç rehberliktir, katı kural değil: paletinizin dışındaki sevdiğiniz renkleri, örneğin yüzünüzden uzakta, yine giyebilirsiniz.
+
 ## Ücretsiz Renk Analizinizi Alın
 
-Mevsimsel renk tipinizi keşfetmeye hazır mısınız? Yapay zekâ destekli aracımız fotoğrafınızı analiz eder ve 60 saniyede renk profilinizin önizlemesini sunar — denemesi ücretsiz, kayıt gerekmez. Ücretsiz sürüm mevsiminizi ve tam paletinizi gösterir; makyaj, saç ve stil bölümlerinin, Lookbook fotoğraflarının ve PDF'in kilidini tek seferlik satın alma ile açabilirsiniz.
+Mevsimsel renk tipinizi keşfetmeye hazır mısınız? Yapay zeka destekli aracımız fotoğrafınızı analiz eder ve 60 saniyede renk profilinizin önizlemesini sunar. Denemesi ücretsiz, kayıt gerekmez. Ücretsiz sürüm mevsiminizi ve tam paletinizi gösterir; makyaj, saç ve stil bölümlerinin, Lookbook fotoğraflarının ve PDF'in kilidini tek seferlik satın alma ile açabilirsiniz.
 
-[Ücretsiz Yapay Zekâ Renk Analizine Başlayın →](/tr/try)
+[Ücretsiz Yapay Zeka Renk Analizi Önizlemesine Başlayın →](/try)
 
-Fotoğraf istemiyor musunuz? [Ücretsiz Renk Quizini Yapın →](/tr/tools/color-quiz)
+Fotoğraf istemiyor musunuz? [Ücretsiz Renk Quizini Yapın →](/tools/color-quiz)
 
 ## İlgili Makaleler
 
-- [Renk Analizi: Eksiksiz Rehber](/tr/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Renk Analizi: Eksiksiz Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Ücretsiz Yapay Zeka Renk Analizi Online: 300 $ Ödemeden Renklerinizi Bulun](/blog/free-ai-color-analysis-online) – Stilist ücreti ödemeden renklerinizi bulun
+- [Ben Hangi Mevsimim? Renk Mevsiminizi Bulun (İlkbahar, Yaz, Sonbahar, Kış)](/blog/what-color-season-am-i) – Mevsiminizi adım adım bulun
+- [Evde Renk Analizi Nasıl Yapılır: DIY Rehber (Stilist Gerekmez)](/blog/how-to-do-color-analysis-at-home) – Basit testlerle evde yapılabilir rehber
+- [En İyi Yapay Zeka Renk Analizi Uygulamaları ve Araçları (2026): Dürüst Karşılaştırma](/blog/best-ai-color-analysis-apps) – Önde gelen araçların dürüst karşılaştırması

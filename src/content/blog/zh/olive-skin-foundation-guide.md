@@ -1,6 +1,6 @@
 ---
 title: "橄榄肤粉底指南：如何找到完美色号"
-seoTitle: "橄榄肤粉底怎么选 — 暖调冷调都踩雷？原因与解法"
+seoTitle: "橄榄肤粉底怎么选——暖调冷调都踩雷？原因与解法"
 description: "暖调粉底发橙、冷调发粉？了解橄榄底色为何需要黄绿基底、哪些品牌有橄榄色号，以及如何按肤色深度与季节选色。"
 date: "2026-09-18"
 tags: ["橄榄底色", "粉底", "化妆", "肤色底色", "美妆技巧"]
@@ -198,7 +198,7 @@ Double Wear 持妆强。暖橄榄常试 **3W1 Tawny**、**4W1 Honey Bronze**—�
 
 ## 相关文章
 
-- [色彩分析完整指南](/zh/color-analysis) — 找到最适合你的颜色的全部要点
-- [橄榄底色指南](/zh/blog/olive-undertone-guide) — 识别与搭配橄榄肤的完整指南
-- [橄榄肤唇色指南](/zh/blog/olive-skin-lip-color-guide) — 橄榄底色最佳口红与唇色
-- [橄榄与中性底色](/zh/blog/olive-vs-neutral-undertone) — 如何区分橄榄与中性肤
+- [色彩分析完整指南](/color-analysis)——找到最适合你的颜色的全部要点
+- [橄榄底色指南](/blog/olive-undertone-guide)——识别与搭配橄榄肤的完整指南
+- [橄榄肤唇色指南](/blog/olive-skin-lip-color-guide)——橄榄底色最佳口红与唇色
+- [橄榄与中性底色](/blog/olive-vs-neutral-undertone)——如何区分橄榄与中性肤

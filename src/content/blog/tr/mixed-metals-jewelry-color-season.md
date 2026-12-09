@@ -6,13 +6,13 @@ tags: ["karışık metaller", "takı", "renk mevsimi", "alt ton", "stil rehberi"
 image: "/images/blog/mixed-metals-jewelry-color-season.webp"
 ---
 
-## Neden «tek metal» kuralı artık geçerli değil
+## Neden «Tek Metal» Kuralı Artık Geçerli Değil
 
-Bir metal seç, sadık kal — uzun süre uygulanan takı kuralı. Tek gümüş bileklik, bir lacivert bir siyah çorap gibi hissettirir.
+Yıllarca birçok kişi bir takı kuralını kırılmaz sandı: bir metal seçin ve ona sadık kalın. Altın saat mi? Altın küpe, altın kolye, altın yüzük. Araya tek bir gümüş bileklik sokmak, bir lacivert bir siyah çorap giymek kadar yanlış hissettirebilirdi.
 
-Teori pratikte kırılır: sevdiğiniz gümüş madalyon, farklı metalde saat, saklamak istemediğiniz hediye. Birlikte takınca kasıtlı görünebilir.
+Sonra teorinin önüne hayat çıkar: sevdiğiniz miras gümüş madalyon, karşı metalde bir saat, çekmeceye saklamak istemediğiniz bir hediye. Bir kez birlikte taktığınızda moda felaketi bekleyebilirsiniz; oysa karışık parçalar çoğu zaman özensiz değil, kasıtlı durur.
 
-Sorular: tek metal evrensel miydi, set alışkanlığı mı? Karıştırma herkese eşit mi kolay?
+Eski tavsiye ile gerçek dolaplar arasındaki bu boşluk dürüst soruları gündeme getirir: Tek metal kuralı gerçekten evrensel miydi, yoksa eşleşen setlerden gelen düzenli bir alışkanlık mıydı? Karıştırmaya izin varsa, bu herkes için mi geçerli; yoksa bazı tenler diğerlerinden daha mı iyi taşır?
 
 Karışık metaller harika durur, ama yöntem gerekir. Dikkatsiz yapılırsa rastgele görünebilirler. Birkaç basit ilkeyle yapılırsa kasıtlı ve pahalı dururlar.
 
@@ -42,7 +42,7 @@ Karıştırma kurallarından önce, metallerin farklı insanlarda neden farklı 
 
 Cildinizin yüzey renginin altında kalan ince bir **alt ton** vardır. Genelde sıcak (altın, şeftali), soğuk (pembe, mavimsi) veya nötr (ikisinin dengesi) diye tanımlanır. Sarı altın sıcak alt tonları yansıtır; sıcak cildi parlak ve eşit gösterir. Gümüş ve platin soğuk alt tonları yansıtır; soğuk cildi aydınlatır ve net gösterir. Gül altını arada durur; sıcak ve pembe notalar bir aradadır.
 
-Ayrıntılı bilgi için [cilt tonunuza göre takı metalleri seçme](/tr/blog/jewelry-metals-skin-tone-guide) rehberimize bakın.
+Ayrıntılı bilgi için [cilt tonunuza göre takı metalleri seçme](/blog/jewelry-metals-skin-tone-guide) rehberimize bakın.
 
 Karıştırma için ana fikir şu: **yüzünüze en yakın metal işin büyük kısmını yapar.** Küpeler, kolyeler ve boyun hattınıza yakın her şey teninizle doğrudan etkileşir. Bilekteki bileklik veya eldeki yüzük yüzünüzün görünümüne çok daha az etki eder. Yani çoğu zaman «yüz metalinizi» alt tonunuza uygun tutup ikinci metali başka yerde kullanabilirsiniz.
 
@@ -93,7 +93,7 @@ Karıştırma herkes için işe yarar; ne kadar *kolay* olduğu renklendirmenize
 
 ### «Çok Serbest» Grubu: Yumuşak ve Açık Mevsimler
 
-Renklendirmeniz yumuşak veya açıksa — Yumuşak Yaz, Yumuşak Sonbahar, Açık İlkbahar veya Açık Yaz gibi — en affedici paletlerde oturuyorsunuz. Renkleriniz nazik, harmanlanmış bir niteliğe sahip; bu metale de yansır. Fırçalı gümüş, antik altın ve gül altını birlikte güzel durur çünkü hiçbiri sert parlak değildir.
+Renklendirmeniz yumuşak veya açıksa (Yumuşak Yaz, Yumuşak Sonbahar, Açık İlkbahar veya Açık Yaz gibi) en affedici paletlerde oturuyorsunuz. Renkleriniz nazik, harmanlanmış bir niteliğe sahip; bu metale de yansır. Fırçalı gümüş, antik altın ve gül altını birlikte güzel durur çünkü hiçbiri sert parlak değildir.
 
 ### «Orta» Grubu: Gerçek Mevsimler
 
@@ -132,8 +132,8 @@ Yaygın hatalardan kaçınmaya yardımcı birkaç ek ipucu:
 
 - **Saatinizi ve donanımı tek bir metale uydurun.** Saat büyük bir görsel öğedir; ikinci metaliniz olmasına izin vermek görünümü demirleyebilir.
 - **Kolyeleri net bir mantıkla katmanlayın.** Zincir yığını yapıyorsanız dört farklı metal karıştırmak yerine uzunluk ve kalınlığı değiştirin.
-- **Değerli taşlardan yararlanın.** Sıcak ve soğuk tonlu taşlar — inci, elmas, opal gibi — metaller arasında doğal arabulucu görevi görür.
-- **Aksesuarları unutmayın.** Kemer tokaları, gözlük çerçeveleri ve çanta donanımı sayılır. Altın tonlu gözlük takıyorsanız onları metal sayınızın parçası sayın. [Renk mevsiminize göre aksesuar seçimi](/tr/blog/accessorize-by-color-season) rehberimiz bunu daha derin ele alıyor.
+- **Değerli taşlardan yararlanın.** Sıcak ve soğuk tonlu taşlar (inci, elmas, opal gibi) metaller arasında doğal arabulucu görevi görür.
+- **Aksesuarları unutmayın.** Kemer tokaları, gözlük çerçeveleri ve çanta donanımı sayılır. Altın tonlu gözlük takıyorsanız onları metal sayınızın parçası sayın. [Renk mevsiminize göre aksesuar seçimi](/blog/accessorize-by-color-season) rehberimiz bunu daha derin ele alıyor.
 
 ---
 
@@ -152,7 +152,7 @@ Karıştırma bir araçtır, zorunluluk değil. Amaç trendi takip etmek değil,
 
 ## Modern Yaklaşım: Metalleri Kendi Fotoğrafınızda Test Edin
 
-Hangi metalin sizi yakıştırdığını ve ikinciyi ne kadar itebileceğinizi bulmak eskiden dükkân ışığında çok takı denemek demekti. Yapay zeka takı analizi araçları fotoğraftan uygun metalleri, taşları, küpe modellerini ve yüze yakın kaçınılması gereken birleşimleri önerebilir — satın almadan önce ikinci görüş olarak.
+Hangi metalin sizi yakıştırdığını ve ikinciyi ne kadar itebileceğinizi bulmak eskiden dükkân ışığında çok takı denemek demekti. Yapay zeka takı analizi araçları fotoğraftan uygun metalleri, taşları, küpe modellerini ve yüze yakın kaçınılması gereken birleşimleri önerebilir; satın almadan önce ikinci görüş olarak.
 
 [aicoloranalysis.io](/jewelry-analysis) gibi ücretsiz bir araç, fotoğraftan alt tonunuza uygun metalleri gösterebilir. Ayna testinin yerini tutmaz ama güçlü bir başlangıç noktası verir. Metallerin alt tonla nasıl etkileştiğine daha geniş bir bakış için [Wikipedia'nın mücevher malzemeleri ve alaşımları özeti](https://en.wikipedia.org/wiki/Jewellery) altın, gümüş ve platinin neden öyle göründüğünü açıklar.
 
@@ -172,8 +172,8 @@ Takı kişiliği ifade etmenin en kolay yollarından biridir; metalleri birleşt
 
 ## İlgili Yazılar
 
-- [Altın, Gümüş veya Rose Gold? Cilt Tonunuza Göre Takı Seçimi](/tr/blog/jewelry-metals-skin-tone-guide) — En iyi metalinizi bulmak için buradan başlayın
-- [Renk Mevsiminize Göre Aksesuar Seçimi: Takı, Eşarp ve Dahası](/tr/blog/accessorize-by-color-season) — Donanım, gözlük, eşarp ve daha fazlası
-- [Her Yüz Şekli İçin En İyi Küpe Modelleri — Görsel Rehber](/tr/blog/best-earring-styles-face-shape) — Yüzünüzü çerçeveleyen küpeleri seçin
-- [Zeytin Teni Takı Rehberi: Altın mı, Gümüş mü, Rose Altın mı?](/tr/blog/olive-skin-jewelry-metals) — Zeytin alt tonları için özel rehber
-- [Renk Analizi: Eksiksiz Rehber](/tr/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Altın, Gümüş veya Rose Gold? Cilt Tonunuza Göre Takı Seçimi](/blog/jewelry-metals-skin-tone-guide) – En iyi metalinizi bulmak için buradan başlayın
+- [Renk Mevsiminize Göre Aksesuar Seçimi: Takı, Eşarp ve Dahası](/blog/accessorize-by-color-season) – Donanım, gözlük, eşarp ve daha fazlası
+- [Her Yüz Şekli İçin En İyi Küpe Modelleri: Görsel Rehber](/blog/best-earring-styles-face-shape) – Yüzünüzü çerçeveleyen küpeleri seçin
+- [Zeytin Teni Takı Rehberi: Altın mı, Gümüş mü, Rose Altın mı?](/blog/olive-skin-jewelry-metals) – Zeytin alt tonları için özel rehber
+- [Renk Analizi Rehberi: Mevsiminizi ve Renklerinizi Bulun](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey

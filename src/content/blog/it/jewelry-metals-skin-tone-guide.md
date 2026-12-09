@@ -97,6 +97,6 @@ La nostra AI analizza il sottotono, la forma del viso e la colorazione complessi
 
 ## Articoli correlati
 
-- [Come abbinare accessori alla stagione cromatica: gioielli, sciarpe e altro](/blog/accessorize-by-color-season) — Metalli e gemme in linea con la palette stagionale
-- [Migliori orecchini per ogni forma del viso — guida visiva](/blog/best-earring-styles-face-shape) — Scegli le forme che valorizzano il viso
-- [Sottotono caldo o freddo: 5 test semplici (con foto)](/blog/cool-tone-vs-warm-tone) — Conferma se oro o argento ti sta meglio
+- [Accessori e armocromia: gioielli, foulard e molto altro](/blog/accessorize-by-color-season) — Metalli e gemme in linea con la palette stagionale
+- [Orecchini per forma del viso: guida visiva agli stili giusti](/blog/best-earring-styles-face-shape) — Scegli le forme che valorizzano il viso
+- [Sottotono caldo o freddo: 5 test facili con foto](/blog/cool-tone-vs-warm-tone) — Conferma se oro o argento ti sta meglio

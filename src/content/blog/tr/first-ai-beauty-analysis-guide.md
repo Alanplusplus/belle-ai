@@ -8,7 +8,7 @@ image: "/images/blog/first-ai-beauty-analysis-guide.webp"
 
 ## Bu rehberde neler var
 
-Yapay zeka güzellik analizini yalnızca test veya filtre sanıyorsanız, zaman ayırmaya değer mi sorusu normaldir. İyi bir araç alt ton, gerekçeli mevsim sınıflandırması, makyaj yönü ve kategorilere göre giyim paleti gibi yapılandırılmış çıktı verebilir — çoğu zaman tek fotoğrafla bir dakikadan kısa sürede.
+Yapay zeka güzellik analizini yalnızca test veya filtre sanıyorsanız, zaman ayırmaya değer mi sorusu normaldir. İyi bir araç alt ton, gerekçeli mevsim sınıflandırması, makyaj yönü ve kategorilere göre giyim paleti gibi yapılandırılmış çıktı verebilir; çoğu zaman tek fotoğrafla bir dakikadan kısa sürede.
 
 Bu, **harici bir görüntü modelinin görsel yorumudur**; klinik ölçüm değildir. En faydalı kullanım, günlük hayatta deneyebileceğiniz stil rehberi olarak düşünmektir.
 
@@ -18,25 +18,25 @@ Rehber fotoğraftan sonuçları uygulamaya kadar süreci anlatır; başlamadan �
 
 ## Yapay Zeka Güzellik Analizi Tam Olarak Nedir?
 
-Özünde yapay zeka güzellik analizi, fiziksel özelliklerinizi — cilt tonu, alt ton, yüz oranları, göz rengi, saç rengi, kontrast seviyeleri — değerlendirmek için bilgisayarla görü ve makine öğrenimi kullanır ve yerleşik renk teorisi ile stil çerçevelerine dayalı kişiselleştirilmiş öneriler üretir.
+Özünde yapay zeka güzellik analizi, fotoğrafınızdaki cilt tonu, alt ton, yüz oranları, göz rengi, saç rengi ve kontrast seviyelerine bakmak için bir yapay zeka görüntü modeli kullanır ve yerleşik renk teorisi ile stil çerçevelerine dayalı kişiselleştirilmiş stil önerileri üretir. Sonuç bir laboratuvar ölçümü değil, görsel bir yargıdır.
 
 Eskiden 200–500 dolara mal olan ve eğitimli analistin kontrollü aydınlatmada yüzünüze kumaş drapeleri tuttuğu profesyonel renk analizi danışmanlığının dijital versiyonu gibi düşünün.
 
 **Modern yapay zeka güzellik araçlarının tipik olarak analiz ettiği şeyler:**
 
-- **Cilt alt tonu** — Sıcak, soğuk, nötr veya zeytin olup olmadığınız. Hangi renklerin size yakıştığını belirleyen en önemli faktör.
-- **Renk mevsimi** — 12 mevsim renk sistemindeki spesifik yeriniz (ör. Yumuşak Sonbahar, Parlak Kış, Gerçek Yaz). İdeal paletinizi belirler.
-- **Yüz şekli** — Oval, yuvarlak, kare, kalp, uzun, elmas. Saç modeli, gözlük ve küpe şekli önerilerini yönlendirir.
-- **Özellik kontrastı** — En açık ve en koyu özellikleriniz arasındaki fark. Yüksek kontrast = dramatik renkler işe yarar; düşük kontrast = yumuşak tonlar daha iyi.
-- **Renklendirme özellikleri** — Genel görünümünüzün sıcaklığı/soğukluğu, derinliği (açık vs derin) ve netliği (parlak vs soluk).
+- **Cilt alt tonu:** Sıcak, soğuk, nötr veya zeytin olup olmadığınız. Hangi renklerin size yakıştığını belirleyen en önemli faktör.
+- **Renk mevsimi:** 12 mevsim renk sistemindeki spesifik yeriniz (ör. Yumuşak Sonbahar, Parlak Kış, Gerçek Yaz). İdeal paletinizi belirler.
+- **Yüz şekli:** Oval, yuvarlak, kare, kalp, uzun, elmas. Saç modeli, gözlük ve küpe şekli önerilerini yönlendirir.
+- **Özellik kontrastı:** En açık ve en koyu özellikleriniz arasındaki fark. Yüksek kontrast = dramatik renkler işe yarar; düşük kontrast = yumuşak tonlar daha iyi.
+- **Renklendirme özellikleri:** Genel görünümünüzün sıcaklığı/soğukluğu, derinliği (açık vs derin) ve netliği (parlak vs soluk).
 
-Yapay zeka sadece bir etiket atmaz. İyi araçlar mantığı açıklar — neden o şekilde sınıflandırıldığınızı ve her önerinin spesifik özelliklerinize nasıl bağlandığını.
+Yapay zeka sadece bir etiket atmaz. İyi araçlar mantığı açıklar: neden o şekilde sınıflandırıldığınızı ve her önerinin spesifik özelliklerinize nasıl bağlandığını.
 
 ---
 
 ## Başlamadan Önce: İyi Bir Fotoğraf
 
-Sonuç kaliteniz büyük ölçüde girdi fotoğrafınızın kalitesine bağlıdır. Bu "iyi" görünmekle ilgili değil — yapay zekaya doğru renk bilgisi vermekle ilgili.
+Sonuç kaliteniz büyük ölçüde girdi fotoğrafınızın kalitesine bağlıdır. Bu "iyi" görünmekle ilgili değil; yapay zekaya doğru renk bilgisi vermekle ilgili.
 
 **Yapın:**
 
@@ -44,7 +44,7 @@ Sonuç kaliteniz büyük ölçüde girdi fotoğrafınızın kalitesine bağlıd�
 - Makyajsız olun veya en azından fondöten atlayın. Yapay zeka gerçek cilt tonunuzu görmeli. Renkli nemlendirici, renk düzeltici primer ve ağır kapatıcı okumayı bozar.
 - Beyaz veya nötr gri üst giyin. Yüzünüze yakın renkli kıyafet cilde yansıyarak alt ton okumasını kaydırabilir.
 - Saçınız açık, doğrudan kameraya bakın. Araç saç renginizi genel değerlendirmenin parçası olarak analiz edebilir.
-- Daha iyi renk doğruluğu için telefonun arka kamerasını kullanın — ön kameralar kapalı sandığınızda bile hafif güzellik filtresi uygular.
+- Daha iyi renk doğruluğu için telefonun arka kamerasını kullanın; ön kameralar kapalı sandığınızda bile hafif güzellik filtresi uygular.
 
 **Yapmayın:**
 
@@ -53,7 +53,7 @@ Sonuç kaliteniz büyük ölçüde girdi fotoğrafınızın kalitesine bağlıd�
 - Ağır filtreli veya düzenlenmiş fotoğraf kullanmayın. Fotoğraf size benzemiyorsa analiz etmenin anlamı ne?
 - Gözlük çerçevesi önerisi istemiyorsanız fotoğrafta statement takı veya gözlük takmayın.
 
-Sıcak mutfak ışığı ile pencere yanında çekilen iki fotoğraf farklı mevsim önerileri verebilir. Araç faydalıdır; sonuç büyük ölçüde fotoğraf kalitesine bağlıdır — çöp girerse çöp çıkar.
+Sıcak mutfak ışığı ile pencere yanında çekilen iki fotoğraf farklı mevsim önerileri verebilir. Araç faydalıdır; sonuç büyük ölçüde fotoğraf kalitesine bağlıdır. Çöp girerse çöp çıkar.
 
 ---
 
@@ -61,31 +61,31 @@ Sıcak mutfak ışığı ile pencere yanında çekilen iki fotoğraf farklı mev
 
 Tipik akış, sadeleştirilmiş:
 
-### Adım 1: Fotoğraf Yükleme ve Yüz Tespiti
+### Adım 1: Fotoğraf Yükleme
 
-Yapay zeka görüntüde yüzünüzü bulur ve kilit noktaları haritalar — çene hattı, elmacık kemikleri, alın, gözler, burun ve dudaklar. Bu çekicilik yargılamak değil. Renk örneklemesi için hangi piksellerin cilt, göz, saç ve dudak olduğunu bilmesi için koordinat haritası oluşturur.
+Önden çekilmiş bir fotoğraf yüklersiniz; yapay zeka görüntü modeli görüntüde yüzünüze, saçınıza ve gözlerinize bakar. Bu çekicilik yargılamak değil, renklendirmenizi okumakla ilgilidir; bu yüzden flaşlı olandan çok net, eşit aydınlatılmış bir fotoğraf daha önemlidir.
 
-### Adım 2: Renk Çıkarma
+### Adım 2: Renklendirmenizi Okuma
 
-Sistem yüzünüzün birden fazla bölgesinden — alın, yanaklar, çene hattı, göz altı — renk örnekleri alarak cilt tonunuzu ve alt tonunuzu belirler. Göz renginizi ve doğal saç renginizi de okur. Bu üç veri noktası (cilt, gözler, saç) "kişisel renklendirme imzanızı" oluşturur.
+Yapay zeka alın, yanaklar, çene hattı ve göz altı dahil yüzünüz genelinde cilt tonunuza bakar; ayrıca göz renginizi ve doğal saç renginizi değerlendirir. Bu üç öğe (cilt, gözler, saç) "kişisel renklendirme imzanızı" oluşturur.
 
-### Adım 3: Alt Ton Sınıflandırması
+### Adım 3: Alt Ton Yargısı
 
-Çıkarılan renklere dayanarak yapay zeka alttaki cilt tonunuzun sıcak (sarı/altın/şeftali), soğuk (pembe/mavi/gül), nötr (dengeli) veya zeytin (sıcak veya soğuk üzerine yeşilimsi modifikatör) eğilimini belirler. İnsanlar kendi kendine teşhiste en çok bu adımda hata yapar; yüzey kızarıklığı veya bronzluk ile gerçek alt tonu karıştırırız.
+Gördüklerine dayanarak yapay zeka alttaki cilt tonunuzun sıcak (sarı/altın/şeftali), soğuk (pembe/mavi/gül), nötr (dengeli) veya zeytin (sıcak veya soğuk üzerine yeşilimsi modifikatör) eğilimini değerlendirir. İnsanlar kendi kendine teşhiste en çok bu adımda hata yapar; yüzey kızarıklığı veya bronzluk ile gerçek alt tonu karıştırırız.
 
 ### Adım 4: Mevsim Belirleme
 
-Alt tonunuz artı derinliğiniz (genel renklendirme ne kadar açık/koyu) ve netliğiniz (özellikler ne kadar parlak/soluk) kullanılarak yapay zeka sizi 12 renk mevsiminden birine yerleştirir. Her mevsimin doğal renklendirmenizle uyumlu renk paleti vardır — cildinizi daha berrak, gözlerinizi daha parlak, genel görünümünüzü daha canlı gösterir.
+Alt tonunuz artı derinliğiniz (genel renklendirme ne kadar açık/koyu) ve netliğiniz (özellikler ne kadar parlak/soluk) kullanılarak yapay zeka sizi 12 renk mevsiminden birine yerleştirir. Her mevsimin doğal renklendirmenizle uyumlu renk paleti vardır; cildinizi daha berrak, gözlerinizi daha parlak, genel görünümünüzü daha canlı gösterir.
 
 ### Adım 5: Kişiselleştirilmiş Öneriler
 
 Sonuçlar burada pratikleşir. Mevsiminiz ve özelliklerinize göre yapay zeka kategoriler genelinde spesifik öneriler üretir:
 
 - **En iyi ve en kötü giysi renkleri** hex kodları ve görsel swatch'larla
-- **Makyaj tonları** — fondöten alt tonu, ruj aileleri, far paletleri, allık tonları
-- **Saç rengi yönleri** — hangi tonları düşünüp hangilerinden kaçınacağınız
-- **Takı metalleri** — altın, gümüş, rose gold veya karışık
-- **Genel stil notları** — yüksek kontrastlı kıyafetlerde mi tonal giyimde mi daha iyi göründüğünüz
+- **Makyaj tonları:** fondöten alt tonu, ruj aileleri, far paletleri, allık tonları
+- **Saç rengi yönleri:** hangi tonları düşünüp hangilerinden kaçınacağınız
+- **Takı metalleri:** altın, gümüş, rose gold veya karışık
+- **Genel stil notları:** yüksek kontrastlı kıyafetlerde mi tonal giyimde mi daha iyi göründüğünüz
 
 ---
 
@@ -93,19 +93,19 @@ Sonuçlar burada pratikleşir. Mevsiminiz ve özelliklerinize göre yapay zeka k
 
 Sonuç almak bir şey. Anlamak başka. Gördüklerinizi anlamlandırmak:
 
-### Renk Mevsiminiz Kutu Değil — Yön
+### Renk Mevsiminiz Kutu Değil, Yön
 
-"Yumuşak Sonbahar" olarak sınıflandırılmak ömür boyu sadece zeytin yeşili ve yanık sienna giymek demek değil. Renklendirmenizin en doğal olarak sıcak, soluk, orta derinlikte renklerle uyum sağladığı anlamına gelir. Hâlâ 40'tan fazla tonluk tam bir paletiniz var — belirli etkiler için palet dışı renkleri kesinlikle giyebilirsiniz.
+Yumuşak Sonbahar (Soft Autumn) olarak sınıflandırılmak ömür boyu sadece zeytin yeşili ve yanık sienna giymek demek değil. Renklendirmenizin en doğal olarak sıcak, soluk, orta derinlikte renklerle uyum sağladığı anlamına gelir. Hâlâ 40'tan fazla tonluk tam bir paletiniz var; belirli etkiler için palet dışı renkleri kesinlikle giyebilirsiniz.
 
 Mevsiminizi "ev üssü" gibi düşünün. Sıfır çabayla iyi göründüğünüz renkler bunlar. Diğer renkler de işe yarayabilir ama başarmak için daha bilinçli stil gerekir.
 
 ### "Kaçının" Listesine Dikkat Edin
 
-İronik olarak "kaçının" renkleri çoğu zaman "en iyi" renklerden daha faydalıdır. Çoğu insan üzerinde iyi görünen rengin sezgisel farkındadır — ama bize aktif olarak karşı çalışanı tanımakta berbatız. Analiz "buzlu pastel" veya "sıcak turuncu"nun size yakışmadığını işaretliyorsa gardırobunuzu zihninizde gözden geçirin. Büyük olasılıkla asla uzanmadığınız parçalar o bölgededir.
+İronik olarak "kaçının" renkleri çoğu zaman "en iyi" renklerden daha faydalıdır. Çoğu insan üzerinde iyi görünen rengin sezgisel farkındadır, ama bize aktif olarak karşı çalışanı tanımakta berbatız. Analiz "buzlu pastel" veya "sıcak turuncu"nun size yakışmadığını işaretliyorsa gardırobunuzu zihninizde gözden geçirin. Büyük olasılıkla asla uzanmadığınız parçalar o bölgededir.
 
 ### Alt Ton Bulgusu En Değerli Kısım
 
-Analizden başka hiçbir şey almasanız alt tonu alın. Sıcak mı soğuk mu olduğunuzu bilmek her satın alma kararını anında iyileştirir — fondöten, kapatıcı, ruj, allık, giysi, takı. Çoğu insanın eksik olduğu ve en büyük farkı yaratan bilgi parçası.
+Analizden başka hiçbir şey almasanız alt tonu alın. Sıcak mı soğuk mu olduğunuzu bilmek her satın alma kararını anında iyileştirir: fondöten, kapatıcı, ruj, allık, giysi, takı. Çoğu insanın eksik olduğu ve en büyük farkı yaratan bilgi parçası.
 
 Birçok kişi "nude" rujlarda turuncu veya pembe sapma yaşar; çoğu zaman ürünün alt tonu ciltle uyuşmaz. Çoğu nude hattı sıcaktır; soğuk alt tonlarda ruj ve fondötende uyum sağlamak yıllarca süren küçük uyumsuzlukları azaltabilir.
 
@@ -125,11 +125,11 @@ Analiz makyaj önerileri içeriyorsa fondötenle başlayın. Baz makyajda doğru
 
 ### Hafta 3: Düzenleyin, Atmayın
 
-Paletiniz yakında dolabınızdan geçin. Hiçbir şeyi atmayın — sadece "palet dışı" parçaları bir tarafa taşıyın. Bazıları aksan, katman veya alt (yüz yakınındaki renk en önemli) olarak işe yarayabilir. Amaç farkındalık, gardırop yangını değil.
+Paletiniz yakında dolabınızdan geçin. Hiçbir şeyi atmayın; sadece "palet dışı" parçaları bir tarafa taşıyın. Bazıları aksan, katman veya alt (yüz yakınındaki renk en önemli) olarak işe yarayabilir. Amaç farkındalık, gardırop yangını değil.
 
 ### 2. Ay ve Sonrası: Daha Akıllı Alışveriş
 
-Paletinizi bildiğinize göre her gelecek alışveriş kolaylaşır. Mağazada "bu mavi bana uyar mı?" diye durmazsınız. Bilirsiniz — sıcak mavi mi soğuk mavi mi, soluk mu parlak mı ton gerektiğinizi. Alışveriş hızlanır, iadeler azalır, gardırop doğal uyum kazanır.
+Paletinizi bildiğinize göre her gelecek alışveriş kolaylaşır. Mağazada "bu mavi bana uyar mı?" diye durmazsınız. Bilirsiniz: sıcak mavi mi soğuk mavi mi, soluk mu parlak mı ton gerektiğinizi. Alışveriş hızlanır, iadeler azalır, gardırop doğal uyum kazanır.
 
 ---
 
@@ -137,11 +137,11 @@ Paletinizi bildiğinize göre her gelecek alışveriş kolaylaşır. Mağazada "
 
 **"Yapay zeka profesyonel renk analistinin yerini alabilir mi?"**
 
-İyi bir başlangıç noktası olabilir, ancak profesyonel bir analistin yerini tutmaz. Belirsizliğin ana alanı renklendirmesi tam iki mevsim sınırında oturan kişilerdir — profesyonel analistler de sınır vakalarında anlaşmaz. Hiçbir sistem mükemmel değil; yapay zekâ sonuçları ışığa ve fotoğraf kalitesine göre de değişebilir, bu yüzden sonuç size uymuyorsa birden fazla fotoğraf deneyin.
+İyi bir başlangıç noktası olabilir, ancak profesyonel bir analistin yerini tutmaz. Belirsizliğin ana alanı renklendirmesi tam iki mevsim sınırında oturan kişilerdir; profesyonel analistler de sınır vakalarında anlaşmaz. Hiçbir sistem mükemmel değil; yapay zeka sonuçları ışığa ve fotoğraf kalitesine göre de değişebilir, bu yüzden sonuç size uymuyorsa birden fazla fotoğraf deneyin.
 
 **"Sonuçlarımla aynı fikirde değilsem ne olur?"**
 
-Reddetmeden önce önerilen renkleri deneyin. "İyi göründüğümüz" algısı alışkanlığa bağlıdır. Yalnızca siyah giyen biri gün ışığında derin lacivert ve kömür griyi yan yana deneyerek alt tonla daha uyumlu rengi görebilir — alışılmış olan her zaman en yakışan değildir.
+Reddetmeden önce önerilen renkleri deneyin. "İyi göründüğümüz" algısı alışkanlığa bağlıdır. Yalnızca siyah giyen biri gün ışığında derin lacivert ve kömür griyi yan yana deneyerek alt tonla daha uyumlu rengi görebilir; alışılmış olan her zaman en yakışan değildir.
 
 **"Sonuçlar zamanla değişir mi?"**
 
@@ -149,13 +149,13 @@ Temel alt tonunuz değişmez ama derinlik ve netliğiniz yaş, güneş maruziyet
 
 **"Bu sadece kadınlar için mi?"**
 
-Kesinlikle hayır. Renk analizi ilkeleri erkeklere eşit uygulanır — aynı alt ton ve mevsim çerçevesi hangi gömlek renkleri, kravat tonları ve takım renklerinin en yakıştığını belirler. Erkek stil danışmanlığı trendi önemli talep olduğunu kanıtlıyor. Lacivert ve antrasit takım ikisi de "koyu ve profesyonel" olabilir ama biri cildinizi parlatır diğeri yorgun gösterir.
+Kesinlikle hayır. Renk analizi ilkeleri erkeklere eşit uygulanır; aynı alt ton ve mevsim çerçevesi hangi gömlek renkleri, kravat tonları ve takım renklerinin en yakıştığını belirler. Erkek stil danışmanlığı trendi önemli talep olduğunu kanıtlıyor. Lacivert ve antrasit takım ikisi de "koyu ve profesyonel" olabilir ama biri cildinizi parlatır diğeri yorgun gösterir.
 
 ---
 
 ## Farklı Analiz Türleri Size Ne Söyler
 
-Modern yapay zeka güzellik araçları çoğu zaman temel mevsim tiplemesinin ötesinde birçok analiz sunar. Kısa bir genel bakış — ne zaman en faydalı:
+Modern yapay zeka güzellik araçları çoğu zaman temel mevsim tiplemesinin ötesinde birçok analiz sunar. Kısa bir genel bakış, ne zaman en faydalı:
 
 | Analiz Türü | Ne Söyler | En İyi Kullanım |
 |:---|:---|:---|
@@ -168,26 +168,26 @@ Modern yapay zeka güzellik araçları çoğu zaman temel mevsim tiplemesinin ö
 | Takı ve Aksesuar | En iyi metaller, taş renkleri, küpe stilleri | Hediye listeleri ve takı alışverişi |
 | Stil Kişiliği | Stil arketipiniz ve imza görünüm yönü | Kişisel estetiğinizi tanımlama |
 
-Hepsini bir anda yapmanız gerekmez. Kişisel renk analiziyle başlayın — her şeyin üzerine kurulduğu temel. Sonra hayatınızda şu an en ilgili kategoriye dallanın.
+Hepsini bir anda yapmanız gerekmez. Kişisel renk analiziyle başlayın; her şeyin üzerine kurulduğu temel. Sonra hayatınızda şu an en ilgili kategoriye dallanın.
 
 ---
 
 ## Temel Çıkarımlar
 
 - Yapay zeka güzellik analizi cilt alt tonunuzu, renk mevsiminizi, yüz şeklinizi ve özellik kontrastınızı değerlendirerek kişiselleştirilmiş stil önerileri üretir
-- Fotoğraf kalitesi çok önemli — en doğru sonuçlar için doğal gün ışığı, makyajsız yüz, nötr üst
-- Renk mevsiminiz hapishane değil yön — kişisel ifade alanı olan stil ev üssünüz gibi düşünün
+- Fotoğraf kalitesi çok önemli: en doğru sonuçlar için doğal gün ışığı, makyajsız yüz, nötr üst
+- Renk mevsiminiz hapishane değil yön; kişisel ifade alanı olan stil ev üssünüz gibi düşünün
 - Alt ton bulgusu günlük satın alma kararları için en değerli tek içgörü
 - Küçük başlayın: büyük gardırop değişikliklerinden önce önerilen renkleri elinizdekilerle test edin
-- Modern yapay zeka araçları renkten çok daha fazlasını kapsar — gözlük çerçevelerinden saç modellerine takı metallerine; teknoloji kapsamlı bir stil ekosistemine genişledi
+- Modern yapay zeka araçları renkten çok daha fazlasını kapsar: gözlük çerçevelerinden saç modellerine takı metallerine; teknoloji kapsamlı bir stil ekosistemine genişledi
 
-Size ne yakıştığını tahmin etme çağı gerçekten bitiyor. Stilinizden her zaman emin hisseden biri olun veya yıllardır neden belirsizce "tuhaf" hissettiğinizi anlamadan geçinen biri — renklendirmenizin nesnel analizini almak cevap anahtarını elinize vermek gibi. İsterseniz yine görmezden gelebilirsiniz — ama en azından karanlıkta atış yapmak yerine bilinçli seçimler yaparsınız.
+Size ne yakıştığını tahmin etme çağı gerçekten bitiyor. Stilinizden her zaman emin hisseden biri olun veya yıllardır neden belirsizce "tuhaf" hissettiğinizi anlamadan geçinen biri; renklendirmenizin nesnel analizini almak cevap anahtarını elinize vermek gibi. İsterseniz yine görmezden gelebilirsiniz, ama en azından karanlıkta atış yapmak yerine bilinçli seçimler yaparsınız.
 
 ---
 
 ## İlgili Makaleler
 
-- [Yapay zeka vs profesyonel renk analizi: nasıl karşılaştırılır](/tr/blog/ai-vs-professional-color-analysis) — Maliyet, kolaylık ve kullanım senaryoları
-- [Kişisel Renk Analizinin Arkasındaki Bilim](/tr/blog/science-behind-personal-color-analysis) — Renk teorisi ve cilt bilimi nasıl birlikte çalışır
-- [12 Renk Mevsimi Kapsamlı Rehber](/tr/blog/personal-color-analysis-guide) — Her mevsim tipine derinlemesine bakış
-- [Her Renk Mevsimi İçin En İyi Makyaj Renkleri](/tr/blog/best-makeup-colors-color-season) — 12 mevsim için pratik ton tablosu
+- [Yapay Zeka vs profesyonel renk analizi: nasıl karşılaştırılır](/blog/ai-vs-professional-color-analysis) – Maliyet, kolaylık ve ne zaman hangisi
+- [Kişisel Renk Analizinin Arkasındaki Bilim](/blog/science-behind-personal-color-analysis) – Renk teorisi ve cilt bilimi nasıl birlikte çalışır
+- [12 Renk Mevsimi Kapsamlı Rehber](/blog/personal-color-analysis-guide) – Her mevsim tipine derinlemesine bakış
+- [Her Renk Mevsimi İçin En İyi Makyaj Renkleri](/blog/best-makeup-colors-color-season) – 12 mevsim için pratik ton tablosu

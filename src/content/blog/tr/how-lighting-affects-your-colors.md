@@ -7,13 +7,13 @@ tags: ["renk analizi", "aydınlatma", "kişisel renk", "güzellik", "stil rehber
 image: "/images/blog/lighting-affects-colors.webp"
 ---
 
-## Hayal Görmüyorsunuz — Farklı Işıklar Altında Gerçekten Farklı Görünüyorsunuz
+## Hayal Görmüyorsunuz: Farklı Işıklar Altında Gerçekten Farklı Görünüyorsunuz
 
 Tanıdık gelebilecek bir senaryo: Sabah giyinirsiniz, aynaya bakarsınız ve *evet, bu kombin iyi* dersiniz. Sonra ofis tuvaletinin aynasında yansımanızı görürsünüz ve bir şeyler... ters. Evde zengin bordo görünen bluz şimdi donuk kahverengi okunuyor. Cildiniz sıcak yerine sarımsı görünüyor.
 
-Aklınızı kaçırmıyorsunuz. Kişisel stilde en çok göz ardı edilen faktörlerden birini yaşıyorsunuz — aydınlatmanın renklerin vücudunuzda nasıl göründüğünü temelden değiştirmesi.
+Aklınızı kaçırmıyorsunuz. Kişisel stilde en çok göz ardı edilen faktörlerden birini yaşıyorsunuz: aydınlatmanın renklerin vücudunuzda nasıl göründüğünü temelden değiştirmesi.
 
-Bu küçük bir etki değil. Farklı ışık kaynakları bir rengin algılanan sıcaklığını kaydırabilir, cildinizin alt ton görünümünü değiştirebilir ve özenle seçtiğiniz paleti tamamen yanlış gösterebilir. Bu olguyu anlamak sadece ilginç bilim değil — renk analizinizin gerçek hayatta işe yaraması için eksik parçadır.
+Bu küçük bir etki değil. Farklı ışık kaynakları bir rengin algılanan sıcaklığını kaydırabilir, cildinizin alt ton görünümünü değiştirebilir ve özenle seçtiğiniz paleti tamamen yanlış gösterebilir. Bu olguyu anlamak sadece ilginç bilim değil; renk analizinizin gerçek hayatta işe yaraması için eksik parçadır.
 
 ---
 
@@ -37,9 +37,9 @@ Her ışık kaynağı, gözlerinizin algıladığı şeyden belirli dalga boylar
 
 ### Metamerizm Etkisi
 
-Renk bilimciler bu olguya «metamerizm» der — bir ışık kaynağı altında eşleşen iki renk, başka bir ışık altında tamamen farklı görünebilir. Bu yüzden güzellik reyonunda kendi aydınlatmaları altında mükemmel eşleştirdiğiniz fondöten dışarı çıkınca yanlış görünür.
+Renk bilimciler bu olguya «metamerizm» der: bir ışık kaynağı altında eşleşen iki renk, başka bir ışık altında tamamen farklı görünebilir. Bu yüzden güzellik reyonunda kendi aydınlatmaları altında mükemmel eşleştirdiğiniz fondöten dışarı çıkınca yanlış görünür.
 
-Aynı nedenle özenle seçtiğiniz mevsim paleti bazı ortamlarda başarısız gibi görünebilir. Analiz yanlış değildir — kuralları ışık yeniden yazıyordur.
+Aynı nedenle özenle seçtiğiniz mevsim paleti bazı ortamlarda başarısız gibi görünebilir. Analiz yanlış değildir; kuralları ışık yeniden yazıyordur.
 
 ---
 
@@ -47,14 +47,14 @@ Aynı nedenle özenle seçtiğiniz mevsim paleti bazı ortamlarda başarısız g
 
 ### Doğal Gün Işığı (Altın Standart)
 
-Öğle saatlerinde doğrudan doğal ışık en dengeli renk üretimini sağlar. Renk analizi draping geleneksel olarak kuzeye bakan pencere yanında yapılır — güçlü renk yansımaları olmadan eşit, nötr aydınlatma sunar.
+Öğle saatlerinde doğrudan doğal ışık en dengeli renk üretimini sağlar. Renk analizi draping geleneksel olarak kuzeye bakan pencere yanında yapılır; güçlü renk yansımaları olmadan eşit, nötr aydınlatma sunar.
 
 **Size etkisi:**
 - Gerçek alt tonunuzu en doğru gösterir
 - Özellikler arasındaki gerçek kontrastı ortaya çıkarır
 - İyi eşleşen renkler gerçekten uyum sağlar
 
-**Dikkat:** Doğrudan güneş sert olabilir ve derin gölgeler oluşturabilir. İdeal olan dolay gün ışığıdır — parlak ama kör edici değil.
+**Dikkat:** Doğrudan güneş sert olabilir ve derin gölgeler oluşturabilir. İdeal olan dolay gün ışığıdır: parlak ama kör edici değil.
 
 ### Ofis Floresan Aydınlatması
 
@@ -67,11 +67,11 @@ Aynı nedenle özenle seçtiğiniz mevsim paleti bazı ortamlarda başarısız g
 - Sıcak renkleri donuk ve bulanık gösterir
 - Göz altı halkalarını ve lekeleri daha görünür kılabilir
 
-**Neden bu kadar kötü:** Gün ışığı düzgün bir gökkuşağı dalga boyu içerirken, floresan ışıkta boşluklar vardır. Cildiniz ve kıyafetleriniz yalnızca orada olanı yansıtabilir — ve orada olan eksiktir.
+**Neden bu kadar kötü:** Gün ışığı düzgün bir gökkuşağı dalga boyu içerirken, floresan ışıkta boşluklar vardır. Cildiniz ve kıyafetleriniz yalnızca orada olanı yansıtabilir ve orada olan eksiktir.
 
 ### Sıcak İç Mekan Aydınlatması (Akkor/Edison Ampuller)
 
-Evin sıcak, altın parıltısı birçok kişiye yakıştırıcıdır — ama nötr değildir.
+Evin sıcak, altın parıltısı birçok kişiye yakıştırıcıdır, ama nötr değildir.
 
 **Size etkisi:**
 - Her şeyi ısıtır (soğuk tonlu kişiler olduğundan daha sıcak görünebilir)
@@ -80,11 +80,11 @@ Evin sıcak, altın parıltısı birçok kişiye yakıştırıcıdır — ama n�
 - Cilt dokusu için genelde daha affedici
 - Alt tonunuzdaki algılanan sıcaklığı artırır
 
-**Çarpıtma:** Yumuşak Yaz veya Gerçek Kış iseniz, evde sıcak renklerin iyi durduğunu düşünebilirsiniz — gün ışığında aslında çatıştığını fark edersiniz. Sıcak ev aydınlatmanız uyumsuzluğu maskelemişti.
+**Çarpıtma:** Yumuşak Yaz (Soft Summer) veya Gerçek Kış iseniz, evde sıcak renklerin iyi durduğunu düşünebilirsiniz; gün ışığında aslında çatıştığını fark edersiniz. Sıcak ev aydınlatmanız uyumsuzluğu maskelemişti.
 
 ### Banyo/Makyaj Aynası Aydınlatması
 
-Çoğu insan makyajını banyo aynalarında yapar — ve doğruluk için genelde en kötü ışık budur.
+Çoğu insan makyajını banyo aynalarında yapar ve doğruluk için genelde en kötü ışık budur.
 
 **Size etkisi:**
 - Tavan aydınlatması göz, burun ve çene altında gölge oluşturur
@@ -92,7 +92,7 @@ Evin sıcak, altın parıltısı birçok kişiye yakıştırıcıdır — ama n�
 - LED makyaj ışıkları genelde çok soğuk kayar, cildi düz gösterir
 - Halka ışıklar tüm gölgeyi yok eder, 2B görünürsünüz
 
-**Çözüm:** Bu ortamda makyaj yapıyorsanız CRI 95+ LED panel yatırımı yapın. CRI (Renk İşleme İndeksi), bir ışık kaynağının renkleri ne kadar doğru gösterdiğini ölçer — çoğu banyo armatürü düşük puan alır.
+**Çözüm:** Bu ortamda makyaj yapıyorsanız CRI 95+ LED panel yatırımı yapın. CRI (Renk İşleme İndeksi), bir ışık kaynağının renkleri ne kadar doğru gösterdiğini ölçer; çoğu banyo armatürü düşük puan alır.
 
 ### Kamera Flaşı ve Telefon Ekranları
 
@@ -110,15 +110,15 @@ Bu yüzden biri fotoğraflarda gerçek hayata göre tamamen farklı bir renk mev
 
 ## Gerçek Dünya Etkisi: Analiziniz Neden Bazen «İşe Yaramıyor»
 
-«Yumuşak Yaz olarak tip aldım ama bu soluk renkler berbat» diye düşündüyseniz — analizi sorgulamadan önce aydınlatmanızı kontrol edin.
+«Yumuşak Yaz olarak tip aldım ama bu soluk renkler berbat» diye düşündüyseniz, analizi sorgulamadan önce aydınlatmanızı kontrol edin.
 
 ### Yaygın Senaryolar:
 
 **Senaryo 1: «Mevsim renklerim banyo aynamda yanlış görünüyor»**
-→ Banyo aydınlatmanızın CRI'si muhtemelen 80'in altında ve draping koşullarınıza uymayan bir renk sıcaklığı var. Renkler değişmedi — ışık onları yanlış temsil ediyor.
+→ Banyo aydınlatmanızın CRI'si muhtemelen 80'in altında ve draping koşullarınıza uymayan bir renk sıcaklığı var. Renkler değişmedi; ışık onları yanlış temsil ediyor.
 
 **Senaryo 2: «Giyinirken harika görünüyordum, öğle yemeğinde berbat»**
-→ Sıcak ev aydınlatmasında (~2700K) giyindiniz ama soğuk floresan altında (~4000K) çalışıyorsunuz. Bu 1300K renk sıcaklığı kayması — tüm kombininizin okunuşunu değiştirmeye yeter.
+→ Sıcak ev aydınlatmasında (~2700K) giyindiniz ama soğuk floresan altında (~4000K) çalışıyorsunuz. Bu 1300K renk sıcaklığı kayması tüm kombininizin okunuşunu değiştirmeye yeter.
 
 **Senaryo 3: «Online alışveriş gelenle asla uyuşmuyor»**
 → Ürün fotoğrafları kontrollü stüdyo ışığında çekilir. Odanızın ışığı farklıdır. Ekran bir yorum katmanı daha ekler. Kumaş cildinize değmeden önce üç ayrı çarpıtma.
@@ -132,11 +132,11 @@ Bu yüzden biri fotoğraflarda gerçek hayata göre tamamen farklı bir renk mev
 
 ### 1. Referans Aydınlatmanızı Bilin
 
-Tutarlı bir «gerçek» ortam seçin — ideal olarak pencere yanında dolay doğal gün ışığı — ve renklerin size uyup uymadığını değerlendirirken standardınız olarak kullanın. Başka yerde bir şey ters görünüyorsa, atmadan önce referans ışığınızda kontrol edin.
+Tutarlı bir «gerçek» ortam seçin, ideal olarak pencere yanında dolay doğal gün ışığı, ve renklerin size uyup uymadığını değerlendirirken standardınız olarak kullanın. Başka yerde bir şey ters görünüyorsa, atmadan önce referans ışığınızda kontrol edin.
 
 ### 2. Hızlı Kontrol Yöntemi
 
-Size *kesinlikle* yakıştığını bildiğiniz bir parça saklayın (kanıtlanmış bir ruj tonu veya mükemmel renkte atkı) ve yeni şeyler denerken referans olarak kullanın. Bilinen iyi parçanız mevcut ışıkta hâlâ iyi duruyorsa o ortama güvenin. En iyi tonunuz bile yanlış görünüyorsa sorun ışıktır — siz değilsiniz.
+Size *kesinlikle* yakıştığını bildiğiniz bir parça saklayın (kanıtlanmış bir ruj tonu veya mükemmel renkte atkı) ve yeni şeyler denerken referans olarak kullanın. Bilinen iyi parçanız mevcut ışıkta hâlâ iyi duruyorsa o ortama güvenin. En iyi tonunuz bile yanlış görünüyorsa sorun ışıktır, siz değilsiniz.
 
 ### 3. Değerlendirme Aydınlatmanızı Yükseltin
 
@@ -154,9 +154,9 @@ Bu ileri seviye hamledir. Günde 8+ saat floresan ofis ışığı altındaysanı
 - Mevsim renklerinizin daha doygun versiyonlarını seçin (soğuk ışıkta yine solacaklar)
 - Karar vermeden önce benzer soğuk ışık altında kombinleri test edin
 
-### 5. Hızlı Temel İçin Yapay Zekâ Araçlarını Kullanın
+### 5. Hızlı Temel İçin Yapay Zeka Araçlarını Kullanın
 
-Renklerinizden emin değilseniz ve kontrollü aydınlatmada profesyonel draping erişiminiz yoksa, yapay zekâ destekli renk analizi araçları sağlam bir başlangıç noktası sunabilir. Daha iyi olanlar, fotoğrafınızdaki aydınlatma farklarının bir kısmıyla başa çıkabilen yapay zeka görüntü modelleri kullanır ve yine de alt tonunuz ile kontrast seviyenizi değerlendirir; kötü ışıklı bir fotoğraf yine de sonucu kaydırabilir. [aicoloranalysis.io](/personal-color-analysis) gibi bir araç tek bir fotoğraftan ikinci bir görüş verebilir — geleneksel ev draping yöntemleriyle almak daha zor bir şey.
+Renklerinizden emin değilseniz ve kontrollü aydınlatmada profesyonel draping erişiminiz yoksa, yapay zeka destekli renk analizi araçları sağlam bir başlangıç noktası sunabilir. Daha iyi olanlar, fotoğrafınızdaki aydınlatma farklarının bir kısmıyla başa çıkabilen yapay zeka görüntü modelleri kullanır ve yine de alt tonunuz ile kontrast seviyenizi değerlendirir; kötü ışıklı bir fotoğraf yine de sonucu kaydırabilir. [aicoloranalysis.io](/personal-color-analysis) gibi bir araç tek bir fotoğraftan ikinci bir görüş verebilir; geleneksel ev draping yöntemleriyle almak daha zor bir şey.
 
 ---
 
@@ -166,11 +166,11 @@ Renklerinizden emin değilseniz ve kontrollü aydınlatmada profesyonel draping 
 
 | CRI aralığı | Gerçek dünyada karşılığı |
 |-------------|--------------------------|
-| 95-100 | Galeri/stüdyo kalitesi — renkler doğru görünür |
-| 90-95 | Mükemmel — makyaj ve stil için uygun |
-| 80-90 | Kabul edilebilir — çoğu LED ampul burada |
-| 60-80 | Zayıf — tipik ofis floresanı, renkler yanlış görünür |
-| 60'ın altı | Kötü — otoparklar, eski sodyum sokak lambaları |
+| 95-100 | Galeri/stüdyo kalitesi; renkler doğru görünür |
+| 90-95 | Mükemmel; makyaj ve stil için uygun |
+| 80-90 | Kabul edilebilir; çoğu LED ampul burada |
+| 60-80 | Zayıf; tipik ofis floresanı, renkler yanlış görünür |
+| 60'ın altı | Kötü; otoparklar, eski sodyum sokak lambaları |
 
 **Ne almalı:** 4000-5000K aralığında «tam spektrum» veya «CRI 95+» etiketli ampuller arayın. Yuji, Waveform ve bazı Philips ticari serileri yüksek CRI seçenekleri sunar. Daha pahalıdır ama renk doğruluğu hemen fark edilir.
 
@@ -178,16 +178,16 @@ Renklerinizden emin değilseniz ve kontrollü aydınlatmada profesyonel draping 
 
 ## Temel Çıkarımlar
 
-- Aydınlatma görünen cilt tonunuzu sıcaktan soğuğa (ve tersi) kaydırabilir — renkler «yanlış» görünüyorsa mevsiminizi sorgulamadan önce ışık kaynağını kontrol edin
+- Aydınlatma görünen cilt tonunuzu sıcaktan soğuğa (ve tersi) kaydırabilir; renkler «yanlış» görünüyorsa mevsiminizi sorgulamadan önce ışık kaynağını kontrol edin
 - Floresan ofis aydınlatması insanları soluk göstermenin en yaygın nedenidir
 - En iyi değerlendirme ışığı dolay doğal gün ışığıdır (kuzeye bakan pencere, doğrudan güneş yok)
 - 4000-5000K CRI 95+ LED ampuller evde gün ışığı koşullarını yeniden oluşturur
 - Gardırop seçimlerinizi yalnızca ideal koşullara değil, *en çok kullandığınız* aydınlatma ortamına uyarlayın
 
-Aydınlatmayı anlamak renk mevsiminizi değiştirmez — ama gerçek dünyada ne kadar başarılı uyguladığınızı değiştirir. En iyi renk analizi, günlük ortamınız her şeyi çarpıtıyorsa işe yaramaz. Işığı kontrol edin; paletiniz sonunda olması gerektiği gibi çalışsın.
+Aydınlatmayı anlamak renk mevsiminizi değiştirmez, ama gerçek dünyada ne kadar başarılı uyguladığınızı değiştirir. En iyi renk analizi, günlük ortamınız her şeyi çarpıtıyorsa işe yaramaz. Işığı kontrol edin; paletiniz sonunda olması gerektiği gibi çalışsın.
 
 ## İlgili Makaleler
 
-- [Kişisel Renk Analizinin Arkasındaki Bilim: Gerçekte Nasıl İşler](/tr/blog/science-behind-personal-color-analysis) — Mevsimsel renk tipolojisinin optiği ve biyolojisi
-- [Evde Renk Analizi Nasıl Yapılır](/tr/blog/how-to-do-color-analysis-at-home) — Aydınlatma kurulum ipuçları dahil adım adım rehber
-- [Yapay zeka vs profesyonel renk analizi: nasıl karşılaştırılır](/tr/blog/ai-vs-professional-color-analysis) — Teknoloji aydınlatma değişkenini nasıl farklı ele alır
+- [Kişisel Renk Analizinin Arkasındaki Bilim: Gerçekte Nasıl Çalışır](/blog/science-behind-personal-color-analysis) – Mevsimsel renk tipolojisinin optiği ve biyolojisi
+- [Evde Renk Analizi Nasıl Yapılır: DIY Rehber (Stilist Gerekmez)](/blog/how-to-do-color-analysis-at-home) – Aydınlatma kurulum ipuçları dahil adım adım rehber
+- [Yapay Zeka vs profesyonel renk analizi: nasıl karşılaştırılır](/blog/ai-vs-professional-color-analysis) – Teknoloji aydınlatma değişkenini nasıl farklı ele alır

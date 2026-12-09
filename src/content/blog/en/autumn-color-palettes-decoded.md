@@ -5,7 +5,28 @@ description: "Know you're an Autumn but can't tell which kind? Compare Deep, Tru
 date: "2026-08-03"
 tags: ["personal color analysis", "autumn color palette", "color season", "beauty", "style guide"]
 image: "/images/blog/autumn-color-palettes-decoded.webp"
+faq:
+  - q: "What colors suit an Autumn?"
+    a: "Autumns look best in warm, rich and earthy colors: olive, rust, mustard, terracotta, camel and warm brown. Cool pastels such as lavender or icy pink make them look pale."
+  - q: "What are the 3 types of Autumn?"
+    a: "Deep Autumn (very deep, with high richness), True Autumn (golden-warm, also called Warm Autumn) and Soft Autumn (warm-neutral and very muted). All three have a warm undertone, and the difference lies in depth and saturation."
+  - q: "What is the difference between an Autumn and a Summer?"
+    a: "Both can have a muted coloring, but the skin undertone differs: Autumn is warm, Summer is cool. Soft Autumn and Soft Summer are confused most often because both look very soft and muted. What decides it is whether gold tones (Autumn) or silver tones (Summer) make your face look fresher. For the cool counterpart, see Summer Color Palettes Decoded."
+  - q: "How do I know if I'm an Autumn?"
+    a: "Typical signs are a warm, golden, olive or amber skin undertone, warm hair and eye colors, and colors like olive, rust or mustard that make your skin glow, while cool pastels look washed out. You'll find the full quick test in What Season Am I?."
 ---
+
+**Autumn in a nutshell:** Autumn has a warm undertone, medium to deep coloring and rich, earthy colors. There are three sub-seasons: **Deep Autumn** (very deep), **True Autumn** (golden-warm, also called Warm Autumn) and **Soft Autumn** (gentle and muted). All three share warmth, and depth and saturation decide which one you are.
+
+## Are You an Autumn? The Key Signs
+
+- Your skin has a warm, golden, olive or amber undertone, and you tan golden or brown.
+- Your natural hair is warm brown, chestnut, red, or dark with a warm undertone.
+- Your eyes are warm: hazel, amber, warm brown or green.
+- Olive, rust and mustard make your skin glow.
+- Cool pastels such as lavender or icy pink make you look pale.
+
+If several of these fit, you're probably an Autumn. For a reliable answer, take the quick test in [What Season Am I?](/blog/what-color-season-am-i).
 
 ## You're an Autumn — But Which Kind?
 
@@ -243,6 +264,24 @@ Today, AI color analysis tools can look at your skin undertone, eye color, and h
 
 Understanding your specific Autumn sub-season transforms how you shop, how you get dressed in the morning, and how confident you feel walking out the door. You're not just "an Autumn" — you're a specific shade of warm, and knowing exactly which one unlocks a wardrobe that genuinely works for you.
 
+## Autumn Color Season: Frequently Asked Questions
+
+### What colors suit an Autumn?
+
+Autumns look best in warm, rich and earthy colors: olive, rust, mustard, terracotta, camel and warm brown. Cool pastels such as lavender or icy pink make them look pale.
+
+### What are the 3 types of Autumn?
+
+Deep Autumn (very deep, with high richness), True Autumn (golden-warm, also called Warm Autumn) and Soft Autumn (warm-neutral and very muted). All three have a warm undertone, and the difference lies in depth and saturation.
+
+### What is the difference between an Autumn and a Summer?
+
+Both can have a muted coloring, but the skin undertone differs: Autumn is warm, Summer is cool. Soft Autumn and Soft Summer are confused most often because both look very soft and muted. What decides it is whether gold tones (Autumn) or silver tones (Summer) make your face look fresher. For the cool counterpart, see [Summer Color Palettes Decoded](/blog/summer-color-palettes-decoded).
+
+### How do I know if I'm an Autumn?
+
+Typical signs are a warm, golden, olive or amber skin undertone, warm hair and eye colors, and colors like olive, rust or mustard that make your skin glow, while cool pastels look washed out. You'll find the full quick test in [What Season Am I?](/blog/what-color-season-am-i).
+
 ## Find Your Autumn Sub-Season
 
 Can't tell which Autumn you are from descriptions alone? Our [free AI color analysis](/) can suggest your likely sub-season from your skin, hair, and eye coloring.
@@ -260,6 +299,6 @@ Can't tell which Autumn you are from descriptions alone? Our [free AI color anal
 - [Warm Autumn Color Palette](/color-palette/warm-autumn) — Full palette, makeup & wardrobe guide
 - [Deep Autumn Color Palette](/color-palette/deep-autumn) — Full palette, makeup & wardrobe guide
 - [Spring Color Palettes Decoded: Bright Spring vs True Spring vs Light Spring](/blog/spring-color-palettes-decoded) — The warm-season counterpart to this guide
-- [Summer Color Palettes Decoded: Cool Summer vs True Summer vs Soft Summer](/blog/summer-color-palettes-decoded) — How the cool muted seasons compare
+- [Summer Color Palettes Decoded: Light Summer vs True Summer vs Soft Summer](/blog/summer-color-palettes-decoded) — How the cool muted seasons compare
 - [Deep Winter Color Palette: Your Complete Style Guide](/blog/deep-winter-color-palette-guide) — Deep Autumn's cool-toned neighbor
 - [Best Colors for Warm Undertones](/blog/best-colors-for-warm-undertones) — Broader warm-toned color guide for all Autumn types

@@ -1,21 +1,21 @@
 ---
-title: "Análisis de color para piel oscura: Guía completa"
-seoTitle: "Análisis de color para piel oscura: guía + test IA gratis"
-description: "Análisis de color para pieles con melanina: estación, paleta y consejos de estilo, con herramienta IA gratuita incluida."
+title: "Colorimetría para piel oscura: guía completa"
+seoTitle: "Colorimetría para piel oscura: guía + test IA gratis"
+description: "La colorimetría funciona en pieles con melanina: estación, paleta y consejos de estilo, con herramienta IA gratuita incluida."
 date: "2026-07-22"
-tags: ["análisis de color", "piel oscura", "tono de piel profundo", "melanina", "color estacional"]
+tags: ["colorimetría", "piel oscura", "tono de piel profundo", "melanina", "color estacional"]
 image: "/images/blog/color-analysis-dark-skin.webp"
 ---
 
-## ¿Funciona el análisis de color en piel oscura?
+## ¿Funciona la colorimetría en piel oscura?
 
-Por supuesto. El análisis de color funciona para todos los tonos de piel, desde los más claros hasta los más profundos. Sin embargo, gran parte del contenido online sobre análisis de color se diseñó históricamente pensando en pieles más claras, lo que dificulta encontrar orientación relevante para personas con piel oscura.
+Por supuesto. La colorimetría funciona para todos los tonos de piel, desde los más claros hasta los más profundos. Sin embargo, gran parte del contenido online se diseñó históricamente pensando en pieles más claras, lo que dificulta encontrar orientación relevante para personas con piel oscura.
 
-Los principios fundamentales — subtono, profundidad, contraste y croma — son universales. Lo que cambia es cómo se manifiestan estas dimensiones en pieles más oscuras y qué categorías estacionales son más frecuentes.
+Los principios fundamentales (subtono, profundidad, contraste y croma) son universales. Lo que cambia es cómo se manifiestan estas dimensiones en pieles más oscuras y qué categorías estacionales son más frecuentes.
 
 ## Entender el subtono en piel oscura
 
-El subtono es el factor más importante en el análisis de color, y existe independientemente de lo clara u oscura que sea tu piel.
+El subtono es el factor más importante en la colorimetría, y existe independientemente de lo clara u oscura que sea tu piel.
 
 ### Subtono cálido en piel oscura
 
@@ -44,9 +44,9 @@ El subtono es el factor más importante en el análisis de color, y existe indep
 
 Aunque las personas con piel oscura pueden ser de cualquier estación, ciertos tipos son más frecuentes:
 
-### Deep Winter (Invierno profundo)
+### Invierno profundo
 
-El tipo más común para piel oscura de subtono frío con alto contraste.
+El Invierno profundo (Deep Winter) es el tipo más común para piel oscura de subtono frío con alto contraste.
 
 **Características:**
 - Subtono frío o neutro-frío
@@ -56,9 +56,9 @@ El tipo más común para piel oscura de subtono frío con alto contraste.
 
 **Mejores colores:** Rojo puro, azul real, verde esmeralda, negro, blanco, magenta, azul hielo, púrpura intenso
 
-### Deep Autumn (Otoño profundo)
+### Otoño profundo
 
-Frecuente en piel oscura de subtono cálido con coloración rica y terrosa.
+El Otoño profundo (Deep Autumn) es frecuente en piel oscura de subtono cálido con coloración rica y terrosa.
 
 **Características:**
 - Subtono cálido con matiz dorado o marrón rojizo
@@ -68,9 +68,9 @@ Frecuente en piel oscura de subtono cálido con coloración rica y terrosa.
 
 **Mejores colores:** Óxido, oliva, verde azulado oscuro, mostaza, chocolate, siena tostada, bronce, crema cálida
 
-### Bright Winter (Invierno brillante)
+### Invierno brillante
 
-Para piel oscura de subtono frío con contraste extremadamente alto y coloración vívida.
+El Invierno brillante (Bright Winter) corresponde a piel oscura de subtono frío con contraste extremadamente alto y coloración vívida.
 
 **Características:**
 - Subtono frío
@@ -80,9 +80,9 @@ Para piel oscura de subtono frío con contraste extremadamente alto y coloració
 
 **Mejores colores:** Rosa fucsia, azul cobalto, verde puro, blanco brillante, rojo anaranjado, violeta, azul eléctrico
 
-### Bright Spring (Primavera brillante)
+### Primavera brillante
 
-Menos común, pero aparece en piel oscura de subtono cálido con coloración clara y vívida.
+La Primavera brillante (Bright Spring) es menos común, pero aparece en piel oscura de subtono cálido con coloración clara y vívida.
 
 **Características:**
 - Subtono cálido con calidad clara, «iluminada desde dentro»
@@ -96,60 +96,65 @@ Menos común, pero aparece en piel oscura de subtono cálido con coloración cla
 
 Independientemente de tu estación específica, estos colores suelen ser universalmente favorecedores en pieles ricas en melanina:
 
-- **Blanco** — Crea un contraste precioso
-- **Tonos joya intensos** — Esmeralda, zafiro, rubí, amatista
-- **Primarios intensos** — Rojo puro, azul cobalto, amarillo brillante
-- **Metálicos cálidos** — Oro, bronce, cobre (especialmente para subtonos cálidos)
-- **Metálicos fríos** — Plata, platino (especialmente para subtonos fríos)
+- **Blanco:** crea un contraste precioso
+- **Tonos joya intensos:** esmeralda, zafiro, rubí, amatista
+- **Primarios intensos:** rojo puro, azul cobalto, amarillo brillante
+- **Metálicos cálidos:** oro, bronce, cobre (especialmente para subtonos cálidos)
+- **Metálicos fríos:** plata, platino (especialmente para subtonos fríos)
 
 ## Colores que a menudo no funcionan
 
-- **Pasteles** (lavanda apagada, rosa bebé, amarillo pálido) — Pueden verse cenizos sobre piel profunda
-- **Beige/tostado** (salvo que coincida exactamente con tu tono de piel) — Pueden verse planos
-- **Verde oliva apagado** (para subtonos fríos) — Crea un aspecto amarillento
-- **Tonos polvo apagados** (para personas de alto contraste) — Apagan la vitalidad natural
+- **Pasteles** (lavanda apagada, rosa bebé, amarillo pálido): pueden verse cenizos sobre piel profunda
+- **Beige/tostado** (salvo que coincida exactamente con tu tono de piel): pueden verse planos
+- **Verde oliva apagado** (para subtonos fríos): crea un aspecto amarillento
+- **Tonos polvo apagados** (para personas de alto contraste): apagan la vitalidad natural
 
-## Obtener mejores resultados del análisis de color con IA en piel oscura
+## Obtener mejores resultados de la colorimetría con IA en piel oscura
 
-Las herramientas de análisis de color con IA han tenido dificultades históricas con tonos de piel más oscuros debido al sesgo en los datos de entrenamiento. Así puedes obtener mejores resultados:
+Las herramientas de colorimetría con IA han tenido dificultades históricas con tonos de piel más oscuros debido al sesgo en los datos de entrenamiento. Así puedes obtener mejores resultados:
 
 ### Consejos fotográficos para piel oscura
 
-1. **La iluminación es crítica** — Usa luz natural diurna de una ventana. Evita el sol directo, que crea zonas quemadas y diluye las señales de subtono.
+1. **La iluminación es crítica:** usa luz natural diurna de una ventana. Evita el sol directo, que crea zonas quemadas y diluye las señales de subtono.
 
-2. **Evita el flash** — La fotografía con flash puede aplanar la piel oscura y eliminar las diferencias sutiles de subtono que la IA necesita detectar.
+2. **Evita el flash:** la fotografía con flash puede aplanar la piel oscura y eliminar las diferencias sutiles de subtono que la IA necesita detectar.
 
-3. **Fondo neutro** — Una pared blanca o gris claro ayuda a la IA a calibrar correctamente la lectura del tono de piel.
+3. **Fondo neutro:** una pared blanca o gris claro ayuda a la IA a calibrar correctamente la lectura del tono de piel.
 
-4. **Varios ángulos** — Si es posible, prueba fotos desde ángulos ligeramente distintos. Esto da más datos para el análisis de subtono.
+4. **Varios ángulos:** si es posible, prueba fotos desde ángulos ligeramente distintos. Esto da más datos para el análisis de subtono.
 
-5. **Verifica tu resultado** — Si la IA te asigna una estación «Light» (Light Spring o Light Summer), puede estar leyendo mal tus fotos. Las personas de piel profunda casi siempre son estaciones Deep, Warm, Bright o Cool.
+5. **Verifica tu resultado:** si la IA te asigna una estación clara como Primavera clara (Light Spring) o Verano claro (Light Summer), puede estar leyendo mal tus fotos. Las personas de piel profunda casi siempre encajan en estaciones profundas, cálidas, brillantes o frías.
 
 ### Qué hacer si el resultado no encaja
 
-Si tu resultado de análisis con IA no te convence:
+Si tu resultado de colorimetría con IA no te convence:
 
 1. Repite la foto con mejor iluminación
 2. Compara la paleta recomendada con colores que sabes que te quedan genial
-3. Prueba los colores «a evitar» — si en realidad te favorecen, puede que te hayan tipificado mal
-4. Considera si podrías ser una estación vecina (por ejemplo, Deep Winter vs. Cool Winter)
+3. Prueba los colores «a evitar»; si en realidad te favorecen, puede que te hayan tipificado mal
+4. Considera si podrías ser una estación vecina (por ejemplo, Invierno profundo vs. Invierno frío)
 
 ## Construir tu armario
 
 ### Empieza con estos pasos
 
-1. **Identifica tu mejor neutro** — Para Deep Winter, es negro y azul marino. Para Deep Autumn, marrón chocolate y oliva.
+1. **Identifica tu mejor neutro:** para Invierno profundo, es negro y azul marino; para Otoño profundo, marrón chocolate y oliva.
 
-2. **Encuentra tus colores «wow»** — Son los 3-4 tonos que siempre te generan cumplidos. Suelen ser los matices más característicos de tu estación.
+2. **Encuentra tus colores «wow»:** son los 3-4 tonos que siempre te generan cumplidos. Suelen ser los matices más característicos de tu estación.
 
-3. **Elimina gradualmente los colores problemáticos** — No tires todo; simplemente deja de comprar piezas nuevas en colores que no te favorecen.
+3. **Elimina gradualmente los colores problemáticos:** no tires todo; simplemente deja de comprar piezas nuevas en colores que no te favorecen.
 
-4. **Invierte en piezas que enmarcan el rostro** — Blusas, bufandas, joyería y pendientes tienen más impacto porque están más cerca de tu cara.
+4. **Invierte en piezas que enmarcan el rostro:** blusas, bufandas, joyería y pendientes tienen más impacto porque están más cerca de tu cara.
 
 ## Encuentra tus colores hoy
 
-¿Lista para descubrir tu tipo de color estacional? Nuestra IA te da un punto de partida para cualquier tipo de tez; contrasta el resultado con tu propio criterio, ya que las herramientas de IA pueden ser menos fiables con tonos de piel más oscuros.
+¿Listo para descubrir tu tipo de color estacional? Nuestra IA te da un punto de partida para cualquier tipo de tez; te recomendamos contrastar el resultado con tu propio criterio, ya que las herramientas de IA pueden ser menos fiables en tonos de piel más profundos.
 
-[Empezar análisis de color gratis →](/try)
+[Empezar colorimetría gratis →](/try)
 
 60 segundos, vista previa gratis, sin registro. Obtén tu paleta personalizada y guía de estilo.
+
+## Artículos relacionados
+
+- [Guía completa de colorimetría](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores
+- [Análisis de color para tonos de piel oscuros: Guía completa](/color-analysis-for/dark-skin) – Guía detallada para tonos de piel oscura

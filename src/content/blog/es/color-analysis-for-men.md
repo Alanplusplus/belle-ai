@@ -1,29 +1,29 @@
 ---
-title: "Análisis de color para hombres: Encuentra tus mejores colores"
-description: "El análisis de color no es solo para mujeres: cómo hallar tu estación y aplicarla en trajes, ropa casual y vestimenta profesional."
+title: "Colorimetría para hombres: encuentra tus mejores colores (guía completa)"
+description: "La colorimetría no es solo para mujeres: cómo los hombres hallan su estación y la aplican en trajes, ropa casual, grooming y vestimenta profesional."
 date: "2026-07-19"
-tags: ["análisis de color para hombres", "análisis de color masculino", "color estacional hombres", "estilo masculino", "moda masculina"]
+tags: ["colorimetría para hombres", "colorimetría masculina", "color estacional hombres", "estilo masculino", "moda masculina"]
 image: "/images/blog/color-analysis-for-men.webp"
 ---
 
-## Por qué importa el análisis de color para hombres
+## Por qué importa la colorimetría para hombres
 
-La mayoría de los consejos de estilo masculina se centran en el corte y la ocasión, ignorando el enorme impacto que el color tiene en tu aspecto. La camisa adecuada puede hacerte ver más sano, más autoritario y más atractivo — sin cambiar nada más del outfit.
+La mayoría de los consejos de estilo masculina se centran en el corte y la ocasión, ignorando el enorme impacto que el color tiene en tu aspecto. La camisa adecuada puede hacerte ver más sano, más autoritario y más atractivo, sin cambiar nada más del outfit.
 
-El análisis de color responde a las preguntas que los hombres se hacen de verdad:
+La colorimetría responde a las preguntas que los hombres se hacen de verdad:
 - ¿Debo llevar traje azul marino o gris carbón?
 - ¿Esta camisa azul me queda mejor que la blanca?
 - ¿Por qué me veo apagado con algunas corbatas y genial con otras?
 - ¿Mi reloj debería ser plateado u dorado?
 
-## Cómo funciona el análisis de color en hombres
+## Cómo funciona la colorimetría en hombres
 
 Los mismos principios aplican independientemente del género. Tu tipo de color estacional se determina por:
 
-1. **Subtono** — Si tu piel tiende a cálido (dorado/amarillo) o frío (rosado/azulado)
-2. **Profundidad** — Qué tan clara u oscura es tu coloración general
-3. **Contraste** — La diferencia entre tu cabello, piel y color de ojos
-4. **Croma** — Si tu coloración es vívida/nítida o apagada/suave
+1. **Subtono**: Si tu piel tiende a cálido (dorado/amarillo) o frío (rosado/azulado)
+2. **Profundidad**: Qué tan clara u oscura es tu coloración general
+3. **Contraste**: La diferencia entre tu cabello, piel y color de ojos
+4. **Croma**: Si tu coloración es vívida/nítida o apagada/suave
 
 ## Tipos de estación para hombres
 
@@ -105,13 +105,13 @@ Incluso con camiseta y vaqueros:
 - **Otoño:** Camisetas terrosas (oliva, óxido, bosque) con vaqueros lavado cálido o oscuros
 - **Invierno:** Camisetas intensas o neutras (negro, blanco, azul marino, rojo puro) con vaqueros lavado oscuro
 
-### Grooming
+### Cuidado personal y grooming
 
 Tu estación afecta:
 - **Monturas de gafas:** Carey cálido (Primavera/Otoño) vs. negro o plata (Verano/Invierno)
 - **Barba:** Considera si tu barba/sombra crea sombras cálidas o frías
 - **Producto capilar:** Pomada con brillo cálido (Primavera/Otoño) vs. acabado mate (Verano/Invierno)
-- **Cuidado de la piel:** SPF e hidratante — los subtonos fríos tienden a quemarse más, los cálidos se broncean
+- **Cuidado de la piel:** SPF e hidratante: los subtonos fríos tienden a quemarse más, los cálidos se broncean
 
 ## Errores comunes de color en hombres
 
@@ -131,12 +131,17 @@ El gris cálido (con subtono amarillo/marrón) favorece a Primavera/Otoño. El g
 
 El negro es ideal solo para hombres Invierno. En Primavera, abruma. En Verano, es demasiado duro. En Otoño, drena el color del rostro. Si no eres Invierno, cámbialo por tu neutro oscuro adecuado (marrón oscuro para Otoño, gris carbón para Verano, gris cálido profundo para Primavera).
 
-## Obtén tu análisis de color
+## Obtén tu colorimetría
 
 Deja de adivinar y encuentra tu tipo estacional. Nuestra IA observa las mismas señales de subtono y contraste en hombres y mujeres, y el resultado es un punto de partida que puedes confirmar con un draping.
 
-[Empezar análisis de color gratis →](/try)
+[Empezar colorimetría gratis →](/try)
 
 60 segundos, vista previa gratis, sin registro. Conocerás tu estación y tendrás una paleta práctica para ir de compras.
 
-O responde preguntas rápidas: [Hacer el test gratis →](/tools/color-quiz)
+O responde preguntas rápidas: [Haz el test gratis →](/tools/color-quiz)
+
+## Artículos relacionados
+
+- [Colorimetría: la guía completa](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores
+- [Análisis de color para hombres – guía completa](/color-analysis-for/men) – Guía detallada de colorimetría para hombres

@@ -1,5 +1,6 @@
 ---
 title: "光线如何影响你的色彩：为什么照片和现实中你看起来不一样"
+seoTitle: "为什么不同光线下颜色会失真（马上修正）"
 description: "你在办公室灯光下显得暗沉，黄金时刻却光彩照人——原因在这里。科学方法教你在任何光线下都好看。"
 date: "2026-08-08"
 tags: ["色彩分析", "光线", "个人色彩", "美妆", "穿搭指南"]
@@ -109,7 +110,7 @@ image: "/images/blog/lighting-affects-colors.webp"
 
 ## 实际影响：为什么你的分析有时候"不准"
 
-如果你曾经想过"我被分析为柔和夏型，但这些柔和的颜色看起来很糟"——在质疑分析结果之前，先检查你的光线。
+如果你曾经想过"我被分析为柔夏型，但这些柔和的颜色看起来很糟"——在质疑分析结果之前，先检查你的光线。
 
 ### 常见情况：
 
@@ -187,6 +188,6 @@ image: "/images/blog/lighting-affects-colors.webp"
 
 ## 相关文章
 
-- [色彩分析背后的科学：它到底是如何运作的](/zh/blog/science-behind-personal-color-analysis) — 深入了解季节色彩分类的光学和生物学原理
-- [如何在家做色彩分析](/zh/blog/how-to-do-color-analysis-at-home) — 包含光线设置技巧的分步指南
-- [AI vs 专业色彩分析：两种方式如何对比](/zh/blog/ai-vs-professional-color-analysis) — 技术如何不同地处理光线变量
+- [个人色彩分析背后的科学：它究竟是如何运作的](/blog/science-behind-personal-color-analysis)——深入了解季节色彩分类的光学和生物学原理
+- [如何在家做色彩分析](/blog/how-to-do-color-analysis-at-home)——包含光线设置技巧的分步指南
+- [AI vs 专业色彩分析：两种方式如何对比](/blog/ai-vs-professional-color-analysis)——技术如何不同地处理光线变量

@@ -1,13 +1,16 @@
 ---
 title: "Soğuk Ton mu Sıcak Ton mu: Alt Tonunuzu Bulmak İçin 5 Kolay Test (Fotoğraflarla)"
-seoTitle: "Soğuk mu Sıcak mı? Alt Tonunuzu Bulmak İçin 5 Kolay Test"
-description: "Alt tonunuzu 2 dakikada bulmanın 5 kolay ev testi — fotoğraflı örneklerle. TÜM cilt tonları için geçerli."
+seoTitle: "Soğuk mu Sıcak mı Alt Ton? 5 Kolay Test (Fotoğraflarla)"
+description: "Alt tonunuzun sıcak mı soğuk mu olduğundan emin değil misiniz? Fotoğraflı örneklerle 5 kolay ev testini deneyin. Yaklaşık 2 dakika sürer ve tüm cilt tonları için geçerlidir."
 date: "2026-07-02"
+updated: "2026-12-08"
 tags: ["alt ton", "soğuk ton", "sıcak ton", "cilt tonu", "renk analizi"]
 image: "/images/blog/cool-tone-vs-warm-tone.webp"
 ---
 
 ## Alt Ton Nedir?
+
+**Kısa yanıt:** Soğuk alt tonlar pembe, kırmızı veya mavimsi; sıcak alt tonlar sarı, altın veya şeftali tonlarıdır; nötr ise ikisinin karışımıdır. Yüzey cilt tonunuzun aksine alt tonunuz yaşam boyunca sabit kalır; damar, takı, beyaz kağıt ve daha fazlasını içeren beş basit ev testiyle iki dakikadan kısa sürede hangisine sahip olduğunuzu görebilirsiniz.
 
 Alt ton, cildinizin yüzeyinin altındaki ince renktir. Yüzey cilt tonunuzun (güneşe maruz kalma, kızarıklık vb. ile değişebilir) aksine alt tonunuz hayatınız boyunca sabit kalır.
 
@@ -17,7 +20,7 @@ Alt ton, cildinizin yüzeyinin altındaki ince renktir. Yüzey cilt tonunuzun (g
 - **Sıcak:** Sarı, altın veya şeftali alt tonlar
 - **Nötr:** Hem soğuk hem sıcak tonların karışımı veya güçlü bir yöne eğilmeyen alt ton
 
-Alt ton, kişisel renk analizindeki en önemli faktördür. Size en uyumlu görünecek renklerin sıcak mı soğuk mu olduğunu belirler.
+Alt ton, [kişisel renk analizi](/personal-color-analysis) için tek en önemli faktördür. Size en uyumlu görünecek renklerin sıcak mı soğuk mu olduğunu belirler.
 
 ## Alt Tonunuz Neden Önemlidir?
 
@@ -31,7 +34,7 @@ Alt tonunuzla eşleşen renkleri giymek uyumlu, yüz güzelleştirici bir etki y
 Alt tonunuzla çelişen renkleri giymek şunlara neden olabilir:
 - Soluk veya sarımsı görünüm
 - Yorgun veya sağlıksız görünüm
-- Kıyafetin sizi tamamlamak yerine sizi gölgede bırakması
+- Sanki kıyafetler sizi tamamlamıyor da siz onları taşıyormuşsunuz gibi bir izlenim
 
 ## Alt Tonunuzu Bulmak İçin 5 Kolay Test
 
@@ -59,7 +62,7 @@ Gümüş ve altın takıları deneyin (veya yüzünüzün yanına gümüş ve al
 
 Doğal ışıkta yüzünüzün yanına saf beyaz bir kağıt tutun.
 
-- **Cilt kağıdın yanında pembemsi veya gül kurusu görünüyor** → Soğuk alt ton
+- **Cilt kağıdın yanında pembemsi veya gül pembesi görünüyor** → Soğuk alt ton
 - **Cilt kağıdın yanında sarımsı veya altın görünüyor** → Sıcak alt ton
 - **Cilt güçlü bir yöne eğilmiyor** → Nötr alt ton
 
@@ -80,7 +83,8 @@ Cildinizin güneşe maruz kalmaya nasıl tepki verdiğini düşünün:
 Evde en güvenilir test budur. Yüzünüzün yanına farklı renkli kumaşlar tutun:
 
 **Aynı rengin sıcak ve soğuk versiyonlarını test edin:**
-- Domates kırmızısı (sıcak) ve bordo kırmızı (soğuk)
+
+- Domates kırmızısı (sıcak) ve frambuaz kırmızısı (soğuk)
 - Zeytin yeşili (sıcak) ve zümrüt yeşili (soğuk)
 - Şeftali (sıcak) ve pembe (soğuk)
 
@@ -100,13 +104,13 @@ Cildinizi daha parlak ve daha eşit gösteren renk sıcaklığı, alt ton yönü
 
 ### Makyaj
 - **Fondöten:** Yalnızca derinliğe değil, alt tonunuza da uyum sağlayın. Çoğu marka fondötenleri W (sıcak), C (soğuk) veya N (nötr) olarak etiketler.
-- **Ruj:** Soğuk alt tonlar bordo, eflatun ve mavi bazlı kırmızılara; sıcak alt tonlar mercan, şeftali ve turuncu bazlı kırmızılara yakışır.
+- **Ruj:** Soğuk alt tonlara frambuaz, eflatun ve mavi alt tonlu kırmızılar; sıcak alt tonlara mercan, şeftali ve turuncu alt tonlu kırmızılar yakışır.
 - **Allık:** Soğuk = pembe tonlar. Sıcak = şeftali/mercan tonları.
 
 ### Gardırop
 - **Soğuk alt tonlar:** Mavi bazlı renkler arayın. Lacivert, bordo, zümrüt, lavanta ve soğuk gri.
 - **Sıcak alt tonlar:** Sarı bazlı renkler arayın. Zeytin yeşili, pas rengi, hardal, mercan ve sıcak kahverengi.
-- **Nötr alt tonlar:** En fazla esnekliğe sahipsiniz — çoğu renk uyum sağlar.
+- **Nötr alt tonlar:** En fazla esnekliğe sahipsiniz; çoğu renk uyum sağlar.
 
 ### Saç Rengi
 - **Soğuk:** Küllü tonlar, platin, soğuk kahverengi, bordo
@@ -114,9 +118,9 @@ Cildinizi daha parlak ve daha eşit gösteren renk sıcaklığı, alt ton yönü
 
 ## Testler Sonuçsuz Kaldığında
 
-Beş testi de denediyseniz ve hâlâ emin değilseniz, muhtemelen nötr alt tona sahipsiniz — bu aslında harika bir haber. Nötr alt tonlar renk seçimlerinde en fazla esnekliğe sahiptir.
+Beş testi de denediyseniz ve hâlâ emin değilseniz, muhtemelen nötr alt tona sahipsiniz; bu aslında harika bir haber. Nötr alt tonlar renk seçimlerinde en fazla esnekliğe sahiptir.
 
-Ev testleri sizi hâlâ emin olmaktan alıkoyuyorsa, [yapay zekâ renk analizi](/) size ikinci bir görüş sunabilir. Belle AI, alt tonunuzu bir fotoğraftan değerlendirmek için bir yapay zeka görüntü modeli kullanır. Bu bir ölçüm değil, görsel bir değerlendirmedir; ışık, kamera ayarları ve makyaj sonucu yine de değiştirebilir ([yapay zekâ renk analizi ne kadar doğrudur](/ai-color-analysis-accuracy) bölümüne bakın). Hızlı bir tahmin için [ücretsiz renk testimizi](/tr/tools/color-quiz) de deneyebilirsiniz.
+Ev testleri sizi hâlâ emin olmaktan alıkoyuyorsa, bir [yapay zeka renk analizi](/) ikinci bir görüş sunabilir. Belle AI, alt tonunuzu bir fotoğraftan değerlendirmek için bir yapay zeka görüntü modeli kullanır. Bu bir ölçüm değil, görsel bir değerlendirmedir; ışık, kamera ayarları ve makyaj sonucu yine de değiştirebilir ([yapay zeka renk analizi ne kadar doğrudur](/ai-color-analysis-accuracy) bölümüne bakın). Hızlı bir tahmin için [ücretsiz renk testimizi](/tools/color-quiz) de deneyebilirsiniz.
 
 ## Sık Sorulan Sorular
 
@@ -124,13 +128,24 @@ Ev testleri sizi hâlâ emin olmaktan alıkoyuyorsa, [yapay zekâ renk analizi](
 Hayır. Alt tonunuz, cildinizdeki melanin ve hemoglobin miktarı ve türüyle belirlenir; bu genetik olarak sabittir. Yüzey tonunuz değişebilir (bronzlaşma, kızarıklık); ancak alt tonunuz sabit kalır.
 
 **Alt ton ile üst ton arasındaki fark nedir?**
-Üst ton (yüzey tonu) yüzeyde gördüğünüz şeydir — güneş, kızarıklık, akne vb. ile etkilenebilir. Alt ton, altında kalan ve sabit kalan ince renktir.
+Üst ton (yüzey tonu) yüzeyde gördüğünüz şeydir; güneş, kızarıklık, akne vb. ile etkilenebilir. Alt ton, altında kalan ve sabit kalan ince renktir.
 
-**Zeytin tenim var — alt tonum ne?**
-Zeytin teni, sıcak-zeytin veya soğuk-zeytin olabilen yeşilimsi bir ton taşır. Yeşil tonun kendisi, altta yatan sıcak/soğuk alt tondan ayrıdır. Zeytin tenli birçok kişi aslında nötr veya soğuktur.
+**Zeytin tenim var; alt tonum ne?**
+Zeytin teni, sıcak-zeytin veya soğuk-zeytin olabilen yeşilimsi bir ton taşır. Yeşil tonun kendisi, altta yatan sıcak/soğuk alt tondan ayrıdır. Zeytin tenli birçok kişi aslında nötr veya soğuktur. En iyi sonuç veren renkler için [zeytin ten için renk analizi](/color-analysis-for/olive-skin) sayfasına bakın.
+
+**Hem nötr hem soğuk alt tonlu olabilir miyim?**
+Pratikte evet. Alt ton üç kapalı kutu değil, bir spektrumdur; birçok kişi nötr ile soğuk (veya nötr ile sıcak) arasında bir yerde durur. Testleriniz «soğuk» ile «ikisi de iyi» arasında bölünüyorsa, muhtemelen soğuk-nötre yakınsınız: soğuk veya nötr renklerle kalın, çok sıcak ve turuncu alt tonlu olanlardan kaçının. Tek bir teste güvenmek yerine iki veya üç testi karşılaştırın.
+
+**Sıcak alt tonlu cilt siyah giyebilir mi?**
+Evet, ancak yüzünüzün hemen yanında çoğu zaman en çok yakıştıran seçenek olmaz. Siyah çok soğuk ve yüksek kontrastlı bir nötrdür; sıcak alt tonlarda sert durabilir veya cildi yorgun gösterebilir. Bunun yerine koyu çikolata kahvesi, koyu zeytin veya espresso deneyin; ya da siyahı yüzünüzden uzak tutun (pantolon, ayakkabı, ceket) ve yakaya yakın bir sıcak renk kullanın.
+
+**Bronzlaştığımda alt tonum değişir mi?**
+Alt tonunuz değişmez; yüzey tonunuz değişir. Bronzlaşma melanin ekler, kızarıklık yüzeyi değiştirir; cilt bir süre daha altın veya daha pembemsi görünebilir. Bu yüzden testler, bileğin içi veya çene hattı gibi taze bronzlaşmamış ciltte, doğal gün ışığında en iyi sonucu verir.
 
 ## İlgili Makaleler
 
-- [Sıcak mı Soğuk mu Tonluyum? 7 Kanıtlanmış Yöntem](/tr/blog/how-to-determine-skin-undertone) — Alt ton belirlemenin derinlemesine incelemesi
-- [Soğuk Alt Tonlar İçin En İyi Renkler](/tr/blog/best-colors-for-cool-undertones) — Soğuk tonlu kişiler için kapsamlı stil rehberi
-- [Kişisel Renk Analizi: 12 Tip Açıklanıyor](/tr/blog/personal-color-analysis-guide) — Alt tonun ötesine geçerek tam mevsimsel tipinizi bulun
+- [12 Mevsim Renk Analizi: Kapsamlı Rehber](/color-analysis) – Size en çok yakışan renkleri bulmak için bilmeniz gereken her şey
+- [Sıcak mı Soğuk mu Tonluyum? 7 Kanıtlanmış Yöntem](/blog/how-to-determine-skin-undertone) – Alt ton belirleme konusunda daha derin bir bakış
+- [Soğuk Alt Tonlar İçin En İyi Renkler](/blog/best-colors-for-cool-undertones) – Soğuk tonlu kişiler için kapsamlı stil rehberi
+- [Soğuk Alt Ton: Yaz mı Kış mısınız?](/blog/cool-undertone-summer-or-winter) – Soğuk ton yalnızca yarı cevap; mevsiminizi nasıl anlarsınız
+- [Kişisel Renk Analizi: 12 Tip Açıklanıyor](/blog/personal-color-analysis-guide) – Alt tonun ötesine geçerek tam mevsimsel tipinizi bulun

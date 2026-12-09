@@ -1,23 +1,51 @@
 ---
 title: "Ben Hangi Mevsimim? Renk Mevsiminizi Bulun (İlkbahar, Yaz, Sonbahar, Kış)"
-description: "«Ben hangi mevsimim?» Kişisel renk analiziyle İlkbahar, Yaz, Sonbahar veya Kış olup olmadığınızı öğrenin. Ücretsiz quiz ve AI analizi dahil."
+seoTitle: "Ben Hangi Mevsimim? Renk Mevsiminizi Bulun (Ücretsiz Quiz)"
+description: "«Ben hangi mevsimim?» Kişisel renk analiziyle İlkbahar, Yaz, Sonbahar veya Kış olup olmadığınızı öğrenin. Ücretsiz quiz ve yapay zeka analizi dahil."
 date: "2026-07-20"
+updated: "2026-10-17"
 tags: ["ben hangi mevsimim", "renk mevsimi", "ilkbahar yaz sonbahar kış", "mevsimsel renk tipi", "renk analizi quizi"]
 image: "/images/blog/what-color-season-am-i.webp"
+faq:
+  - q: "Renk mevsimimi kendim nasıl bulurum?"
+    a: "Gün ışığında ve makyajsız üç şeyi değerlendirin: alt tonunuz (sıcak veya soğuk), cilt, saç ve gözlerden genel derinliğiniz (açık veya koyu) ve kromanız (berrak ve yüksek kontrastlı mı, yumuşak ve soluk mu). Alt ton ve derinlik dört mevsimden birine, kroma ise alt mevsime indirger. Kontrol için yüzünüze renkli kumaşlar tutun; teninizi donuk yerine taze gösteren renklere bakın."
+  - q: "Hangi renk mevsimleri var?"
+    a: "Klasik olarak dört tane vardır: İlkbahar (sıcak, açık, net), Yaz (soğuk, açık, yumuşak), Sonbahar (sıcak, koyu, soluk) ve Kış (soğuk, koyu, net). Daha ince 12 mevsim sistemi her mevsimi üç alt mevsime böler; örneğin Yaz içinde Soğuk Yaz ve Yumuşak Yaz."
+  - q: "Sıcak mı soğuk muyum?"
+    a: "Alt tonunuz belirler, saç renginiz değil. Altın takılar ve şeftali ya da terrakota gibi sıcak renkler size taze duruyorsa büyük olasılıkla sıcaksınız. Gümüş ve lavanta ya da ahududu gibi soğuk renkler daha iyi oturuyorsa büyük olasılıkla soğuksunuz. Bilek damarı testi yalnızca ipucudur; ışığa bağlıdır."
+  - q: "4 mevsim ile 12 mevsim sistemleri arasındaki fark nedir?"
+    a: "4 mevsim sistemi yalnızca alt ton ve derinliği ayırır. 12 mevsim sistemi renklendirmenizin ne kadar berrak ya da soluk olduğunu da hesaba katar; bu sayede örneğin Yumuşak Yaz ile Soğuk Yaz ayrılır. Başlamak için 4 mevsim yeterlidir; günlük renk seçimlerinde 12 mevsim daha hassastır."
+  - q: "Renk analizi ne kadar tutar?"
+    a: "Yüz yüze renk analizi konuma ve analistin deneyimine göre genelde yaklaşık 100–400 $ tutar. Ücretsiz alternatifler arasında kumaşlarla kendi kendinize test, çevrimiçi quiz veya selfie ile yapay zeka analizi vardır. Bunlar draping içeren bireysel danışmanlığın tam yerini tutmaz, ama işe yarar bir başlangıç sunar."
+  - q: "Yapay zeka renk mevsimimi belirleyebilir mi?"
+    a: "Yapay zeka gün ışığında çekilmiş bir selfie'den alt ton, kontrast ve kromayı tahmin edip olası bir mevsim önerebilir. Sonuç görsel bir tahmindir, ölçüm değildir; kalite fotoğrafa çok bağlıdır: iyi gün ışığı, makyaj yok, filtre yok."
 ---
+
+**Kısaca:** Renk mevsiminizi doğal renklendirmenizin üç özelliğinden çıkarırsınız: **alt tonunuz** (sıcak veya soğuk), **derinliğiniz** (açık veya koyu) ve **kromanız** (parlak veya yumuşak). Birlikte dört klasik mevsimden birine, yani **İlkbahar, Yaz, Sonbahar veya Kış**'a, daha ince ayrımda ise on iki alt mevsimden birine işaret ederler.
+
+Bu sayfada üç adımlı hızlı bulucu, dört mevsimin işaretleri ve alt tipleri ile sonucu çarpıtan en yaygın hatalar var. İkinci bir görüş isterseniz bir selfie ile yapay zekadan da okuma alabilirsiniz.
 
 ## «Renk Mevsimi» Ne Anlama Gelir?
 
 Kişisel renk analizinde «mevsiminiz», doğal renklendirmenizle en iyi uyum sağlayan renk grubunu ifade eder. Sistem dört mevsimi metafor olarak kullanır:
 
-- **İlkbahar** — Sıcak, açık, net renkler (çiçek açışı gibi)
-- **Yaz** — Soğuk, açık, yumuşak renkler (puslu bir plaj günü gibi)
-- **Sonbahar** — Sıcak, koyu, soluk renkler (düşen yapraklar gibi)
-- **Kış** — Soğuk, koyu, net renkler (buz gibi karlı manzara gibi)
+- **İlkbahar:** Sıcak, açık, net renkler (çiçek açışı gibi)
+- **Yaz:** Soğuk, açık, yumuşak renkler (puslu bir plaj günü gibi)
+- **Sonbahar:** Sıcak, koyu, soluk renkler (düşen yapraklar gibi)
+- **Kış:** Soğuk, koyu, net renkler (buz gibi karlı manzara gibi)
 
 Mevsiminiz üç faktörle belirlenir: alt tonunuz (sıcak veya soğuk), derinliğiniz (açık veya koyu) ve kromanız (parlak/net veya yumuşak/soluk).
 
 ## Hızlı Mevsim Bulucu
+
+**Nasıl hazırlanmalısınız:**
+
+- Doğrudan güneş almayan bir pencere kenarında gün ışığında durun. Sarımsı iç mekân ışığı alt tonunuzu çarpıtır.
+- Makyaj yapmayın ve saçınızı yüzünüzden geriye toplayın.
+- Beyaz veya nötr bir üst giyin.
+- Boyalı saç yanıltır: doğal saç renginize, köklerinize veya kaşlarınıza bakın.
+
+Tek bir test tek başına kesin sonuç vermez. Önemli olan birkaçının aynı yöne işaret etmesidir. Zeytin teniniz varsa yeşilimsi ton yanıltıcı olabilir; nasıl okunacağını [zeytin alt tonu rehberi](/blog/olive-undertone-guide) açıklıyor. Alt tonun genel olarak nasıl belirleneceği için [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2026)](/blog/how-to-determine-skin-undertone) sayfasına bakın.
 
 Hızlı bir tahmin için şu üç soruyu yanıtlayın:
 
@@ -50,6 +78,8 @@ Genel renklendirmenizi düşünün (cilt + saç + göz birlikte):
 | Sıcak | Koyu | **Sonbahar** |
 | Soğuk | Koyu | **Kış** |
 
+Soru 3'teki kroma yanıtınız alt tipi netleştirir: çok yumuşak, soluk bir renklendirme örneğin **Yumuşak Yaz (Soft Summer)** iken, aşırı yüksek kontrastlı bir profil **Parlak Kış (Bright Winter)** olabilir.
+
 ## Ayrıntılı Mevsim Profilleri
 
 ### İlkbahar
@@ -70,6 +100,8 @@ Genel renklendirmenizi düşünün (cilt + saç + göz birlikte):
 
 **Ünlü örnekler:** Emma Stone, Amy Adams, Blake Lively, Jennifer Lawrence
 
+Daha fazla bilgi: [İlkbahar: renkler, alt tipler ve stil](/blog/spring-color-palettes-decoded)
+
 ### Yaz
 
 **Yaz olabilirsiniz eğer:**
@@ -87,6 +119,8 @@ Genel renklendirmenizi düşünün (cilt + saç + göz birlikte):
 - **Yumuşak Yaz:** Soğuk-nötr, çok soluk renklendirme. Düşük kontrast. Tozlu, grileşmiş tonlarda en iyi.
 
 **Ünlü örnekler:** Cate Blanchett, Kate Middleton, Jennifer Aniston, Taylor Swift
+
+Daha fazla bilgi: [Yaz: Açık, Gerçek ve Yumuşak Yaz](/blog/summer-color-palettes-decoded)
 
 ### Sonbahar
 
@@ -106,6 +140,8 @@ Genel renklendirmenizi düşünün (cilt + saç + göz birlikte):
 
 **Ünlü örnekler:** Jessica Alba, Drew Barrymore, Beyoncé, Julia Roberts
 
+Daha fazla bilgi: [Sonbahar: renkler, alt tipler ve stil](/blog/autumn-color-palettes-decoded)
+
 ### Kış
 
 **Kış olabilirsiniz eğer:**
@@ -124,31 +160,84 @@ Genel renklendirmenizi düşünün (cilt + saç + göz birlikte):
 
 **Ünlü örnekler:** Lupita Nyong'o, Anne Hathaway, Lily Collins, Fan Bingbing
 
+Daha fazla bilgi: [Kış: Derin, Gerçek ve Parlak Kış](/blog/winter-color-palettes-decoded)
+
 ## İki Mevsim Arasındaysanız Ne Olur?
 
 İki mevsim arasında kalmak çok yaygındır. Genelde şu durumlarda olur:
 
-- **Yumuşak Yaz vs. Yumuşak Sonbahar** — Soluk renklendirme ile ne net sıcak ne net soğuk (nötr alt ton)
-- **Parlak İlkbahar vs. Parlak Kış** — Canlı, net renklendirme ile nötr alt ton
-- **Derin Sonbahar vs. Derin Kış** — Çok koyu renklendirme ile nötr alt ton
-- **Açık İlkbahar vs. Açık Yaz** — Çok açık renklendirme ile nötr alt ton
+- **Yumuşak Yaz vs. Yumuşak Sonbahar:** Soluk renklendirme ile ne net sıcak ne net soğuk (nötr alt ton)
+- **Parlak İlkbahar vs. Parlak Kış:** Canlı, net renklendirme ile nötr alt ton
+- **Derin Sonbahar vs. Derin Kış:** Çok koyu renklendirme ile nötr alt ton
+- **Açık İlkbahar vs. Açık Yaz:** Çok açık renklendirme ile nötr alt ton
 
 İki mevsim arasındaysanız genelde her iki paletten de renk giyebilirsiniz. Ortak özelliklere odaklanın (her iki Yumuşak mevsim soluk tonları paylaşır; her iki Parlak mevsim canlı tonları paylaşır) ve sınır renklerle deneyin.
+
+## 4 mevsim mi, 12 mevsim mi? Hangi sistem size uygun?
+
+**4 mevsim sistemi** klasik yaklaşımdır ve başlamak için çoğu zaman yeterlidir. Renklerinizin hangi yöne eğildiğini söyler: sıcak mı soğuk mu, açık mı koyu mu.
+
+**12 mevsim sistemi** her mevsimi üç alt mevsime böler ve kromayı da hesaba katar; renk seçimleri daha hassas olur. Yumuşak Yaz ile Soğuk Yaz ikisi de Yaz'dır, ama taşıdıkları renkler farklıdır.
+
+Önerimiz: önce mevsiminizi belirleyin, sonra hangi alt mevsimin en iyi oturduğuna bakın. Alt mevsim adları kaynağa göre değişir; örneğin Soğuk Kış'a sıklıkla Gerçek Kış da denir.
+
+## Mevsiminizi bulurken yaygın hatalar
+
+1. **Kötü ışık:** Yapay ışık ve filtreli fotoğraflar alt tonunuzu çarpıtır. Gün ışığı kullanın.
+2. **Boyalı saç:** Renklendirilmiş saç sizi yanlış renklendirmeye iter. Önemli olan doğal renklendirmenizdir.
+3. **Bronzluk veya makyaj:** Bronzlaştırıcı, güneş teni ve fondöten izlenimi değiştirir.
+4. **Tek teste güvenmek:** Damar testi tek başına yetmez. Aynı yöne işaret eden birkaç işarete bakın.
+5. **Sevdiğiniz renkleri mevsimle karıştırmak:** Sevdiğiniz bir renk otomatik olarak size yakışmaz. Teninizi taze mi yoksa sapsarı mı gösterdiğine bakın.
 
 ## Ücretsiz Quizi Yapın
 
 Nerede olduğunuzdan emin değil misiniz? Quizimiz renklendirmeniz hakkında hedefli sorular sorar ve 2 dakikadan kısa sürede en olası mevsiminize indirger.
 
-[Ücretsiz Renk Mevsimi Quizini Yapın →](/tr/tools/color-quiz)
+[Ücretsiz Renk Mevsimi Quizini Yapın →](/tools/color-quiz)
 
-## Anında Yapay Zekâ Sonuçları
+## Anında Yapay Zeka Sonuçları
 
-Hızlı bir ikinci görüş için net bir selfie yükleyin ve yapay zekânın 12 mevsim tipinizi önermesine izin verin:
+Hızlı bir ikinci görüş için net bir selfie yükleyin ve yapay zekanın 12 mevsim tipinizi önermesine izin verin:
 
-[Ücretsiz Yapay Zekâ Renk Analizi →](/tr/try)
+[Ücretsiz Yapay Zeka Renk Analizi →](/try)
 
-Önizleme için kayıt gerekmez. Mevsiminiz yaklaşık 60 saniyede görünür; ücretsiz sürüm tam paletinizi zaten gösterir, makyaj, saç ve stil bölümlerinin, Lookbook fotoğraflarının ve PDF'in kilidi tek seferlik satın alma ile açılır.
+Önizleme için kayıt gerekmez. Mevsiminiz yaklaşık 60 saniyede görünür; ücretsiz sürüm tam paletinizi zaten gösterir, makyaj, saç ve stil bölümlerinin, Stil Lookbook fotoğraflarının ve PDF'in kilidi tek seferlik satın alma ile açılır.
+
+Sonuç, fotoğrafınıza dayalı görsel bir tahmindir; ölçüm değildir ve yüz yüze draping'in yerini tutmaz. Güvenilir sonuç için selfie nasıl çekilir, [Fotoğraftan renk mevsimini bulma: gerçekten işe yarayan selfie kuralları](/blog/color-season-from-photo-guide) rehberinde anlatılıyor.
+
+**Gizlilik:** Fotoğrafınız yalnızca raporunuz için kullanılır, özel saklanır ve isteğiniz üzerinde silinir. Ayrıntılar için [Gizlilik Politikası](/privacy).
+
+## Renk mevsimi: sık sorulan sorular
+
+### Renk mevsimimi kendim nasıl bulurum?
+
+Gün ışığında ve makyajsız üç şeyi değerlendirin: alt tonunuz (sıcak veya soğuk), cilt, saç ve gözlerden genel derinliğiniz (açık veya koyu) ve kromanız (berrak ve yüksek kontrastlı mı, yumuşak ve soluk mu). Alt ton ve derinlik dört mevsimden birine, kroma ise alt mevsime indirger. Kontrol için yüzünüze renkli kumaşlar tutun; teninizi donuk yerine taze gösteren renklere bakın.
+
+### Hangi renk mevsimleri var?
+
+Klasik olarak dört tane vardır: İlkbahar (sıcak, açık, net), Yaz (soğuk, açık, yumuşak), Sonbahar (sıcak, koyu, soluk) ve Kış (soğuk, koyu, net). Daha ince 12 mevsim sistemi her mevsimi üç alt mevsime böler; örneğin Yaz içinde Soğuk Yaz ve Yumuşak Yaz.
+
+### Sıcak mı soğuk muyum?
+
+Alt tonunuz belirler, saç renginiz değil. Altın takılar ve şeftali ya da terrakota gibi sıcak renkler size taze duruyorsa büyük olasılıkla sıcaksınız. Gümüş ve lavanta ya da ahududu gibi soğuk renkler daha iyi oturuyorsa büyük olasılıkla soğuksunuz. Bilek damarı testi yalnızca ipucudur; ışığa bağlıdır.
+
+### 4 mevsim ile 12 mevsim sistemleri arasındaki fark nedir?
+
+4 mevsim sistemi yalnızca alt ton ve derinliği ayırır. 12 mevsim sistemi renklendirmenizin ne kadar berrak ya da soluk olduğunu da hesaba katar; bu sayede örneğin Yumuşak Yaz ile Soğuk Yaz ayrılır. Başlamak için 4 mevsim yeterlidir; günlük renk seçimlerinde 12 mevsim daha hassastır.
+
+### Renk analizi ne kadar tutar?
+
+Yüz yüze renk analizi konuma ve analistin deneyimine göre genelde yaklaşık 100–400 $ tutar. Ücretsiz alternatifler arasında kumaşlarla kendi kendinize test, çevrimiçi quiz veya selfie ile yapay zeka analizi vardır. Bunlar draping içeren bireysel danışmanlığın tam yerini tutmaz, ama işe yarar bir başlangıç sunar.
+
+### Yapay zeka renk mevsimimi belirleyebilir mi?
+
+Yapay zeka gün ışığında çekilmiş bir selfie'den alt ton, kontrast ve kromayı tahmin edip olası bir mevsim önerebilir. Sonuç görsel bir tahmindir, ölçüm değildir; kalite fotoğrafa çok bağlıdır: iyi gün ışığı, makyaj yok, filtre yok.
 
 ## İlgili Makaleler
 
-- [Renk Analizi: Eksiksiz Rehber](/tr/color-analysis) — En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Renk Analizi: Eksiksiz Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey
+- [Renk Analizi Nedir? Eksiksiz Başlangıç Rehberi (2026)](/blog/what-is-color-analysis) – Mevsimsel renk kuramına yeni başlayanlar için rehber
+- [Ücretsiz Yapay Zeka Renk Analizi Online: 300 $ Ödemeden Renklerinizi Bulun](/blog/free-ai-color-analysis-online) – Selfienizden mevsiminizi bulun
+- [Evde Renk Analizi Nasıl Yapılır: DIY Rehber (Stilist Gerekmez)](/blog/how-to-do-color-analysis-at-home) – Kendiniz yapabileceğiniz basit testler
+- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2026)](/blog/how-to-determine-skin-undertone)
+- [Fotoğraftan renk mevsimini bulma: gerçekten işe yarayan selfie kuralları](/blog/color-season-from-photo-guide)
