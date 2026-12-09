@@ -96,7 +96,7 @@ Se le versioni saturate di caldo e freddo stanno «male» ma versioni attenuate 
 La pelle olivastra cambia più delle altre sottotoni con la luce:
 
 - **Luce diurna:** il velo verde/grigio-verde è più visibile
-- **Luce calda indoor:** puoi sembrare più dorata o giallastra
+- **Luce calda al chiuso:** puoi sembrare più dorata o giallastra
 - **Fluorescente fredda:** più grigia o spenta
 - **Sole diretto:** l'oliva si abbronza facilmente e in profondità, spesso marrone dorato più che rosa/rosso
 
@@ -192,7 +192,7 @@ Qui molte olive sbagliano. La soluzione:
 
 Nel sistema dell'[armocromia a 12 stagioni](/color-analysis), il sottotono oliva compare più spesso in:
 
-- **Autunno morbido** — il placement oliva più classico; attenuato, caldo, profondità media
+- **Autunno morbido** — il posizionamento oliva più classico; attenuato, caldo, profondità media
 - **Autunno caldo** — olive più calde con base dorata
 - **Autunno profondo** — carnagioni oliva più scure, colorazione ricca e profonda
 - **Estate morbida** — olive fredde con colorazione attenuata e cenere
@@ -221,7 +221,7 @@ Carica un selfie, risultato in 60 secondi. Nessuna registrazione.
 - **I test standard spesso falliscono** sulla pelle olivastra perché il verde maschera la base calda/fredda
 - **La battaglia del fondotinta è reale** — cerca marchi che formulano specificamente per l'oliva
 - **I colori migliori sono attenuati e terrosi** — brillanti saturi e pastelli ghiacciati di solito non sono amici
-- **Il placement stagionale** per chi ha oliva è di solito Autunno o Estate morbida
+- **Il posizionamento stagionale** per chi ha oliva è di solito Autunno o Estate morbida
 
 Capire il sottotono oliva è liberatorio. Quando smetti di forzarti in una casella «caldo o freddo» e abbracci la complessità della tua colorazione, scegliere colori valorizzanti diventa intuitivo invece che frustrante.
 

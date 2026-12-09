@@ -19,7 +19,7 @@ faq:
 
 **Autunno in breve:** in armocromia, l'Autunno ha sottotono caldo, profondità da media a alta e colori ricchi e terrosi. Esistono tre sottostagioni: **Autunno profondo**, **Autunno caldo** e **Autunno morbido** (Soft Autumn). La caldezza è comune a tutte; profondità e intensità definiscono la sottostagione. I colori migliori restano oliva, ruggine, senape, terracotta e cammello.
 
-## Sei Autunno? La checklist
+## Sei Autunno? Lista di controllo
 
 - La pelle ha un sottotono caldo, dorato, pesca, olivastro o ambrato, e si abbronza in tonalità calde.
 - I capelli naturali sono castano caldo, castano cioccolato, ramato o scuri con riflessi caldi.

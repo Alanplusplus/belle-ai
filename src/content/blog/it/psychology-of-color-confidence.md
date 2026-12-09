@@ -88,7 +88,7 @@ Si vive ogni giorno lo specchio con una vaga insoddisfazione. Si incolpa il corp
 
 ---
 
-## Come le diverse stagioni vivono il boost di fiducia
+## Come le diverse stagioni vivono l'incremento di fiducia
 
 L’effetto fiducia si manifesta in modo diverso a seconda della stagione cromatica, perché palette diverse interagiscono con luce e pelle in modi diversi.
 
@@ -151,7 +151,7 @@ Quando indossi con costanza i migliori colori, osserva:
 - Meno bisogno di make-up pesante per «sistemare» l’incarnato
 - Foto migliori con meno ritocco
 
-Questi segnali rinforzano l’abitudine. Il boost di fiducia diventa autosufficiente.
+Questi segnali rinforzano l’abitudine. L’incremento di fiducia diventa autosufficiente.
 
 ---
 

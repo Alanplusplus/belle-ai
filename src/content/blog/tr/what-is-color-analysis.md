@@ -9,6 +9,8 @@ image: "/images/blog/what-is-color-analysis.webp"
 faq:
   - q: "Renk analizi nedir?"
     a: "Renk analizi size en çok yakışan renkleri belirler. Cilt, saç ve gözlerden doğal renklendirmenizin alt tonunu, derinliğini, kromasını ve kontrastını değerlendirir. Sonuç, kıyafet, makyaj, saç ve takı için uyumlu bir renk paletiyle birlikte bir mevsimdir."
+  - q: "Renk analizi ile renk danışmanlığı arasındaki fark nedir?"
+    a: "Günlük kullanımda iki terim de çoğu zaman neredeyse aynı anlama gelir. Renk analizi, mevsiminizin belirlendiği aşamadır. Renk danışmanlığı ise sıklıkla bir adım öteye giderek kıyafet, makyaj ve saç önerileri sunar; bazen stil ve vücut tipini de kapsar."
   - q: "Renk analizi ne kadar tutar?"
     a: "Eğitimli bir analistle yüz yüze renk analizi genelde yaklaşık 200–500 $ tutar. Çevrimiçi görüntülü danışmanlıklar çoğu zaman daha ucuzdur. Ücretsiz alternatifler arasında quiz, kumaş örnekleriyle kendi kendinize test ve selfie ile yapay zeka analizi vardır."
   - q: "Renk analizi nasıl çalışır?"
@@ -28,6 +30,16 @@ Renk analizi (İngiliz İngilizcesinde colour analysis yazılır), doğal renkle
 Uygulama 1920'lerde sanatçı Johannes Itten ile başladı; öğrencilerinin doğal renkleriyle eşleşen paletlere yöneldiğini fark etti. 1980'lerde Carole Jackson'ın *Color Me Beautiful* kitabıyla popülerleşti ve dünya çapında profesyonel stilistler, makyaj sanatçıları ve moda danışmanları tarafından kullanılan gelişmiş bir sisteme dönüştü.
 
 Bugün renk analizi, sosyal medya (özellikle TikTok ve Kore güzellik kültürü) ve herkese profesyonel düzeyde analiz sunan yapay zeka teknolojisi sayesinde büyük bir yeniden doğuş yaşıyor.
+
+### Renk analizi, renk danışmanlığı ve stil danışmanlığı: Aralarındaki fark nedir?
+
+Bu terimler çoğu zaman iç içe geçer:
+
+- **Renk analizi:** mevsiminizi ve renk paletinizi belirlemek.
+- **Renk danışmanlığı:** çoğu zaman aynı şeyi ifade eder; sıklıkla kıyafet, makyaj ve saç için ek öneriler de içerir. Birçok analist alışverişe götürebileceğiniz mevsiminizin renklerini içeren bir **renk kartı kitapçığı veya yelpaze** de verir.
+- **Stil danışmanlığı (imaj danışmanlığı):** daha geniş kapsamlıdır; kişisel stiliniz, vücut tipiniz ve gardırobunuzu da ele alır.
+
+Bu yazıda “renk analizi” dediğimizde mevsiminizi belirlemeyi kastediyoruz. Pratikte bu, her türlü renk veya stil danışmanlığının başlangıç noktasıdır.
 
 ## Renk Analizi Nasıl Çalışır?
 
@@ -172,6 +184,10 @@ En iyi sonuç için doğal gün ışığında net bir fotoğraf, makyajsız yüz
 ### Renk analizi nedir?
 
 Renk analizi size en çok yakışan renkleri belirler. Cilt, saç ve gözlerden doğal renklendirmenizin alt tonunu, derinliğini, kromasını ve kontrastını değerlendirir. Sonuç, kıyafet, makyaj, saç ve takı için uyumlu bir renk paletiyle birlikte bir mevsimdir.
+
+### Renk analizi ile renk danışmanlığı arasındaki fark nedir?
+
+Günlük kullanımda iki terim de çoğu zaman neredeyse aynı anlama gelir. Renk analizi, mevsiminizin belirlendiği aşamadır. Renk danışmanlığı ise sıklıkla bir adım öteye giderek kıyafet, makyaj ve saç önerileri sunar; bazen stil ve vücut tipini de kapsar.
 
 ### Renk analizi ne kadar tutar?
 

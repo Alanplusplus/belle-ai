@@ -30,7 +30,7 @@ Chaque visage a un sous-ton, la nuance chaude, froide ou neutre sous la surface 
 
 Les tutos de célébrités mentionnent rarement le sous-ton, car l'artiste a déjà sélectionné des produits calibrés pour la peau de cette star. Quand vous achetez exactement la même teinte de fond de teint, vous supposez que votre sous-ton correspond au sien. Souvent, ce n'est pas le cas.
 
-Les célébrités aux tons chauds présentent souvent des blushes pêche et bronzers dorés. Sur une spectatrice aux tons froids, ces mêmes produits paraissent orange et boueux. La technique est impeccable. La température de couleur est fausse.
+Les célébrités aux tons chauds présentent souvent des fards à joues pêche et bronzers dorés. Sur une spectatrice aux tons froids, ces mêmes produits paraissent orange et boueux. La technique est impeccable. La température de couleur est fausse.
 
 ### Niveau de contraste : pourquoi leur smoky eye vous écrase
 
@@ -66,7 +66,7 @@ Les couleurs qui s'harmonisent avec votre coloration naturelle ont tendance à m
 
 ### Facteur 2 : Niveau de contraste (élevé, moyen ou faible)
 
-Les visages à fort contraste peuvent porter un maquillage à fort contraste : lèvres audacieuses, liner net, ombres de crease profondes. L'intensité du maquillage correspond au drame naturel de leurs traits.
+Les visages à fort contraste peuvent porter un maquillage à fort contraste : lèvres audacieuses, liner net, ombres de pli profondes. L'intensité du maquillage correspond au drame naturel de leurs traits.
 
 Les visages à faible contraste ont besoin de transitions plus douces. Un liner brun estompé remplace une aile noire nette. Une teinte lèvres légère remplace un rouge opaque complet. L'intensité du maquillage doit refléter celle déjà présente dans votre coloration naturelle.
 
@@ -130,14 +130,14 @@ Différentes saisons ont besoin de différentes références de célébrités. L
 | **Été doux** | Dakota Johnson, Gigi Hadid (coloration naturelle) | Lèvres mauve poussiéreux, yeux gris brun doux, blush prune atténué | Couleurs très saturées, tons orange chauds, liner noir très marqué |
 | **Automne doux** | Jennifer Aniston, Gigi Hadid (looks plus chauds) | Lèvres pêche poussiéreuse, yeux taupe mat, blush terracotta doux | Fuchsia vif, ombre argent froid, highlighter glacé |
 | **Automne vrai** | Julia Roberts, Julianne Moore | Lèvres cannelle chaude, yeux cuivre ou olive, blush terracotta | Rouge à lèvres rose froid, contour cendré, rouge bleuté |
-| **Automne profond** | Eva Mendes, Salma Hayek | Lèvres baie ou brique riches, yeux bronze profond, sculpting chaud | Pastels, givres froids, couleurs claires aériennes |
+| **Automne profond** | Eva Mendes, Salma Hayek | Lèvres baie ou brique riches, yeux bronze profond, contouring chaud | Pastels, givres froids, couleurs claires aériennes |
 | **Hiver profond** | Lupita Nyong'o, Lucy Liu | Lèvres rouge pur ou fuchsia, liner graphique, color blocking à fort contraste | Tons pêche chauds, atténués poussiéreux, produits à base orange |
 | **Hiver vrai** | Anne Hathaway, Liv Tyler | Lèvres baie froide, ombre argent ou glacée, liner noir net | Bronzer doré chaud, blush pêche, nudes brunâtres |
 | **Hiver vif** | Olivia Rodrigo, Fan Bingbing | Lèvres fuchsia vives ou rouge bleuté, yeux graphiques audacieux, highlighter très scintillant | Tons terreux atténués, caramel chaud, looks estompés doux |
 
 ### Comment utiliser ce tableau en pratique
 
-Choisissez la ligne de votre saison. Regardez du contenu maquillage avec cette célébrité : vidéos de prep tapis rouge, interviews beauté, même photos paparazzi avec maquillage visible.
+Choisissez la ligne de votre saison. Regardez du contenu maquillage avec cette célébrité : vidéos de préparation tapis rouge, interviews beauté, même photos paparazzi avec maquillage visible.
 
 Remarquez les patterns. Les types Été doux paraissent systématiquement au mieux dans des tons flous et atténués. Les types Hiver vif paraissent systématiquement au mieux avec des couleurs propres, saturées et une définition nette.
 
@@ -153,7 +153,7 @@ Le même principe vaut sur set comme à la maison : faire correspondre l'histoir
 
 Même quand un tuto met en scène une célébrité hors de votre saison, vous pouvez encore sauver la technique. Utilisez la traduction couleur : garder la structure, échanger les teintes.
 
-**Étape 1 : Identifiez le rôle couleur de chaque produit.** Le rouge à lèvres est-il une « lèvre d'impact audacieuse » ou un « nude mieux que vos lèvres » ? L'ombre est-elle un « voile doux de couleur » ou un « crease smoky dramatique » ?
+**Étape 1 : Identifiez le rôle couleur de chaque produit.** Le rouge à lèvres est-il une « lèvre d'impact audacieuse » ou un « nude mieux que vos lèvres » ? L'ombre est-elle un « voile doux de couleur » ou un « pli smoky dramatique » ?
 
 **Étape 2 : Trouvez la teinte équivalente dans la palette de votre saison.** La lèvre corail audacieuse d'un Printemps vif devient la lèvre rose atténuée d'un Été doux. Même rôle (lèvre d'impact), teinte différente.
 

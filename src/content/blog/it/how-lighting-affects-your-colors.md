@@ -89,7 +89,7 @@ Gli specchi del bagno sono dove la maggior parte si trucca — spesso la luce pe
 **Cosa fa a te:**
 - La luce dall'alto crea ombre sotto occhi, naso e mandibola
 - L'angolo enfatizza texture e pori
-- I LED da vanity spesso sono molto freddi, pelle piatta
+- I LED da trucco spesso sono molto freddi, pelle piatta
 - Le ring light eliminano ogni ombra, effetto 2D
 
 **La soluzione:** Se ti trucchi lì, investi in un pannello LED **CRI 95+**. Il CRI (Color Rendering Index) misura quanto accuratamente una fonte rivela i colori — e la maggior parte dei faretti da bagno ha punteggio basso.
@@ -141,7 +141,7 @@ Tieni un pezzo che *sai* valorizzarti (un rossetto collaudato o una sciarpa nel 
 ### 3. Migliora la luce con cui valuti
 
 Se valuti spesso outfit o trucco a casa:
-- Scegli lampadine LED **CRI 95+** e **4000–5000 K** (range luce diurna neutra)
+- Scegli lampadine LED **CRI 95+** e **4000–5000 K** (fascia luce diurna neutra)
 - Posiziona le luci all'altezza del viso, non dall'alto
 - Usa due fonti per minimizzare ombre dure
 - Evita mix di tipi (es. una lampada calda e una plafoniera fredda)
@@ -154,7 +154,7 @@ Se valuti spesso outfit o trucco a casa:
 - Scegli versioni più saturate dei colori di stagione (sotto luce fredda si smorzeranno comunque)
 - Prova gli outfit sotto illuminazione fredda simile prima di impegnarti
 
-### 5. Usa strumenti con AI per una baseline rapida
+### 5. Usa strumenti con AI per un punto di partenza rapido
 
 Se hai dubbi sui colori e non hai draping professionale in luce controllata, strumenti di armocromia con AI possono dare un solido punto di partenza. I migliori usano modelli che tollerano un po' di variazione di luce nella foto e giudicano comunque sottotono e contrasto sottostanti, anche se una foto mal illuminata può spostare il risultato. Uno strumento come [aicoloranalysis.io](/personal-color-analysis) offre una seconda opinione da una sola foto — più difficile da ottenere con il draping fai da te.
 
@@ -172,7 +172,7 @@ Ecco la conoscenza tecnica che ti mette avanti alla maggioranza: il **Color Rend
 | 60–80 | Scarso — fluorescente da ufficio tipica, colori sbagliati |
 | Sotto 60 | Pessimo — parcheggi, vecchi lampione al sodio |
 
-**Cosa comprare:** Cerca lampadine «full spectrum» o «CRI 95+» nella fascia 4000–5000 K. Marchi come Yuji, Waveform e alcune linee commerciali Philips offrono opzioni ad alto CRI. Costano di più ma la precisione colore si nota subito.
+**Cosa comprare:** Cerca lampadine a spettro completo o «CRI 95+» nella fascia 4000–5000 K. Marchi come Yuji, Waveform e alcune linee commerciali Philips offrono opzioni ad alto CRI. Costano di più ma la precisione colore si nota subito.
 
 ---
 

@@ -136,7 +136,7 @@ La colorimetría personal de ídolos de K-pop es contenido muy popular:
 - **V (BTS):** Frecuentemente tipificado como Invierno profundo (Deep Winter) o Invierno frío (Cool Winter)
 - **Tzuyu (TWICE):** A menudo categorizada como Verano frío (Cool Summer)
 
-Estas tipificaciones de famosos impulsan el engagement de los fans y ayudan a identificar la propia estación por comparación.
+Estas tipificaciones de famosos impulsan la interacción de los fans y ayudan a identificar la propia estación por comparación.
 
 ## Prueba la colorimetría con IA (tipificación de 12 estaciones al estilo coreano)
 

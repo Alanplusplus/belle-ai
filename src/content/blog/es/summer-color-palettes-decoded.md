@@ -63,7 +63,7 @@ Las tres subestaciones difieren según su **característica secundaria**:
 |---------|------------------|--------------------|--------------------|
 | Verano claro | Frío | Claridad | Verano × Primavera |
 | Verano verdadero | Frío | Profundidad media, frialdad clara | El Verano más típico |
-| Verano suave | Frío | Alto nivel de muting | Verano × Otoño |
+| Verano suave | Frío | Alto nivel de atenuación | Verano × Otoño |
 
 Veamos cada una en detalle.
 

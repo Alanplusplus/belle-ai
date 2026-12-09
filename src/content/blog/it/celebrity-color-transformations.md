@@ -34,7 +34,7 @@ Ecco perché una celebrity può sembrare completamente diversa con un semplice c
 
 Zendaya è affascinante dal punto di vista dell'armocromia perché spesso viene tipizzata come Autunno profondo — una lettura che lascia comunque la sua palette insolitamente versatile. Il ricco sottotono caldo e l'alto contrasto significano che può portare sia capelli mogano caldi sia castano freddo e profondo — purché la *profondità* resti coerente.
 
-Nota cosa succede quando va troppo chiara o troppo cenere: il calore sparisce dall'incarnato. Ma quando indossa quel rosso ramato signature? La pelle brilla, gli occhi si intensificano e sembra radiosa senza sforzo.
+Nota cosa succede quando va troppo chiara o troppo cenere: il calore sparisce dall'incarnato. Ma quando indossa quel rosso ramato distintivo? La pelle brilla, gli occhi si intensificano e sembra radiosa senza sforzo.
 
 **La lezione:** Se sei una stagione calda profonda (Autunno profondo o Inverno profondo), conta più la profondità che la temperatura. Hai una certa flessibilità caldo vs freddo, ma schiarirti troppo ti spegnerà sempre.
 

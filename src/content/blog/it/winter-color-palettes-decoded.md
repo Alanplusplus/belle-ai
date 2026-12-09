@@ -21,7 +21,7 @@ faq:
 
 **Inverno in breve:** La stagione cromatica Inverno ha sottotono freddo, alto contrasto e colorazione limpida e satura. In armocromia esistono tre sottostagioni: **Inverno profondo** (Deep Winter, molto scuro e ricco), **Inverno freddo** (Cool Winter, il classico ghiacciato a contrasto massimo) e **Inverno brillante** (Bright Winter, vivido e luminoso). I colori migliori sono bianco puro, nero, navy e tonalità gioiello fredde; le tonalità calde e spendute di solito non funzionano.
 
-## Sei Inverno? La checklist
+## Sei Inverno? Lista di controllo
 
 - La pelle ha sottotono **freddo** o **neutro-freddo** (rosa, blu o oliva fredda).
 - C’è **alto contrasto** tra incarnato, capelli e occhi.

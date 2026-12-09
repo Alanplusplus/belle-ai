@@ -47,7 +47,7 @@ No se trata de cambiar quién eres. Se trata de entender lo que ya te favorece y
 **Impacto:** Un armario cohesivo donde todo combina, reduciendo la fatiga de decisión y asegurando que siempre te veas arreglada.
 
 ### 8. Personalidad de estilo
-**Qué revela:** Tu arquetipo estético: las siluetas, texturas y vibe general que se alinean naturalmente con tus rasgos y energía.
+**Qué revela:** Tu arquetipo estético: las siluetas, texturas y estética general que se alinean naturalmente con tus rasgos y energía.
 **Impacto:** Te evita comprar cosas que se ven geniales en otros pero te quedan planas. Te da una dirección clara al comprar.
 
 ---

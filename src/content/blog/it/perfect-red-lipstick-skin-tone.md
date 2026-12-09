@@ -72,7 +72,7 @@ I sottotoni freddi brillano con rossi che hanno pigmenti blu, rosa o viola. Valo
 - **Rosso a base blu** — il «rosso Hollywood» per eccellenza, audace e classico
 - **Rosso ciliegia** — profondo con tendenza viola fredda, universalmente lusinghiero su pelle fredda
 - **Mirtillo** — ricco e sofisticato, eccellente per autunno/inverno
-- **Rosso vino** — moody ed elegante, bellissimo su pelle fredda più profonda
+- **Rosso vino** — malinconico ed elegante, bellissimo su pelle fredda più profonda
 - **Rosso lampone** — brillante con sottotono rosa, giovane ed energico
 
 **Da evitare:** Rossi arancione e coralli caldi. Rendono l'incarnato freddo spento o irregolare.
@@ -98,7 +98,7 @@ I sottotoni neutri hanno il campo più ampio. La pelle ha un mix bilanciato di c
 
 Il sottotono determina il *tipo* di rosso. La profondità determina l'*intensità*.
 
-**Pelle chiara:** Rossi più leggeri con densità pigmento media funzionano meglio. Un rosso molto scuro può sopraffare, mentre una formula sheer o buildable ti lascia controllare l'intensità. Pensa a rossi fragola per caldo-chiara e ciliegia morbida per fredda-chiara.
+**Pelle chiara:** Rossi più leggeri con densità pigmento media funzionano meglio. Un rosso molto scuro può sopraffare, mentre una formula velata o modulabile ti lascia controllare l'intensità. Pensa a rossi fragola per caldo-chiara e ciliegia morbida per fredda-chiara.
 
 **Pelle media:** Hai la gamma più ampia. Funzionano sia rossi vividi sia attenuati. Qui il rosso pomodoro brilla sulle medie-calde, e il blu-rosso classico è stupendo sulle medie-fredde.
 
@@ -118,9 +118,9 @@ La stessa tonalità di rosso può sembrare completamente diversa a seconda della
 | Satin | Eleganza quotidiana | Comfort, lucentezza naturale, la più versatile |
 | Gloss | Labbra più piene | Giovane, riflettente, meno preciso |
 | Velluto | Look editoriali di tendenza | Soft-focus, moderno e lusinghiero |
-| Sheer/tinta | Giornate discrete | Buildable, indulgente, ottimo per chi inizia |
+| Velato/tinta | Giornate discrete | Modulabile, indulgente, ottimo per chi inizia |
 
-Se provi il rosso per la prima volta, inizia con satin o sheer. Sono più indulgenti del matte e più facili da applicare senza matita labbra.
+Se provi il rosso per la prima volta, inizia con satin o velato. Sono più indulgenti del matte e più facili da applicare senza matita labbra.
 
 ---
 

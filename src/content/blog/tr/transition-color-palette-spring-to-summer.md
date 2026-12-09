@@ -34,7 +34,7 @@ Püf nokta, bunu hayal kırıklığıyla deneme yanılma yerine *bilinçli* yapm
 
 **Her iki mevsimde de işe yarayan renkler:**
 
-- **Yumuşak mercan** → İlkbahar için yeterince sıcak, Yaz için yeterince muted
+- **Yumuşak mercan** → İlkbahar için yeterince sıcak, Yaz için yeterince soluk
 - **Toz gülü (dusty rose)** → İlkbahar şeftalisinin serinleştirilmiş versiyonu
 - **Sıcak lavanta** → Yazın imza rengi, ama daha sıcak versiyonları hâlâ İlkbahar cildiyle uyumlu
 - **Adaçayı yeşili** → İlkbaharın sıcak yeşilleri ile Yazın serin turkuazları arasında
@@ -52,7 +52,7 @@ Bunlar **köprü renkleriniz**: geçiş boyunca her iki mevsimin ışığında d
 
 ### 1–2. Haftalar: Soluklaştırmaya Başlayın
 
-İlkbahar paletinizi koruyun ama alışık olduğunuz renklerin *muted* versiyonlarını seçmeye başlayın. Parlak mercanı yumuşak mercanla değiştirin. Berrak turkuazı tozlu aqua ile takas edin. Sıcak tonlarınızın daha açık, daha soluk versiyonunu seçin.
+İlkbahar paletinizi koruyun ama alışık olduğunuz renklerin *soluk* versiyonlarını seçmeye başlayın. Parlak mercanı yumuşak mercanla değiştirin. Berrak turkuazı tozlu aqua ile takas edin. Sıcak tonlarınızın daha açık, daha soluk versiyonunu seçin.
 
 Bu ince kayma sizi konfor alanınızda tutarken gözünüz değişen ışığa alışır.
 
@@ -89,7 +89,7 @@ Mevsimsel geçişi en hızlı işaretleyen yollardan biri makyajdır. Sıcak şe
 | 9 | Kanvas spor ayakkabı | Kırık beyaz | Her köprü rengiyle uyumlu |
 | 10 | Crossbody çanta | Yumuşak aqua | Her iki paleti kapsayan statement parça |
 
-Anahtar, *muted orta* bölgedeki renkleri seçmek: İlkbaharın en parlak versiyonu değil, Yazın en serin versiyonu değil, buluştukları yumuşak bölge.
+Anahtar, *soluk orta* bölgedeki renkleri seçmek: İlkbaharın en parlak versiyonu değil, Yazın en serin versiyonu değil, buluştukları yumuşak bölge.
 
 ---
 
@@ -97,11 +97,11 @@ Anahtar, *muted orta* bölgedeki renkleri seçmek: İlkbaharın en parlak versiy
 
 ### Hata 1: Çok Hızlı Çok Serin Gitmek
 
-İlkbahar tipiyseniz, doğrudan buz gibi lavanta veya çelik maviye atlamak mevsim ne olursa olsun sizi soluk gösterir. Geçiş kademeli olmalı: muted sıcak → nötr → muted serin. Doğrudan serin uca atlayın ve başkasının renklerini giymiş gibi görünürsünüz.
+İlkbahar tipiyseniz, doğrudan buz gibi lavanta veya çelik maviye atlamak mevsim ne olursa olsun sizi soluk gösterir. Geçiş kademeli olmalı: soluk sıcak → nötr → soluk serin. Doğrudan serin uca atlayın ve başkasının renklerini giymiş gibi görünürsünüz.
 
 ### Hata 2: Kontrast Seviyesini Göz Ardı Etmek
 
-İlkbahar paletleri genelde orta-yüksek kontrastlıdır (sıcak + berrak). Yaz paletleri genelde daha düşük kontrastlıdır (serin + muted). Yalnızca tonu değiştirip kontrast seviyesini değiştirmezseniz kombin hâlâ tuhaf hissettirir. Yaz'a doğru ilerlerken kombinlerinizin genel kontrastını düşürün: daha yumuşak renk eşleştirmeleri, daha az dramatik açık-koyu kombinasyonlar.
+İlkbahar paletleri genelde orta-yüksek kontrastlıdır (sıcak + berrak). Yaz paletleri genelde daha düşük kontrastlıdır (serin + soluk). Yalnızca tonu değiştirip kontrast seviyesini değiştirmezseniz kombin hâlâ tuhaf hissettirir. Yaz'a doğru ilerlerken kombinlerinizin genel kontrastını düşürün: daha yumuşak renk eşleştirmeleri, daha az dramatik açık-koyu kombinasyonlar.
 
 ### Hata 3: Metal Tonlarını Unutmak
 
@@ -119,9 +119,9 @@ Bazıları renk analiziyle tam İlkbahar–Yaz sınırında oturduklarını keş
 
 Açık İlkbahar iseniz, sıcak aylarda çoğu Açık Yaz rengini rahatlıkla giyebilirsiniz. Açık Yaz iseniz, daha serin aylarda birçok Açık İlkbahar tonu size uyacaktır. Temelde hazır bir geçiş paletiniz var.
 
-Sınır tipleri için zorluk *anchor renklerinizi* bulmaktır: ışık değişse de yıl boyunca size uyan 2–3 ton. Açık İlkbahar için genelde yumuşak şeftali ve sıcak fildişi. Açık Yaz için genelde toz gülü ve yumuşak mavi-gri.
+Sınır tipleri için zorluk *çıpa renklerinizi* bulmaktır: ışık değişse de yıl boyunca size uyan 2–3 ton. Açık İlkbahar için genelde yumuşak şeftali ve sıcak fildişi. Açık Yaz için genelde toz gülü ve yumuşak mavi-gri.
 
-Sınırın hangi tarafında olduğunuzdan emin değilseniz, yapay zeka renk analizi araçları netleştirmeye yardımcı olabilir. Modern uygulamalar cildinizin alt tonuna, kontrast seviyesine ve chroma'sına bakarak olası alt mevsiminizi önerir; birçoğu paletinizde komşu mevsimlerle örtüşen belirli renkleri gösterir. Sorunsuz geçiş için tam ihtiyacınız olan bilgi budur.
+Sınırın hangi tarafında olduğunuzdan emin değilseniz, yapay zeka renk analizi araçları netleştirmeye yardımcı olabilir. Modern uygulamalar cildinizin alt tonuna, kontrast seviyesine ve kromasına bakarak olası alt mevsiminizi önerir; birçoğu paletinizde komşu mevsimlerle örtüşen belirli renkleri gösterir. Sorunsuz geçiş için tam ihtiyacınız olan bilgi budur.
 
 ---
 
@@ -129,8 +129,8 @@ Sınırın hangi tarafında olduğunuzdan emin değilseniz, yapay zeka renk anal
 
 Kesinlikle. Aynı ilkeler her mevsim sınırına uygulanır:
 
-- **Yaz → Sonbahar:** Serin muted'dan sıcak muted'a geçiş. Toz gülü → terracotta. Lavanta → erik. Adaçayı → zeytin.
-- **Sonbahar → Kış:** Sıcak muted'dan serin berrak'a geçiş. Zeytin → orman yeşili. Pas → bordo. Deve tüyü → espresso.
+- **Yaz → Sonbahar:** Serin soluktan sıcak soluğa geçiş. Toz gülü → terracotta. Lavanta → erik. Adaçayı → zeytin.
+- **Sonbahar → Kış:** Sıcak soluktan serin berrak'a geçiş. Zeytin → orman yeşili. Pas → bordo. Deve tüyü → espresso.
 - **Kış → İlkbahar:** Serin berrak'tan sıcak berrak'a geçiş. Buz pembesi → mercan. Kraliyet mavisi → turkuaz. Siyah → lacivert.
 
 Her geçiş aynı kalıbı izler: önce soluklaştırın, sonra alt tonu kaydırın, sonra hedef paletten aksan renkler ekleyin.

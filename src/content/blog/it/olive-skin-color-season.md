@@ -229,7 +229,7 @@ I test casalinghi aiutano, ma l'oliva è dove gli occhi umani sbagliano di più.
 
 ---
 
-## Cheat sheet rapido per stile per stagione
+## Scheda rapida per stile per stagione
 
 **Oliva Autunno morbido:** Neutri terrosi + accenti terracotta; blush terracotta, labbra mattone, occhi bronzo; capelli castano caldo con schiariture caramello  
 

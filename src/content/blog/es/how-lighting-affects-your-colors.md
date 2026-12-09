@@ -172,7 +172,7 @@ Este conocimiento técnico te pone por delante de la mayoría: el **Índice de R
 | 60-80 | Pobre: fluorescente típica de oficina, colores «mal» |
 | Menos de 60 | Mala: piensa en parkings, farolas de sodio antiguas |
 
-**Qué comprar:** Busca bombillas «full spectrum» o «CRI 95+» en el rango 4000-5000K. Marcas como Yuji, Waveform y algunas líneas comerciales de Philips ofrecen opciones de alto CRI. Cuestan más, pero la precisión cromática se nota al instante.
+**Qué comprar:** Busca bombillas de «espectro completo» o «CRI 95+» en el rango 4000-5000K. Marcas como Yuji, Waveform y algunas líneas comerciales de Philips ofrecen opciones de alto CRI. Cuestan más, pero la precisión cromática se nota al instante.
 
 ---
 

@@ -127,7 +127,7 @@ Emin değilseniz, aynadaki yüz hatlarınızı silinebilir bir kalemle çizin; �
 
 **Boyut rehberi:** Orta ila büyük boy iyi çalışır, özellikle hacim altta yoğunlaşıyorsa. Çene hattı bölgesini "dolduran" iddialı parçalar düşünün.
 
-**Akıllı bir ipucu:** Stud seviyorsanız ama kalp yüzünüz varsa, sallantılı elemanlı stud seçin: altta sarkan küçük bir charm veya zincir. Stud'un pratikliği ile sallantının dengeleyici etkisini bir arada alırsınız.
+**Akıllı bir ipucu:** Stud seviyorsanız ama kalp yüzünüz varsa, sallantılı elemanlı stud seçin: altta sarkan küçük bir süs veya zincir. Stud'un pratikliği ile sallantının dengeleyici etkisini bir arada alırsınız.
 
 ---
 

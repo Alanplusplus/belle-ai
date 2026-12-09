@@ -9,7 +9,7 @@ import { buildBreadcrumbJsonLd, canonicalUrl, ogLocale } from "@/lib/seo";
 import { localizedPageSeo } from "@/lib/untranslated";
 import { PaletteCardDownload, PaletteCardImage, PaletteCardLarge } from "@/components/PaletteCardImage";
 import { ColorTextList } from "@/components/ColorTextList";
-import { celebrityCardKey, paletteImageJsonLd } from "@/lib/palette-card";
+import { celebrityCardKey, isColorNote, paletteImageJsonLd } from "@/lib/palette-card";
 import {
   CELEBRITY_DATA,
   CELEBRITY_SLUGS,
@@ -115,12 +115,44 @@ function CelebrityContent({ slug }: { slug: string }) {
   const seasonData = SEASON_PALETTES[data.season];
   const sd = useTranslations(`sd.${data.season}`);
   const sdAll = useTranslations("sd");
+  const ctAll = useTranslations("celeb");
   const ph = useTranslations("paletteHub");
   const st = useTranslations("seasonPalette");
   const seasonName = sd.has("name") ? sd("name") : seasonData.name;
 
   const hasDeepContent = !!data.detailedAnalysis;
   const otherCelebrities = CELEBRITY_SLUGS.filter((s) => s !== slug);
+
+  // 正文文案在 messages 的 celeb.<slug>.* 里（每个语言一份，含英文）；缺 key 时回退到 celebrity-data.ts 的英文原文
+  const txt = (key: string, fallback: string) => (ct.has(key) ? ct(key) : fallback);
+  const description = txt("desc", data.description);
+  const bestColors = data.bestColors.map((c, i) => ({
+    name: txt(`bc${i}`, c.name),
+    hex: c.hex,
+    note: isColorNote(c.name),
+  }));
+  const styleInsights = data.styleInsights.map((tip, i) => txt(`si${i}`, tip));
+  const analysisParagraphs: string[] = !data.detailedAnalysis
+    ? []
+    : ct.has("analysis")
+      ? ct("analysis").split("\n\n")
+      : data.detailedAnalysis.split(". ").reduce((acc: string[][], sentence, i, arr) => {
+          const groupSize = Math.ceil(arr.length / 3);
+          const groupIdx = Math.floor(i / groupSize);
+          if (!acc[groupIdx]) acc[groupIdx] = [];
+          acc[groupIdx].push(sentence + (i < arr.length - 1 ? "." : ""));
+          return acc;
+        }, []).map((group) => group.join(" "));
+  const iconicLooks = (data.iconicLooks ?? []).map((look, i) => ({
+    event: txt(`il${i}Event`, look.event),
+    description: txt(`il${i}Desc`, look.description),
+    whyItWorks: txt(`il${i}Why`, look.whyItWorks),
+  }));
+  const colorMistakes = (data.colorMistakes ?? []).map((m, i) => ({
+    description: txt(`cm${i}Desc`, m.description),
+    whyItClashed: txt(`cm${i}Why`, m.whyItClashed),
+  }));
+  const getTheLook = (data.getTheLook ?? []).map((tip, i) => txt(`tip${i}`, tip));
 
   const faqItems = [
     { q: ct("faq1Q"), a: ct("faq1A") },
@@ -157,7 +189,7 @@ function CelebrityContent({ slug }: { slug: string }) {
             {data.name}
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
-            {data.description}
+            {description}
           </p>
           <ResultCta type="celebrity_match" from="celebrity" className="mx-auto mt-8 max-w-3xl text-left" />
         </div>
@@ -205,7 +237,7 @@ function CelebrityContent({ slug }: { slug: string }) {
               alt={ph("cardAltCelebrity", { name: data.name })}
             />
             <div className="space-y-8">
-              <ColorTextList colors={data.bestColors} className="mt-0" />
+              <ColorTextList colors={bestColors} className="mt-0" />
               <PaletteCardDownload
                 slug={celebrityCardKey(slug)}
                 pagePath={`/celebrity/${slug}`}
@@ -222,7 +254,7 @@ function CelebrityContent({ slug }: { slug: string }) {
             {t("styleInsights")} — {data.name}
           </h2>
           <ul className="mt-6 space-y-3">
-            {data.styleInsights.map((tip) => (
+            {styleInsights.map((tip) => (
               <li
                 key={tip}
                 className="flex items-start gap-3 text-sm text-muted-foreground"
@@ -235,33 +267,27 @@ function CelebrityContent({ slug }: { slug: string }) {
         </section>
 
         {/* Detailed Analysis (deep content) */}
-        {hasDeepContent && data.detailedAnalysis && (
+        {hasDeepContent && analysisParagraphs.length > 0 && (
           <section className="border-t border-border py-12">
             <h2 className="text-2xl font-bold">
               {t("detailedAnalysisTitle", { name: data.name })}
             </h2>
             <div className="mt-6 space-y-4 text-sm leading-relaxed text-muted-foreground">
-              {data.detailedAnalysis.split(". ").reduce((acc: string[][], sentence, i, arr) => {
-                const groupSize = Math.ceil(arr.length / 3);
-                const groupIdx = Math.floor(i / groupSize);
-                if (!acc[groupIdx]) acc[groupIdx] = [];
-                acc[groupIdx].push(sentence + (i < arr.length - 1 ? "." : ""));
-                return acc;
-              }, []).map((group, i) => (
-                <p key={i}>{group.join(" ")}</p>
+              {analysisParagraphs.map((para, i) => (
+                <p key={i}>{para}</p>
               ))}
             </div>
           </section>
         )}
 
         {/* Iconic Looks (deep content) */}
-        {hasDeepContent && data.iconicLooks && data.iconicLooks.length > 0 && (
+        {hasDeepContent && iconicLooks.length > 0 && (
           <section className="border-t border-border py-12">
             <h2 className="text-2xl font-bold">
               {t("iconicLooksTitle", { name: data.name })}
             </h2>
             <div className="mt-6 space-y-6">
-              {data.iconicLooks.map((look) => (
+              {iconicLooks.map((look) => (
                 <div
                   key={look.event}
                   className="card-soft p-6"
@@ -285,7 +311,7 @@ function CelebrityContent({ slug }: { slug: string }) {
         )}
 
         {/* Color Mistakes (deep content) */}
-        {hasDeepContent && data.colorMistakes && data.colorMistakes.length > 0 && (
+        {hasDeepContent && colorMistakes.length > 0 && (
           <section className="border-t border-border py-12">
             <h2 className="text-2xl font-bold">
               {t("colorMistakesTitle", { name: data.name })}
@@ -294,7 +320,7 @@ function CelebrityContent({ slug }: { slug: string }) {
               {t("colorMistakesDesc")}
             </p>
             <div className="mt-6 space-y-4">
-              {data.colorMistakes.map((mistake) => (
+              {colorMistakes.map((mistake) => (
                 <div
                   key={mistake.description}
                   className="card-soft p-6"
@@ -317,13 +343,13 @@ function CelebrityContent({ slug }: { slug: string }) {
         )}
 
         {/* Get the Look (deep content) */}
-        {hasDeepContent && data.getTheLook && data.getTheLook.length > 0 && (
+        {hasDeepContent && getTheLook.length > 0 && (
           <section className="border-t border-border py-12">
             <h2 className="text-2xl font-bold">
               {t("getTheLookTitle", { name: data.name, season: seasonName })}
             </h2>
             <ul className="mt-6 space-y-3">
-              {data.getTheLook.map((tip) => (
+              {getTheLook.map((tip) => (
                 <li
                   key={tip}
                   className="flex items-start gap-3 text-sm text-muted-foreground"
@@ -400,6 +426,7 @@ function CelebrityContent({ slug }: { slug: string }) {
             {otherCelebrities.map((s) => {
               const celeb = CELEBRITY_DATA[s];
               const celebSeason = SEASON_PALETTES[celeb.season];
+              const celebDesc = ctAll.has(`${s}.desc`) ? ctAll(`${s}.desc`) : celeb.description;
               return (
                 <Link
                   key={s}
@@ -419,7 +446,7 @@ function CelebrityContent({ slug }: { slug: string }) {
                     {sdAll.has(`${celeb.season}.name`) ? sdAll(`${celeb.season}.name`) : celebSeason.name}
                   </p>
                   <p className="mt-1 line-clamp-2 text-sm text-muted-foreground">
-                    {celeb.description}
+                    {celebDesc}
                   </p>
                 </Link>
               );

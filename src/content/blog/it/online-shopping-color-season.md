@@ -26,7 +26,7 @@ Prima di correggere, aiuta capire *perché* i colori online sbagliano spesso. No
 
 La maggior parte degli studi e-commerce usa flash e softbox. La temperatura colore varia da studio a studio e da scatto a scatto. Un capo sotto luce tungsteno 4000K appare più caldo dello stesso oggetto sotto flash daylight 6500K.
 
-Il fast fashion è spesso il peggior colpevole: centinaia di articoli al giorno con correzione colore minima, così lo stesso «blu notte» può essere blu reale in un listing e quasi nero in un altro.
+Il fast fashion è spesso il peggior colpevole: centinaia di articoli al giorno con correzione colore minima, così lo stesso «blu notte» può essere blu reale in una scheda prodotto e quasi nero in un altro.
 
 **2. Calibrazione del monitor**
 
@@ -83,7 +83,7 @@ Se sei stagione fredda (Estate o Inverno), cautela con seta e lino — scaldano 
 
 ### Passo 4: Usa il filtro recensioni per colore/taglia
 
-Molti retailer permettono di filtrare le recensioni per colore acquistato:
+Molti rivenditori permettono di filtrare le recensioni per colore acquistato:
 
 - Cerca «colore» o «sfumatura» — i clienti commentano spesso l'accuratezza
 - Frasi come «più viola dal vivo» o «più caldo che in foto» — correzione colore crowdsourced gratis
@@ -91,7 +91,7 @@ Molti retailer permettono di filtrare le recensioni per colore acquistato:
 
 ### Passo 5: Confronta tra retailer
 
-Molti brand vendono su più canali, ognuno fotografa in modo indipendente. Cerca lo stesso articolo sul sito del brand, in department store e su marketplace. Se il colore è coerente ovunque, più fiducia. Se varia molto, il vero colore è probabilmente nel mezzo.
+Molti brand vendono su più canali, ognuno fotografa in modo indipendente. Cerca lo stesso articolo sul sito del brand, in grande magazzino e su marketplace. Se il colore è coerente ovunque, più fiducia. Se varia molto, il vero colore è probabilmente nel mezzo.
 
 ### Passo 6: Applica il test «peggior caso»
 
@@ -175,7 +175,7 @@ Alcuni brand sono più coerenti nella resa colore online. Cosa fanno di diverso:
 - Capisci i *confini* della stagione per valutare scenari «peggior caso» prima di comprare
 - Resi gratuiti sono strategia colore-shopping, non solo comodità — ordina con metodo e restituisci senza sensi di colpa
 
-Gli shopper online più costanti non si affidano alla vista perfetta. Si affidano a sistemi. Costruisci il tuo e smetterai di temere la consegna.
+Gli acquirenti online più costanti non si affidano alla vista perfetta. Si affidano a sistemi. Costruisci il tuo e smetterai di temere la consegna.
 
 ## Articoli correlati
 

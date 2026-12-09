@@ -138,7 +138,7 @@ Si tienes dudas, prueba a trazar el contorno de tu rostro en el espejo con un ro
 **Mejores estilos:**
 - **Studs redondos**: Ensanchan el rostro y mantienen todo compacto
 - **Aros anchos**: Añaden dimensión horizontal justo en los pómulos
-- **Pendientes cluster**: Varias piedras o elementos crean anchura y plenitud visual
+- **Pendientes en racimo**: Varias piedras o elementos crean anchura y plenitud visual
 - **Pendientes botón**: Quedan cerca del rostro y añaden anchura sin longitud
 - **Colgantes cortos y anchos**: Pendientes que se extienden hacia los lados en lugar de hacia abajo
 - **Ear cuffs y climbers**: Añaden interés sin añadir longitud debajo del lóbulo
@@ -217,7 +217,7 @@ Estos atajos de compra ahorran muchas pruebas y errores:
 | **Redondo** | Colgantes largos, colgantes angulares, threaders | Studs redondos, aros anchos | Añadir longitud y ángulos |
 | **Cuadrado** | Aros redondos, colgantes curvos, lágrimas | Formas cuadradas/rectangulares | Suavizar con curvas |
 | **Corazón** | Chandeliers, colgantes con peso abajo | Pendientes con peso arriba, studs grandes | Añadir anchura a la altura de la mandíbula |
-| **Alargado** | Studs redondos, aros anchos, clusters | Colgantes largos y estrechos | Añadir anchura, reducir longitud |
+| **Alargado** | Studs redondos, aros anchos, pendientes en racimo | Colgantes largos y estrechos | Añadir anchura, reducir longitud |
 | **Diamante** | Colgantes lineales, colgantes estrechos, studs pequeños | Pendientes anchos a la altura de los pómulos | Equilibrar los pómulos |
 
 ---

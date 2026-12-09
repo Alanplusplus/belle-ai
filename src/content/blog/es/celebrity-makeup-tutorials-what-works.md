@@ -137,7 +137,7 @@ Distintas estaciones necesitan distintas referencias de celebridades. Las etique
 
 ### Cómo usar esta tabla en la práctica
 
-Elige la fila de tu estación. Mira contenido de maquillaje con esa celebridad: vídeos de prep de alfombra roja, entrevistas de belleza, incluso fotos paparazzi con maquillaje visible.
+Elige la fila de tu estación. Mira contenido de maquillaje con esa celebridad: vídeos de preparación de alfombra roja, entrevistas de belleza, incluso fotos paparazzi con maquillaje visible.
 
 Observa patrones. Quien es Verano suave luce mejor de forma consistente en tonos difuminados y apagados. Quien es Invierno brillante (Bright Winter) luce mejor con color limpio y saturado y definición nítida.
 

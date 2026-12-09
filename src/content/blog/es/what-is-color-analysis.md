@@ -9,6 +9,8 @@ image: "/images/blog/what-is-color-analysis.webp"
 faq:
   - q: "¿Qué es la colorimetría?"
     a: "La colorimetría determina qué colores te favorecen más. Valora el subtono, la profundidad, el croma y el contraste de tu coloración natural en piel, cabello y ojos. El resultado es una estación con una paleta a juego para ropa, maquillaje, cabello y joyería."
+  - q: "¿Qué diferencia hay entre colorimetría y consulta de colorimetría?"
+    a: "En el uso cotidiano, ambos términos suelen significar casi lo mismo. La colorimetría es la parte en la que se determina tu estación. Una consulta de colorimetría a menudo va más allá y añade consejos sobre ropa, maquillaje y cabello, y a veces estilo y figura."
   - q: "¿Cuánto cuesta una colorimetría?"
     a: "Una colorimetría presencial con una analista formada suele costar entre 200 y 500 $. Las consultas por vídeo suelen ser más baratas. Las alternativas gratuitas incluyen un cuestionario, un autotest con muestras de tela y un análisis con IA a partir de un selfie."
   - q: "¿Cómo funciona la colorimetría?"
@@ -28,6 +30,16 @@ La colorimetría (en inglés británico, *colour analysis*) es un sistema para d
 Esta práctica tiene sus raíces en el artista Johannes Itten, quien en la década de 1920 observó que sus alumnos se inclinaban hacia paletas que coincidían con su coloración natural. Se popularizó en los años 80 con *Color Me Beautiful* de Carole Jackson y desde entonces ha evolucionado hasta convertirse en un sistema sofisticado utilizado por estilistas, maquilladores y consultores de imagen en todo el mundo.
 
 Hoy, la colorimetría vive un renacimiento masivo gracias a las redes sociales (especialmente TikTok y la cultura K-beauty) y a la inteligencia artificial, que hace accesible a todos un análisis de nivel profesional.
+
+### Colorimetría, consulta de colorimetría y consultoría de imagen: ¿cuál es la diferencia?
+
+Los términos se solapan mucho:
+
+- **Colorimetría:** determinar tu estación y tu paleta de colores.
+- **Consulta de colorimetría:** suele ser lo mismo, a menudo con consejos extra sobre ropa, maquillaje y cabello. Muchas analistas también te entregan un **cuaderno o abanico de muestras** con los colores de tu estación para llevarte de compras.
+- **Consultoría de imagen (asesoría de estilo):** va más allá e incluye también tu estilo personal, tu figura y tu armario.
+
+Cuando este artículo dice «colorimetría», se refiere a determinar tu estación. En la práctica, es el punto de partida de cualquier consulta de color o de estilo.
 
 ## Cómo funciona la colorimetría
 
@@ -172,6 +184,10 @@ Nuestra guía [Descubre tu estación de color con una foto: las reglas del selfi
 ### ¿Qué es la colorimetría?
 
 La colorimetría determina qué colores te favorecen más. Valora el subtono, la profundidad, el croma y el contraste de tu coloración natural en piel, cabello y ojos. El resultado es una estación con una paleta a juego para ropa, maquillaje, cabello y joyería.
+
+### ¿Qué diferencia hay entre colorimetría y consulta de colorimetría?
+
+En el uso cotidiano, ambos términos suelen significar casi lo mismo. La colorimetría es la parte en la que se determina tu estación. Una consulta de colorimetría a menudo va más allá y añade consejos sobre ropa, maquillaje y cabello, y a veces estilo y figura.
 
 ### ¿Cuánto cuesta una colorimetría?
 

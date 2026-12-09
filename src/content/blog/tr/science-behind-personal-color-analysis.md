@@ -39,9 +39,9 @@ Benzersiz görünümünüz (cilt, saç ve göz renginizin birleşimi) şaşırt�
 Melanin insan cildinde, saçında ve gözlerindeki birincil pigmenttir. Ama çoğu insanın bilmediği şey: **iki tür melanin vardır ve oranları alt tonunuzu belirler.**
 
 - **Eumelanin** kahverengiden siyaha tonlar üretir. Derin, soğuğa eğilimli renklendirmeden sorumludur.
-- **Pheomelanin** kırmızıdan sarıya tonlar üretir. Sıcak, altın renklendirmeden sorumludur; kızılların kızıl olmasının nedeni de budur.
+- **Feomelanin** kırmızıdan sarıya tonlar üretir. Sıcak, altın renklendirmeden sorumludur; kızılların kızıl olmasının nedeni de budur.
 
-Herkesin ikisi de vardır. Eumelanin/pheomelanin oranınız belirli alt tonunuzu oluşturur. Daha yüksek eumelanin oranına sahip kişiler soğuk alt tonlara (pembe, mavi veya nötr-soğuk), daha fazla pheomelanine sahip olanlar sıcak alt tonlara (altın, şeftali veya sarı) eğilim gösterir.
+Herkesin ikisi de vardır. Eumelanin/feomelanin oranınız belirli alt tonunuzu oluşturur. Daha yüksek eumelanin oranına sahip kişiler soğuk alt tonlara (pembe, mavi veya nötr-soğuk), daha fazla feomelanine sahip olanlar sıcak alt tonlara (altın, şeftali veya sarı) eğilim gösterir.
 
 **Bu oran genetik olarak sabittir.** Bronzlaşma, yaşlanma veya cilt bakımıyla değişmez. Bronzlaşma genel melanini artırır, bu da derinliği (cildin ne kadar açık veya koyu göründüğünü) değiştirir, ancak iki tür arasındaki temel oranı kaydırmaz. Alt tonunuzun hayat boyu aynı kalmasının nedeni budur; 25 yaşında yapılan bir renk analizi 55 yaşında hâlâ geçerlidir.
 
@@ -51,7 +51,7 @@ Melanin katmanınızın altında kan damarlarındaki hemoglobin başka bir renk 
 
 Daha açık ciltte hemoglobinin katkısı daha görünürdür; damarların derinliğinize ve alt tonunuza bağlı olarak mavi veya yeşil görünmesinin nedeni budur. Daha koyu cilt tonlarında melanin daha baskındır, ancak hemoglobin cildin genel sıcaklığını veya soğukluğunu hâlâ etkiler.
 
-**Damar testi açıklandı:** Popüler "bilek damarlarına bak" alt ton testi, melanin derinliği ile hemoglobin rengi arasındaki etkileşim sayesinde gerçekten işe yarar. Mavi/mor damarlar soğuk alt tonları (daha az sıcak pheomelanin mavi hemoglobinin görünmesine izin verir), yeşil damarlar sıcak alt tonları (sarı pheomelanin mavi hemoglobinle karışıp yeşil görünür) gösterir.
+**Damar testi açıklandı:** Popüler "bilek damarlarına bak" alt ton testi, melanin derinliği ile hemoglobin rengi arasındaki etkileşim sayesinde gerçekten işe yarar. Mavi/mor damarlar soğuk alt tonları (daha az sıcak feomelanin mavi hemoglobinin görünmesine izin verir), yeşil damarlar sıcak alt tonları (sarı feomelanin mavi hemoglobinle karışıp yeşil görünür) gösterir.
 
 ### Karotenoidler: Sarı Faktör
 
@@ -65,7 +65,7 @@ Modern 12 mevsim renk analizi sistemi insan renklendirmesini üç bilimsel olara
 
 ### 1. Hue (Sıcak vs Soğuk)
 
-Bu doğrudan eumelanin/pheomelanin oranınıza karşılık gelir. Renk analizindeki en önemli boyuttur ve sıcak veya soğuk renklerin doğal renklendirmenizle uyum sağlayıp sağlamayacağını belirler.
+Bu doğrudan eumelanin/feomelanin oranınıza karşılık gelir. Renk analizindeki en önemli boyuttur ve sıcak veya soğuk renklerin doğal renklendirmenizle uyum sağlayıp sağlamayacağını belirler.
 
 **Ölçülebilir:** Sıcak cilt 570-700nm dalga boyu aralığında (sarı-turuncu-kırmızı) daha fazla ışık yansıtır, soğuk cilt 450-500nm aralığında (mavi-mor) daha fazla yansıtır.
 
@@ -75,26 +75,26 @@ Bu genel melanin konsantrasyonunuza karşılık gelir. Yüksek melanin = derin r
 
 ### 3. Chroma (Parlak/Berrak vs Mat/Yumuşak)
 
-Bu bilimsel açıdan belki en ilginç boyuttur. Chroma renklendirmenizin ne kadar doygun ve berrak göründüğünü tanımlar. Yüksek chroma bireyler canlı, yüksek kontrastlı bir görünüme sahiptir (cilde karşı parlak gözler). Düşük chroma bireyler daha yumuşak, daha harmanlanmış bir görünüme sahiptir.
+Bu bilimsel açıdan belki en ilginç boyuttur. Kroma renklendirmenizin ne kadar doygun ve berrak göründüğünü tanımlar. Yüksek kroma bireyler canlı, yüksek kontrastlı bir görünüme sahiptir (cilde karşı parlak gözler). Düşük kroma bireyler daha yumuşak, daha harmanlanmış bir görünüme sahiptir.
 
-Chroma melanin dağılımı, cilt yarı saydamlığı ve özellikler arası kontrastın karmaşık etkileşimiyle belirlenir. Gözle değerlendirilmesi en zor boyuttur; yapay zeka analizinin insan yargısına karşı en büyük avantajının olduğu yer burasıdır.
+Kroma melanin dağılımı, cilt yarı saydamlığı ve özellikler arası kontrastın karmaşık etkileşimiyle belirlenir. Gözle değerlendirilmesi en zor boyuttur; yapay zeka analizinin insan yargısına karşı en büyük avantajının olduğu yer burasıdır.
 
 **12 mevsimin her biri bu üç boyutun belirli bir kombinasyonunu temsil eder:**
 
 | Mevsim | Hue | Baskın Özellik | Örnek |
 |--------|-----|----------------|-------|
-| Parlak İlkbahar | Sıcak | Yüksek chroma | Berrak, sıcak, canlı renklendirme |
-| Açık İlkbahar | Sıcak | Açık value | Narin, sıcak, açık renklendirme |
+| Parlak İlkbahar | Sıcak | Yüksek kroma | Berrak, sıcak, canlı renklendirme |
+| Açık İlkbahar | Sıcak | Açık değer | Narin, sıcak, açık renklendirme |
 | Sıcak İlkbahar | Sıcak | Güçlü sıcaklık | Tartışmasız altın renklendirme |
-| Parlak Kış | Soğuk | Yüksek chroma | Canlı, soğuk, yüksek kontrast |
-| Dark Winter | Soğuk | Derin value | Zengin, derin, soğuğa eğilimli |
+| Parlak Kış | Soğuk | Yüksek kroma | Canlı, soğuk, yüksek kontrast |
+| Derin Kış | Soğuk | Derin değer | Zengin, derin, soğuğa eğilimli |
 | True Winter | Soğuk | Güçlü soğukluk | Klasik soğuk ve buzlu |
-| Açık Yaz | Soğuk | Açık value | Yumuşak, soğuk, narin |
-| Yumuşak Yaz | Soğuk | Düşük chroma | Mat, soğuk, nazik |
+| Açık Yaz | Soğuk | Açık değer | Yumuşak, soğuk, narin |
+| Yumuşak Yaz | Soğuk | Düşük kroma | Mat, soğuk, nazik |
 | True Summer | Soğuk | Orta soğukluk | Dengeli soğuk tonlar |
 | Sıcak Sonbahar | Sıcak | Güçlü sıcaklık | Zengin altın sıcaklık |
-| Yumuşak Sonbahar | Sıcak | Düşük chroma | Mat, sıcak, toprak |
-| Dark Autumn | Sıcak | Derin value | Derin, sıcak, zengin |
+| Yumuşak Sonbahar | Sıcak | Düşük kroma | Mat, sıcak, toprak |
+| Derin Sonbahar | Sıcak | Derin değer | Derin, sıcak, zengin |
 
 ## Eşzamanlı Kontrast: Temel Mekanizma
 
@@ -129,7 +129,7 @@ Bilimi anlamak sadece entelektüel merakı tatmin etmez; size pratik araçlar ve
 
 **1. Alt tonunuz biyolojiktir, kozmetik değil.** Ne kadar fondöten veya self-tanning kullanırsanız kullanın, sıcak veya soğuk renklerin doğal renklendirmenizle uyum sağlayıp sağlamayacağını değiştirmez. Biyolojinizle birlikte çalışın, ona karşı değil.
 
-**2. Derinlik ve chroma, sıcaklık/soğukluk kadar önemlidir.** Doğru sıcaklıkta ama yanlış derinlikte renk giyen sıcak tonlu biri yine de "tuhaf" görünür. Üç boyutu da doğru almak "vay, harika görünüyorsunuz" etkisini yaratır.
+**2. Derinlik ve kroma, sıcaklık/soğukluk kadar önemlidir.** Doğru sıcaklıkta ama yanlış derinlikte renk giyen sıcak tonlu biri yine de "tuhaf" görünür. Üç boyutu da doğru almak "vay, harika görünüyorsunuz" etkisini yaratır.
 
 **3. Bilim evrenseldir.** Renk analizi tüm etnik kökenlerde ve cilt derinliklerinde çalışır çünkü temel ilkeler (melanin oranları, ışık yansıması, eşzamanlı kontrast) evrensel insan biyolojisidir. Çok koyu tenli bir Derin Kış (Deep Winter) ile orta tenli bir Derin Kış aynı renk ailesinde en iyi görünür.
 
@@ -140,9 +140,9 @@ Bilimi anlamak sadece entelektüel merakı tatmin etmez; size pratik araçlar ve
 ## Önemli Çıkarımlar
 
 - **Renk yakıştırması fiziktir:** Giysiden yansıyan ışığın cildinizden yansıyan ışıkla nasıl etkileşime girdiğine dayanır; buna eşzamanlı kontrast adı verilen ölçülebilir bir olgu denir.
-- **Renklendirmeniz biyolojiyle belirlenir:** Cildinizdeki eumelanin/pheomelanin oranı alt tonunuzu belirler ve yaşam boyu değişmez.
-- **12 mevsim sistemi üç ölçülebilir boyuta karşılık gelir:** hue (sıcak/soğuk), value (açık/derin) ve chroma (parlak/mat); bu da kişisel renk analizini göründüğünden daha yapılandırılmış kılar.
-- **Yapay zeka analizi geleneksel draping'in en büyük zayıflıklarını giderir:** tutarsız aydınlatma, öznel insan algısı ve chroma değerlendirme zorluğu.
+- **Renklendirmeniz biyolojiyle belirlenir:** Cildinizdeki eumelanin/feomelanin oranı alt tonunuzu belirler ve yaşam boyu değişmez.
+- **12 mevsim sistemi üç ölçülebilir boyuta karşılık gelir:** hue (sıcak/soğuk), value (açık/derin) ve kroma (parlak/mat); bu da kişisel renk analizini göründüğünden daha yapılandırılmış kılar.
+- **Yapay zeka analizi geleneksel draping'in en büyük zayıflıklarını giderir:** tutarsız aydınlatma, öznel insan algısı ve kroma değerlendirme zorluğu.
 
 Bir dahaki sefere biri bir rengin «sizin tonunuz değil» dediğinde hatırlayın: o içgüdünün arkasında bir asırlık renk bilimi, biyoloji ve algı psikolojisi var. Kişisel renk analizi moda görüşü değil. Uygulamalı fiziktir.
 

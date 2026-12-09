@@ -88,7 +88,7 @@ Cela crée une expérience quotidienne de se regarder dans le miroir avec une va
 
 ---
 
-## Comment les différentes saisons vivent le boost de confiance
+## Comment les différentes saisons vivent le surcroît de confiance
 
 L'effet de confiance se manifeste différemment selon votre saison, car les différentes palettes interagissent avec la lumière et la peau de différentes manières.
 

@@ -9,6 +9,8 @@ image: "/images/blog/what-is-color-analysis.webp"
 faq:
   - q: "Qu'est-ce que la colorimétrie ?"
     a: "La colorimétrie détermine quelles couleurs vous vont le mieux. Elle évalue le sous-ton, la profondeur, la chroma et le contraste de votre coloration naturelle à partir de la peau, des cheveux et des yeux. Le résultat est une saison avec une palette assortie pour les vêtements, le maquillage, les cheveux et les bijoux."
+  - q: "Quelle est la différence entre la colorimétrie et une consultation de colorimétrie ?"
+    a: "Au quotidien, les deux expressions veulent en gros dire la même chose. La colorimétrie, c'est la partie où votre saison est déterminée. Une consultation de colorimétrie va souvent plus loin et ajoute des conseils sur les vêtements, le maquillage et les cheveux, parfois aussi le style et la morphologie."
   - q: "Combien coûte une colorimétrie ?"
     a: "Une colorimétrie en personne avec une coloriste formée coûte en général environ 200 à 500 $. Les consultations vidéo en ligne sont souvent moins chères. Les alternatives gratuites incluent un quiz, un auto-test avec des nuanciers de tissu et une analyse IA à partir d'un selfie."
   - q: "Comment fonctionne une colorimétrie ?"
@@ -28,6 +30,16 @@ La colorimétrie (colour analysis en anglais britannique) est un système qui d�
 Cette pratique trouve ses origines chez l'artiste Johannes Itten dans les années 1920, qui remarqua que ses élèves étaient attirés par des palettes correspondant à leur coloration naturelle. Elle fut popularisée dans les années 1980 par *Color Me Beautiful* de Carole Jackson et a depuis évolué en un système sophistiqué utilisé par les stylistes, maquilleurs et consultants en image du monde entier.
 
 Aujourd'hui, la colorimétrie connaît un renouveau massif grâce aux réseaux sociaux (notamment TikTok et la culture K-beauty) et à l'intelligence artificielle, qui rend une colorimétrie de niveau professionnel accessible à tous.
+
+### Colorimétrie, consultation de colorimétrie, conseil en image : quelle différence ?
+
+Les termes se chevauchent beaucoup :
+
+- **Colorimétrie :** déterminer votre saison et votre palette.
+- **Consultation de colorimétrie :** en pratique, c'est souvent la même chose, avec en plus des conseils sur les vêtements, le maquillage et les cheveux. De nombreuses coloristes vous remettent aussi un **nuancier physique ou éventail** aux couleurs de votre saison, à emporter en shopping.
+- **Conseil en image :** va plus loin et couvre aussi votre style personnel, votre morphologie et votre garde-robe.
+
+Quand cet article parle de « colorimétrie », il s'agit de déterminer votre saison. En pratique, c'est le point de départ de toute consultation autour des couleurs ou du style.
 
 ## Comment fonctionne la colorimétrie
 
@@ -172,6 +184,10 @@ Notre guide [Trouver sa saison de couleur avec une photo : les règles du selfie
 ### Qu'est-ce que la colorimétrie ?
 
 La colorimétrie détermine quelles couleurs vous vont le mieux. Elle évalue le sous-ton, la profondeur, la chroma et le contraste de votre coloration naturelle à partir de la peau, des cheveux et des yeux. Le résultat est une saison avec une palette assortie pour les vêtements, le maquillage, les cheveux et les bijoux.
+
+### Quelle est la différence entre la colorimétrie et une consultation de colorimétrie ?
+
+Au quotidien, les deux expressions veulent en gros dire la même chose. La colorimétrie, c'est la partie où votre saison est déterminée. Une consultation de colorimétrie va souvent plus loin et ajoute des conseils sur les vêtements, le maquillage et les cheveux, parfois aussi le style et la morphologie.
 
 ### Combien coûte une colorimétrie ?
 

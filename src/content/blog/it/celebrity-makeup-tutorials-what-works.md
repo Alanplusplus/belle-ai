@@ -68,7 +68,7 @@ I colori che armonizzano con la tua colorazione naturale tendono a valorizzarti.
 
 I visi ad alto contrasto reggono make-up ad alto contrasto: labbra intense, liner netto, ombre di piega profonde. Il make-up rispecchia il dramma già presente nei lineamenti.
 
-I visi a basso contrasto hanno bisogno di transizioni più morbide. Un liner marrone sfumato sostituisce un'ala nera netta. Uno stain labbra leggero sostituisce un rosso opaco pieno. L'intensità del trucco dovrebbe rispecchiare quella già presente nella tua colorazione naturale.
+I visi a basso contrasto hanno bisogno di transizioni più morbide. Un liner marrone sfumato sostituisce un'ala nera netta. Una tinta labbra leggera sostituisce un rosso opaco pieno. L'intensità del trucco dovrebbe rispecchiare quella già presente nella tua colorazione naturale.
 
 Un esempio classico: un rossetto red carpet audace che su un viso ad alto contrasto (come molti commentatori leggono la colorazione di Rihanna) risulta spettacolare può dominare una colorazione a contrasto medio e sovrastare il resto dei lineamenti.
 

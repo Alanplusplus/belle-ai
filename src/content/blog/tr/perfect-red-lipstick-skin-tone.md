@@ -130,7 +130,7 @@ Elinizin üstüne test etmek neredeyse hiçbir şey söylemez. Elinizin cilt ton
 
 Bunun yerine şunu deneyin: ruju iç bileğinize, damarlarınızı kontrol ettiğiniz yere sürün. Bu bölge yüz cilt tonunuza daha yakındır ve daha doğru bir önizleme verir.
 
-Daha da iyisi: doğrudan dudaklarınıza uygulayın (tek kullanımlık aplikatör veya dezenfekte edilmiş tester kullanın). Kendinize doğal ışıkta bakın; her şeyi yakıştıran mağazanın sıcak tonlu aydınlatması değil.
+Daha da iyisi: doğrudan dudaklarınıza uygulayın (tek kullanımlık aplikatör veya dezenfekte edilmiş deneme numunesi kullanın). Kendinize doğal ışıkta bakın; her şeyi yakıştıran mağazanın sıcak tonlu aydınlatması değil.
 
 Kırmızı gözlerinizi öne çıkarıyor ve dişlerinizi daha parlak gösteriyorsa doğru ton. Cildiniz mat veya dişleriniz sarı görünüyorsa geçin.
 

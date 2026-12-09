@@ -64,7 +64,7 @@ Frente y mandíbula estrechas con pómulos anchos. Este rostro angular se benefi
 Más largo que ancho, con nariz larga y a veces barbilla larga. El objetivo es añadir ancho y romper la longitud.
 
 **Mejores monturas:** Oversized, redonda, cuadrada con profundidad, aviador, patillas decorativas
-**Qué buscar:** Monturas con más profundidad (altura) para acortar visualmente el rostro. Colores bold y aros gruesos. Patillas laterales decorativas que añaden ancho.
+**Qué buscar:** Monturas con más profundidad (altura) para acortar visualmente el rostro. Colores atrevidos y aros gruesos. Patillas laterales decorativas que añaden ancho.
 **Qué evitar:** Monturas pequeñas y estrechas que alargan la cara, estilos de puente único que añaden longitud.
 
 ---
@@ -79,7 +79,7 @@ Además de la forma, el color importa. El color de la montura debe complementar 
 
 ---
 
-## Cómo funciona el matching de gafas con IA
+## Cómo funciona la combinación de gafas con IA
 
 Comprar gafas tradicionalmente significa probarse docenas de monturas y adivinar. La IA lo cambia:
 
@@ -97,14 +97,14 @@ Comprar gafas tradicionalmente significa probarse docenas de monturas y adivinar
 1. **Trae a un amigo o usa IA:** es difícil juzgar monturas objetivamente cuando las llevas sin tus lentes graduados
 2. **El ancho de la montura debe coincidir con el ancho de tu cara:** mide de sien a sien
 3. **Tus ojos deben estar centrados** en la abertura de la montura, no empujados a los bordes
-4. **Considera tu estilo de vida:** monturas deportivas para personas activas, monturas statement para un look bold
-5. **No olvides las gafas de sol:** aplican las mismas reglas de forma de cara, pero puedes ser más bold con protección solar
+4. **Considera tu estilo de vida:** monturas deportivas para personas activas, monturas statement para un look atrevido
+5. **No olvides las gafas de sol:** aplican las mismas reglas de forma de cara, pero puedes ser más atrevido con la protección solar
 
 ---
 
-## Prueba el matching de gafas con IA
+## Prueba la combinación de gafas con IA
 
-¿Quieres ver qué monturas favorecen tu rostro sin visitar 10 ópticas? Nuestra función de matching de gafas con IA analiza tu forma de cara y te muestra vistas previas realistas, incluyendo recomendaciones de color según tu tono de piel.
+¿Quieres ver qué monturas favorecen tu rostro sin visitar 10 ópticas? Nuestra función de combinación de gafas con IA analiza tu forma de cara y te muestra vistas previas realistas, incluyendo recomendaciones de color según tu tono de piel.
 
 Sube tu foto y descubre tus monturas perfectas en segundos.
 

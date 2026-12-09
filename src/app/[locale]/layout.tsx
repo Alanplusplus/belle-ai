@@ -2,7 +2,6 @@ import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { routing, type Locale } from "@/i18n/routing";
-import localFont from "next/font/local";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { AuthProvider } from "@/components/AuthProvider";
@@ -13,24 +12,9 @@ import { ConsentBanner } from "@/components/ConsentBanner";
 import { PurchaseRestoredToast } from "@/components/PurchaseRestoredToast";
 import { buildAlternates, ogLocale } from "@/lib/seo";
 import { authorFounderJsonLd } from "@/lib/author";
+import { fontClasses } from "@/lib/fonts";
 import { SITE_URL, GA_MEASUREMENT_ID } from "@/lib/constants";
 import type { Metadata, Viewport } from "next";
-
-// 字体自托管（latin 子集的可变字体，来自 Google Fonts）：
-// next/font/google 在 dev / build 时要联网拉取，网络不通或 Turbopack 解析出错时整站打不开
-const inter = localFont({
-  src: "../fonts/Inter-latin-variable.woff2",
-  variable: "--font-sans",
-  weight: "100 900",
-  display: "swap",
-});
-
-const playfair = localFont({
-  src: "../fonts/PlayfairDisplay-latin-variable.woff2",
-  variable: "--font-serif",
-  weight: "400 900",
-  display: "swap",
-});
 
 // 手机浏览器地址栏/状态栏颜色与页面底色一致（manifest.json 里的 theme_color 保持同一个值）
 export const viewport: Viewport = {
@@ -182,7 +166,7 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       dir="ltr"
-      className={`${inter.variable} ${playfair.variable} h-full antialiased`}
+      className={`${fontClasses} h-full antialiased`}
       style={{ colorScheme: "light" }}
       suppressHydrationWarning
     >

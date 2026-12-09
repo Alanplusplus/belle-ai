@@ -12,10 +12,10 @@ faq:
     a: "No. La tua stagione cromatica, come Autunno Soft o Inverno Profondo, si basa sui colori naturali di pelle, capelli e occhi, quindi resta invariata tutto l'anno. A cambiare con il meteo sono solo i capi che scegli di indossare."
   - q: "Una stagione Inverno può indossare colori estivi chiari?"
     a: "Sì, se scegli le tonalità più chiare all'interno della tua palette, come i toni ghiaccio o il bianco ottico per un Inverno. Quello che non funziona è prendere in prestito un colore chiaro da un'altra palette, perché rischia di spegnere il tuo incarnato."
-  - q: "Cosa dovrebbe esserci in una capsule wardrobe per tutte e 4 le stagioni?"
+  - q: "Cosa dovrebbe esserci in un guardaroba capsula per tutte e 4 le stagioni?"
     a: "Una lista essenziale di circa 8 capi versatili è sufficiente per iniziare: un cappotto di lana, un trench, un blazer, un maglione, una camicia in seta o cotone fresco, una t-shirt, pantaloni sartoriali e un abito o una gonna. Scegli ciascun pezzo in una tonalità della tua palette, così ogni capo si abbinerà facilmente agli altri."
   - q: "Esiste uno strumento che crea outfit di stagione a partire dai miei colori?"
-    a: "Sì. Belle AI rileva la tua stagione cromatica da un selfie, crea 4 outfit (uno per stagione) usando i tuoi colori migliori, te li mostra indossati su di te e aggiunge una lista per la capsule wardrobe. Il piano scritto e la lista sono gratuiti, così come la prima foto del risultato."
+    a: "Sì. Belle AI rileva la tua stagione cromatica da un selfie, crea 4 outfit (uno per stagione) usando i tuoi colori migliori, te li mostra indossati su di te e aggiunge una lista per il guardaroba capsula. Il piano scritto e la lista sono gratuiti, così come la prima foto del risultato."
 ---
 
 ## Due tipi di «stagione» — e perché il tuo guardaroba ha bisogno di entrambi
@@ -89,7 +89,7 @@ Questi sono punti di partenza, non regole rigide. Il tuo risultato personale è 
 
 ---
 
-## Costruisci una capsule wardrobe da 8 pezzi che funziona tutto l'anno
+## Costruisci un guardaroba capsula da 8 pezzi che funziona tutto l'anno
 
 Non ti serve un guardaroba nuovo per ogni stagione. Una lista essenziale di capi versatili nei colori giusti copre quasi tutto l'anno se giochi con gli strati. Un ottimo punto di partenza è composto da 8 pezzi:
 
@@ -122,7 +122,7 @@ Scegli ogni capo in una sfumatura della tua palette e annota il nome esatto o il
 
 ## Prova tutti e 4 gli outfit sulla tua foto
 
-Leggere le formule per gli outfit è utile, ma non è sempre facile immaginare come ti stia davvero una tonalità. Lo strumento [Outfit di stagione](/seasonal-outfits) di Belle AI fa proprio questo per te. Carica un selfie: lo strumento individua la tua stagione cromatica, crea 4 outfit (uno per stagione) usando solo i tuoi colori migliori e te li mostra indossati direttamente su di te. Inoltre, include una lista per una capsule wardrobe da 8 pezzi con nomi e codici colore da copiare quando fai shopping.
+Leggere le formule per gli outfit è utile, ma non è sempre facile immaginare come ti stia davvero una tonalità. Lo strumento [Outfit di stagione](/seasonal-outfits) di Belle AI fa proprio questo per te. Carica un selfie: lo strumento individua la tua stagione cromatica, crea 4 outfit (uno per stagione) usando solo i tuoi colori migliori e te li mostra indossati direttamente su di te. Inoltre, include una lista per un guardaroba capsula da 8 pezzi con nomi e codici colore da copiare quando fai shopping.
 
 Il piano scritto degli outfit e la lista della capsule sono gratuiti. Le foto dei risultati per il set completo di 4 look costano 1 credito, e la prima foto è gratis. Come per ogni strumento di armocromia AI, il risultato è una valutazione visiva: confrontalo sempre con ciò che vedi allo specchio.
 
@@ -148,16 +148,16 @@ No. La tua stagione cromatica, come Autunno Soft o Inverno Profondo, si basa sui
 ### Una stagione Inverno può indossare colori estivi chiari?
 Sì, se scegli le tonalità più chiare all'interno della tua palette, come i toni ghiaccio o il bianco ottico per un Inverno. Quello che non funziona è prendere in prestito un colore chiaro da un'altra palette, perché rischia di spegnere il tuo incarnato.
 
-### Cosa dovrebbe esserci in una capsule wardrobe per tutte e 4 le stagioni?
+### Cosa dovrebbe esserci in un guardaroba capsula per tutte e 4 le stagioni?
 Una lista essenziale di circa 8 capi versatili è sufficiente per iniziare: un cappotto di lana, un trench, un blazer, un maglione, una camicia in seta o cotone fresco, una t-shirt, pantaloni sartoriali e un abito o una gonna. Scegli ciascun pezzo in una tonalità della tua palette, così ogni capo si abbinerà facilmente agli altri.
 
 ### Esiste uno strumento che crea outfit di stagione a partire dai miei colori?
-Sì. Belle AI rileva la tua stagione cromatica da un selfie, crea 4 outfit (uno per stagione) usando i tuoi colori migliori, te li mostra indossati su di te e aggiunge una lista per la capsule wardrobe. Il piano scritto e la lista sono gratuiti, così come la prima foto del risultato.
+Sì. Belle AI rileva la tua stagione cromatica da un selfie, crea 4 outfit (uno per stagione) usando i tuoi colori migliori, te li mostra indossati su di te e aggiunge una lista per il guardaroba capsula. Il piano scritto e la lista sono gratuiti, così come la prima foto del risultato.
 
 ## Articoli correlati
 
 - [Strumento Outfit di stagione](/seasonal-outfits) — Guarda 4 outfit, uno per stagione, direttamente sulla tua foto
-- [Come creare una capsule wardrobe per la tua stagione cromatica](/blog/capsule-wardrobe-color-season) — La versione da 30 pezzi, passo dopo passo
+- [Come creare un guardaroba capsula per la tua stagione cromatica](/blog/capsule-wardrobe-color-season) — La versione da 30 pezzi, passo dopo passo
 - [Qual è la mia stagione cromatica?](/blog/what-color-season-am-i) — Scopri prima la tua stagione
 - [Colori per l'outfit da colloquio in base alla stagione cromatica](/blog/job-interview-outfit-colors-color-season) — Fai lavorare la tua palette per un giorno importante
 - [Shopping online in base alla stagione cromatica](/blog/online-shopping-color-season) — Controlla i colori prima di acquistare

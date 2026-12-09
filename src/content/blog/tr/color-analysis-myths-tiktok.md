@@ -53,7 +53,7 @@ Pratikte neden önemli: ikisi de «Yaz» olan iki kişiyi düşünün. Biri çok
 
 **Neden güvenilmez:** Telefon kameraları en az beş şekilde renk konusunda yalan söyler:
 
-1. **White balance düzeltmesi:** telefonunuz renk sıcaklığını otomatik ayarlar, sıcak sahneleri soğutur ve soğuk sahneleri ısıtır. Bu doğrudan cilt tonunuzun görünümünü değiştirir.
+1. **Beyaz dengesi düzeltmesi:** telefonunuz renk sıcaklığını otomatik ayarlar, sıcak sahneleri soğutur ve soğuk sahneleri ısıtır. Bu doğrudan cilt tonunuzun görünümünü değiştirir.
 2. **Güzellik filtreleri:** modern telefonlarda «filtersiz» fotoğraflar bile varsayılan olarak ince cilt yumuşatma ve renk düzeltmesi uygular.
 3. **Ekran kalibrasyonu:** fotoğrafı gören kişi ekran parlaklığı, gece modu ve ekran tipine göre farklı renkler görür.
 4. **Aydınlatma kirlenmesi:** yapay ışık cilde renk cast ekler. Floresan herkesi yeşil-soğuk gösterir. Akkor herkesi sıcak-sarı gösterir.

@@ -169,7 +169,7 @@ Die Demokratisierung zählt für das Selbstvertrauen-Thema: Mehr Menschen könne
 
 - **Enclothed Cognition ist real:** was du trägst, beeinflusst messbar Psychologie und Leistung
 - **Farbharmonie schafft positive Rückkopplung:** vital aussehen → selbstbewusst fühlen → Selbstvertrauen ausstrahlen → positive Reaktionen → noch mehr Selbstvertrauen
-- **Falsche Farben erodieren still das Selbstvertrauen:** du merkst vielleicht nicht, wie sehr „meh“-Outfits deine Selbstwahrnehmung beeinflussen
+- **Falsche Farben erodieren still das Selbstvertrauen:** du merkst vielleicht nicht, wie sehr lahme Outfits deine Selbstwahrnehmung beeinflussen
 - **Der Effekt ist am stärksten nah am Gesicht:** priorisiere beste Farben für Tops, Schals und Accessoires
 - **Deinen Farbtyp zu finden ist die Grundlage:** ohne Palette verlässt du dich auf Raten und Hoffnung
 

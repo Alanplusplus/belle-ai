@@ -98,9 +98,9 @@ Deep Autumn's palette is built around **warm, saturated colors with significant 
 - Light, washed-out colors: pale peach, light mint, soft lilac
 - Neon or fluorescent shades
 
-### Deep Autumn vs Dark Winter
+### Deep Autumn vs Deep Winter
 
-This is one of the trickiest distinctions in color analysis. Both are deep and dramatic. The key: Deep Autumns have undeniable warmth — hold a warm rust next to a cool burgundy near your face. If the warm shade makes your skin glow and the cool one makes it look grayish, you're Deep Autumn. Dark Winters lean cool even in their depth.
+This is one of the trickiest distinctions in color analysis. Both are deep and dramatic. The key: Deep Autumns have undeniable warmth — hold a warm rust next to a cool burgundy near your face. If the warm shade makes your skin glow and the cool one makes it look grayish, you're Deep Autumn. Deep Winters lean cool even in their depth.
 
 ---
 

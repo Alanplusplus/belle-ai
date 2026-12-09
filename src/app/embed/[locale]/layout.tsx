@@ -1,9 +1,9 @@
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
-import localFont from "next/font/local";
 import { routing } from "@/i18n/routing";
 import { SITE_URL } from "@/lib/constants";
+import { sansFontClasses } from "@/lib/fonts-sans";
 import type { Metadata, Viewport } from "next";
 
 /**
@@ -13,13 +13,6 @@ import type { Metadata, Viewport } from "next";
  * 这个页面会出现在别人的网站上，所以刻意保持最小：不写 cookie、不做统计，答案只在访客的浏览器里计算。
  * 因此这里不要加 GA、AuthProvider 之类的东西；也不在 proxy 的 matcher 里（next-intl 会写 NEXT_LOCALE cookie）。
  */
-const inter = localFont({
-  src: "../../fonts/Inter-latin-variable.woff2",
-  variable: "--font-sans",
-  weight: "100 900",
-  display: "swap",
-});
-
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
@@ -63,7 +56,7 @@ export default async function EmbedLayout({
     <html
       lang={locale}
       dir="ltr"
-      className={`${inter.variable} h-full antialiased`}
+      className={`${sansFontClasses} h-full antialiased`}
       style={{ colorScheme: "light" }}
       suppressHydrationWarning
     >

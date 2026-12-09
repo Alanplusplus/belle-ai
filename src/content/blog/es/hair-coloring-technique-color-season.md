@@ -47,7 +47,7 @@ Del francés «barrer», el balayage consiste en pintar el color a mano sobre la
 - La luz se concentra en medios y puntas
 - Crea movimiento y dimensión sin una colocación uniforme
 
-### Mechas con papel (foil highlights)
+### Mechas con papel aluminio
 
 Las mechas tradicionales usan papel de aluminio para aislar mechones concretos y aclararlos. El papel evita que el decolorante toque el cabello circundante, creando mechas precisas y definidas.
 
@@ -152,7 +152,7 @@ Prueba este enfoque:
 3. **Pregunta por la colocación:** dónde se concentrará el color y cómo interactuará con tu rostro
 4. **Habla del crecimiento:** ¿la línea de retoque será cálida o fría? ¿Se integrará de forma natural con tu base?
 
-Llevar una foto de alguien con una coloración natural similar a la tuya (no solo objetivos capilares parecidos) marca una gran diferencia. Un balayage que se ve effortless en una modelo Otoño cálido se leerá completamente distinto sobre piel de Verano suave.
+Llevar una foto de alguien con una coloración natural similar a la tuya (no solo objetivos capilares parecidos) marca una gran diferencia. Un balayage que se ve natural en una modelo Otoño cálido se leerá completamente distinto sobre piel de Verano suave.
 
 ---
 

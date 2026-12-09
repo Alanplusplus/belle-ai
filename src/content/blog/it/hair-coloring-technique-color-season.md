@@ -8,7 +8,7 @@ image: "/images/blog/hair-coloring-technique-color-season.webp"
 
 ## La conversazione che quasi nessuno ha prima del salone
 
-Hai probabilmente passato ore a scrollare salvati su Instagram e board Pinterest pieni di trasformazioni capelli splendide. Balayage miele. Schiariture platino ghiaccio. Mogano uniforme. Tutte stupende — su qualcun altro.
+Hai probabilmente passato ore a scrollare salvati su Instagram e bacheche Pinterest piene di trasformazioni capelli splendide. Balayage miele. Schiariture platino ghiaccio. Mogano uniforme. Tutte stupende — su qualcun altro.
 
 Poi ti siedi in poltrona, mostri lo screenshot allo stylist e esci tre ore dopo con un risultato… non del tutto giusto. Il colore è tecnicamente bello, ma qualcosa nel *modo* in cui sta sui capelli — posizionamento, contrasto, transizione — stonano con la pelle.
 
@@ -54,12 +54,12 @@ Le highlights classiche usano la carta stagnola per isolare ciocche e schiarirle
 **Caratteristiche chiave:**
 - Contrasto più alto tra ciocca schiarita e base
 - Distribuzione più uniforme dalla radice alla punta
-- Risultato più luminoso e «salon polish»
+- Risultato più luminoso e finitura da salone
 - Si possono posizionare intorno al viso (money piece) o ovunque
 
 ### Colore uniforme (single process)
 
-Una sola tonalità dalla radice alla punta: più scuro, più chiaro (permanente o bleaching + tono) o un fashion color omogeneo.
+Una sola tonalità dalla radice alla punta: più scuro, più chiaro (permanente o decolorazione + tono) o un fashion color omogeneo.
 
 **Caratteristiche chiave:**
 - Colore solido, senza variazione tra ciocche
@@ -93,7 +93,7 @@ Le Estate hanno colorazione fredda, smorzata e spesso soft. Pelle spesso rosa o 
 
 **Tecnica migliore: foil sottili o tinta totale tonale**
 
-Servono rifiniture fredde senza durezza. La tecnica giusta aggiunge polish e luce senza contrasti netti.
+Servono rifiniture fredde senza durezza. La tecnica giusta aggiunge rifinitura e luce senza contrasti netti.
 
 - **Estate chiara (Light Summer):** Foil fini in biondo cenere o champagne freddo. La chiave sono weave *sottili* — foil vicini creano effetto shimmer, non contrasto a blocchi. Possibile anche biondo freddo uniforme se vuoi semplicità.
 - **Estate fredda (True Summer):** Una tinta totale castano freddo o con nota rosa polveroso può essere incredibile. In alternativa, cenere soft sulla metà lunghezza per movimento senza rompere l’armonia smorzata.
@@ -123,7 +123,7 @@ Gli Inverni hanno colorazione fredda, limpida e ad alto contrasto. Pelle oliva, 
 
 Sono fatti per il dramma. Il contrasto naturale è già alto: le tecniche che lo mantengono o lo amplificano funzionano meglio.
 
-- **Inverno profondo (Deep Winter):** Colore uniforme espresso, nero-blu o castano freddo profondo. I capelli uniformemente scuri sono spesso i più striking. Per dimensione, balayage freddo molto sottile sulle lunghezze inferiori.
+- **Inverno profondo (Deep Winter):** Colore uniforme espresso, nero-blu o castano freddo profondo. I capelli uniformemente scuri sono spesso i più d'effetto. Per dimensione, balayage freddo molto sottile sulle lunghezze inferiori.
 - **Inverno freddo (True Winter):** Tinta totale cenere scura, quasi nero, o fashion color audace tipo bordeaux profondo. Oppure foil ad alto contrasto — base scura e money piece biondo freddo brillante.
 - **Inverno brillante (Bright Winter):** L’unica sottostagione Inverno che può portare foil in grande. Contrasto alto: highlights freddi definiti su base scura, voluti e netti.
 

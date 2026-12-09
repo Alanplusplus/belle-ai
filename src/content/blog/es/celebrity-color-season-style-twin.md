@@ -60,7 +60,7 @@ Las personas de Primavera clara (Light Spring) son cálidas pero delicadas: ojos
 
 Las personas de Verano claro (Light Summer) son frías y delicadas con bajo contraste. Piensa en cabello rubio ceniza, ojos azules o grises fríos y piel de porcelana con subtonos rosados. Su paleta incluye azul polvos suave, rosa empolvado, lavanda claro y plata fría.
 
-**Qué copiar de su estilo:** La estética signature de Taylor Swift en sus eras rubias más claras demuestra perfectamente la energía Verano claro: pasteles suaves, azul polvos, lavanda gentil y mucha joyería de plata. Cuando lleva rojo audaz, siempre es rojo de tono frío, nunca rojo-naranja. Estudia sus momentos pastel para tu paleta diaria.
+**Qué copiar de su estilo:** La estética distintiva de Taylor Swift en sus eras rubias más claras demuestra perfectamente la energía Verano claro: pasteles suaves, azul polvos, lavanda gentil y mucha joyería de plata. Cuando lleva rojo audaz, siempre es rojo de tono frío, nunca rojo-naranja. Estudia sus momentos pastel para tu paleta diaria.
 
 #### Verano verdadero (Verano frío): Emily Blunt, Keira Knightley
 

@@ -24,7 +24,7 @@ Eine Capsule Wardrobe ist eine kleine Sammlung vielseitiger Kleidungsstücke, di
 
 So macht Farbanalyse Capsule Wardrobes *effektiver*:
 
-- **Alles passt automatisch zusammen.** Wenn jedes Teil aus derselben Farbpalette stammt, kannst du jedes Oberteil mit jedem Unterteil kombinieren und siehst intentional aus.
+- **Alles passt automatisch zusammen.** Wenn jedes Teil aus derselben Farbpalette stammt, kannst du jedes Oberteil mit jedem Unterteil kombinieren und siehst bewusst gestylt aus.
 - **Kein „Ich hab nichts zum Anziehen“ mehr.** Sind deine Farben kohärent, vervielfachen sich die Kombinationen. 30 Teile ergeben 100+ Outfits.
 - **Shopping wird mühelos.** Du hast einen klaren Filter: Steht diese Farbe in meiner Palette? Ja oder nein. Entscheidung in Sekunden.
 - **Du siehst mühelos gepflegt aus.** Farbharmonie erzeugt einen hochwertigen, zusammengestellten Look, selbst in einem 20-$-T-Shirt.

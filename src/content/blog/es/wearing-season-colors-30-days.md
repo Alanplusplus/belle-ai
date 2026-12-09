@@ -142,7 +142,7 @@ Un mes es largo. Motivos válidos para pausar o ajustar:
 
 - La estación pudo estar mal: rehaz el análisis
 - Necesitas flexibilidad por eventos: reto solo entre semana
-- Sensación de estrechez: reintroduce favoritos fuera de paleta en pantalones o bolsos, tops en paleta
+- Sensación de estrechez: vuelve a incorporar favoritos fuera de paleta en pantalones o bolsos, tops en paleta
 
 No es fracaso si conservas **qué colores, metales y maquillaje** se sintieron alineados.
 

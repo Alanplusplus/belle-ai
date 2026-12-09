@@ -6,7 +6,7 @@ tags: ["colore capelli", "beauty AI", "armocromia", "beauty tech", "guida stile"
 image: "/images/blog/ai-hair-color-preview-guide.webp"
 ---
 
-## Perché una foto reference perfetta può finire nel rimpianto
+## Perché una foto di riferimento perfetta può finire nel rimpianto
 
 Puoi entrare in salone con uno screenshot Pinterest di balayage biondo cenere e uscire ore dopo con qualcosa di più vicino al ramato-arancione — pelle dal sottotono freddo ingiallita, occhi spenti e settimane di shampoo tonalizzanti o correzioni colore davanti a te.
 
@@ -16,9 +16,9 @@ Qui l'anteprima colore capelli con AI ha davvero cambiato le regole del gioco. N
 
 ---
 
-## Perché le foto reference ci deludono
+## Perché le foto di riferimento ci deludono
 
-Il problema di base quando porti una reference al colorista: stai guardando come un colore interagisce con pelle, occhi e capelli naturali di qualcun altro. A meno che quella persona non condivida esattamente il tuo sottotono, livello di contrasto e base naturale, la stessa tonalità su di te sarà del tutto diversa.
+Il problema di base quando porti una foto di riferimento al colorista: stai guardando come un colore interagisce con pelle, occhi e capelli naturali di qualcun altro. A meno che quella persona non condivida esattamente il tuo sottotono, livello di contrasto e base naturale, la stessa tonalità su di te sarà del tutto diversa.
 
 **Le variabili che contano:**
 
@@ -58,7 +58,7 @@ Gli strumenti più sofisticati vanno oltre il try-on passivo. Raccomandano attiv
 
 Non tutti gli strumenti AI sono uguali. Ecco cosa separa quelli davvero utili dai gadget:
 
-**Must-have:**
+**Indispensabili:**
 
 - **Usa la tua foto reale** — Non un modello generico
 - **Mantiene la dimensione** — I capelli devono ancora sembrare capelli, non un blocco colore piatto
@@ -94,7 +94,7 @@ Usata con criterio, l'anteprima colore capelli AI è più forte dove indovinare 
 **Un controllo semplice prima di prenotare**
 
 1. Anteprima della tua scelta top **e** di una tonalità che la tua analisi stagionale dice di evitare — il contrasto è spesso più informativo di un solo campionario «eroe».
-2. Nota i **flag di rischio** dello strumento (mismatch sottotono, sollevamento estremo) e discutili con il colorista invece di ignorarli.
+2. Nota i **segnali di rischio** dello strumento (disallineamento del sottotono, sollevamento estremo) e discutili con il colorista invece di ignorarli.
 3. Salva l'immagine dell'anteprima da mostrare all'appuntamento così l'obiettivo è visivo, non vago.
 
 **In sintesi:** Tratta l'anteprima AI come guida utile all'aspetto iniziale del colore e alla compatibilità con il tono della pelle. Affidati al colorista — e a un piano manutenzione realistico — per svanimento, durata e comportamento del colore su capelli trattati chimicamente nel tempo.
@@ -152,7 +152,7 @@ Alcuni tool beauty AI, incluse app come [aicoloranalysis.io](/hair-color-analysi
 
 ## Punti chiave
 
-- Le foto reference dei capelli altrui sono inaffidabili perché sottotono, contrasto e livello naturale influenzano tutti l'aspetto del colore
+- Le foto di riferimento dei capelli altrui sono inaffidabili perché sottotono, contrasto e livello naturale influenzano tutti l'aspetto del colore
 - L'anteprima AI moderna usa segmentazione, analisi sottotono e rendering dimensionale — ben oltre semplici filtri colore
 - La tecnologia è più accurata per aspetto iniziale e compatibilità sottotono; meno per prevedere lo svanimento
 - Conoscere la stagione cromatica restringe la direzione; l'anteprima AI affina la tonalità esatta

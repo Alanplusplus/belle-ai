@@ -65,7 +65,7 @@ Elles rendent votre peau terne, accentuent les cernes ou créent une teinte peu 
 Votre palette de couleurs personnelle s'applique à plus que les vêtements :
 
 - **Maquillage :** Sous-ton du fond de teint, teintes de rouge à lèvres, palette de fards à paupières
-- **Couleur de cheveux :** Quelles mèches/lowlights conviennent à votre coloration naturelle
+- **Couleur de cheveux :** Quelles mèches claires ou foncées conviennent à votre coloration naturelle
 - **Bijoux :** Or vs. argent vs. or rose
 - **Décoration intérieure :** Les couleurs qui vous mettent le mieux en valeur en photos chez vous
 - **Couleur de voiture :** Oui, certaines personnes vont aussi loin (et ça marche)

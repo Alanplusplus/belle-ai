@@ -161,7 +161,7 @@ Ricco, caldo, sostanzioso:
 
 ### Oliva Inverno profondo
 
-Contrasto bold — spesso più forte sull'oliva fredda:
+Contrasto deciso — spesso più forte sull'oliva fredda:
 
 - Metalli: argento, oro bianco, platino
 - Pietre: zaffiro profondo, ametista, granato scuro, onice nera
@@ -174,7 +174,7 @@ L'oliva finisce spesso in Autunno morbido, Estate morbida, Autunno profondo o In
 ## Consigli pratici per lo shopping con pelle olivastra
 
 1. **Prova alla luce naturale** — le luci del negozio mentono. Tieni il pezzo vicino a mascella e guancia, non solo alla mano.
-2. **Parti da un pezzo eroe in oro rosa** — una collana o orecchini che indossi ogni settimana creano una baseline prima di investire in set oro o argento.
+2. **Parti da un pezzo di punta in oro rosa** — una collana o orecchini che indossi ogni settimana creano un punto di partenza prima di investire in set oro o argento.
 3. **Preferisci finiture smorzate** — spazzolato, martellato, antico e finitura satinata perdonano meglio i segnali misti dell'oliva del lucido a specchio.
 4. **I pezzi metalli mix sono amici dell'oliva** — non impongono una temperatura sul viso.
 5. **Allinea l'energia dei gioielli al guardaroba** — se vivi in toni terrosi smorzati, anche le pietre dovrebbero seguire; gemme neon litigano con le palette tipiche dell'oliva.

@@ -25,7 +25,7 @@ Hai fatto un test di armocromia e il risultato è Estate: la tua coloritura è f
 
 In questa guida trovi cosa accomuna tutte le Estate, come riconoscere **Estate chiara**, **Estate fredda** e **Estate morbida**, trucco, capelli, gioielli e guardaroba, più test pratici e collegamenti alle palette complete.
 
-## Sei Estate? La checklist
+## Sei Estate? Lista di controllo
 
 Se ti ritrovi in più punti qui sotto, l'armocromia Estate è probabile. Per un percorso guidato usa [che stagione sei? Test e guida](/blog/what-color-season-am-i).
 

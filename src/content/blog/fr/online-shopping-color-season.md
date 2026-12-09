@@ -28,7 +28,7 @@ La plupart des studios e-commerce utilisent une combinaison de flashs et de soft
 
 Les marques de fast-fashion sont les pires coupables ici. Elles photographient des centaines d'articles par jour avec une correction colorimétrique minimale, si bien que le même « marine » peut paraître bleu roi sur une fiche et presque noir sur une autre.
 
-**2. La calibration de l'écran**
+**2. Le calibrage de l'écran**
 
 Votre écran a son propre profil colorimétrique. Un iPhone avec True Tone dans une pièce chaude décale tout vers le chaud. Un MacBook avec Night Shift ajoute de l'ambre. Un écran de bureau bas de gamme peut écraser les bleus et booster les rouges. Deux personnes regardant la même page produit verront des couleurs significativement différentes.
 
@@ -91,7 +91,7 @@ La plupart des grands distributeurs permettent désormais de filtrer les avis pa
 
 ### Étape 5 : Croisez les références entre distributeurs
 
-De nombreuses marques vendent via plusieurs distributeurs, et chacun photographie les produits indépendamment. Recherchez le même article sur le site de la marque, dans un grand magasin et sur une marketplace. Si la couleur paraît cohérente sur les trois, vous pouvez être plus confiante. Si elle varie énormément, la couleur réelle se situe probablement quelque part entre les deux.
+De nombreuses marques vendent via plusieurs distributeurs, et chacun photographie les produits indépendamment. Recherchez le même article sur le site de la marque, dans un grand magasin et sur une place de marché. Si la couleur paraît cohérente sur les trois, vous pouvez être plus confiante. Si elle varie énormément, la couleur réelle se situe probablement quelque part entre les deux.
 
 ### Étape 6 : Appliquez le test du « pire scénario »
 
@@ -160,7 +160,7 @@ Certaines marques représentent les couleurs en ligne de façon plus fidèle. Vo
 **Signaux d'alerte pour des couleurs imprécises :**
 - Filtres type Instagram lourds sur les photos produit
 - Une seule photo par couleur
-- Noms de couleurs vagues ou purement aspirational (« Midnight Dream », « Autumn Whisper »)
+- Noms de couleurs vagues ou purement aspirationnels (« Midnight Dream », « Autumn Whisper »)
 - Aucune photo ou avis client
 - Photographie produit extrêmement lumineuse ou sursaturée
 
@@ -168,7 +168,7 @@ Certaines marques représentent les couleurs en ligne de façon plus fidèle. Vo
 
 ## Points clés
 
-- Les couleurs en ligne sont déformées par l'éclairage, la calibration de l'écran, la compression, les arrière-plans et la créativité des noms de couleurs : attendez-vous à une certaine variation entre l'écran et la réalité
+- Les couleurs en ligne sont déformées par l'éclairage, le calibrage de l'écran, la compression, les arrière-plans et la créativité des noms de couleurs : attendez-vous à une certaine variation entre l'écran et la réalité
 - Les échantillons de couleurs physiques près de votre écran sont le meilleur investissement pour la précision des achats en ligne
 - Les photos des avis clients sont plus fiables que les photos produit professionnelles pour juger la vraie couleur
 - La composition du tissu change l'apparence des couleurs : le coton est le plus fiable, la soie ajoute de la chaleur, le polyester ajoute de la luminosité

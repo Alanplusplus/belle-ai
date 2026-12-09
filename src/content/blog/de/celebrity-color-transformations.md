@@ -54,13 +54,13 @@ Das passiert, weil Eisblond blaue und violette Pigmente enthält, extrem kühle 
 
 Manche Promis entdecken rotes Haar und wirken plötzlich, als hätten sie die Quelle der Jugend gefunden. Das passiert meist bei Echtem Herbst oder Warmem Frühling, also Menschen, deren natürliche Färbung bereits warm-gold-rote Untertöne hat, die einfach nicht zum Ausdruck kamen.
 
-Denk an Promis, die kastanienrot wurden und plötzlich „bestes Haar ever"-Kommentare in jedem Magazin bekamen. Was ist passiert? ihre natürliche Wärme wurde verstärkt statt widersprochen. Die Kupfertöne im Haar spiegelten die goldenen Untertöne in der Haut wider und schufen eine nahtlose Harmonie, die alles andere (Augen, Hautklarheit, Lippenfarbe) hervorhob.
+Denk an Promis, die kastanienrot wurden und plötzlich „bestes Haar überhaupt"-Kommentare in jedem Magazin bekamen. Was ist passiert? ihre natürliche Wärme wurde verstärkt statt widersprochen. Die Kupfertöne im Haar spiegelten die goldenen Untertöne in der Haut wider und schufen eine nahtlose Harmonie, die alles andere (Augen, Hautklarheit, Lippenfarbe) hervorhob.
 
 **Die Lektion:** Wenn du warme Untertöne hast und Rot in Erwägung ziehen, wirst du das Ergebnis wahrscheinlich lieben. Die Wärme in roten Pigmenten harmonisiert mit deiner natürlichen Färbung statt dagegen anzukämpfen.
 
 ### Der „interessant aber alternd"-Effekt: Kühle Saison-Typen
 
-Wenn kühl getönte Promis Rot ausprobieren, wird das Ergebnis oft als „edgy" oder „bold" beschrieben, höfliche Branchensprache für „es harmonisiert nicht". Die Wärme von Rot kollidiert mit ihren natürlich kühlen Untertönen und erzeugt eine leichte Disharmonie, die als beabsichtigt (modebewusst) statt natürlich (mühelos schön) gelesen wird.
+Wenn kühl getönte Promis Rot ausprobieren, wird das Ergebnis oft als „provokant" oder „markant" beschrieben, höfliche Branchensprache für „es harmonisiert nicht". Die Wärme von Rot kollidiert mit ihren natürlich kühlen Untertönen und erzeugt eine leichte Disharmonie, die als beabsichtigt (modebewusst) statt natürlich (mühelos schön) gelesen wird.
 
 Das bedeutet nicht, dass kühle Typen nie rotes Haar tragen können. Aber sie müssen die richtige *Art* von Rot wählen, etwa Weinrot, beerig-burgunder oder blau-violett statt Kupfer oder Kastanienrot. Kühle Rottöne existieren, und sie sind atemberaubend auf Winter-Typen.
 

@@ -29,7 +29,7 @@ La ricerca sulla percezione del colore mostra che gli esseri umani sono sorprend
 - **Colori circostanti** — la maglietta che indossi cambia come appare la pelle
 - **Condizioni di luce** — fluorescente, LED e luce naturale alterano l’aspetto dei colori
 - **Adattamento cromatico** — gli occhi si «regolano» su ciò che sono abituati a vedere
-- **Bias culturali** — ciò che ti è stato detto sulla tua colorazione può non essere accurato
+- **Pregiudizi culturali** — ciò che ti è stato detto sulla tua colorazione può non essere accurato
 
 Anche con luce controllata, osservatori non addestrati spesso giudicano male il sottotono.
 
@@ -107,7 +107,7 @@ Un armocromista certificato posiziona campioni di tessuto calibrati vicino al vi
 
 Gli strumenti AI moderni usano un modello di immagine per osservare pelle, capelli e occhi in una foto. Giudicano sottotono, contrasto e profondità cromatica da ciò che vedono, invece di affidarsi alla tua auto-segnalazione.
 
-**Pro:** parte dalla foto reale; risultati rapidi; accessibile; meno bias dell’auto-rapporto
+**Pro:** parte dalla foto reale; risultati rapidi; accessibile; meno distorsione dell’auto-rapporto
 **Contro:** serve una foto ben illuminata; il risultato è un giudizio visivo, non una misurazione; alcuni strumenti sono migliori di altri
 
 La logica è semplice: invece di chiederti di indovinare il sottotono, lo strumento guarda la tua colorazione e la confronta con il quadro a 12 stagioni. Luce, impostazioni fotocamera e make-up possono ancora spostare il risultato, quindi funziona meglio come punto di partenza solido.
@@ -126,7 +126,7 @@ Se capisci i principi, puoi approssimare il draping professionale a casa:
 6. Scatta foto a ogni passaggio per confrontare
 
 **Pro:** gratis; dati reali di interazione colore
-**Contro:** difficile senza formazione; resta il bias dell’auto-valutazione; a casa è difficile controllare la luce
+**Contro:** difficile senza formazione; resta la distorsione dell’auto-valutazione; a casa è difficile controllare la luce
 
 ### 4. Metodo comparativo con foto (discreto punto di partenza)
 
@@ -155,7 +155,7 @@ Prima di fidarti di un risultato — quiz, AI o altro — verifica questi criter
 - Le domande binarie escludono chi ha sottotoni neutri o misti
 - La distorsione del colore sullo schermo rende inaffidabili i quiz con confronto foto
 - La vera armocromia richiede di osservare come i colori interagiscono con la pelle — non risposte a scelta multipla
-- Le migliori opzioni sono draping professionale (costoso ma approfondito) o analisi AI (accessibile e rapida, con il caveat del giudizio visivo)
+- Le migliori opzioni sono draping professionale (costoso ma approfondito) o analisi AI (accessibile e rapida, con l’avvertenza del giudizio visivo)
 - Se usi un quiz come punto di partenza, verifica il risultato con almeno un altro metodo
 
 Il vantaggio della tecnologia moderna è che un punto di partenza solido per l’armocromia non richiede più un appuntamento da $300. Uno strumento AI può guardare la tua foto invece di chiederti di indovinare, eliminando la fonte di errore più grande dei quiz (l’auto-rapporto), anche se non ogni fonte di errore.

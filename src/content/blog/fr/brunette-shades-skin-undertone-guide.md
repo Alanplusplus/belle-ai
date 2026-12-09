@@ -8,7 +8,7 @@ image: "/images/blog/brunette-shades-skin-undertone-guide.webp"
 
 ## « Un joli brun, tout simplement » : le conseil capillaire le plus trompeur
 
-Le brun est censé être le choix sans risque. Pas de décoloration, pas de planning de toner, pas de démarcation racines spectaculaire. Beaucoup entrent au salon en disant à leur coloriste : « Un joli brun, voilà tout. »
+Le brun est censé être le choix sans risque. Pas de décoloration, pas de calendrier de patines, pas de démarcation racines spectaculaire. Beaucoup entrent au salon en disant à leur coloriste : « Un joli brun, voilà tout. »
 
 Quelques semaines plus tard, sous la lumière du bureau, le scénario se répète souvent : un brun cendré et une peau chaude paraissent plates, presque grisâtre à côté. Une amie avec exactement le même « joli brun » rayonnait. Même mot, résultat totalement différent.
 

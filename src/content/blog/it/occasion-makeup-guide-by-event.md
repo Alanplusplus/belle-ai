@@ -45,7 +45,7 @@ Ogni gradino verso l'alto permette più colore, più shimmer, più drammaticità
 ### Appuntamento
 **Obiettivo:** La versione più attraente — soft, invitante
 **Principi:** Esalta occhi O labbra (non entrambi). La luce calda valorizza i toni caldi. Soft focus, non duro.
-**Focus su:** Un elemento di punta (smoky eye o labbra bold), pelle luminosa, highlight strategico
+**Focus su:** Un elemento di punta (smoky eye o labbra decise), pelle luminosa, highlight strategico
 **Evita:** Cipria pesante (in luce bassa appiattisce), look sperimentali di trend
 
 ### Colloquio di lavoro
@@ -63,7 +63,7 @@ Ogni gradino verso l'alto permette più colore, più shimmer, più drammaticità
 ### Gala serale / black tie
 **Obiettivo:** Glamour, impatto, red carpet
 **Principi:** O si va in grande o si resta a casa. È l'occasione in cui il «troppo» è difficile. Glam completo atteso.
-**Focus su:** Occhi drammatici O labbra bold, contour scolpito, ciglia statement, pelle luminosa
+**Focus su:** Occhi drammatici O labbra decise, contour scolpito, ciglia statement, pelle luminosa
 **Evita:** Eccessiva discrezione (sparisce), tutto matte (serve dimensione)
 
 ### Festival / festa
@@ -78,9 +78,9 @@ Ogni gradino verso l'alto permette più colore, più shimmer, più drammaticità
 
 I consigli generici falliscono perché ignorano il sottotono. Ecco come adattare:
 
-**Sottotono caldo:** Il tuo «neutro» non è grigio-marrone — è nude caldo. Il tuo «bold» non è rosso blu — è pomodoro o mattone. Lo shimmer caldo (oro, rame) valorizza più dello shimmer freddo (argento, ghiaccio).
+**Sottotono caldo:** Il tuo «neutro» non è grigio-marrone — è nude caldo. Il tuo «deciso» non è rosso blu — è pomodoro o mattone. Lo shimmer caldo (oro, rame) valorizza più dello shimmer freddo (argento, ghiaccio).
 
-**Sottotono freddo:** Il tuo «neutro» è più rosato. Il tuo «bold» è berry, wine o rosso blu. Argento e highlight ghiacciati funzionano meglio dell'oro per look ad alto impatto.
+**Sottotono freddo:** Il tuo «neutro» è più rosato. Il tuo «deciso» è berry, wine o rosso blu. Argento e highlight ghiacciati funzionano meglio dell'oro per look ad alto impatto.
 
 **Sottotono neutro:** Hai flessibilità in entrambe le direzioni. Sfruttala scegliendo colori che si accordano con l'energia dell'evento invece di limitarti al caldo o al freddo.
 

@@ -38,7 +38,7 @@ Las herramientas modernas de color de cabello con IA combinan tecnologías que h
 
 ### 1. Segmentación del cabello
 
-La IA primero identifica exactamente qué píxeles de tu foto son cabello versus piel, fondo o ropa. Utiliza redes neuronales convolucionales entrenadas con millones de imágenes, la misma tecnología central detrás del modo retrato en smartphones, pero especializada en los bordes del cabello. Maneja cabellos sueltos, baby hairs y estilos complejos como trenzas o texturas rizadas con una precisión sorprendente.
+La IA primero identifica exactamente qué píxeles de tu foto son cabello frente a piel, fondo o ropa. Utiliza redes neuronales convolucionales entrenadas con millones de imágenes, la misma tecnología central detrás del modo retrato en smartphones, pero especializada en los bordes del cabello. Maneja cabellos sueltos, cabellos finos del contorno y estilos complejos como trenzas o texturas rizadas con una precisión sorprendente.
 
 ### 2. Análisis de subtono
 

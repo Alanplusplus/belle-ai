@@ -10,7 +10,7 @@ image: "/images/blog/occasion-makeup-guide-by-event.webp"
 
 Derselbe rote Lippenstift, der auf einer Cocktailparty auffällt, kann sich in einem Vorstellungsgespräch deplatziert anfühlen. Das frische „No-Makeup-Make-up“ zum Brunch kann dich bei einer Black-Tie-Gala unterdressiert wirken lassen. Der Kontext zählt, und dein Make-up an den Anlass anzupassen ist eine Fähigkeit, die sich lohnt.
 
-Aber hier liegt die Herausforderung: Die meisten Make-up-Guides geben generische Ratschläge („tagsüber natürlich, abends bold“), ohne deine individuellen Gesichtszüge, deinen Hautton oder deinen Hautunterton zu berücksichtigen. Ein „natürlicher Look“ auf einem Gesicht erfordert völlig andere Produkte und Techniken als auf einem anderen.
+Aber hier liegt die Herausforderung: Die meisten Make-up-Guides geben generische Ratschläge („tagsüber natürlich, abends kräftig“), ohne deine individuellen Gesichtszüge, deinen Hautton oder deinen Hautunterton zu berücksichtigen. Ein „natürlicher Look“ auf einem Gesicht erfordert völlig andere Produkte und Techniken als auf einem anderen.
 
 ---
 
@@ -39,7 +39,7 @@ Jede Stufe erlaubt mehr Farbe, mehr Shimmer, mehr Drama, aber immer gefiltert du
 ### Brunch / Casual Social
 **Ziel:** Frisch, dewy, mühelos
 **Schlüsselprinzipien:** Haut im Vordergrund. Wenige Produkte, maximaler Glow. Soll aussehen, als wärst du so aufgewacht.
-**Fokus:** Strahlende Haut, Creme-Blush, getönter Lip, fluffy Brauen
+**Fokus:** Strahlende Haut, Creme-Blush, getönter Lip, volle Brauen
 **Vermeiden:** Full-Coverage-Foundation, dramatisches Contouring, sehr strukturierte Looks
 
 ### Date-Abend
@@ -61,14 +61,14 @@ Jede Stufe erlaubt mehr Farbe, mehr Shimmer, mehr Drama, aber immer gefiltert du
 **Vermeiden:** SPF (verursacht Flashback), leicht abfärbende Lip-Produkte, Trends, die auf Fotos schnell alt wirken
 
 ### Abendgala / Black Tie
-**Ziel:** Glamour, Wirkung, ready für den roten Teppich
+**Ziel:** Glamour, Wirkung, bereit für den roten Teppich
 **Schlüsselprinzipien:** Hier darfst du richtig aufdrehen. Der eine Anlass, bei dem „zu viel“ schwer zu erreichen ist. Voller Glam-Look ist erwartet.
 **Fokus:** Dramatische Augen ODER kräftige Lippenfarbe, sculptiertes Contouring, Statement-Wimpern, strahlende Haut
 **Vermeiden:** Zu viel Zurückhaltung (du gehst unter), alles matt (Dimension ist nötig)
 
 ### Festival / Party
-**Ziel:** Kreativ, expressiv, fun
-**Schlüsselprinzipien:** Regeln gelten nicht. Glitter, Farbe, grafischer Liner: hier ist Spielzeit. Außerdem: alles waterproof.
+**Ziel:** Kreativ, expressiv, verspielt
+**Schlüsselprinzipien:** Regeln gelten nicht. Glitter, Farbe, grafischer Liner: hier ist Spielzeit. Außerdem: alles wasserfest.
 **Fokus:** Kreative Expression, kräftige Farbe, Glitter/Gems, grafische Elemente
 **Vermeiden:** Alles Langweilige (ehrlich), nicht wasserfeste Produkte
 
@@ -78,9 +78,9 @@ Jede Stufe erlaubt mehr Farbe, mehr Shimmer, mehr Drama, aber immer gefiltert du
 
 Generische Anlass-Ratschläge scheitern, weil sie den Hautunterton ignorieren. So passt du an:
 
-**Warme Untertöne:** Dein „Neutral“ ist nicht grau-braun, sondern warmes Nude. Dein „Bold“ ist nicht blau-rot, sondern Tomate oder Ziegelrot. Warmer Shimmer (Gold, Kupfer) schmeichelt mehr als kühler (Silber, eisig).
+**Warme Untertöne:** Dein „Neutral“ ist nicht grau-braun, sondern warmes Nude. Dein „Kräftig“ ist nicht blau-rot, sondern Tomate oder Ziegelrot. Warmer Shimmer (Gold, Kupfer) schmeichelt mehr als kühler (Silber, eisig).
 
-**Kühle Untertöne:** Dein „Neutral“ ist rosiger. Dein „Bold“ ist Beere, Wein oder blau-rot. Silber und eisige Highlights funktionieren besser als Gold für High-Impact-Looks.
+**Kühle Untertöne:** Dein „Neutral“ ist rosiger. Dein „Kräftig“ ist Beere, Wein oder blau-rot. Silber und eisige Highlights funktionieren besser als Gold für High-Impact-Looks.
 
 **Neutrale Untertöne:** Du hast Flexibilität in beide Richtungen. Nutze das, indem du Farben wählst, die zur Stimmung des Events passen, statt in warm oder kalt eingesperrt zu sein.
 

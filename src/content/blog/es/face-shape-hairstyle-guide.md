@@ -32,8 +32,8 @@ Antes de entrar en las recomendaciones, identifiquemos la forma de tu rostro. P�
 
 **Mejores peinados:**
 - Capas largas
-- Bobs de cualquier longitud
-- Pixie cuts
+- Cortes bob de cualquier longitud
+- Cortes pixie
 - Raya lateral o central
 - Recogidos que muestren tus proporciones equilibradas
 
@@ -50,13 +50,13 @@ Antes de entrar en las recomendaciones, identifiquemos la forma de tu rostro. P�
 **Mejores peinados:**
 - Capas largas que caigan por debajo del mentón
 - Raya lateral (evita la raya central)
-- Bobs asimétricos
+- Cortes bob asimétricos
 - Estilos con volumen en la coronilla
 - Cortes angulares o desfilados
 
 **Flequillo:** Flequillo lateral o diagonal que cree una línea angular a través del rostro.
 
-**Evita:** Bobs a la altura del mentón que enfatizan la redondez, estilos muy redondeados y flequillos rectos de lado a lado.
+**Evita:** Cortes bob a la altura del mentón que enfatizan la redondez, estilos muy redondeados y flequillos rectos de lado a lado.
 
 ### 3. Rostro cuadrado
 
@@ -66,7 +66,7 @@ Antes de entrar en las recomendaciones, identifiquemos la forma de tu rostro. P�
 
 **Mejores peinados:**
 - Capas suaves y ondas
-- Long bobs (lobs) con puntas texturizadas
+- Lobs (bobs largos) con puntas texturizadas
 - Estilos con raya lateral
 - Capas finas que enmarcan el rostro
 - Estilos que caigan por debajo de la mandíbula
@@ -82,7 +82,7 @@ Antes de entrar en las recomendaciones, identifiquemos la forma de tu rostro. P�
 **Objetivo:** Equilibrar la frente más ancha con el mentón más estrecho añadiendo anchura a la altura de la mandíbula.
 
 **Mejores peinados:**
-- Bobs a la altura del mentón o de los hombros
+- Cortes bob a la altura del mentón o de los hombros
 - Capas largas con volumen en las puntas
 - Estilos con raya lateral
 - Lobs texturizados
@@ -90,7 +90,7 @@ Antes de entrar en las recomendaciones, identifiquemos la forma de tu rostro. P�
 
 **Flequillo:** Flequillo cortina o lateral largo que suavice el ancho de la frente.
 
-**Evita:** Estilos con mucho volumen en la coronilla o las sienes, pixie cuts cortos que enfatizan el mentón puntiagudo.
+**Evita:** Estilos con mucho volumen en la coronilla o las sienes, cortes pixie cortos que enfatizan el mentón puntiagudo.
 
 ### 5. Rostro alargado (rectangular)
 
@@ -101,7 +101,7 @@ Antes de entrar en las recomendaciones, identifiquemos la forma de tu rostro. P�
 **Mejores peinados:**
 - Cortes a la altura de los hombros
 - Ondas y rizos que añadan volumen horizontal
-- Bobs con capas
+- Cortes bob con capas
 - Raya lateral
 - Estilos con volumen a los lados
 
@@ -116,7 +116,7 @@ Antes de entrar en las recomendaciones, identifiquemos la forma de tu rostro. P�
 **Objetivo:** Añadir anchura en la frente y el mentón mientras destacas tus llamativos pómulos.
 
 **Mejores peinados:**
-- Bobs a la altura del mentón
+- Cortes bob a la altura del mentón
 - Estilos con raya lateral
 - Cortes despeinados y texturizados
 - Estilos con volumen a la altura de la frente
@@ -137,7 +137,7 @@ Antes de entrar en las recomendaciones, identifiquemos la forma de tu rostro. P�
 - Cortes con capas y elevación en la parte superior
 - Raya lateral con volumen
 - Estilos a la altura del mentón o más cortos
-- Pixie cuts texturizados
+- Cortes pixie texturizados
 
 **Flequillo:** Flequillo completo y voluminoso o lateral para añadir anchura a la altura de la frente.
 

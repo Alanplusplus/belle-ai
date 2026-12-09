@@ -43,7 +43,7 @@ Piénsalo: dos personas pueden compartir la misma estación de color, como Veran
 ### 5. Gamine
 **Esencia:** Juguetón, juvenil, petite, enérgico
 **Rasgos:** Proporciones pequeñas o petite, rasgos mixtos (ej. ojos grandes en rostro pequeño), calidad juvenil independientemente de la edad
-**Mejor en:** Largos cropped, piezas ajustadas, color blocking, patrones juguetones, cabello corto o pixie, accesorios audaces a escala pequeña
+**Mejor en:** Siluetas recortadas, piezas ajustadas, bloques de color, patrones juguetones, cabello corto o pixie, accesorios audaces a escala pequeña
 **Evitar:** Prendas largas y fluidas, oversized en todo, telas pesadas, vestuario de noche ultra formal
 
 ### 6. Etéreo
@@ -56,7 +56,7 @@ Piénsalo: dos personas pueden compartir la misma estación de color, como Veran
 **Esencia:** Ecléctico, artístico, poco convencional, experimental
 **Rasgos:** Rasgos interesantes o asimétricos, alto contraste, coloración distintiva, calidad "artística"
 **Mejor en:** Patrones mezclados, combinaciones de color inesperadas, piezas vintage, joyas artísticas, peinados únicos, capas
-**Evitar:** Outfits demasiado básicos o genéricos, matching de pies a cabeza, seguir tendencias exactamente como se prescriben
+**Evitar:** Outfits demasiado básicos o genéricos, look coordinado de pies a cabeza, seguir tendencias exactamente como se prescriben
 
 ### 8. Sensual
 **Esencia:** Confidente, magnético, sofisticado, pulido
@@ -75,7 +75,7 @@ Tu personalidad de estilo se determina por:
 3. **Contraste de coloración:** alto contraste (cabello oscuro/piel clara) frente a bajo contraste (profundidad similar en todo)
 4. **«Energía» general:** la impresión que das antes de hablar
 
-La mayoría son una mezcla de dos tipos (primario y secundario), lo que crea su ADN de estilo único. Por ejemplo: Clásico + Dramático = power dressing con líneas limpias. Natural + Romántico = esfuerzo boho-femenino.
+La mayoría son una mezcla de dos tipos (primario y secundario), lo que crea su ADN de estilo único. Por ejemplo: Clásico + Dramático = vestir con autoridad y líneas limpias. Natural + Romántico = esfuerzo boho-femenino.
 
 ---
 
@@ -87,7 +87,7 @@ Conocer tu personalidad de estilo evita comprar cosas que se ven geniales en la 
 
 ## Prueba el análisis de personalidad de estilo con IA
 
-Nuestra IA analiza tus rasgos faciales, coloración y proporciones para determinar tu arquetipo de personalidad de estilo. Obtendrás un moodboard visual, vista previa de look signature y palabras clave de estilo accionables, diseñados para compartir en redes sociales.
+Nuestra IA analiza tus rasgos faciales, coloración y proporciones para determinar tu arquetipo de personalidad de estilo. Obtendrás un moodboard visual, vista previa de look distintivo y palabras clave de estilo accionables, diseñados para compartir en redes sociales.
 
 Descubre tu ADN de estilo en 60 segundos.
 

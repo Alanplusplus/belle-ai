@@ -114,7 +114,7 @@ Menschen mit tiefem Teint decken das gesamte Spektrum ab:
 
 Der entscheidende Unterschied bei tieferer Haut ist nicht, *welches System funktioniert*, sondern welche *Testmethoden* funktionieren. Draping mit extrem hellen Pastelltönen zeigt auf dunkler Haut vielleicht keine lesbaren Reaktionen, aber Draping mit Juwelentönen vs. Erdtönen absolut. Eine erfahrene Farbberaterin oder ein erfahrener Farbberater passt die Methode an, nutzt aber denselben zugrunde liegenden Rahmen.
 
-Repräsentation zählt hier: Du verdienst es, dein volles Palettenpotenzial zu kennen, nicht nur pauschal als „deep" eingeteilt zu werden und dort stehen zu bleiben.
+Repräsentation zählt hier: Du verdienst es, dein volles Palettenpotenzial zu kennen, nicht nur pauschal als „tief“ eingeteilt zu werden und dort stehen zu bleiben.
 
 ---
 

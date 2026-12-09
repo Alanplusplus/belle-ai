@@ -8,7 +8,7 @@ image: "/images/blog/color-analysis-myths-tiktok.webp"
 
 ## TikTok hizo viral la colorimetría, pero también se equivocó en muchas cosas
 
-TikTok ha hecho más por la difusión de la colorimetría en dos años que la industria profesional del estilismo en dos décadas. De repente todo el mundo sabe qué es una «estación de color», y personas que nunca se habían interesado por los subtonos comparten reels preguntando «¿soy Verano suave?».
+TikTok ha hecho más por la difusión de la colorimetría en dos años que la industria profesional del estilismo en dos décadas. De repente todo el mundo sabe qué es una «estación de color», y personas que nunca se habían interesado por los subtonos comparten vídeos cortos preguntando «¿soy Verano suave?».
 
 Esa es la buena noticia. La mala: con la viralidad llega la desinformación. Y parte del contenido de colorimetría más compartido en TikTok está simplificado hasta quedar inútil, o es directamente incorrecto.
 
@@ -138,7 +138,7 @@ La comparación honesta: el drapeado profesional presencial con un analista cert
 
 Si has estado aprendiendo colorimetría exclusivamente en TikTok, aquí tienes un camino mejor:
 
-**Paso 1:** Entiende qué mide realmente el sistema de 12 estaciones: temperatura, profundidad y croma. No vibes, no estéticas, no qué tablero de Pinterest prefieres.
+**Paso 1:** Entiende qué mide realmente el sistema de 12 estaciones: temperatura, profundidad y croma. No intuiciones vagas, no estéticas, no qué tablero de Pinterest prefieres.
 
 **Paso 2:** Obtén un resultado base usando un método con cierto rigor científico, ya sea una sesión de drapeado profesional o una herramienta de colorimetría con IA que use ciencia del color. Evita cualquier cosa que te pida «elegir la paleta que más te guste».
 

@@ -114,7 +114,7 @@ Indipendentemente dalla stagione, queste tonalità tendono a valorizzare la pell
 
 ## Risultati migliori con l'armocromia AI sulla pelle scura
 
-Gli strumenti AI hanno avuto difficoltà con pelle più scura a causa di bias nei dati di addestramento. Ecco come ottenere di più:
+Gli strumenti AI hanno avuto difficoltà con pelle più scura a causa di distorsioni nei dati di addestramento. Ecco come ottenere di più:
 
 ### Consigli foto per pelle scura
 

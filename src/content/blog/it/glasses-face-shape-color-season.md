@@ -8,7 +8,7 @@ image: "/images/blog/glasses-face-shape-color-season.webp"
 
 ## Il pezzo mancante in ogni guida agli occhiali
 
-C'è qualcosa che la maggior parte delle guide eyewear non dice: scegliere gli occhiali giusti è un **processo in due passi**, non uno.
+C'è qualcosa che la maggior parte delle guide agli occhiali non dice: scegliere gli occhiali giusti è un **processo in due passi**, non uno.
 
 Il primo passo è quello che tutti conoscono — abbinare la forma della montatura alla forma del viso. Montature rotonde su visi angolosi. Montature angolari su visi rotondi. L'hai letto cento volte.
 
@@ -117,9 +117,9 @@ Le stagioni fredde hanno sottotoni blu o rosa. Argento, metalli freddi e colori 
 - Tartarugato caldo (meglio grigio-tartarugato o blu-tartarugato)
 - Marroni arancio, rossi caldi
 
-**Tipi Estate:** Punta su toni freddi morbidi e smorzati. Montature rosa, lavanda soft, malva polvere, grigio freddo chiaro. Niente troppo bold o contrastato — la tua stagione è eleganza discreta.
+**Tipi Estate:** Punta su toni freddi morbidi e smorzati. Montature rosa, lavanda soft, malva polvere, grigio freddo chiaro. Niente troppo audace o contrastato — la tua stagione è eleganza discreta.
 
-**Tipi Inverno:** Puoi reggere alto contrasto e scelte decise. Nero jet, argento brillante, navy profondo, pattern bianco-nero netti. La tua stagione vive di drama e precisione.
+**Tipi Inverno:** Puoi reggere alto contrasto e scelte decise. Nero jet, argento brillante, navy profondo, pattern bianco-nero netti. La tua stagione vive di drammaticità e precisione.
 
 ### Sottotono neutro — il jolly
 
@@ -142,7 +142,7 @@ Il materiale della montatura influenza comfort e come appare sulla pelle.
 
 ### Montature in acetato (plastica)
 
-**Ideali per:** Colori e pattern bold. Qui puoi esprimere davvero la stagione cromatica.
+**Ideali per:** Colori e pattern audaci. Qui puoi esprimere davvero la stagione cromatica.
 
 - **Stagioni calde:** Tartarugato (classico!), ambra, rosso caldo, oliva, miele
 - **Stagioni fredde:** Nero, navy, antracite, cristallo, prugna, pattern freddi
@@ -175,7 +175,7 @@ Ecco il framework decisionale semplice:
 |---|---|---|---|
 | Primavera chiara | Oro chiaro, oro rosa | Miele, tartarugato chiaro, corallo | Tartarugato biondo |
 | Primavera calda | Oro caldo | Marrone dorato, arancio caldo, teal | Tartarugato classico |
-| Primavera brillante | Oro brillante | Cristallo, colori caldi vividi | Pattern bold con toni caldi |
+| Primavera brillante | Oro brillante | Cristallo, colori caldi vividi | Pattern audaci con toni caldi |
 | Estate chiara | Argento freddo | Rosa soft, lavanda, grigio chiaro | Pattern freddi sottili |
 | Estate fredda | Argento, peltro | Malva, blu polvere, prugna soft | Tartarugato grigio freddo |
 | Estate morbida | Argento spazzolato | Marrone freddo smorzato, salvia, rosa polvere | Pattern smorzati, basso contrasto |
@@ -183,7 +183,7 @@ Ecco il framework decisionale semplice:
 | Autunno profondo | Oro scuro, bronzo | Marrone scuro, verde bosco, bordeaux | Tartarugato scuro, oxblood |
 | Autunno morbido | Oro opaco | Marrone smorzato, taupe caldo, salvia | Pattern caldi smorzati |
 | Inverno freddo | Argento brillante | Nero jet, cristallo ghiacciato, navy scuro | Alto contrasto, linee pulite |
-| Inverno profondo | Gunmetal, argento scuro | Nero, prugna profonda, antracite | Pattern scuri bold |
+| Inverno profondo | Gunmetal, argento scuro | Nero, prugna profonda, antracite | Pattern scuri audaci |
 | Inverno brillante | Argento lucido | Rosso brillante, blu cobalto, nero netto | Pattern vividi, alto contrasto |
 
 ---
@@ -194,7 +194,7 @@ Capire forma del viso e stagione cromatica una volta richiedeva due consulenze s
 
 Oggi strumenti AI possono analizzare sia la [forma del viso](/face-shape-analysis) sia la [stagione cromatica](/personal-color-analysis) da una sola foto in circa 60 secondi. Alcuni offrono anche [consigli specifici sulle montature](/glasses-analysis) in base alle tue proporzioni.
 
-La tecnologia non sostituisce provare montature fisiche — devi ancora controllare comfort su naso e orecchie. Ma ti dà una shortlist di forme e colori da cercare, risparmiando ore di shopping senza meta all'ottica.
+La tecnologia non sostituisce provare montature fisiche — devi ancora controllare comfort su naso e orecchie. Ma ti dà una lista ristretta di forme e colori da cercare, risparmiando ore di shopping senza meta all'ottica.
 
 ---
 

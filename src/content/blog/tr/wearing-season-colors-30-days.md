@@ -1,14 +1,14 @@
 ---
-title: "30 günlük mevsim rengi challenge: Uygulanabilir bir plan"
+title: "30 günlük mevsim rengi denemesi: Uygulanabilir bir plan"
 description: "Dört haftada yalnızca renk mevsimi paletinizle giyinme rehberi: dolap denetimi, nelere dikkat edileceği, alışveriş filtresi ve aksesuar, sonuç vaat etmeden."
 date: "2026-07-26"
 tags: ["kişisel renk analizi", "renk mevsimi", "kişisel stil", "moda ipuçları", "kendini geliştirme"]
 image: "/images/blog/wearing-season-colors-30-days.webp"
 ---
 
-## Neden 30 günlük mevsim rengi challenge?
+## Neden 30 günlük mevsim rengi denemesi?
 
-Birçok kişi bir testten, danışmandan veya bir araçtan renk mevsimini zaten biliyor; yine de o paletin dışında kalan tanıdık parçalara uzanıyor. Zaman sınırlı bir challenge size bir ay boyunca net bir kural verir: **yalnızca mevsim paletinize ait renkleri giyin** (önceden istisna tanımlamadığınız sürece rastgele siyah tişörtler veya «yakın sayılır» ikameler yok).
+Birçok kişi bir testten, danışmandan veya bir araçtan renk mevsimini zaten biliyor; yine de o paletin dışında kalan tanıdık parçalara uzanıyor. Zaman sınırlı bir deneme size bir ay boyunca net bir kural verir: **yalnızca mevsim paletinize ait renkleri giyin** (önceden istisna tanımlamadığınız sürece rastgele siyah tişörtler veya «yakın sayılır» ikameler yok).
 
 Başlamak için dramatik bir gardıropa ihtiyacınız yok. Güvendiğiniz, onaylanmış bir mevsime, basit bir ayırma yöntemine ve kıyafetlerin, metallerin ve makyajın renklendirmenizle nasıl etkileştiğini fark etme yoluna ihtiyacınız var. Bu rehber **1.–4. hafta** ritmini izler; olduğu gibi kopyalayabilir veya uyarlayabilirsiniz.
 
@@ -48,7 +48,7 @@ Yalnızca örnek olarak: **Yumuşak Yaz** paletine sahip biri sıklıkla toz pem
 
 İlk gün her şeyi bağışlamak zorunda değilsiniz. Seçenekler:
 
-- Challenge ayı boyunca **günlük kullanımdan çıkarın** (saklama kutuları, dolap arkası)
+- Deneme ayı boyunca **günlük kullanımdan çıkarın** (saklama kutuları, dolap arkası)
 - **Yüzden uzak parça olarak saklayın**: bazı «yanlış» renkler pantolon, ayakkabı veya çanta olarak işe yarar
 - 3. hafta alışverişi için **palet içi nötrlerdeki boşlukları not edin**
 
@@ -141,7 +141,7 @@ Uydurma «önce/sonra puanları» yok. Dürüst notlar yeterlidir.
 Bir ay uzundur. Duraklatmak veya ayarlamak için geçerli nedenler:
 
 - Mevsim sonucunuz yanlış olabilir; yanlış paleti zorlamak yerine analizi yeniden gözden geçirin
-- Yaşam olayları esnek giyim kuralları gerektirir; challenge'ı yalnızca iş günleriyle sınırlayın
+- Yaşam olayları esnek giyim kuralları gerektirir; denemeyi yalnızca iş günleriyle sınırlayın
 - Görsel olarak daralmış hissediyorsanız; üstleri mevsim içinde tutarken birkaç palet dışı favoriyi yüzden uzak parça olarak geri alın
 
 Hangi renklerin, metallerin ve makyajın uyumlu hissettirdiği konusunda bir şey öğrendiyseniz bırakmak başarısızlık değildir.
@@ -160,7 +160,7 @@ Hangi renklerin, metallerin ve makyajın uyumlu hissettirdiği konusunda bir şe
 
 ---
 
-## Challenge değer mi?
+## Deneme değer mi?
 
 **Mevsiminiz doğruysa ve 30 gün sıkı bir filtreye hazırsanız** denemeye değer olabilir. Yanlış palette bir ay hafif uyumsuzluktur; doğru palette bir ay renklendirmenizi gerçekten neyin desteklediğini netleştirebilir.
 
@@ -170,7 +170,7 @@ Mesele renklerin sihirli olması değil. Kısıt dolabınızdaki karışık mesa
 
 ## Önemli çıkarımlar
 
-- 30 günlük mevsim rengi challenge'ı paletinizi tutarlı giymenin günlük hissettirdiğini yapılandırılmış şekilde test etmenin yoludur
+- 30 günlük mevsim rengi denemesi paletinizi tutarlı giymenin günlük hissettirdiğini yapılandırılmış şekilde test etmenin yoludur
 - Kıyafet ve renklendirme uyumlu olduğunda başkaları tek bir parça yerine genel görünümünüz hakkında yorum yapabilir; bu örüntüyü beklemeksizin fark edebilirsiniz
 - Alt ton ve doygunluk filtreleri gezmeye başlamadan net olduğunda alışveriş daha hızlı hissedilebilir
 - Tutarlı bir çerçeve için aksesuarlar ve makyaj palet içi kıyafetlerle aynı alt tonu izlemelidir

@@ -57,7 +57,7 @@ Her adım daha fazla renk, daha fazla ışıltı, daha fazla drama; ama her zama
 ### Düğün Misafiri
 **Hedef:** Zarif, fotoğraflanabilir, uzun süre dayanıklı
 **Temel ilkeler:** Fotoğraf çekileceksiniz. Flaş renkleri soluklaştırır. Isı ve dans dayanıklılık ister.
-**Odak:** Katmanlanabilir kapatıcılık, setting spray, suya dayanıklı maskara, fotoğrafta iyi duran renk
+**Odak:** Katmanlanabilir kapatıcılık, sabitleyici sprey, suya dayanıklı maskara, fotoğrafta iyi duran renk
 **Kaçının:** SPF (flaş yansıması yapar), aktarım yapan dudak ürünleri, fotoğraflarda iyi yaşlanmayacak trendler
 
 ### Gece Galası / Black Tie

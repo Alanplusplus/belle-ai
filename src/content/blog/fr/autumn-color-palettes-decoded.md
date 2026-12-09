@@ -262,7 +262,7 @@ Aujourd'hui, les outils d'analyse colorimétrique par IA peuvent examiner votre 
 - Tous les Automnes partagent des sous-tons chauds et une coloration riche et ancrée ; la différence est la profondeur et la saturation.
 - En cas de doute, essayez le test de profondeur : votre sous-saison se révèle par le poids chromatique que vos traits supportent sans être écrasés.
 
-Comprendre votre sous-saison Automne précise transforme votre façon de shopper, de vous habiller le matin et de vous sentir en sortant. Vous n'êtes pas « juste un Automne » : vous êtes une nuance précise de chaleur, et savoir laquelle débloque une garde-robe qui vous va vraiment.
+Comprendre votre sous-saison Automne précise transforme votre façon de faire du shopping, de vous habiller le matin et de vous sentir en sortant. Vous n'êtes pas « juste un Automne » : vous êtes une nuance précise de chaleur, et savoir laquelle débloque une garde-robe qui vous va vraiment.
 
 ## Saison Automne : questions fréquentes
 

@@ -171,7 +171,7 @@ Prenez votre photo de face, pas d'en haut ou d'en bas : l'angle fausse les propo
 
 La technologie a rendu l'analyse des proportions bien plus accessible qu'il y a cinq ans. [Les outils d'analyse de forme de visage par IA](/face-shape-analysis) peuvent suggérer votre forme de visage et vos proportions en quelques secondes, vous donnant un point de départ pour choisir sourcils comme coiffures. Faites d'abord confiance à votre miroir et à votre instinct, mais un second avis peut aider, surtout si vous n'êtes pas sûre d'être ronde, ovale ou entre les deux.
 
-Les services professionnels de sourcils ont aussi évolué. Les techniques de mapping utilisées par les spécialistes (mesurer début, arc et queue du sourcil par rapport aux repères faciaux) reprennent la même logique proportionnelle que ce guide. Que vous alliez dans un brow bar ou travailliez vos sourcils à la maison, le principe reste : façonner avec votre visage, pas contre lui.
+Les services professionnels de sourcils ont aussi évolué. Les techniques de mapping utilisées par les spécialistes (mesurer début, arc et queue du sourcil par rapport aux repères faciaux) reprennent la même logique proportionnelle que ce guide. Que vous alliez dans un bar à sourcils ou travailliez vos sourcils à la maison, le principe reste : façonner avec votre visage, pas contre lui.
 
 ---
 

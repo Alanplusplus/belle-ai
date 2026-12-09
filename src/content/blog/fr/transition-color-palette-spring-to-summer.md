@@ -72,7 +72,7 @@ L'un des moyens les plus rapides de signaler un changement saisonnier, c'est le 
 
 ---
 
-## La capsule crossover : 10 pièces qui relient les deux saisons
+## La capsule transitoire : 10 pièces qui relient les deux saisons
 
 Si vous ne pouviez acheter que 10 articles pour combler l'écart entre vos garde-robes Printemps et Été, voici ce que je recommanderais :
 

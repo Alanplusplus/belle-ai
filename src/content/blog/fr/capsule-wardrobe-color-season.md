@@ -86,7 +86,7 @@ Voici une répartition concrète de ce à quoi ressemble une garde-robe capsule 
 ### Bas (7 pièces)
 - 2 jeans/pantalons dans votre neutre le plus foncé
 - 1 pantalon dans votre neutre moyen
-- 2 jupes (1 casual, 1 habillée) en tons neutres
+- 2 jupes (1 décontractée, 1 habillée) en tons neutres
 - 1 pantalon de tailleur
 - 1 short ou pantalon en lin (saisonnier)
 
@@ -105,7 +105,7 @@ Voici une répartition concrète de ce à quoi ressemble une garde-robe capsule 
 - 1 gilet ou couche légère
 
 ### Robes (4 pièces)
-- 1 robe de jour casual en couleur d'accent
+- 1 robe de jour décontractée en couleur d'accent
 - 1 robe appropriée au travail en neutre
 - 1 robe imprimée (le motif doit contenir les couleurs de votre palette)
 - 1 robe de soirée ou rendez-vous dans votre couleur d'impact

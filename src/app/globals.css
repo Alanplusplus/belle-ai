@@ -43,6 +43,14 @@
   --border-color: #E6E0DB;
 }
 
+/* 字体栈：Inter / Playfair 各拆成 latin、latin-ext（土耳其语 Ş Ğ İ）、cyrillic（俄语）三份，见 src/lib/fonts-sans.ts。
+   ext 和 cyrillic 带 unicode-range、排在前面，只有页面里真的出现这些字符才会下载；ASCII 字符直接落到最后的 latin。
+   写在 @layer 之外，优先于上面 @theme 生成的 `--font-sans: var(--font-sans)`。 */
+:root {
+  --font-sans: var(--font-sans-latin-ext), var(--font-sans-cyrillic), var(--font-sans-latin);
+  --font-serif: var(--font-serif-latin-ext), var(--font-serif-cyrillic), var(--font-serif-latin);
+}
+
 /* 手机上 12px / 14px 的灰色小字太吃力：整站的 text-xs、text-sm 各放大 1px */
 @theme {
   --text-xs: 0.8125rem;

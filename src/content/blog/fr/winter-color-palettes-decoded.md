@@ -151,7 +151,7 @@ Les Hivers vifs se situent à la frontière entre Hiver et Printemps. Ils ont la
 
 **Caractéristiques physiques :**
 
-- Peau : Claire et lumineuse avec des sous-tons froids ou neutre-froids : porcelaine rosée, olive claire et nette, ou peau medium qui semble « illuminée de l'intérieur »
+- Peau : Claire et lumineuse avec des sous-tons froids ou neutre-froids : porcelaine rosée, olive claire et nette, ou peau moyenne qui semble « illuminée de l'intérieur »
 - Yeux : Bleu éclatant, vert vif, noisette clair, brun foncé pétillant, ou tout coloris d'yeux particulièrement clair et lumineux
 - Cheveux : Brun foncé ou noir avec un éclat naturel, parfois brun moyen aux reflets cendrés froids ; l'essentiel est le contraste face aux yeux ou à la peau clairs et lumineux
 - Impression générale : Vibrante, claire et énergique ; leur coloration a une qualité « étincelante », comme la lumière hivernale sur la neige fraîche

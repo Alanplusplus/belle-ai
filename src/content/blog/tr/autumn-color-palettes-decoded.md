@@ -178,7 +178,7 @@ Yumuşak Sonbahar paleti **soluk, tozlu sıcak tonlar** üzerine kuruludur:
 
 ### Yumuşak Sonbahar'ın Gizli Silahı
 
-Yumuşak Sonbaharlar sıklıkla en iyi renklerinin "sıkıcı" olduğunu düşünerek hayal kırıklığı yaşar. Gerçek şu: Yumuşak Sonbaharlar 12 mevsim sisteminde en **zahmetsizce sofistike** görünümleri yaratır. Soluk paletleri inanılmaz pahalı görünen tonal giyim etkisi yaratır. Baştan ayağa deve tüyü ve krem, adaçayı vurgularıyla: Yumuşak Sonbahar'da bu sessiz lüksün ta kendisi gibi durur.
+Yumuşak Sonbaharlar sıklıkla en iyi renklerinin "sıkıcı" olduğunu düşünerek hayal kırıklığı yaşar. Gerçek şu: Yumuşak Sonbaharlar 12 mevsim sisteminde en **zahmetsizce sofistike** görünümleri yaratır. Soluk paletleri inanılmaz pahalı görünen tonlu giyim etkisi yaratır. Baştan ayağa deve tüyü ve krem, adaçayı vurgularıyla: Yumuşak Sonbahar'da bu sessiz lüksün ta kendisi gibi durur.
 
 ---
 
@@ -228,7 +228,7 @@ Tabanınız **deve tüyü, konyak ve sıcak bej** olmalı. Her şey çok koyu ve
 
 ### Yumuşak Sonbahar Gardırop Stratejisi
 
-**Taupe, yulaf ezmesi ve yumuşak deve tüyü** üzerine kurun. Her şeyi soluk ve tonal tutun; Yumuşak Sonbaharlar düşük kontrastlı, monokromatik kıyafetlerde en iyi görünür. Aksanlar adaçayı, tozlu gül ve yumuşak terakota. Hem mat altın hem antika rose gold güzel durur. Makyajda nude-şeftali dudaklar, yumuşak sıcak allık ve parıltısız sıcak nötr farlar düşünün.
+**Taupe, yulaf ezmesi ve yumuşak deve tüyü** üzerine kurun. Her şeyi soluk ve tonlu tutun; Yumuşak Sonbaharlar düşük kontrastlı, monokromatik kıyafetlerde en iyi görünür. Aksanlar adaçayı, tozlu gül ve yumuşak terakota. Hem mat altın hem antika rose gold güzel durur. Makyajda nude-şeftali dudaklar, yumuşak sıcak allık ve parıltısız sıcak nötr farlar düşünün.
 
 ---
 

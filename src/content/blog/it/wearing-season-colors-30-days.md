@@ -1,6 +1,6 @@
 ---
 title: "Sfida 30 giorni con i colori della tua stagione: piano da seguire"
-description: "Guida di quattro settimane per vestirti solo con la palette della tua stagione cromatica: audit dell’armadio, cosa osservare, shopping mirato e accessori."
+description: "Guida di quattro settimane per vestirti solo con la palette della tua stagione cromatica: verifica dell’armadio, cosa osservare, shopping mirato e accessori."
 date: "2026-07-26"
 tags: ["armocromia", "stagione cromatica", "stile personale", "consigli moda", "crescita personale"]
 image: "/images/blog/wearing-season-colors-30-days.webp"
@@ -26,7 +26,7 @@ Non serve un guardaroba drammatico. Serve una stagione di cui ti fidi, un metodo
 
 ---
 
-## Settimana 1: audit dell’armadio
+## Settimana 1: verifica dell’armadio
 
 Il primo compito è pratico: vedere cosa possiedi già che rientra nella tua stagione.
 
@@ -66,7 +66,7 @@ Potresti sentire commenti generici («sembri riposata», «c’è qualcosa di di
 
 ### Come ti senti vestendoti
 
-Segui se le scelte al mattino sono più veloci o lente e se ti capita di tornare a vecchie abitudini fuori palette. Una riga di mood dopo vestirti può aiutare.
+Segui se le scelte al mattino sono più veloci o lente e se ti capita di tornare a vecchie abitudini fuori palette. Una riga sull’umore dopo vestirti può aiutare.
 
 ### Foto
 
@@ -107,13 +107,13 @@ I vestiti sono solo parte della cornice intorno al volto.
 
 ### Accessori
 
-Metalli e hardware dovrebbero seguire, quando possibile, la temperatura della palette. Un abito lavanda freddo con catena dorata calda può sentirsi leggermente «off»; argento o gioielli freddi possono unire il look. Fai audit di orecchini, collane, cinture e ferramenta delle borse come per i vestiti.
+Metalli e hardware dovrebbero seguire, quando possibile, la temperatura della palette. Un abito lavanda freddo con catena dorata calda può sentirsi leggermente fuori posto; argento o gioielli freddi possono unire il look. Verifica orecchini, collane, cinture e ferramenta delle borse come per i vestiti.
 
 ### Trucco
 
-Blush, labbra e a volte sopracciglia o contour dovrebbero **allinearsi al sottotono del guardaroba** del mese. Se usavi guance pesca calde con una lineup di outfit tutta fredda, il viso può sembrare staccato dai vestiti. Spostati verso rosa, malva, berry o altre sfumature che suggerisce la tua stagione.
+Blush, labbra e a volte sopracciglia o contour dovrebbero **allinearsi al sottotono del guardaroba** del mese. Se usavi guance pesca calde con una selezione di outfit tutta fredda, il viso può sembrare staccato dai vestiti. Spostati verso rosa, malva, berry o altre sfumature che suggerisce la tua stagione.
 
-### Stampe e outfit «quiet»
+### Stampe e outfit discreti
 
 L’armonia spesso batte un solo pezzo statement rumoroso. Tre tonalità affini in un outfit possono leggersi intenzionali; tanti brillanti non correlati possono leggersi caotici anche se ogni colore è bello da solo.
 
@@ -132,7 +132,7 @@ Oltre al diario della Settimana 2, puoi seguire:
 - **Decisioni di shopping**: tenuto, reso o ancora incerta
 - **Revisione foto settimanale** per vedere quali combinazioni ripeti
 
-Evita punteggi before/after inventati. Note oneste bastano.
+Evita punteggi prima/dopo inventati. Note oneste bastano.
 
 ---
 

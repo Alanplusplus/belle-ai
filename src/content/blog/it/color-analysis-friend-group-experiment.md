@@ -18,7 +18,7 @@ Una sessione di gruppo non è una gara per la stagione «giusta», ma per calibr
 
 ## Cosa preparare prima della sessione
 
-Un po' di setup mantiene i risultati comparabili e vale la pena il controllo dal vivo.
+Un po' di preparazione mantiene i risultati comparabili e vale la pena il controllo dal vivo.
 
 **Luce e foto**
 
@@ -127,7 +127,7 @@ I quiz online spesso si contraddicono. I video di draping da sole aiutano ma son
 
 ---
 
-## Dopo la sessione: checklist d'azione
+## Dopo la sessione: lista d'azione
 
 Usa questa lista nelle prossime settimane così il pomeriggio diventa senso del guardaroba duraturo.
 

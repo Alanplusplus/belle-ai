@@ -41,7 +41,7 @@ Sonuç kaliteniz büyük ölçüde girdi fotoğrafınızın kalitesine bağlıd�
 **Yapın:**
 
 - Doğal gün ışığı kullanın. Pencere kenarında durun (doğrudan güneşte değil) veya bulutlu bir günde dışarı çıkın. Kuzeye bakan pencereler en nötr, eşit ışığı verir.
-- Makyajsız olun veya en azından fondöten atlayın. Yapay zeka gerçek cilt tonunuzu görmeli. Renkli nemlendirici, renk düzeltici primer ve ağır kapatıcı okumayı bozar.
+- Makyajsız olun veya en azından fondöten atlayın. Yapay zeka gerçek cilt tonunuzu görmeli. Renkli nemlendirici, renk düzeltici makyaj bazı ve ağır kapatıcı okumayı bozar.
 - Beyaz veya nötr gri üst giyin. Yüzünüze yakın renkli kıyafet cilde yansıyarak alt ton okumasını kaydırabilir.
 - Saçınız açık, doğrudan kameraya bakın. Araç saç renginizi genel değerlendirmenin parçası olarak analiz edebilir.
 - Daha iyi renk doğruluğu için telefonun arka kamerasını kullanın; ön kameralar kapalı sandığınızda bile hafif güzellik filtresi uygular.
@@ -85,7 +85,7 @@ Sonuçlar burada pratikleşir. Mevsiminiz ve özelliklerinize göre yapay zeka k
 - **Makyaj tonları:** fondöten alt tonu, ruj aileleri, far paletleri, allık tonları
 - **Saç rengi yönleri:** hangi tonları düşünüp hangilerinden kaçınacağınız
 - **Takı metalleri:** altın, gümüş, rose gold veya karışık
-- **Genel stil notları:** yüksek kontrastlı kıyafetlerde mi tonal giyimde mi daha iyi göründüğünüz
+- **Genel stil notları:** yüksek kontrastlı kıyafetlerde mi ton sur ton giyimde mi daha iyi göründüğünüz
 
 ---
 

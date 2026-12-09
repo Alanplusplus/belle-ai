@@ -169,7 +169,7 @@ La democratización importa para la conversación de confianza porque significa 
 
 - **La cognición envestida es real:** lo que vistes afecta mediblemente tu psicología y rendimiento
 - **La armonía de color crea un bucle positivo:** verse vibrante → sentir confianza → proyectar confianza → recibir respuestas positivas → sentir más confianza
-- **Los colores equivocados erosionan silenciosamente la confianza:** quizás no te das cuenta de cuánto esos outfits "meh" afectan tu autopercepción
+- **Los colores equivocados erosionan silenciosamente la confianza:** quizás no te das cuenta de cuánto esos outfits poco inspiradores afectan tu autopercepción
 - **El efecto es más fuerte cerca del rostro:** prioriza tus mejores colores para tops, bufandas y accesorios
 - **Encontrar tu estación de color es la base:** sin conocer tu paleta, dependes de la suerte
 

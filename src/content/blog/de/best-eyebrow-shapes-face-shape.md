@@ -185,7 +185,7 @@ Professionelle Brauendienste haben sich ebenfalls weiterentwickelt. Mapping-Tech
 - **Gesichtsform zu Hause bestimmen** dauert fünf Minuten mit Spiegel-Tracing und erleichtert jede Brauenentscheidung
 - **Dichte und Pflege sind genauso wichtig wie die Bogenform:** Die richtige Form in falscher Dichte erreicht nicht die Balance, die du anstrebst
 
-Wenn deine Brauenform mit deinem Gesicht arbeitet statt dagegen, wirkst du gepflegt, ohne overdone zu sein, und dieses Selbstvertrauen zeigt sich in jedem Ausdruck.
+Wenn deine Brauenform mit deinem Gesicht arbeitet statt dagegen, wirkst du gepflegt, ohne übertrieben zu wirken, und dieses Selbstvertrauen zeigt sich in jedem Ausdruck.
 
 ---
 

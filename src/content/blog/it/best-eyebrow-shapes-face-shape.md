@@ -22,7 +22,7 @@ Molte passano ore sul fondotinta e sul rossetto lasciando le sopracciglia intatt
 
 La forma del viso è essenzialmente una mappa delle tue proporzioni — quanto è larga la fronte rispetto alla mascella, quanto è lungo il viso rispetto alla larghezza, dove si trovano gli zigomi. Le sopracciglia sono uno dei pochi elementi che puoi ridisegnare senza chirurgia e fungono da contrappeso visivo a quelle proporzioni.
 
-Il principio è lo stesso che truccatori e brow artist usano da decenni: **le sopracciglia devono creare armonia, non competizione.** Se il viso è rotondo e morbido, un arco tagliente può sembrare duro. Se il viso è lungo e stretto, un arco alto e drammatico può allungarlo ancora. L'obiettivo è spostare leggermente le proporzioni verso l'equilibrio.
+Il principio è lo stesso che truccatori e artiste delle sopracciglia usano da decenni: **le sopracciglia devono creare armonia, non competizione.** Se il viso è rotondo e morbido, un arco tagliente può sembrare duro. Se il viso è lungo e stretto, un arco alto e drammatico può allungarlo ancora. L'obiettivo è spostare leggermente le proporzioni verso l'equilibrio.
 
 Le proporzioni bilanciate contano nel modo in cui si legge un volto. Le sopracciglia non riscrivono la struttura ossea, ma possono modificare sottilmente come gli altri leggono quelle proporzioni. Redattrici e specialiste del sopracciglio sottolineano da tempo il legame tra posizione dell'arco e forma del viso — ed è molto più affidabile della maggior parte delle tendenze.
 
@@ -171,7 +171,7 @@ Scatta la foto di fronte, non dall'alto o dal basso — l'angolo distorce le pro
 
 La tecnologia ha reso l'analisi delle proporzioni molto più accessibile rispetto a cinque anni fa. [Gli strumenti AI per la forma del viso](/face-shape-analysis) possono ora suggerire forma e proporzioni in pochi secondi, dandoti un punto di partenza per sopracciglia, tagli e altro. Fidati prima dello specchio e del tuo istinto — ma una seconda opinione aiuta, soprattutto se hai dubbi sul fatto che il tuo viso sia rotondo, ovale o qualcosa nel mezzo.
 
-Anche i servizi professionali per le sopracciglia si sono evoluti. Le tecniche di mapping usate dalle specialiste — misurare inizio, arco e coda rispetto ai punti del viso — rispecchiano la stessa logica proporzionale di questa guida. Che tu vada in un brow bar o lavori a casa, il principio resta: modella insieme al viso, non contro di esso.
+Anche i servizi professionali per le sopracciglia si sono evoluti. Le tecniche di mapping usate dalle specialiste — misurare inizio, arco e coda rispetto ai punti del viso — rispecchiano la stessa logica proporzionale di questa guida. Che tu vada in un bar delle sopracciglia o lavori a casa, il principio resta: modella insieme al viso, non contro di esso.
 
 ---
 

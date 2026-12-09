@@ -55,7 +55,7 @@ Düşünün: iki kişi aynı renk mevsiminde (ör. Yumuşak Yaz) olabilir ama ta
 ### 7. Yaratıcı
 **Öz:** Seçkin karışım, sanatsal, alışılmadık, deneysel
 **Özellikler:** İlginç veya asimetrik özellikler, yüksek kontrast, ayırt edici renklendirme, «sanatsal» bir hava
-**En iyi:** Karışık desenler, beklenmedik renk kombinasyonları, vintage parçalar, sanatsal takılar, özgün saç stilleri, katmanlama
+**En iyi:** Karışık desenler, beklenmedik renk kombinasyonları, nostaljik parçalar, sanatsal takılar, özgün saç stilleri, katmanlama
 **Kaçının:** Aşırı sade veya jenerik kombinler, baştan ayağa birebir eşleşme, trendleri aynen takip etmek
 
 ### 8. Sensual

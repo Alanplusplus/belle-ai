@@ -71,7 +71,7 @@ Her birini inceleyelim.
 
 ### Kimler Onlar
 
-Derin Kış, Kış ile Sonbahar arasındaki sınırda yaşar. Kış'ın soğuk dramını taşır ama diğer Kış tiplerinin ulaşamadığı bir derinlik ve zenginlikle. Koyu, doygun renklerde güçlü görünen insanlar; midnight blue ve şarap kırmızısı giymek için doğmuş gibi.
+Derin Kış, Kış ile Sonbahar arasındaki sınırda yaşar. Kış'ın soğuk dramını taşır ama diğer Kış tiplerinin ulaşamadığı bir derinlik ve zenginlikle. Koyu, doygun renklerde güçlü görünen insanlar; gece mavisi ve şarap kırmızısı giymek için doğmuş gibi.
 
 **Fiziksel özellikler:**
 
@@ -84,10 +84,10 @@ Derin Kış, Kış ile Sonbahar arasındaki sınırda yaşar. Kış'ın soğuk d
 
 Derin Kış paleti **belirgin derinliğe sahip soğuk, doygun renkler** etrafında kuruludur:
 
-- **Maviler:** Lacivert, midnight blue, safir, koyu royal blue, koyu teal
+- **Maviler:** Lacivert, gece mavisi, safir, koyu royal blue, koyu teal
 - **Kırmızılar:** Burgundy, şarap kırmızısı, koyu kiraz, soğuk kızılcık, oxblood
 - **Yeşiller:** Zümrüt, koyu orman yeşili, koyu çam, soğuk koyu teal
-- **Morlar:** Patlıcan, koyu erik, koyu violet, böğürtlen
+- **Morlar:** Patlıcan, koyu erik, koyu menekşe, böğürtlen
 - **Diğerleri:** Kömür, jet siyah, soğuk koyu çikolata, saf beyaz, buz grisi
 - **Nötrler:** Siyah, koyu lacivert, soğuk kömür, saf beyaz, koyu espresso
 
@@ -124,9 +124,9 @@ Gerçek Kış paleti kesin **soğuk mücevher tonu** koleksiyonudur:
 
 - **Maviler:** Royal blue, kobalt, safir, elektrik mavisi, gerçek lacivert
 - **Kırmızılar:** Gerçek kırmızı (mavi tabanlı), kiraz kırmızısı, soğuk koyu kırmızı, magenta
-- **Pembe:** Hot pink, fuşya, soğuk böğürtlen, shocking pink
+- **Pembe:** Canlı pembe, fuşya, soğuk böğürtlen, şok pembe
 - **Yeşiller:** Zümrüt, soğuk çam, parlak teal, soğuk nane (doygun)
-- **Morlar:** Royal purple, violet, ametist, koyu orkide
+- **Morlar:** Kraliyet moru, menekşe, ametist, koyu orkide
 - **Nötrler:** Saf beyaz, jet siyah, soğuk gri, buz gümüşü, lacivert
 
 ### Kaçınılması Gereken Renkler
@@ -139,7 +139,7 @@ Gerçek Kış paleti kesin **soğuk mücevher tonu** koleksiyonudur:
 
 ### Gerçek Kış'ın İmza Gücü
 
-Gerçek Kış'ın hiçbir mevsimin eşleşemediği bir süper gücü var: **saf kontrast**. Siyah ve beyaz birlikte (diğer mevsimlerde sert veya kostüm gibi görünen) Gerçek Kış'larda tamamen doğal ve güçlü durur. Saf beyaz gömlek, jet siyah pantolon ve tek bir mücevher tonlu aksesuar giyip editorial setten çıkmış gibi görünebilirler. Sadelik onların lüksüdür.
+Gerçek Kış'ın hiçbir mevsimin eşleşemediği bir süper gücü var: **saf kontrast**. Siyah ve beyaz birlikte (diğer mevsimlerde sert veya kostüm gibi görünen) Gerçek Kış'larda tamamen doğal ve güçlü durur. Saf beyaz gömlek, jet siyah pantolon ve tek bir mücevher tonlu aksesuar giyip editoryal setten çıkmış gibi görünebilirler. Sadelik onların lüksüdür.
 
 ---
 
@@ -147,7 +147,7 @@ Gerçek Kış'ın hiçbir mevsimin eşleşemediği bir süper gücü var: **saf 
 
 ### Kimler Onlar
 
-Parlak Kış, Kış ile İlkbahar arasındaki sınırda oturur. Kış'ın soğukluğu ve kontrastına sahiptir ama en doygun, parlak renklerde hayat dolu görünmelerini sağlayan ek bir canlılık ve ışıltı vardır. Elektrik mavisi veya hot pink giyip abartılı değil enerjik görünen insanlardır.
+Parlak Kış, Kış ile İlkbahar arasındaki sınırda oturur. Kış'ın soğukluğu ve kontrastına sahiptir ama en doygun, parlak renklerde hayat dolu görünmelerini sağlayan ek bir canlılık ve ışıltı vardır. Elektrik mavisi veya canlı pembe giyip abartılı değil enerjik görünen insanlardır.
 
 **Fiziksel özellikler:**
 
@@ -160,11 +160,11 @@ Parlak Kış, Kış ile İlkbahar arasındaki sınırda oturur. Kış'ın soğuk
 
 Parlak Kış paleti **maksimum doygunlukta canlı, net, soğuk eğilimli renkler** üzerine kuruludur:
 
-- **Maviler:** Elektrik mavisi, kobalt, parlak turkuaz, canlı royal blue, cyan
-- **Pembe:** Hot pink, parlak magenta, canlı fuşya, soğuk neon pembe
+- **Maviler:** Elektrik mavisi, kobalt, parlak turkuaz, canlı kraliyet mavisi, camgöbeği
+- **Pembe:** Canlı pembe, parlak magenta, canlı fuşya, soğuk neon pembe
 - **Yeşiller:** Parlak zümrüt, canlı teal, net yeşim, elektrik yeşili
 - **Kırmızılar:** Gerçek kırmızı, parlak kiraz, canlı soğuk kırmızı, net böğürtlen
-- **Morlar:** Parlak violet, canlı ametist, elektrik moru, net orkide
+- **Morlar:** Parlak menekşe, canlı ametist, elektrik moru, net orkide
 - **Nötrler:** Saf beyaz, siyah, parlak lacivert, net buz grisi, krom gümüş
 
 ### Kaçınılması Gereken Renkler
@@ -191,7 +191,7 @@ Doğal ışıkta yüzünüze yakın şu üç rengi deneyin:
 
 - **Koyu lacivert** veya patlıcan (Derin Kış)
 - **Gerçek royal blue** veya kiraz kırmızısı (Gerçek Kış)
-- **Elektrik mavisi** veya hot pink (Parlak Kış)
+- **Elektrik mavisi** veya canlı pembe (Parlak Kış)
 
 Hangi derinlik ve yoğunluk seviyesi özelliklerinizi ezmeden canlandırır? Derin Kış ağırlık ister. Gerçek Kış saflık ister. Parlak Kış canlılık ister.
 
@@ -200,7 +200,7 @@ Hangi derinlik ve yoğunluk seviyesi özelliklerinizi ezmeden canlandırır? Der
 Kış tipleri için en önemli test:
 
 - **Mat tozlu mavi** ile **canlı kobalt mavisi**ni yan yana tutun
-- **Mor-pembe** ile **hot pink**i yan yana tutun
+- **Mor-pembe** ile **canlı pembe**yi yan yana tutun
 
 Mat ton sizi yorgun veya soluk gösterirken canlı ton sizi canlandırıyorsa muhtemelen Kış tipisiniz. Gereken netlik derecesi alt tipinizi söyler; aşırı netlik Parlak Kış'ı işaret eder.
 
@@ -222,11 +222,11 @@ Gardırobunuzu **siyah, koyu lacivert ve kömür** temeli üzerine kurun. Vurgu 
 
 ### Gerçek Kış Gardırop Stratejisi
 
-Temeliniz **siyah, saf beyaz ve soğuk gri** olmalı. Maksimum kontrastı kucaklayın; beyaz bluz siyah pantolonla, gri palto kırmızı atkıyla. Vurgu renkleri: royal blue, gerçek kırmızı ve zümrüt. Temiz, geometrik tasarımlı gümüş takılar imzanızdır. Makyaj: gerçek kırmızı dudak güç hamleniz, soğuk böğürtlen veya erik alternatif, kömür, lacivert veya violet soğuk tonlu göz farı.
+Temeliniz **siyah, saf beyaz ve soğuk gri** olmalı. Maksimum kontrastı kucaklayın; beyaz bluz siyah pantolonla, gri palto kırmızı atkıyla. Vurgu renkleri: royal blue, gerçek kırmızı ve zümrüt. Temiz, geometrik tasarımlı gümüş takılar imzanızdır. Makyaj: gerçek kırmızı dudak güç hamleniz, soğuk böğürtlen veya erik alternatif, kömür, lacivert veya menekşe soğuk tonlu göz farı.
 
 ### Parlak Kış Gardırop Stratejisi
 
-**Siyah, saf beyaz ve parlak lacivert** üzerine kurun. Ama işte avantajınız: diğer Kış tiplerinde kostüm gibi görünecek **canlı renk patlamaları** ekleyebilirsiniz. Vurgu renkleri: elektrik mavisi, hot pink ve canlı zümrüt. Elmas, safir, zümrüt gibi net taşlarla gümüş ve beyaz altın takılar doğal parıltınızı güçlendirir. Makyaj: parlak böğürtlen dudaklar, canlı pembe allık, ışıltılı net soğuk tonlu göz farı.
+**Siyah, saf beyaz ve parlak lacivert** üzerine kurun. Ama işte avantajınız: diğer Kış tiplerinde kostüm gibi görünecek **canlı renk patlamaları** ekleyebilirsiniz. Vurgu renkleri: elektrik mavisi, canlı pembe ve canlı zümrüt. Elmas, safir, zümrüt gibi net taşlarla gümüş ve beyaz altın takılar doğal parıltınızı güçlendirir. Makyaj: parlak böğürtlen dudaklar, canlı pembe allık, ışıltılı net soğuk tonlu göz farı.
 
 ---
 

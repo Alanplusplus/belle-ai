@@ -38,7 +38,7 @@ Le tonalità che fermano lo sguardo:
 - **Blu navy** — Profondo e deciso, soprattutto vicino al viso.
 - **Rosso vero** — Rosso audace a base blu (territorio rossetto iconico).
 
-### Colori everyday
+### Colori quotidiani
 
 Tonalità versatili e sempre valorizzanti:
 
@@ -116,7 +116,7 @@ Invece dei «neutri» spesso caldi (beige, cammello, khaki), costruisci su:
 La moda ruota i colori in continuazione e non ogni tendenza è nella tua palette. Come adattarti:
 
 - **Quando tornano i pastelli:** scegli le versioni ghiaccio — blu ghiaccio, lavanda ghiaccio, rosa ghiaccio — su capi strutturati, non all-over.
-- **Quando tornano gli earth tone:** punta sulle versioni più fredde e scure — oliva scura invece di oliva dorata, espresso invece di tan.
+- **Quando tornano i toni terra:** punta sulle versioni più fredde e scure — oliva scura invece di oliva dorata, espresso invece di tan.
 - **Quando tornano i neon:** brillanti a base fredda (magenta, blu elettrico) invece di caldi (arancio, lime).
 
 ### Gioielli e metalli
@@ -129,7 +129,7 @@ La moda ruota i colori in continuazione e non ogni tendenza è nella tua palette
 ### Accessori
 
 - **Borse e scarpe:** pelle nera, bordeaux profondo, navy — classici da Inverno profondo.
-- **Sciarpe:** qui puoi introdurre i jewel tone — smeraldo, viola reale, berry.
+- **Sciarpe:** qui puoi introdurre i toni gioiello — smeraldo, viola reale, berry.
 - **Occhiali da sole:** montature nere, tartaruga profonda (fredda), bordeaux/vinaccia.
 
 ## Inverno profondo rispetto ad altre stagioni
@@ -140,7 +140,7 @@ Una tipizzazione corretta conta: anche una palette simile ma sbagliata ti fa sem
 
 - **Inverno freddo (True Winter)** è più freddo e ghiacciato. I colori migliori sono limpidi e ad altissimo contrasto (effetto Biancaneve — capelli neri, pelle chiara, labbra rosse).
 - **Inverno profondo** è più scuro e ricco. Reggi più profondità e un filo di calore rispetto all’Inverno freddo, ma meno brillantezza.
-- **Il test:** Se i pastelli ghiaccio ti stanno benissimo → probabilmente Inverno freddo. Se ti spengono ma i jewel tone profondi ti illuminano → Inverno profondo.
+- **Il test:** Se i pastelli ghiaccio ti stanno benissimo → probabilmente Inverno freddo. Se ti spengono ma i toni gioiello profondi ti illuminano → Inverno profondo.
 
 ### Inverno profondo vs Autunno profondo (Deep Autumn)
 

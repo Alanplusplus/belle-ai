@@ -65,7 +65,7 @@ Estos hacen que tu piel se vea opaca, enfatizan ojeras o crean un tono poco favo
 Tu paleta de color personal aplica a más que solo ropa:
 
 - **Maquillaje:** Subtono del fondo de maquillaje, tonos de labial, paleta de sombras
-- **Color de cabello:** Qué mechas/lowlights favorecen tu coloración natural
+- **Color de cabello:** Qué mechas claras y oscuras favorecen tu coloración natural
 - **Joyería:** Oro vs. plata vs. oro rosa
 - **Decoración del hogar:** Los colores que te hacen lucir mejor en fotos en casa
 - **Color del coche:** Sí, algunas personas llegan tan lejos (y funciona)

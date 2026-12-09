@@ -10,7 +10,7 @@ image: "/images/blog/style-personality-types-guide.webp"
 
 Persönliche Farbanalyse verrät dir, WELCHE Farben dir stehen. Die Stil-Persönlichkeits-Analyse sagt dir, WIE du sie trägst: die Silhouetten, Texturen, Muster und Gesamtästhetik, die zu deinen natürlichen Gesichtszügen und deiner Energie passen.
 
-Denk mal darüber nach: Zwei Menschen können dieselbe Farbtyp-Saison haben (sagen wir Sanfter Sommer, engl. Soft Summer) und trotzdem völlig unterschiedlich wirken. Der eine steht in romantischen, fließenden Stoffen und soften Wellen. Der andere sieht besser in strukturierten, minimalistischen Outfits mit glattem Haar aus. Genau das erklärt die Stil-Persönlichkeit.
+Denk mal darüber nach: Zwei Menschen können dieselbe Farbtyp-Saison haben (sagen wir Sanfter Sommer, engl. Soft Summer) und trotzdem völlig unterschiedlich wirken. Der eine steht in romantischen, fließenden Stoffen und weichen Wellen. Der andere sieht besser in strukturierten, minimalistischen Outfits mit glattem Haar aus. Genau das erklärt die Stil-Persönlichkeit.
 
 ---
 
@@ -23,15 +23,15 @@ Denk mal darüber nach: Zwei Menschen können dieselbe Farbtyp-Saison haben (sag
 **Vermeiden:** Scharfe Schneiderarbeit, geometrische Muster, steife Stoffe, übermäßig minimalistische Looks
 
 ### 2. Dramatisch
-**Essenz:** Bold, auffällig, eckig, kraftvoll
+**Essenz:** Markant, auffällig, eckig, kraftvoll
 **Merkmale:** Scharfe Knochenstruktur, prominente Kieferlinie, eckige Gesichtszüge, starke Brauen, große oder imposante Präsenz
-**Am besten in:** Strukturierte Silhouetten, bold Muster, monochrome Looks, scharfe Schultern, glattes Haar, Statement-Accessoires
-**Vermeiden:** Übermäßig verspielte Details, zarte Schmuckstücke, softe Pastelle (außer in bold Kombinationen), busy Florals
+**Am besten in:** Strukturierte Silhouetten, kräftige Muster, monochrome Looks, scharfe Schultern, glattes Haar, Statement-Accessoires
+**Vermeiden:** Übermäßig verspielte Details, zarte Schmuckstücke, weiche Pastelle (außer in kräftigen Kombinationen), überladene Blumenprints
 
 ### 3. Klassisch
 **Essenz:** Zeitlos, ausgewogen, raffiniert, gepflegt
 **Merkmale:** Symmetrisches Gesicht, moderate Gesichtszüge (nichts Extremes), ausgewogene Proportionen, gleichmäßige Färbung
-**Am besten in:** Maßgeschneiderte Stücke, Qualitäts-Basics, strukturierte Handtaschen, Perlen, clean lines, moderate Kontraste, neutrale Paletten mit einem Akzent
+**Am besten in:** Maßgeschneiderte Stücke, Qualitäts-Basics, strukturierte Handtaschen, Perlen, klare Linien, moderate Kontraste, neutrale Paletten mit einem Akzent
 **Vermeiden:** Trends um der Trends willen, extreme Silhouetten, übermäßig casual Looks, zu viele gemischte Muster
 
 ### 4. Natürlich
@@ -43,14 +43,14 @@ Denk mal darüber nach: Zwei Menschen können dieselbe Farbtyp-Saison haben (sag
 ### 5. Gamine
 **Essenz:** Verspielt, jugendlich, petite, energiegeladen
 **Merkmale:** Kleine oder petite Proportionen, gemischte Gesichtszüge (z.B. große Augen auf kleinem Gesicht), jugendliche Qualität unabhängig vom Alter
-**Am besten in:** Cropped-Längen, taillierte Stücke, Color Blocking, verspielte Muster, kurzes Haar oder Pixie Cuts, bold Accessoires im kleinen Maßstab
+**Am besten in:** Cropped-Längen, taillierte Stücke, Color Blocking, verspielte Muster, kurzes Haar oder Pixie Cuts, markante Accessoires im kleinen Maßstab
 **Vermeiden:** Lange fließende Kleidungsstücke, oversized alles, schwere Stoffe, ultra-formelle Abendgarderobe
 
 ### 6. Ätherisch
 **Essenz:** Zart, leuchtend, jenseitig, luftig
 **Merkmale:** Elongierte Gesichtszüge, helle Färbung, feine Knochenstruktur, „elfenhafte“ Qualität, große helle Augen
 **Am besten in:** Leichte Stoffe (Chiffon, Organza, Tüll), Lavendel/Eis/Perlen-Farben, zarter Schmuck, fließende Silhouetten, softe Wellen, minimales Make-up
-**Vermeiden:** Schwere dunkle Farben, chunky Accessoires, steife strukturierte Stücke, übermäßig sportliche Looks
+**Vermeiden:** Schwere dunkle Farben, klobige Accessoires, steife strukturierte Stücke, übermäßig sportliche Looks
 
 ### 7. Kreativ
 **Essenz:** Eklektisch, künstlerisch, unkonventionell, experimentell
@@ -59,9 +59,9 @@ Denk mal darüber nach: Zwei Menschen können dieselbe Farbtyp-Saison haben (sag
 **Vermeiden:** Übermäßig basic oder generische Outfits, head-to-toe Matching, Trends exakt wie vorgeschrieben folgen
 
 ### 8. Sinnlich
-**Essenz:** Selbstbewusst, magnetisch, sophisticated, gepflegt
+**Essenz:** Selbstbewusst, magnetisch, raffiniert, gepflegt
 **Merkmale:** Starke Knochenstruktur mit femininen Kurven, definierte Gesichtszüge, hohe Kontrast-Färbung, magnetische Präsenz
-**Am besten in:** Körpernahe Schnitte, luxuriöse Stoffe, tiefe Farben, Statement-Stücke, glattes Haar, bold Lip
+**Am besten in:** Körpernahe Schnitte, luxuriöse Stoffe, tiefe Farben, Statement-Stücke, glattes Haar, markanter Lippenstift
 **Vermeiden:** Übermäßig casual oder schlampige Looks, zu viele konkurrierende Elemente, juvenile Muster
 
 ---
@@ -75,7 +75,7 @@ Deine Stil-Persönlichkeit hängt ab von:
 3. **Färbungs-Kontrast:** hoher Kontrast (dunkles Haar/helle Haut) vs. niedriger Kontrast (ähnliche Tiefe überall)
 4. **Gesamt-„Energie“:** der Eindruck, den du machst, bevor du ein Wort sagst
 
-Die meisten sind eine Mischung aus zwei Typen (primär und sekundär), die ihre einzigartige Stil-DNA schafft. Beispiel: Klassisch + Dramatisch = Power Dressing mit clean lines. Natürlich + Romantisch = Boho-feminine Mühelosigkeit.
+Die meisten sind eine Mischung aus zwei Typen (primär und sekundär), die ihre einzigartige Stil-DNA schafft. Beispiel: Klassisch + Dramatisch = Power Dressing mit klaren Linien. Natürlich + Romantisch = Boho-feminine Mühelosigkeit.
 
 ---
 

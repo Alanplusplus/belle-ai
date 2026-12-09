@@ -107,8 +107,8 @@ Your color season combines undertone, depth, and clarity, so it refines the choi
 | Soft Summer | Mushroom brown, soft cool mocha | Bright copper, jet espresso |
 | Soft Autumn | Warm mocha, soft golden chestnut | Ash brown, blue-black |
 | True Autumn | Copper chestnut, auburn brown | Ash brown, cool espresso |
-| Dark Autumn | Dark chocolate with warm red-gold depth | Light ash, mushroom brown |
-| Dark Winter | Cool espresso, deep cool chocolate | Golden caramel, copper |
+| Deep Autumn | Dark chocolate with warm red-gold depth | Light ash, mushroom brown |
+| Deep Winter | Cool espresso, deep cool chocolate | Golden caramel, copper |
 | True Winter | Blue-toned espresso, deep cool brown | Chestnut, caramel, auburn |
 | Bright Winter | High-shine dark brown with cool depth | Muted mushroom, warm caramel |
 

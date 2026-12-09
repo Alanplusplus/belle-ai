@@ -156,7 +156,7 @@ Zeytin ten nadiren yıl boyunca tek düz renk kalır. Planınız hareket etmeli.
 
 Doğru ton, uygulama alt tonla savaşırsa yine başarısız.
 
-1. **Nötr primer:** şeftali ve pembe primer gereksiz ısı ekler.
+1. **Nötr makyaj bazı:** şeftali ve pembe makyaj bazları gereksiz ısı ekler.
 2. **Boyuna kadar karıştırın:** zeytin uyumsuzluğu önce çenede bağırır.
 3. **Hemen yargılamayın:** otursun; zeytin dostu tonlar kuruyunca kayabilir.
 4. **Gün ışığı kontrolü:** pencere/dışarı her tezgah ampulünü yener.

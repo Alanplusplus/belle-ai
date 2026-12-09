@@ -64,7 +64,7 @@ L’AI non sostituisce gli stylist umani — democratizza l’accesso. Non tutti
 
 ## Il vantaggio AI: occhi nuovi
 
-C’è qualcosa che molti non considerano: guardi il tuo viso da anni. Hai bias inconsci su cosa «ti sta bene» — spesso basati su complimenti di dieci anni fa, su cosa ti diceva tua madre o sulle tendenze dei tuoi anni formativi.
+C’è qualcosa che molti non considerano: guardi il tuo viso da anni. Hai distorsioni inconsce su cosa «ti sta bene» — spesso basate su complimenti di dieci anni fa, su cosa ti diceva tua madre o sulle tendenze dei tuoi anni formativi.
 
 L’AI non porta la tua storia personale con un colore. Guarda i tratti attuali e li confronta con principi consolidati di scienza del colore, proporzione e armonia — anche se ha limiti propri e può essere influenzata da luce o qualità foto. A volte i risultati sorprendono — e spesso è lì che si nasconde il miglioramento più grande.
 
@@ -82,7 +82,7 @@ L’AI non porta la tua storia personale con un colore. Guarda i tratti attuali 
 
 ## Prova il Report Glow Up
 
-Il Report Glow Up sceglie quattro cambiamenti dalla tua stagione cromatica (colore capelli, make-up, top e accessorio) e mostra la tua versione migliore sulla tua foto, con slider per confrontare. Il piano scritto è gratis e la foto before-and-after costa 1 credito. Per la palette completa, il [Report Colori](/personal-color-analysis) copre ogni colore migliore, neutro e da evitare.
+Il Report Glow Up sceglie quattro cambiamenti dalla tua stagione cromatica (colore capelli, make-up, top e accessorio) e mostra la tua versione migliore sulla tua foto, con cursore per confrontare. Il piano scritto è gratis e la foto before-and-after costa 1 credito. Per la palette completa, il [Report Colori](/personal-color-analysis) copre ogni colore migliore, neutro e da evitare.
 
 ## Articoli correlati
 

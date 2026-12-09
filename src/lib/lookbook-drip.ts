@@ -35,6 +35,14 @@ export function getDripItems(season: string): LookbookDripItem[] {
   );
 }
 
+/**
+ * 发色名（shade）在 messages 里的 key：`lookbookShade.<key>`。
+ * 每日补货会带来新的发色名，没有译文时页面回退到英文原词，所以新增发色后补译文即可。
+ */
+export function lookbookShadeKey(shade: string): string {
+  return shade.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+}
+
 export function getDripItem(season: string, key: string): LookbookDripItem | undefined {
   return getDripItems(season).find((item) => item.key === key);
 }

@@ -64,7 +64,7 @@ I quiz online peggiorano: domande binarie («Caldo o freddo ti valorizza di più
 
 **Oliva:** Né caldo né freddo funzionano bene. Il caldo diventa arancio. Il freddo rosa o cenere. Servono tonalità specifiche oliva o basate su giallo-verde. Spesso è la diagnosi più affidabile.
 
-**Neutro:** I fondotinta neutri standard vanno ragionevolmente. Puoi preferire leggermente caldo o freddo nel range neutro, ma non il disastro tipico dell'oliva.
+**Neutro:** I fondotinta neutri standard vanno ragionevolmente. Puoi preferire leggermente caldo o freddo nella gamma neutra, ma non il disastro tipico dell'oliva.
 
 ### Risultati del draping cromatico
 

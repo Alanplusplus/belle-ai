@@ -8,7 +8,7 @@ image: "/images/blog/going-blonde-best-shade-skin-tone.webp"
 
 ## Sarışın Paradoksu: Aynı Ton Neden Herkeste Farklı Görünür
 
-O fotoğrafları gördünüz. Bir ünlü kırmızı halıda ışıl ışıl platin sarı ile yürüyor ve siz düşünüyorsunuz: *Ben de istiyorum.* Fotoğrafı colorist'inize gösteriyorsunuz, üç saat geçiriyorsunuz ve çıkıyorsunuz... yorgun. Solgun. Belki biraz turuncu.
+O fotoğrafları gördünüz. Bir ünlü kırmızı halıda ışıl ışıl platin sarı ile yürüyor ve siz düşünüyorsunuz: *Ben de istiyorum.* Fotoğrafı saç rengi uzmanınıza gösteriyorsunuz, üç saat geçiriyorsunuz ve çıkıyorsunuz... yorgun. Solgun. Belki biraz turuncu.
 
 Bu size tanıdık geliyorsa, sorun neredeyse hiç «sarı size yakışmıyor» değil. *Alt tonunuz ve renk mevsiminiz için yanlış sarı tonu seçmek.* Bal ile küllü arasındaki fark tercih meselesi değil – parlamak ile soluk görünmek arasındaki fark.
 
@@ -26,7 +26,7 @@ Bu rehberde sarı tonu cilt tonu, alt ton ve renk mevsiminize tam olarak nasıl 
 
 ## Sarı Ton Seçmek Neden Göründüğünden Çok Daha Zor
 
-Sarı tek bir renk değil. Buz platininden derin bala ve çilek altınına kadar bir spektrum – her ton sıcak-soğuk ekseninde farklı bir noktada durur. Colorist'lerin çoğu yanlış giden boya işinin tam olarak bu eksende kaybolduğunu görür.
+Sarı tek bir renk değil. Buz platininden derin bala ve çilek altınına kadar bir spektrum – her ton sıcak-soğuk ekseninde farklı bir noktada durur. Saç rengi uzmanlarının çoğu yanlış giden boya işinin tam olarak bu eksende kaybolduğunu görür.
 
 Kahve veya siyah ton seçerken çoğunlukla derinliğe karar verirsiniz. Sarıda aynı anda derinlik *ve* sıcaklığa karar verirsiniz. 9 seviye kül sarı ile 9 seviye altın sarı aynı açıklıktadır ama tamamen farklı renklerdir. Yanlış sıcaklığı yanlış alt tona koyduğunuzda cildiniz saçla uyum sağlamak yerine savaşır.
 
@@ -38,7 +38,7 @@ Son olarak sarı, koyu renklerin affetmediği şekilde affetmez. Biraz fazla so�
 
 ### En Popüler Sarı Tonlar, Açıklanıyor
 
-Sarıları alt tonlara eşleştirmeden önce colorist'inizle aynı dili konuşmak işe yarar. En sık istenen tonlar – ve gerçekte ne anlama geldikleri:
+Sarıları alt tonlara eşleştirmeden önce saç rengi uzmanınızla aynı dili konuşmak işe yarar. En sık istenen tonlar – ve gerçekte ne anlama geldikleri:
 
 - **Platin sarı:** En açık, en soğuk sarı; güçlü mor veya mavi alt tonlar. Yüksek bakım, yüksek kontrast. Soğuk ciltli Gerçek ve Parlak Kış (Bright Winter) tiplerinde en iyi.
 - **Kül sarı:** Gri veya taupe alt tonlu soğuk, dumanlı sarı. Sarımsılığı giderir ama sıcak ciltte düz görünebilir. Yazlar ve soğuk tonlu Kışlar için ideal.
@@ -162,13 +162,13 @@ Herkes tek kutuya sığmaz; bu normal. Yumuşak Sonbahar ile Gerçek Sonbahar ar
 
 **Başlangıç seviyeniz konusunda dürüst olun.** Neredeyse siyaha (seviye 1–3) platin sarı tek randevuda olmaz; aksini söyleyen sizi kırılmaya hazırlıyor. Önemli açma için gerçekçi süre genelde haftalar arası 2–4 seans. Kısa aralıklarla tekrarlanan ağartma kutikül hasarını ve gözenekliliği artırır.
 
-**Yalnızca fotoğraf değil, alt ton dili getirin.** Colorist'e ünlü fotoğrafı göstermek yerine «Soğuk alt tonluyum, Açık Yaz mevsimiyim; 9 seviye kül sarı, hafif boyut istiyorum» deyin. Netlik sizi Pinterest panosundan hedefinize daha yakın götürür.
+**Yalnızca fotoğraf değil, alt ton dili getirin.** Saç rengi uzmanına ünlü fotoğrafı göstermek yerine «Soğuk alt tonluyum, Açık Yaz mevsimiyim; 9 seviye kül sarı, hafif boyut istiyorum» deyin. Netlik sizi Pinterest panosundan hedefinize daha yakın götürür.
 
 **Tonlama için bütçe ayırın.** Sarı «yap ve unut» rengi değildir. Mükemmel ton bile oksitlenince ve köklerde doğal sıcaklık çıkınca kayar. İlk günden tonlama randevuları veya mor şampuan rejimi planlayın.
 
 ### Salonda
 
-**Açma planını sorun.** Yetkin colorist seans başına kaç seviye açtıklarını ve tonlamadan önce hedef tabanı açıklar. Bunu ifade edemiyorsa kırmızı bayrak sayın.
+**Açma planını sorun.** Yetkin bir saç rengi uzmanı seans başına kaç seviye açtıklarını ve tonlamadan önce hedef tabanı açıklar. Bunu ifade edemiyorsa kırmızı bayrak sayın.
 
 **Ağartmadan hemen sonra gloss veya toner isteyin.** Ham açılmış saç sarı veya turuncudur; normal. Asıl sarı tonunuzu toner yaratır. Bu adımı atlamak veya aceleye getirmek insanların sarımsı çıkmasına yol açar.
 
@@ -176,7 +176,7 @@ Herkes tek kutuya sığmaz; bu normal. Yumuşak Sonbahar ile Gerçek Sonbahar ar
 
 ### Evde
 
-**Developer'ı akıllıca seçin.** Evde kök tazeleme veya komple boya yapıyorsanız 20 volume developer çoğu açma durumu için standarttır. Profesyonel deneyim olmadan daha yükseğe çıkmak hasar ve düzensiz sonuç davet eder.
+**Oksidanı akıllıca seçin.** Evde kök tazeleme veya komple boya yapıyorsanız 20 volümlük oksidan çoğu açma durumu için standarttır. Profesyonel deneyim olmadan daha yükseğe çıkmak hasar ve düzensiz sonuç davet eder.
 
 **Mor şampuan dostunuz; ama abartmayın.** Sarımsılığı dengelemek için haftada bir veya iki kez kullanın, her gün değil. Aşırı kullanım fazla mor pigment bırakır ve saçı gri veya lavanta yapar.
 
@@ -195,11 +195,11 @@ Uzun vadede sarısından memnun kalan kişiler genelde gerçekçi bütçe ayır�
 Randevunuzda şu uyarı işaretlerine dikkat edin:
 
 - **İşlem sırasında kafa deriniz yanar.** Hafif karıncalanma normal; yanma değil. Hemen söyleyin; aşırı işlem hem saça hem deriye zarar verir.
-- **Colorist toner atlıyor.** Sarı için ödeme yapıp sarı saçla çıkıyorsanız iş bitmemiştir.
-- **Koyu saçtan tek seansta platin vaat ediyorlar.** Etik colorist'ler gerçekçi beklenti ve çok seanslı plan koyar.
+- **Saç rengi uzmanı toner atlıyor.** Sarı için ödeme yapıp sarı saçla çıkıyorsanız iş bitmemiştir.
+- **Koyu saçtan tek seansta platin vaat ediyorlar.** Etik saç rengi uzmanları gerçekçi beklenti ve çok seanslı plan koyar.
 - **Koltukta harika, evde berbat.** Ödeme yapıp ayrılmadan önce her zaman doğal ışıkta doğrulayın.
 
-İçgüdünüze güvenin. İyi colorist soruları sever, sürecini açıklar ve nefret edeceğiniz bir sonuçla acele etmektense formülü ayarlamayı tercih eder.
+İçgüdünüze güvenin. İyi bir saç rengi uzmanı soruları sever, sürecini açıklar ve nefret edeceğiniz bir sonuçla acele etmektense formülü ayarlamayı tercih eder.
 
 ---
 
@@ -209,11 +209,11 @@ Tarihin çoğu boyunca sarı ton seçmek tahmin demekti. Örnek kitabına bakar,
 
 Yapay zeka destekli araçlar artık gerçek fotoğrafınızda farklı sarı tonları önizleyebilir; düz renk kaplaması yerine boyut, alt ton etkileşimi ve gerçekçi ışık yansıması. Kül sarısının soğuk cildinize nasıl duracağını hayal etmek yerine görebilirsiniz. Bal mı şampanya mı Açık İlkbahar renklendirmenize uyuyor merak etmek yerine yan yana karşılaştırabilirsiniz.
 
-[aicoloranalysis.io](/hair-color-analysis) gibi ücretsiz online araçlar ağartma, toner ve üç saatlik salon koltuğuna bağlanmadan önce saç rengi değişikliklerini önizlemenizi sağlar. Teknoloji cilt alt tonunuzu analiz eder, doğal saç seviyenizi hesaba katar ve belirli sarı tonlarının yüz hatlarınızla nasıl etkileştiğini gösterir; yetkin colorist'in değerlendirdiği değişkenler, ama bir kuruş harcamadan önce görünür.
+[aicoloranalysis.io](/hair-color-analysis) gibi ücretsiz online araçlar ağartma, toner ve üç saatlik salon koltuğuna bağlanmadan önce saç rengi değişikliklerini önizlemenizi sağlar. Teknoloji cilt alt tonunuzu analiz eder, doğal saç seviyenizi hesaba katar ve belirli sarı tonlarının yüz hatlarınızla nasıl etkileştiğini gösterir; yetkin saç rengi uzmanının değerlendirdiği değişkenler, ama bir kuruş harcamadan önce görünür.
 
 Salona önizlenmiş referansla geldiğinizde «Tam bu kül bej sarı, 9. seviye, bu boyutta boyut istiyorum», genelde daha hızlı daha iyi sonuç alırsınız. Konuşma belirsizden («beni sarışın yap») kesine («bu ton, bu teknik, bu sıcaklık seviyesi») kayar. Bu netlik sevdiğiniz sarı ile kökleriniz uzayana kadar tolere ettiğiniz sarı arasındaki farktır.
 
-Bu iyi colorist'in yerini tutmaz. Açma, tonlama ve sarı bakımı hâlâ profesyonel beceri (veya ciddi ev uzmanlığı) gerektirir. Ama denklemden en büyük değişkeni; tonun size gerçekten yakışıp yakışmadığını; tamamen çıkarır.
+Bu iyi saç rengi uzmanının yerini tutmaz. Açma, tonlama ve sarı bakımı hâlâ profesyonel beceri (veya ciddi ev uzmanlığı) gerektirir. Ama denklemden en büyük değişkeni; tonun size gerçekten yakışıp yakışmadığını; tamamen çıkarır.
 
 ---
 

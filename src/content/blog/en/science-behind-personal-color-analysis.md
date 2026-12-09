@@ -87,14 +87,14 @@ Chroma is determined by a complex interaction of melanin distribution, skin tran
 | Light Spring | Warm | Light value | Delicate, warm, light coloring |
 | Warm Spring | Warm | Strong warmth | Unmistakably golden coloring |
 | Bright Winter | Cool | High chroma | Vivid, cool, high-contrast |
-| Dark Winter | Cool | Deep value | Rich, deep, cool-leaning |
+| Deep Winter | Cool | Deep value | Rich, deep, cool-leaning |
 | True Winter | Cool | Strong coolness | Classic cool and icy |
 | Light Summer | Cool | Light value | Soft, cool, delicate |
 | Soft Summer | Cool | Low chroma | Muted, cool, gentle |
 | True Summer | Cool | Moderate cool | Balanced cool tones |
 | Warm Autumn | Warm | Strong warmth | Rich golden warmth |
 | Soft Autumn | Warm | Low chroma | Muted, warm, earthy |
-| Dark Autumn | Warm | Deep value | Deep, warm, rich |
+| Deep Autumn | Warm | Deep value | Deep, warm, rich |
 
 ## Simultaneous Contrast: The Core Mechanism
 

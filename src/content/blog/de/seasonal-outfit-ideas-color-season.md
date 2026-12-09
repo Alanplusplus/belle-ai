@@ -122,7 +122,7 @@ Wähle jedes Teil in einer Nuance aus deiner Farbpalette und notiere dir den gen
 
 ## Sieh alle vier Outfits auf deinem eigenen Foto
 
-Über Outfit-Formeln zu lesen ist hilfreich, aber es fällt oft schwer, sich vorzustellen, wie eine bestimmte Nuance an einem selbst aussieht. Das Tool [Jahreszeiten-Outfits](/seasonal-outfits) von Belle AI übernimmt diesen Schritt für dich. Lade ein Selfie hoch: Das Tool erkennt deinen Farbtyp, stellt vier Outfits (eines für jede Jahreszeit) ausschließlich aus deinen besten Farben zusammen und zeigt jedes davon direkt an dir. Zusätzlich erhältst du eine Liste für eine 8-teilige Capsule Wardrobe inklusive Farbnamen und -codes, die du beim Shoppen einfach kopieren kannst.
+Über Outfit-Formeln zu lesen ist hilfreich, aber es fällt oft schwer, sich vorzustellen, wie eine bestimmte Nuance an einem selbst aussieht. Das Tool [Jahreszeiten-Outfits](/seasonal-outfits) von Belle AI übernimmt diesen Schritt für dich. Lade ein Selfie hoch: Das Tool erkennt deinen Farbtyp, stellt vier Outfits (eines für jede Jahreszeit) ausschließlich aus deinen besten Farben zusammen und zeigt jedes davon direkt an dir. Zusätzlich erhältst du eine Liste für eine 8-teilige Capsule Wardrobe inklusive Farbnamen und Hex-Codes, die du beim Shoppen einfach kopieren kannst.
 
 Der schriftliche Outfit-Plan und die Capsule-Liste sind kostenlos. Die Ergebnis-Fotos für das komplette Set aus vier Looks kosten 1 Credit, wobei dein erstes Foto kostenlos ist. Wie bei jedem KI-Farbtool handelt es sich beim Ergebnis um eine visuelle Einschätzung; gleiche es also immer auch mit deinem eigenen Blick in den Spiegel ab.
 

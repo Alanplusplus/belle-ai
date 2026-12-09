@@ -157,7 +157,7 @@ Anche chi «non indossa mai il giallo» spesso resta sorpresa da quanto bene sti
 - Blu pavone
 - Blu petrolio
 
-**Salta:** Blu ghiacciato, powder blue, cobalto e pervinca — fortemente freddi.
+**Salta:** Blu ghiacciato, azzurro polvere, cobalto e pervinca — fortemente freddi.
 
 ### Rosa
 

@@ -45,7 +45,7 @@ Référence rapide des huit archétypes :
 | **Créative** | Éclectique, artistique, non conventionnelle | Mixte, superposée, asymétrique | Vintage, textures mixtes | Combinaisons de couleurs inattendues, bijoux artistiques |
 | **Sensuelle** | Confiante, magnétique, soignée | Moulante, élégante, luxueuse | Satin, soie, maille fine | Couleurs profondes, lèvres audacieuses, pièces fortes |
 
-Remarquez l'absence de couleur dans ce tableau ? C'est intentionnel. La personnalité de style régit la *forme* ; la saison de couleur, la *teinte*. Vous avez besoin des deux filtres pour shopper.
+Remarquez l'absence de couleur dans ce tableau ? C'est intentionnel. La personnalité de style régit la *forme* ; la saison de couleur, la *teinte*. Vous avez besoin des deux filtres pour faire du shopping.
 
 Si vous êtes un mélange Classique-Dramatique, votre garde-robe doit pencher vers une structure taillée avec des touches audacieuses et épurées, pas des drapés doux ni des blocs de couleur enjoués. S'aligner tôt là-dessus évite des années d'achats « presque justes ».
 
@@ -57,7 +57,7 @@ Avant d'ajouter quoi que ce soit, soustrayez stratégiquement. Sortez tout et tr
 
 **Garder :** Pièces qui correspondent aux silhouettes, tissus et énergie de votre personnalité de style, peu importe si elles sont tendance.
 
-**Peut-être :** Pièces dans votre palette de couleurs mais mauvaise personnalité de style. Candidats au restyling (une blouse Romantique rentrée autrement, un blazer Dramatique porté plus décontracté) ou remplacement futur.
+**Peut-être :** Pièces dans votre palette de couleurs mais mauvaise personnalité de style. Candidats au restylage (une blouse Romantique rentrée autrement, un blazer Dramatique porté plus décontracté) ou remplacement futur.
 
 **Libérer :** Mauvaise couleur ET mauvais style. Ce sont les pièces qui vous font sentir en costume. Donnez sans culpabilité.
 

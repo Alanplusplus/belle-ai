@@ -9,6 +9,8 @@ image: "/images/blog/what-is-color-analysis.webp"
 faq:
   - q: "Cos'è l'armocromia?"
     a: "È un metodo per capire quali colori ti stanno meglio. Valuta sottotono, profondità, croma e contrasto della tua colorazione naturale (pelle, capelli e occhi). Il risultato è una stagione cromatica con una palette coordinata per abbigliamento, trucco, capelli e gioielli."
+  - q: "Qual è la differenza tra armocromia e consulenza armocromia?"
+    a: "Nell'uso quotidiano i due termini significano più o meno la stessa cosa. L'armocromia è la parte in cui si determina la stagione. Una consulenza armocromia spesso va oltre e aggiunge consigli su abbigliamento, trucco e capelli, a volte anche stile e corporatura."
   - q: "Quanto costa un'armocromia?"
     a: "Un'analisi in presenza con un'armocromista formato costa in genere circa $200–$500. Le consulenze in video sono di solito più economiche. Alternative gratuite sono un quiz, un test fai da te con campioni di stoffa e l'armocromia AI da selfie."
   - q: "Come funziona l'armocromia?"
@@ -28,6 +30,16 @@ faq:
 La pratica nasce con l'artista Johannes Itten negli anni Venti, che notò come i suoi studenti sceglievano palette vicine alla propria colorazione. Negli anni Ottanta si diffuse grazie a *Color Me Beautiful* di Carole Jackson ed è diventata un sistema usato da stylist, make-up artist e consulenti d'immagine in tutto il mondo.
 
 Oggi l'armocromia vive una nuova ondata di interesse grazie ai social (soprattutto TikTok e la beauty culture coreana) e alla tecnologia AI, che rende accessibile un'analisi di livello professionale.
+
+### Armocromia, consulenza armocromia e consulenza d'immagine: qual è la differenza?
+
+I termini si sovrappongono spesso:
+
+- **Armocromia:** determinare la stagione cromatica e la palette.
+- **Consulenza armocromia:** di solito coincide, spesso con consigli su abbigliamento, trucco e capelli. Molte armocromiste ti consegnano anche un **libretto di campioni o un ventaglio** con i colori della tua stagione da portare a fare shopping.
+- **Consulenza d'immagine (consulenza di stile):** va oltre e include anche stile personale, corporatura e guardaroba.
+
+Quando in questo articolo parliamo di «armocromia», intendiamo la determinazione della stagione cromatica. In pratica è il punto di partenza per qualsiasi consulenza sui colori o d'immagine.
 
 ## Come funziona l'armocromia
 
@@ -175,6 +187,10 @@ La nostra guida [Armocromia da foto: 7 regole selfie per una stagione cromatica 
 ### Cos'è l'armocromia?
 
 È un metodo per capire quali colori ti stanno meglio. Valuta sottotono, profondità, croma e contrasto della tua colorazione naturale (pelle, capelli e occhi). Il risultato è una stagione cromatica con una palette coordinata per abbigliamento, trucco, capelli e gioielli.
+
+### Qual è la differenza tra armocromia e consulenza armocromia?
+
+Nell'uso quotidiano i due termini significano più o meno la stessa cosa. L'armocromia è la parte in cui si determina la stagione. Una consulenza armocromia spesso va oltre e aggiunge consigli su abbigliamento, trucco e capelli, a volte anche stile e corporatura.
 
 ### Quanto costa un'armocromia?
 

@@ -177,7 +177,7 @@ No hace falta hacerlo todo a la vez. Empieza por la colorimetría personal; es l
 - El análisis de belleza con IA evalúa subtono, estación de color, forma facial y contraste de rasgos para generar recomendaciones de estilo personalizadas
 - La calidad de la foto importa enormemente: usa luz natural de día, sin maquillaje y prenda neutra para resultados más precisos
 - Tu estación de color es una dirección, no una prisión; piensa en ella como tu base de estilismo con margen para expresión personal
-- El descubrimiento del subtono es el insight más valioso para decisiones de compra cotidianas
+- El descubrimiento del subtono es el hallazgo más valioso para decisiones de compra cotidianas
 - Empieza poco a poco: prueba colores recomendados con lo que ya tienes antes de cambios grandes de armario
 - Las herramientas modernas de IA cubren mucho más que color: desde monturas de gafas hasta peinados y metales de joyería, la tecnología se ha expandido a un ecosistema de estilismo integral
 

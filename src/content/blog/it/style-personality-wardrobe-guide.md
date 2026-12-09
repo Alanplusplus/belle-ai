@@ -43,7 +43,7 @@ Ecco un riferimento rapido per gli otto archetipi:
 | **Gamine** | Giocosa, giovane, energetica | Crop, aderente, proporzioni miste | Cotone leggero, tweed | Color blocking, accessori piccoli e forti |
 | **Eterea** | Delicata, luminosa, aerea | Fluida, leggera, allungata | Chiffon, organza, tulle | Onde soft, tonalità perla, trucco minimale |
 | **Creativa** | Eclettica, artistica, anticonformista | Mix, stratificata, asimmetrica | Vintage, texture miste | Combinazioni colore inattese, gioielli artistici |
-| **Sensuale** | Sicura, magnetica, curata | Body-conscious, sleek, luxe | Raso, seta, maglieria fine | Colori profondi, rossetto deciso, pezzi statement |
+| **Sensuale** | Sicura, magnetica, curata | Aderente, pulito e lineare, di lusso | Raso, seta, maglieria fine | Colori profondi, rossetto deciso, pezzi statement |
 
 Noti che il colore non c'è nemmeno in tabella? È voluto. La personalità di stile governa la *forma* — la stagione cromatica governa la *tonalità*. Quando compri, filtra con entrambi.
 
@@ -83,11 +83,11 @@ Ogni personalità di stile ha bisogno di 15-20 pezzi base che si abbinano senza 
 ### Guardaroba base Drammatica
 - 1 blazer strutturato con spalle forti
 - 2-3 top puliti (dolcevita, maglie aderenti)
-- 1 pantalone wide leg o dritto
+- 1 pantalone a gamba larga o dritto
 - 1 giacca o cappotto in pelle
 - 1 abito o jumpsuit monocromatico
-- Orecchini statement o orologio bold
-- Stivaletti punta o sneaker sleek
+- Orecchini statement o orologio deciso
+- Stivaletti punta o sneaker pulite e lineari
 
 ### Guardaroba base Classica
 - 2 blazer sartoriali (blu navy e neutro)
@@ -185,7 +185,7 @@ Ecco una timeline pratica:
 
 **Mesi 4-5: accenti**
 - Aggiungi 3-5 pezzi di accento nei tuoi colori migliori
-- Qui brilla la personalità — la Romantica può aggiungere una sciarpa floreale; la Drammatica un cappotto strutturato bold
+- Qui brilla la personalità — la Romantica può aggiungere una sciarpa floreale; la Drammatica un cappotto strutturato deciso
 
 **Mese 6+: affina**
 - Nota quali combinazioni usi di più

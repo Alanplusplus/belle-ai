@@ -171,7 +171,7 @@ Hazte la foto de frente, no desde arriba o abajo, porque el ángulo distorsiona 
 
 La tecnología ha hecho el análisis de proporciones mucho más accesible que hace apenas cinco años. [Las herramientas de análisis de forma de rostro con IA](/face-shape-analysis) pueden sugerir tu forma de rostro y tus proporciones en segundos, dándote un punto de partida para elegir desde la forma de las cejas hasta el peinado. Sigo recomendando confiar en tu espejo y en tu instinto, pero tener una segunda opinión puede ayudar, especialmente si no tenías claro si tu rostro es redondo, ovalado o algo intermedio.
 
-Los servicios profesionales de cejas también han evolucionado. Las técnicas de mapeo que usan los especialistas (medir inicio, arco y cola de la ceja respecto a puntos de referencia faciales) reflejan la misma lógica proporcional que cubre esta guía. Ya vayas a un brow bar o trabajes tus cejas en casa, el principio subyacente sigue siendo el mismo: diseña según tu rostro, no en su contra.
+Los servicios profesionales de cejas también han evolucionado. Las técnicas de mapeo que usan los especialistas (medir inicio, arco y cola de la ceja respecto a puntos de referencia faciales) reflejan la misma lógica proporcional que cubre esta guía. Ya vayas a un salón de cejas o trabajes tus cejas en casa, el principio subyacente sigue siendo el mismo: diseña según tu rostro, no en su contra.
 
 ---
 

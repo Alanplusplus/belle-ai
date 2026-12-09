@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import Image from "@/components/SiteImage";
 import { Link } from "@/i18n/navigation";
@@ -13,6 +13,7 @@ import { ColorTextList } from "@/components/ColorTextList";
 import { paletteImageJsonLd } from "@/lib/palette-card";
 import { SEASON_PALETTES, SEASON_SLUGS, getSeasonsByParent, PARENT_SEASON_ORDER } from "@/lib/color-palette-data";
 import { LOOKBOOK_DATA, LOOKBOOK_SLUGS } from "@/lib/lookbook-data";
+import { getDripItems, lookbookShadeKey } from "@/lib/lookbook-drip";
 import { SITE_URL } from "@/lib/constants";
 import type { Metadata } from "next";
 import { ResultCta } from "@/components/ResultCta";
@@ -111,6 +112,8 @@ function LookbookContent({ slug }: { slug: string }) {
   const bt = useTranslations("blogTitles");
   const ph = useTranslations("paletteHub");
   const st = useTranslations("seasonPalette");
+  const shadeT = useTranslations("lookbookShade");
+  const locale = useLocale();
 
   const data = SEASON_PALETTES[slug];
   const lookbook = LOOKBOOK_DATA[slug];
@@ -154,6 +157,18 @@ function LookbookContent({ slug }: { slug: string }) {
     "hair-3": t("imgHair", { season: displayName, color: hairColors[2] || "" }),
     "jewelry-1": t("imgJewelry1", { season: displayName, metal: jewelry0 }),
     "jewelry-2": t("imgJewelry2", { season: displayName, materials: jewelryRest || jewelry0 }),
+  };
+
+  // 每日补货的发色图（hair-4 起）没有固定文案：非英文页面用「季型 + 本地化发色名」生成图注和 alt，缺译文时发色名回退英文
+  const dripShades = new Map(getDripItems(slug).map((item) => [item.key, item.shade]));
+  const captionFor = (img: { key: string; alt: string }): string => {
+    if (imgCaptions[img.key]) return imgCaptions[img.key];
+    const shade = dripShades.get(img.key);
+    if (shade && locale !== "en") {
+      const key = lookbookShadeKey(shade);
+      return t("imgHair", { season: displayName, color: shadeT.has(key) ? shadeT(key) : shade });
+    }
+    return img.alt;
   };
 
   const sectionDescs = {
@@ -228,13 +243,13 @@ function LookbookContent({ slug }: { slug: string }) {
                   <div className="relative aspect-[3/4] bg-muted">
                     <Image
                       src={img.src}
-                      alt={img.alt}
+                      alt={captionFor(img)}
                       fill
                       className="object-cover transition-transform group-hover:scale-105"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     />
                   </div>
-                  <p className="p-3 text-sm text-muted-foreground">{imgCaptions[img.key] || img.alt}</p>
+                  <p className="p-3 text-sm text-muted-foreground">{captionFor(img)}</p>
                 </div>
               ))}
           </div>
@@ -273,13 +288,13 @@ function LookbookContent({ slug }: { slug: string }) {
                   <div className="relative aspect-square bg-muted">
                     <Image
                       src={img.src}
-                      alt={img.alt}
+                      alt={captionFor(img)}
                       fill
                       className="object-cover transition-transform group-hover:scale-105"
                       sizes="(max-width: 640px) 100vw, 33vw"
                     />
                   </div>
-                  <p className="p-3 text-sm text-muted-foreground">{imgCaptions[img.key] || img.alt}</p>
+                  <p className="p-3 text-sm text-muted-foreground">{captionFor(img)}</p>
                 </div>
               ))}
           </div>
@@ -303,13 +318,13 @@ function LookbookContent({ slug }: { slug: string }) {
                   <div className="relative aspect-[3/4] bg-muted">
                     <Image
                       src={img.src}
-                      alt={img.alt}
+                      alt={captionFor(img)}
                       fill
                       className="object-cover transition-transform group-hover:scale-105"
                       sizes="(max-width: 640px) 100vw, 33vw"
                     />
                   </div>
-                  <p className="p-3 text-sm text-muted-foreground">{imgCaptions[img.key] || img.alt}</p>
+                  <p className="p-3 text-sm text-muted-foreground">{captionFor(img)}</p>
                 </div>
               ))}
           </div>
@@ -327,13 +342,13 @@ function LookbookContent({ slug }: { slug: string }) {
                   <div className="relative aspect-square bg-muted">
                     <Image
                       src={img.src}
-                      alt={img.alt}
+                      alt={captionFor(img)}
                       fill
                       className="object-cover transition-transform group-hover:scale-105"
                       sizes="(max-width: 640px) 100vw, 50vw"
                     />
                   </div>
-                  <p className="p-3 text-sm text-muted-foreground">{imgCaptions[img.key] || img.alt}</p>
+                  <p className="p-3 text-sm text-muted-foreground">{captionFor(img)}</p>
                 </div>
               ))}
           </div>
@@ -367,7 +382,7 @@ function LookbookContent({ slug }: { slug: string }) {
                       rounded="rounded"
                     />
                     <div>
-                      <p className="font-semibold group-hover:text-primary">{sibSd("name")} Lookbook</p>
+                      <p className="font-semibold group-hover:text-primary">{t("cardTitle", { season: sibSd("name") })}</p>
                       <p className="text-xs text-muted-foreground">{sibSd("tagline")}</p>
                     </div>
                   </Link>

@@ -166,11 +166,11 @@ Il modo più veloce per costruire una mood board di stile è identificare celebr
 
 1. **Conferma prima la tua stagione.** Se indovini, abbinerai le celebrity sbagliate. Un'[armocromia con AI](/) ti dà un risultato sulle 12 stagioni in meno di un minuto — un punto di partenza rapido e coerente che poi puoi verificare con come i colori ti stanno.
 
-2. **Cerca la tua stagione + «celebrity» su Pinterest.** Troverai board curate.
+2. **Cerca la tua stagione + «celebrity» su Pinterest.** Troverai bacheche curate.
 
 3. **Presta attenzione a chi ammiri naturalmente.** Probabilmente molte celebrity il cui stile ti risuona condividono la tua colorazione — rispondi inconsciamente all'armonia cromatica.
 
-4. **Costruisci una piccola board di riferimento (massimo 5-10 celebrity).** Troppi diventa opprimente. Concentrati su chi ha anche un'estetica di lifestyle vicina alla tua.
+4. **Costruisci una piccola bacheca di riferimento (massimo 5-10 celebrity).** Troppi diventa opprimente. Concentrati su chi ha anche un'estetica di lifestyle vicina alla tua.
 
 ---
 
@@ -205,7 +205,7 @@ Nessuna persona sarà una corrispondenza perfetta per ogni aspetto del tuo stile
 - L'ispirazione dalle celebrity fallisce quando copi colori che appartengono a una stagione diversa dalla tua
 - Puoi identificare la stagione cromatica approssimativa di qualsiasi celebrity osservando look migliori/peggiori e controllando temperatura, valore e croma
 - Il «metodo di traduzione cromatica» ti permette di adattare qualsiasi outfit celebrity alla tua palette mantenendo gli stessi ruoli cromatici ma scambiando le tonalità
-- Trovare celebrity che condividono la tua stagione cromatica reale ti dà una board di riferimento affidabile
+- Trovare celebrity che condividono la tua stagione cromatica reale ti dà una bacheca di riferimento affidabile
 - Gli strumenti di armocromia AI possono suggerire stagione e corrispondenze celebrity all'istante — un punto di partenza rapido da verificare allo specchio
 
 L'obiettivo non è mai stato vestirsi *come* qualcun altro. È capire la logica cromatica che li fa brillare — e usare quella logica per farti brillare *tu*, nei tuoi colori, a modo tuo.

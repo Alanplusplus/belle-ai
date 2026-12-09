@@ -10,7 +10,7 @@ image: "/images/blog/celebrity-color-transformations.webp"
 
 Ünlü dönüşümleri çoğu zaman sarı–kumral tartışmasına sıkışır; asıl soru yeni görünümün doğal renkleriyle *uyumlu* olup olmadığıdır.
 
-Birçok red carpet ve basın görünümünde tekrarlayan kalıp: herkesin «on yıl gençleşmiş!» dediği dönüşümler ünlüyü renk analizindeki ideal sezon paletine *yaklaştırır*; teknik olarak iyi olsa bile «garip» duranlar uzaklaştırır.
+Birçok kırmızı halı ve basın görünümünde tekrarlayan kalıp: herkesin «on yıl gençleşmiş!» dediği dönüşümler ünlüyü renk analizindeki ideal sezon paletine *yaklaştırır*; teknik olarak iyi olsa bile «garip» duranlar uzaklaştırır.
 
 Bu sadece ilginç bir gözlem değil. Bir sonraki kuaför randevunuzdan yarın sabah giyeceğiniz kıyafete kadar her renk kararına uygulayabileceğiniz pratik bir ders.
 

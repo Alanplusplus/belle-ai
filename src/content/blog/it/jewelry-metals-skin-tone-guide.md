@@ -39,7 +39,7 @@ Il sottotono della pelle (il colore sotto la superficie) determina con quali met
 - **Da evitare:** oro giallo, ottone, rame (possono accentuare un incarnato spento)
 
 ### Sottotono neutro
-- **Migliori:** oro rosa (il metallo neutro per eccellenza), pezzi bicolor
+- **Migliori:** oro rosa (il metallo neutro per eccellenza), pezzi bicolore
 - **Buoni:** tutto — oro, argento, platino vanno bene
 - **Consiglio:** adatta il metallo all’occasione invece di fissarti su uno solo
 
@@ -93,7 +93,7 @@ Il look ideale combina:
 
 ## Prova l’analisi gioielli con AI
 
-La nostra AI analizza il sottotono, la forma del viso e la colorazione complessiva per creare una board di consigli sui gioielli — metalli, stili di orecchini, lunghezze delle collane e pietre compatibili. Vedi anteprime realistiche di diversi gioielli sulla tua foto.
+La nostra AI analizza il sottotono, la forma del viso e la colorazione complessiva per creare una bacheca di consigli sui gioielli — metalli, stili di orecchini, lunghezze delle collane e pietre compatibili. Vedi anteprime realistiche di diversi gioielli sulla tua foto.
 
 ## Articoli correlati
 

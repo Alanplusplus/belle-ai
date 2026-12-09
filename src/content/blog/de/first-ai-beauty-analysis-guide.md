@@ -53,7 +53,7 @@ Die Qualität deiner Ergebnisse hängt stark vom Eingabefoto ab. Es geht nicht d
 - Stark gefilterte oder bearbeitete Fotos. Was soll die Analyse bringen, wenn das Foto nicht wie du aussieht?
 - Statement-Schmuck oder Brille im Foto, es sei denn, du willst gezielt Brillenrahmen-Empfehlungen.
 
-Unterschiedliche Saison-Vorschläge zwischen warmer Küchenbeleuchtung und Tageslicht am Fenster sind normal. Das Tool ist nützlich, hängt aber stark von der Fotoqualität ab: garbage in, garbage out.
+Unterschiedliche Saison-Vorschläge zwischen warmer Küchenbeleuchtung und Tageslicht am Fenster sind normal. Das Tool ist nützlich, hängt aber stark von der Fotoqualität ab: Müll rein, Müll raus.
 
 ---
 

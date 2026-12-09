@@ -98,7 +98,7 @@ Neutrale Untertöne haben das breiteste Spektrum. Deine Haut vereint warme und k
 
 Der Unterton bestimmt die *Art* des Rots. Die Hauttiefe bestimmt die *Intensität*.
 
-**Helle Haut:** Hellere Rottöne mit mittlerer Pigmentdichte funktionieren am besten. Ein sehr dunkles Rot kann überwältigend wirken, während eine sheer oder aufbaubare Formel dir die Kontrolle über die Intensität gibt. Denk an Erdbeerrot für warm-hell und sanftes Kirschrot für kühl-hell.
+**Helle Haut:** Hellere Rottöne mit mittlerer Pigmentdichte funktionieren am besten. Ein sehr dunkles Rot kann überwältigend wirken, während eine leichte oder aufbaubare Formel dir die Kontrolle über die Intensität gibt. Denk an Erdbeerrot für warm-hell und sanftes Kirschrot für kühl-hell.
 
 **Mittlere Haut:** Du hast die größte Auswahl. Sowohl lebendige als auch gedämpfte Rottöne funktionieren. Hier glänzt Tomatenrot besonders bei warm-mittlerer Haut, und klassisches Blau-Rot sieht atemberaubend aus bei kühl-mittlerer Haut.
 
@@ -118,9 +118,9 @@ Der gleiche Rotton kann je nach Finish völlig unterschiedlich wirken.
 | Satin | Alltägliche Eleganz | Angenehm, natürlicher Schimmer, am vielseitigsten |
 | Gloss | Voller wirkende Lippen | Jugendlich, reflektierend, weniger präzise |
 | Samt | Trendige, editorielle Looks | Weicher Unschärfeeffekt, modern und schmeichelhaft |
-| Sheer/Getönt | Dezente Tage | Aufbaubar, verzeihend, ideal für Einsteiger |
+| Leicht/Getönt | Dezente Tage | Aufbaubar, verzeihend, ideal für Einsteiger |
 
-Wenn du roten Lippenstift zum ersten Mal ausprobierst, beginne mit einem sheer oder satin Finish. Diese Finishes sind verzeihender als Matt und lassen sich leichter ohne Lipliner auftragen.
+Wenn du roten Lippenstift zum ersten Mal ausprobierst, beginne mit einer leichten oder satinierten Formel. Diese Finishes sind verzeihender als Matt und lassen sich leichter ohne Lipliner auftragen.
 
 ---
 

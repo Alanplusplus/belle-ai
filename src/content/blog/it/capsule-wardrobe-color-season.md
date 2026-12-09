@@ -83,7 +83,7 @@ Scegli 3–5 accenti dalla palette stagionale. Ecco come scegliere bene:
 
 Ecco una ripartizione pratica di come appare un guardaroba capsula per stagione:
 
-### Bottom (7 pezzi)
+### Parte inferiore (7 pezzi)
 - 2 paia di jeans/pantaloni nel neutro più scuro
 - 1 paio di pantaloni nel neutro medio
 - 2 gonne (1 casual, 1 elegante) in toni neutri
@@ -97,12 +97,12 @@ Ecco una ripartizione pratica di come appare un guardaroba capsula per stagione:
 - 1 top statement nel colore stagionale più audace
 - 2 basic a maniche lunghe (1 neutro, 1 accento)
 
-### Layer (5 pezzi)
+### Capospalla e strati (5 pezzi)
 - 1 blazer nel neutro «potenza»
 - 1 cardigan in accento soft
 - 1 giacca leggera (denim, pelle o lino)
 - 1 cappotto pesante nel neutro più scuro
-- 1 gilet o layer leggero
+- 1 gilet o capo leggero
 
 ### Abiti (4 pezzi)
 - 1 abito casual in accento
@@ -137,7 +137,7 @@ Quando compri pattern:
 
 Non serve comprare 30 pezzi domani. Timeline realistica:
 
-**Mese 1: audit**
+**Mese 1: verifica del guardaroba**
 - Tira fuori tutto ciò che combacia con la stagione cromatica
 - Sposta altrove i pezzi che non vanno (non buttarli subito — indossali qualche settimana e nota la differenza)
 
@@ -164,11 +164,11 @@ Costruendo un guardaroba capsula per stagione, queste sono le trappole da schiva
 
 **1. Solo neutri.** L'armadio sembrerà noioso al 100% basic. Servono accenti per gioia ed espressione.
 
-**2. Ignorare la texture del tessuto.** Il colore non è tutto — un raso lucido nel tuo blu perfetto può sembrare cheap, lo stesso tono in cotone opaco elevato. Le stagioni smorzate beneficiano soprattutto di tessuti opachi e texturati.
+**2. Ignorare la texture del tessuto.** Il colore non è tutto — un raso lucido nel tuo blu perfetto può sembrare scadente, lo stesso tono in cotone opaco elevato. Le stagioni smorzate beneficiano soprattutto di tessuti opachi e texturati.
 
 **3. Dimenticare i toni dei metalli.** Gioielli e hardware contano. Le stagioni fredde brillano in argento, platino e oro bianco. Le calde in oro, ottone e rame. Scegli hardware borsa, fibbie e gioielli di conseguenza.
 
-**4. Essere troppo rigidi.** Il capsule è un schema, non una prigione. Se ami un colore leggermente fuori palette, indossalo come bottom o accessorio lontano dal viso.
+**4. Essere troppo rigidi.** Il capsule è un schema, non una prigione. Se ami un colore leggermente fuori palette, indossalo come capo sulla parte inferiore o accessorio lontano dal viso.
 
 **5. Non considerare lo stile di vita.** Se lavori da casa, non servono cinque blazer. Costruisci intorno alla vita reale, non a quella aspirazionale.
 

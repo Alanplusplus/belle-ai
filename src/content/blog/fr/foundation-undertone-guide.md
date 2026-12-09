@@ -99,7 +99,7 @@ Si vous avez toujours eu du mal à trouver un fond de teint (les teintes chaudes
 
 Les sous-tons olive sont courants, pourtant la plupart des gammes de fond de teint offrent peu ou pas de teintes spécifiquement olive. Les personnes à teint olive sont donc contraintes de choisir « la moins mauvaise option » parmi les catégories chaud, froid ou neutre.
 
-**Ce qui rend l'olive différent :** L'olive n'est ni chaud ni froid : c'est un modificateur vert-jaune qui se superpose à votre sous-ton chaud ou froid. Vous pouvez être olive chaude (vert doré) ou olive froide (vert grisâtre). Cette dimension supplémentaire explique pourquoi le matching standard sur deux axes (chaud vs froid × clair vs foncé) semble toujours légèrement décalé.
+**Ce qui rend l'olive différent :** L'olive n'est ni chaud ni froid : c'est un modificateur vert-jaune qui se superpose à votre sous-ton chaud ou froid. Vous pouvez être olive chaude (vert doré) ou olive froide (vert grisâtre). Cette dimension supplémentaire explique pourquoi la correspondance standard sur deux axes (chaud vs froid × clair vs foncé) semble toujours légèrement décalé.
 
 **Signes que vous pourriez être olive :**
 - Le fond de teint s'oxyde bizarrement sur vous (devient orange ou grisâtre en quelques heures)
@@ -150,9 +150,9 @@ Le fond de teint s'oxyde presque toujours vers le CHAUD. Cela signifie :
 
 ---
 
-## Une checklist pratique pour le shopping
+## Une check-list pratique pour le shopping
 
-La prochaine fois que vous achetez un fond de teint, utilisez cette checklist :
+La prochaine fois que vous achetez un fond de teint, utilisez cette check-list :
 
 **Avant de partir :**
 - [ ] Connaître votre catégorie de sous-ton (chaud/froid/neutre/olive)
@@ -176,9 +176,9 @@ La prochaine fois que vous achetez un fond de teint, utilisez cette checklist :
 
 ## Points clés à retenir
 
-- **La profondeur de teinte est facile ; le matching de sous-ton est là où la plupart des gens se trompent.** Un fond de teint peut avoir la clarté/obscurité parfaite et paraître terrible si le sous-ton entre en conflit avec votre peau.
+- **La profondeur de teinte est facile ; l'accord de sous-ton est là où la plupart des gens se trompent.** Un fond de teint peut avoir la clarté/obscurité parfaite et paraître terrible si le sous-ton entre en conflit avec votre peau.
 - **Les quatre catégories de sous-ton** (chaud, froid, neutre et olive) nécessitent chacune des formules de fond de teint différentes. Le « neutre » standard n'est pas une solution universelle.
-- **Testez en lumière naturelle, sur la joue, sur plusieurs heures.** Les essais rapides en magasin sous lumière artificielle sont la raison n°1 des mismatches de fond de teint.
+- **Testez en lumière naturelle, sur la joue, sur plusieurs heures.** Les essais rapides en magasin sous lumière artificielle sont la raison n°1 des erreurs d'accord de fond de teint.
 - **Le sous-ton olive est réel, courant et chroniquement sous-desservi** par la plupart des gammes. Si le chaud paraît trop jaune et le froid trop rose, explorez les marques olive ou le mélange sur mesure.
 - **L'oxydation décale toujours vers le chaud.** Compensez en choisissant une teinte légèrement plus froide que ce que votre match initial suggère.
 

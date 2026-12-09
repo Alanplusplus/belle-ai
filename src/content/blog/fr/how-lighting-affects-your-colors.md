@@ -124,7 +124,7 @@ Si vous avez déjà pensé « on m'a typée Été doux (Soft Summer) mais ces co
 → Les photos produits sont prises sous éclairage studio contrôlé. Votre pièce a une lumière différente. L'écran ajoute une autre couche d'interprétation. Trois distorsions distinctes avant que le tissu ne touche votre peau.
 
 **Scénario 4 : « Je suis totalement différente en selfie qu'au miroir »**
-→ Les appareils traitent la couleur via capteurs, algorithmes et calibration d'écran. Rien de tout cela ne correspond à la perception en temps réel de vos yeux. Votre reflet miroir est plus proche de la vérité que votre caméra frontale.
+→ Les appareils traitent la couleur via capteurs, algorithmes et calibrage d'écran. Rien de tout cela ne correspond à la perception en temps réel de vos yeux. Votre reflet miroir est plus proche de la vérité que votre caméra frontale.
 
 ---
 
@@ -148,7 +148,7 @@ Si vous évaluez souvent tenues ou maquillage chez vous :
 
 ### 4. Adaptez votre palette à votre éclairage le plus fréquent
 
-C'est le move avancé. Si vous passez 8 heures et plus par jour sous des fluorescents de bureau :
+C'est l'option avancée. Si vous passez 8 heures et plus par jour sous des fluorescents de bureau :
 - Orientez-vous légèrement plus chaud dans vos choix de palette pour le travail
 - Ajoutez un peu plus de contraste que d'habitude (le fluorescent aplatit le contraste)
 - Choisissez des versions plus saturées de vos couleurs de saison (elles s'atténueront de toute façon sous lumière froide)

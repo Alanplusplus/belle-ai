@@ -47,7 +47,7 @@ Du français « balayer », le balayage consiste à peindre la couleur à la mai
 - La lumière se concentre sur les longueurs et les pointes
 - Crée du mouvement et de la dimension sans placement uniforme
 
-### Mèches au papier (foil highlights)
+### Mèches au papier (mèches en aluminium)
 
 Les mèches traditionnelles utilisent du papier aluminium pour isoler certaines mèches et les éclaircir. Le papier empêche l'éclaircissant de toucher les cheveux environnants, créant des mèches précises et bien définies.
 
@@ -93,7 +93,7 @@ Les Étés ont une coloration froide, douce et souvent atténuée. La peau tend 
 
 **Meilleure technique : Mèches au papier subtiles ou coloration uniforme tonale**
 
-Les Étés ont besoin d'un raffinement aux tons froids sans dureté. La bonne technique apporte du polish et de la luminosité sans créer un contraste brutal.
+Les Étés ont besoin d'un raffinement aux tons froids sans dureté. La bonne technique apporte de la brillance et de la luminosité sans créer un contraste brutal.
 
 - **Été clair :** Mèches fines au papier en blond cendré ou champagne froid. L'essentiel, ce sont des mèches *fines* : des mèches minces et rapprochées créent un effet fondu et scintillant plutôt qu'un contraste massif. Vous pouvez aussi opter pour un blond froid uniforme si vous recherchez la simplicité.
 - **Été froid :** Une coloration uniforme brun froid ou aux reflets rose poudré peut être incroyable sur les Étés froids. Sinon, de subtiles mèches cendrées sur les longueurs ajoutent du mouvement sans perturber votre harmonie atténuée.
@@ -152,7 +152,7 @@ Essayez cette approche :
 3. **Interrogez le placement :** où la couleur se concentrera et comment elle interagira avec votre visage
 4. **Discutez de la repousse :** la ligne de racines sera-t-elle chaude ou froide ? Se fondra-t-elle naturellement avec votre base ?
 
-Apporter une photo de quelqu'un dont la coloration naturelle ressemble à la vôtre (pas seulement des objectifs capillaires similaires) fait une énorme différence. Un balayage qui paraît effortless sur un modèle Automne chaud se lira complètement différemment sur une peau Été doux.
+Apporter une photo de quelqu'un dont la coloration naturelle ressemble à la vôtre (pas seulement des objectifs capillaires similaires) fait une énorme différence. Un balayage qui paraît sans effort sur un modèle Automne chaud se lira complètement différemment sur une peau Été doux.
 
 ---
 

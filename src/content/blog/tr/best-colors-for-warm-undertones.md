@@ -48,7 +48,7 @@ Bunun yerine mavi bazlı soğuk bir renk giyerseniz tersi olur. Kumaştan yansı
 | Sarılar ve altınlar | Hardal, bal, safran, kadife çiçeği, altın sarısı | Nadiren sorun olur; buz tonları yerine altın tonları seçin |
 | Yeşiller | Zeytin yeşili, yosun, sıcak adaçayı, haki, orman yeşili | Nane, zümrüt, buz yeşili |
 | Maviler | Teal, turkuaz, sıcak lacivert, tavus mavisi, petrol mavisi | Buz mavisi, pudra mavisi, kobalt, çalar çiçeği |
-| Pembeler | Şeftali, somon, mercan pembe, kayısı, sıcak gül | Fuşya, hot pink, mauve, tozlu gül |
+| Pembeler | Şeftali, somon, mercan pembe, kayısı, sıcak gül | Fuşya, canlı pembe, eflatun, tozlu gül |
 | Morlar | Sıcak erik, patlıcan, kırmızı-mor, sıcak orkide | Mavi bazlı soğuk morlar; mor yalnızca vurgu olarak |
 | Metaller | Sarı altın, rose gold, pirinç, bakır, bronz | Gümüş, platin |
 
@@ -295,7 +295,7 @@ Her sıcak tonlu kişi aynı renkleri giymez. Spesifik mevsimsel alt tipiniz en 
 
 ### Sıcak Sonbahar
 
-- Zengin, muted sıcak renkler
+- Zengin, soluk sıcak renkler
 - Pas, zeytin, hardal, bordo
 - Düşük kontrast, toprak paleti
 

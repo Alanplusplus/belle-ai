@@ -155,7 +155,7 @@ Renk analizi listedeyse birkaç arkadaş çağırın, öğleden sonrayı ayırı
 
 ## İlgili Makaleler
 
-- [30 günlük mevsim rengi challenge: Uygulanabilir bir plan](/blog/wearing-season-colors-30-days) – 30 gün boyunca yalnızca mevsim renklerini giymek için haftalık plan
+- [30 günlük mevsim rengi denemesi: Uygulanabilir bir plan](/blog/wearing-season-colors-30-days) – 30 gün boyunca yalnızca mevsim renklerini giymek için haftalık plan
 - [Renk Mevsimize Göre Kapsül Gardırop Nasıl Oluşturulur (Adım Adım Rehber)](/blog/capsule-wardrobe-color-season) – Mevsim renklerinizle pratik gardırop oluşturma
 - [Kişisel Renk Analizinin Arkasındaki Bilim: Gerçekte Nasıl Çalışır](/blog/science-behind-personal-color-analysis) – Bunu mümkün kılan renk bilimi
 - [Renk Analizi: Eksiksiz Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey

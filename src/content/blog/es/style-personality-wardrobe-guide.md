@@ -57,7 +57,7 @@ Antes de añadir nada, resta estratégicamente. Saca todo y divide en tres monto
 
 **Conservar:** Prendas que coinciden con las siluetas, telas y energía de tu personalidad de estilo, sin importar si están de moda.
 
-**Tal vez:** Prendas en tu paleta de color pero con personalidad de estilo incorrecta. Candidatas a restyling (una blusa Romántica remetida de otra forma, un blazer Dramático llevado más casual) o sustitución futura.
+**Tal vez:** Prendas en tu paleta de color pero con personalidad de estilo incorrecta. Candidatas a reestilizado (una blusa Romántica remetida de otra forma, un blazer Dramático llevado más casual) o sustitución futura.
 
 **Liberar:** Color y estilo incorrectos. Son las piezas que te hacen sentir que llevas un disfraz. Dona sin culpa.
 

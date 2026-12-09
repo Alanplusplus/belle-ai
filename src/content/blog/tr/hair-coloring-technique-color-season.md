@@ -91,7 +91,7 @@ Tek renk boyama, kökten uca tek düze bir ton uygular. Daha koyu, daha açık (
 
 Yazların renklendirmesi soğuk, soluk ve genelde yumuşaktır. Ten pembe veya nötr-soğuk, gözler sıklıkla gri-mavi veya yumuşak yeşil, doğal saç genelde kül veya gri tonlu.
 
-**En iyi teknik: İnce folyo röfle veya tonal tek renk boyama**
+**En iyi teknik: İnce folyo röfle veya tonlu tek renk boyama**
 
 Yazlar sertlik olmadan soğuk tonlu incelik ister. Doğru teknik parlaklık ve cilalama ekler, keskin kontrast yaratmaz.
 
@@ -123,7 +123,7 @@ Kışların renklendirmesi soğuk, berrak ve yüksek kontrastlıdır. Ten sıkl�
 
 Kışlar dramaya yapılıdır. Doğal renklendirme zaten yüksek kontrast içerir (koyu saç, açık ten, canlı gözler); kontrastı koruyan veya artıran teknikler en iyi çalışır.
 
-- **Derin Kış:** Espresso, mavi-siyah veya derin soğuk kahve tek renk. Derin Kış en çarpıcı haliyle saç uniform derinken parlar. Boyut istiyorsanız alt boylarda çok ince soğuk balayage ilgi ekler, kontrastı düşürmez.
+- **Derin Kış:** Espresso, mavi-siyah veya derin soğuk kahve tek renk. Derin Kış en çarpıcı haliyle saç tek tip derinken parlar. Boyut istiyorsanız alt boylarda çok ince soğuk balayage ilgi ekler, kontrastı düşürmez.
 - **Gerçek Kış:** Soğuk tonlu tek renk (koyu kül kahve, neredeyse siyah veya derin bordo gibi cesur moda ton). Gerçek Kış yüksek kontrastlı folyo röfleleri de kaldırabilir: koyu taban üzerinde parlak soğuk sarı para lokması röfleler.
 - **Parlak Kış:** Folyo röflelerini gerçekten taşıyan tek Kış alt mevsimi. Yüksek kontrast sizin alanınız. Koyu taban üzerinde cesur, belirgin soğuk röfleler kasıtlı ve çarpıcı görünür, kalabalık değil.
 
@@ -137,7 +137,7 @@ Kışlar dramaya yapılıdır. Doğal renklendirme zaten yüksek kontrast içeri
 |--------|--------|-------------------|-------|-------|
 | Balayage | İlkbahar, Yumuşak Sonbahar | Düşük-orta | Düşük | Çok doğal |
 | Folyo röfle | Yaz, Parlak İlkbahar, Parlak Kış | Orta-yüksek | Orta | Daha belirgin |
-| Tek renk boyama | Derin/Gerçek Sonbahar, Kış | Uniform (yok) | Yüksek | En belirgin |
+| Tek renk boyama | Derin/Gerçek Sonbahar, Kış | Tek tip (yok) | Yüksek | En belirgin |
 
 ---
 

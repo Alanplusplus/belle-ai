@@ -41,7 +41,7 @@ Le Primavere condividono sottotono caldo e colorazione limpida e luminosa. Il ma
 
 **Primavera chiara (Light Spring)**
 
-| Categoria | Shade migliori | Da evitare |
+| Categoria | Tonalità migliori | Da evitare |
 |----------|----------------|------------|
 | Fondotinta | Avorio chiaro con sottotono caldo/pesca | Toni rosa o cenere |
 | Labbra | Pesca chiara, rosa caldo, corallo soft | Bacche profonde, prugna fredda |
@@ -53,7 +53,7 @@ Alle Primevere chiare sta bene il make-up che esalta la delicatezza del caldo se
 
 **Primavera calda (Warm Spring / True Spring)**
 
-| Categoria | Shade migliori | Da evitare |
+| Categoria | Tonalità migliori | Da evitare |
 |----------|----------------|------------|
 | Fondotinta | Medio caldo con sottotono dorato/giallo | Rosa freddo o oliva |
 | Labbra | Corallo caldo, salmone, pesca calda, nude dorato | Fucsia, berry, basi blu |
@@ -65,7 +65,7 @@ La Primavera calda è la più calda della famiglia Primavera. Il make-up deve ri
 
 **Primavera brillante (Bright Spring)**
 
-| Categoria | Shade migliori | Da evitare |
+| Categoria | Tonalità migliori | Da evitare |
 |----------|----------------|------------|
 | Fondotinta | Caldo limpido con leggera nota dorata | Toni spenti o troppo gialli |
 | Labbra | Corallo brillante, pesca vivida, rosso caldo, mandarino | Malva spenta, rosa polveroso, nude brunastri |
@@ -83,7 +83,7 @@ Le Estate hanno sottotono freddo e colorazione più soft e smorzata. Il make-up 
 
 **Estate chiara (Light Summer)**
 
-| Categoria | Shade migliori | Da evitare |
+| Categoria | Tonalità migliori | Da evitare |
 |----------|----------------|------------|
 | Fondotinta | Chiaro con sottotono rosa freddo o neutro | Giallo caldo o dorato |
 | Labbra | Rosa soft, rosa freddo, malva chiara, berry smorzato | Corallo caldo, arancio, rosso acceso |
@@ -95,7 +95,7 @@ Le Estate chiare sono eteree nei toni freddi e soft. Mano leggera: stratificare 
 
 **Estate fredda (Cool Summer / True Summer)**
 
-| Categoria | Shade migliori | Da evitare |
+| Categoria | Tonalità migliori | Da evitare |
 |----------|----------------|------------|
 | Fondotinta | Medio-chiaro con sottotono rosa freddo | Toni giallastri o caldi |
 | Labbra | Rosa, malva fredda, lampone, rosa polveroso | Rosso arancio, nude caldo, corallo |
@@ -107,7 +107,7 @@ L’Estate fredda è la stagione «fredda smorzata» per eccellenza. La palette 
 
 **Estate morbida (Soft Summer)**
 
-| Categoria | Shade migliori | Da evitare |
+| Categoria | Tonalità migliori | Da evitare |
 |----------|----------------|------------|
 | Fondotinta | Neutro-freddo con leggera qualità smorzata | Toni molto caldi o molto rosa |
 | Labbra | Rosa polveroso, malva smorzata, berry soft, rosa cacao | Fucsia acceso, corallo vivido, neon |
@@ -125,7 +125,7 @@ Gli Autunni condividono sottotono caldo e profondità ricca e terrosa. Il make-u
 
 **Autunno morbido (Soft Autumn)**
 
-| Categoria | Shade migliori | Da evitare |
+| Categoria | Tonalità migliori | Da evitare |
 |----------|----------------|------------|
 | Fondotinta | Neutro caldo con qualità smorzata | Toni molto rosa o ad alto contrasto |
 | Labbra | Pesca polverosa, terracotta smorzata, nude soft, malva calda | Rosso acceso, rosa vivido, berry freddo |
@@ -137,7 +137,7 @@ L’Autunno morbido confina con l’Estate morbida: il tratto comune è la *smor
 
 **Autunno caldo (Warm Autumn / True Autumn)**
 
-| Categoria | Shade migliori | Da evitare |
+| Categoria | Tonalità migliori | Da evitare |
 |----------|----------------|------------|
 | Fondotinta | Medio-caldo con sottotono dorato o oliva | Rosa freddo, toni cenere |
 | Labbra | Terracotta, mattone caldo, terra bruciata, spezie autunnali | Fucsia fredda, rosa ghiaccio, rosso blu |
@@ -149,7 +149,7 @@ L’Autunno caldo è *la* stagione dei toni terra. Pensa a ogni tonalità da mer
 
 **Autunno profondo (Deep Autumn)**
 
-| Categoria | Shade migliori | Da evitare |
+| Categoria | Tonalità migliori | Da evitare |
 |----------|----------------|------------|
 | Fondotinta | Medio-scuro con sottotono oliva caldo o dorato | Toni freddi o molto chiari |
 | Labbra | Rosso mattone profondo, bordeaux caldo, terracotta ricca, nude scuro | Berry freddo, fucsia, rosa pastello |
@@ -167,19 +167,19 @@ Gli Inverni hanno sottotono freddo e colorazione vivida e ad alto contrasto. Il 
 
 **Inverno profondo (Deep Winter)**
 
-| Categoria | Shade migliori | Da evitare |
+| Categoria | Tonalità migliori | Da evitare |
 |----------|----------------|------------|
 | Fondotinta | Medio-scuro con sottotono freddo o neutro-freddo | Toni dorati caldi o troppo gialli |
 | Labbra | Bordeaux profondo, ciliegia scura, prugna ricca, rosso sangue | Corallo caldo, pesca, arancio |
 | Blush | Berry freddo profondo, prugna ricca, rosa scuro | Pesca calda, albicocca chiara |
 | Occhi | Carbone profondo, blu notte, melanzana, argento scuro | Bronzo caldo, oro chiaro, marroni caldi |
-| Bronzer | Shade da sculpting fredda | Bronzer caldi o arancioni |
+| Bronzer | Tonalità da sculpting fredda | Bronzer caldi o arancioni |
 
 L’Inverno profondo regge il make-up più scuro e teatrale. Dove altri sembrerebbero sopraffatti, gli Inverni profondi risultano definiti.
 
 **Inverno freddo (Cool Winter / True Winter)**
 
-| Categoria | Shade migliori | Da evitare |
+| Categoria | Tonalità migliori | Da evitare |
 |----------|----------------|------------|
 | Fondotinta | Chiaro–medio con sottotono rosa freddo netto | Qualunque tono caldo o dorato |
 | Labbra | Rosso vero, berry freddo, fucsia brillante, rosa ghiaccio | Nude caldo, pesca, terracotta |
@@ -187,11 +187,11 @@ L’Inverno profondo regge il make-up più scuro e teatrale. Dove altri sembrere
 | Occhi | Argento freddo, grigio ghiaccio, shimmer bianco brillante, zaffiro | Oro caldo, bronzo, taupe caldo |
 | Bronzer | Evita bronzer classici; usa contour freddo | Qualunque bronzer caldo |
 
-L’Inverno freddo è la stagione più fredda del sistema. Il make-up ideale ha quasi chiarezza ghiacciata — finiture frost, rosa netti e rossi veri senza una nota di calore.
+L’Inverno freddo è la stagione più fredda del sistema. Il make-up ideale ha quasi chiarezza ghiacciata — finiture effetto ghiaccio, rosa netti e rossi veri senza una nota di calore.
 
 **Inverno brillante (Bright Winter)**
 
-| Categoria | Shade migliori | Da evitare |
+| Categoria | Tonalità migliori | Da evitare |
 |----------|----------------|------------|
 | Fondotinta | Sottotono freddo limpido o neutro-freddo | Toni smorzati o molto caldi |
 | Labbra | Fucsia brillante, berry vivido, rosso freddo acceso, rosa hot | Nude smorzato, toni polverosi, aranci caldi |
@@ -249,14 +249,14 @@ Per il sottotono, gli strumenti di armocromia AI possono essere un secondo parer
 - Primavera e Autunno: prodotti **caldi**; Estate e Inverno: prodotti **freddi**
 - Oltre la temperatura, guarda la **croma** — le stagioni brillanti vogliono pigmenti vividi, le soft formule smorzate e polverose
 - La tonalità «universale» è un **mito del marketing** — ciò che è universale nella tua stagione non lo è per tutte e dodici
-- Costruendo la collezione, inizia con **un rossetto hero e un blush naturale** nella palette della stagione, poi espandi
+- Costruendo la collezione, inizia con **un rossetto di punta e un blush naturale** nella palette della stagione, poi espandi
 
 ---
 
 ## Articoli correlati
 
 - [Armocromia: guida completa](/color-analysis) — Tutto ciò che serve per trovare i tuoi migliori colori
-- [Palette Inverno profondo: guida style completa](/blog/deep-winter-color-palette-guide) — Cosa devono sapere gli Inverni profondi sui colori signature
+- [Palette Inverno profondo: guida style completa](/blog/deep-winter-color-palette-guide) — Cosa devono sapere gli Inverni profondi sui colori distintivi
 - [Come trovare il rossetto rosso perfetto per il tono della pelle](/blog/perfect-red-lipstick-skin-tone) — Abbinare il rosso a sottotoni caldi, freddi e neutri
 - [La scienza dietro l’armocromia](/blog/science-behind-personal-color-analysis) — La scienza del colore che rende possibile la tipizzazione stagionale
 - [Make-up per occasione: il look giusto per ogni evento](/blog/occasion-makeup-guide-by-event) — Adattare l’intensità del make-up al contesto

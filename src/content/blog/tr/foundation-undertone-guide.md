@@ -8,7 +8,7 @@ image: "/images/blog/foundation-undertone-guide.webp"
 
 ## «Mükemmel» fondöten eve gelince neden bozulur?
 
-Pek çok kişinin çekmecesinde terk edilmiş fondötenler birikir – mağaza ışığında doğru görünen şişeler gün ışığında yanlış durur. Çene hattındaki swatch ikna edici görünür; öğleden sonra belirgin bir sarı ton, cildinizden kopan kül grisi bir alt ton veya fondöten gibi duran pembeimsi bir maske (cildiniz değil, ama daha iyi görünen bir katman) fark edebilirsiniz.
+Pek çok kişinin çekmecesinde terk edilmiş fondötenler birikir – mağaza ışığında doğru görünen şişeler gün ışığında yanlış durur. Çene hattındaki renk örneği ikna edici görünür; öğleden sonra belirgin bir sarı ton, cildinizden kopan kül grisi bir alt ton veya fondöten gibi duran pembeimsi bir maske (cildiniz değil, ama daha iyi görünen bir katman) fark edebilirsiniz.
 
 Bu tanıdık geliyorsa kısa cevap şudur: Uyumsuzluk çoğu zaman ton derinliğinde değil, alt tondadır – ve çözüm, yanlış eksende bir düzine şişe daha denemekten daha basittir.
 
@@ -33,7 +33,7 @@ Fondöten alt tonları dört kategoriye ayrılır:
 
 ## Standart Eşleştirme Yöntemleri Neden Başarısız Olur
 
-### Çene Hattı Swatch Sorunu
+### Çene Hattı Renk Örneği Sorunu
 
 Fondöteni çene hattına sürmek ton derinliği hakkında bilgi verir, ama alt ton değerlendirmesi için berbattır. Çeneniz yanaklarınızdan daha az güneş alır, alnınız tamamen farklı renktedir ve mağaza aydınlatması (genelde sıcak LED veya florasan) alt ton algısını bozar.
 
@@ -55,7 +55,7 @@ Damar testini (güvenilmez) ve takı testini (öznel) unutun. İşte gerçekten 
 
 ### 1. Çıplak Cilt Gün Işığı Testi
 
-Cildinizi çıplak bırakın – nemlendirici yok, primer yok, kalıntı ürün yok. 20 dakika bekleyin. Kuzeye bakan bir pencerenin yanında durun (dolay doğal ışık, doğrudan güneş yok). Yanakınızın yanına beyaz bir kağıt tutun.
+Cildinizi çıplak bırakın – nemlendirici yok, makyaj bazı yok, kalıntı ürün yok. 20 dakika bekleyin. Kuzeye bakan bir pencerenin yanında durun (dolay doğal ışık, doğrudan güneş yok). Yanakınızın yanına beyaz bir kağıt tutun.
 
 Aradığınız şeyler:
 - **Sıcak alt ton:** Cildiniz beyaz kağıda karşı altın, şeftali veya hafif sarı görünür
@@ -73,7 +73,7 @@ Doğal ışıkta saf beyaz (krem değil, fildişi değil) tişört giyin. Yüzü
 
 ### 3. İki Fondöten Karşılaştırması
 
-Bir makyaj standına gidin ve AYNI ton derinliğinde iki numune isteyin – biri sıcak formül, biri soğuk formül. Her birini yüzünüzün yarısına doğal ışıkta tam gün boyunca uygulayın. Hızlı swatch sırasında ikisi de "iyi" görünse bile, yanlış alt ton birkaç saat sonra apaçık belli olur.
+Bir makyaj standına gidin ve AYNI ton derinliğinde iki numune isteyin – biri sıcak formül, biri soğuk formül. Her birini yüzünüzün yarısına doğal ışıkta tam gün boyunca uygulayın. Hızlı renk örneği uygulaması sırasında ikisi de "iyi" görünse bile, yanlış alt ton birkaç saat sonra apaçık belli olur.
 
 Bu, alt ton için en güvenilir tüketici testlerinden biridir. Sabır gerektirir, ama tahmini tamamen ortadan kaldırır.
 
@@ -145,7 +145,7 @@ Fondöten neredeyse her zaman daha SICAK okside olur. Bu şu anlama gelir:
 
 **Oksidasyon için nasıl test edilir:** Sabah aday fondöteni çene hattınıza uygulayın. Hemen doğal ışıkta fotoğraf çekin, 4 saat sonra tekrar. Karşılaştırın. Renk belirgin kaymışsa:
 1. Sıcak kaymayı telafi etmek için biraz daha soğuk alt tonlu ton seçin
-2. Silikon bazlı primer kullanın (oksidasyonu yavaşlatan bariyer oluşturur)
+2. Silikon bazlı makyaj bazı kullanın (oksidasyonu yavaşlatan bariyer oluşturur)
 3. Hafif soğuk çeken renk düzeltici pudra ile sabitleyin
 
 ---
@@ -162,7 +162,7 @@ Bir sonraki fondöten alışverişinizde bu kontrol listesini kullanın:
 
 **Standda:**
 - [ ] Derinliğinizde İKİ ton isteyin; biri sıcak eğilimli, biri soğuk eğilimli
-- [ ] Doğal ışıkta yanakta (çenede değil) swatch yapın (mümkünse dışarı çıkın)
+- [ ] Doğal ışıkta yanakta (çenede değil) renk örneği uygulayın (mümkünse dışarı çıkın)
 - [ ] Numuneleri eve götürün ve her birini tam gün giyin
 - [ ] Öğlen doğrudan gün ışığında VE akşam iç mekan ışığında eşleşmeyi kontrol edin
 - [ ] Oksidasyon kaymasını kontrol etmek için 4 saatlik fotoğraf çekin
@@ -178,7 +178,7 @@ Bir sonraki fondöten alışverişinizde bu kontrol listesini kullanın:
 
 - **Ton derinliği kolay; alt ton eşleştirmesi çoğu insanın yanıldığı yer.** Fondöten mükemmel açıklık/koyulukta olsa bile alt ton ciltle çelişirse berbat görünebilir.
 - **Dört alt ton kategorisi:** sıcak, soğuk, nötr ve zeytin; her biri farklı fondöten formülü gerektirir. Standart "nötr" evrensel çözüm değildir.
-- **Doğal gün ışığında, yanakta, birkaç saat boyunca test edin.** Yapay ışıkta hızlı mağaza swatch'ları fondöten uyumsuzluğunun 1 numaralı nedenidir.
+- **Doğal gün ışığında, yanakta, birkaç saat boyunca test edin.** Yapay ışıkta hızlı mağaza renk örnekleri fondöten uyumsuzluğunun 1 numaralı nedenidir.
 - **Zeytin alt tonu gerçek, yaygın ve çoğu fondöten serisi tarafından kronik olarak yetersiz hizmet görür.** Sıcak çok sarı, soğuk çok pembe görünüyorsa zeytin markalarını veya özel karışımı keşfedin.
 - **Oksidasyon her zaman sıcağa kayar.** İlk eşleşmenin önerdiğinden biraz daha soğuk ton seçerek hesaba katın.
 

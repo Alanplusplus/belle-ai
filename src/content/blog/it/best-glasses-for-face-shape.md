@@ -92,7 +92,7 @@ Il vantaggio? Puoi vederti in montature che non prenderesti mai in negozio. Molt
 
 ---
 
-## Consigli per il prossimo acquisto eyewear
+## Consigli per il prossimo acquisto di occhiali
 
 1. **Porta un'amica o usa l'AI** — è difficile giudicare le montature oggettivamente quando le indossi senza le lenti della tua gradazione
 2. **La larghezza montatura dovrebbe combaciare con la larghezza del viso** — misura da tempia a tempia

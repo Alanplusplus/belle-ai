@@ -91,11 +91,11 @@ Renk mevsimi kapsül gardırobunun pratik dökümü:
 - 1 şort veya keten pantolon (mevsimlik)
 
 ### Üst (10 parça)
-- En iyi nötr tonlarında 3 basic tişört
+- En iyi nötr tonlarında 3 temel tişört
 - Aksan renklerinde 2 bluz
 - 2 triko üst (1 nötr, 1 aksan)
 - En cesur mevsim renginde 1 göze çarpan üst
-- 2 uzun kollu basic (1 nötr, 1 aksan)
+- 2 uzun kollu temel parça (1 nötr, 1 aksan)
 
 ### Katmanlar (5 parça)
 - Güç nötrünüzde 1 blazer
@@ -162,7 +162,7 @@ Yarın 30 parça almanıza gerek yok. Gerçekçi bir zaman çizelgesi:
 
 Renk mevsiminize dayalı bir kapsül gardırop kurarken kaçınılması gereken tuzaklar:
 
-**1. Tamamen nötr gitmek.** Gardırop %100 basic olursa sıkıcı hissettirir. Neşe ve kendini ifade için aksan parçalara ihtiyacınız var.
+**1. Tamamen nötr gitmek.** Gardırop %100 temel parçalardan oluşursa sıkıcı hissettirir. Neşe ve kendini ifade için aksan parçalara ihtiyacınız var.
 
 **2. Kumaş dokusunu görmezden gelmek.** Renk tek faktör değil; mükemmel mavi parlak satende ucuz görünebilir, aynı ton mat pamukta yükselir. Soluk mevsimler özellikle mat, dokulu kumaşlardan fayda görür.
 

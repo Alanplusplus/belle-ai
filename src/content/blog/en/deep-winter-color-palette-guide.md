@@ -12,7 +12,7 @@ image: "/images/blog/deep-winter-color-palette.webp"
 
 **Quick answer:** Deep Winter is the darkest of the three Winter sub-seasons: depth comes first and cool comes second, with deep hair and eyes, medium-to-deep skin and a cool or neutral-cool undertone. Its best colors include black, navy, emerald, royal purple and blue-red, while beige, camel, orange-red and yellow gold are the ones to avoid.
 
-Deep Winter is one of the 12 types in the [12-season color analysis](/color-analysis) system, and it sits between True Winter and Dark Autumn on the color wheel. It's the darkest of the three Winter sub-seasons, with the defining characteristic being **depth** — deep hair, deep eyes, and medium-to-deep skin with cool or neutral-cool undertones.
+Deep Winter is one of the 12 types in the [12-season color analysis](/color-analysis) system, and it sits between True Winter and Deep Autumn on the color wheel. It's the darkest of the three Winter sub-seasons, with the defining characteristic being **depth** — deep hair, deep eyes, and medium-to-deep skin with cool or neutral-cool undertones.
 
 **Typical Deep Winter characteristics:**
 
@@ -72,7 +72,7 @@ These shades will make you look tired, sallow, or "off" — even if you love the
 - **Warm browns** (think coffee with too much cream) — Swap for cool dark chocolate or espresso instead.
 - **Muted, dusty tones** — You need clarity. Anything too greyed-out or "soft" makes you look faded.
 
-**The exception:** If you're on the border between Deep Winter and Dark Autumn (which is common), you may be able to pull off some warmer tones — but they'll still need to be deep and rich rather than light and warm.
+**The exception:** If you're on the border between Deep Winter and Deep Autumn (which is common), you may be able to pull off some warmer tones — but they'll still need to be deep and rich rather than light and warm.
 
 ## Deep Winter Makeup Guide
 
@@ -142,11 +142,11 @@ Getting typed correctly matters because wearing the wrong season's palette — e
 - **Deep Winter** is darker and richer. You can carry more depth and warmth than True Winter, but less brightness.
 - **The test:** If icy pastels look amazing on you → probably True Winter. If they wash you out but deep jewel tones make you glow → Deep Winter.
 
-### Deep Winter vs. Dark Autumn
+### Deep Winter vs. Deep Autumn
 
-- **Dark Autumn** is warmer. Their dark colors lean olive, amber, and rust rather than cool.
+- **Deep Autumn** is warmer. Their dark colors lean olive, amber, and rust rather than cool.
 - **Deep Winter** is cooler. Your darks lean navy, charcoal, and cool burgundy.
-- **The test:** Hold a rust-orange shirt next to your face, then a cool burgundy. If rust makes your skin look alive → Dark Autumn. If burgundy does → Deep Winter.
+- **The test:** Hold a rust-orange shirt next to your face, then a cool burgundy. If rust makes your skin look alive → Deep Autumn. If burgundy does → Deep Winter.
 
 ## Quick Reference Table
 

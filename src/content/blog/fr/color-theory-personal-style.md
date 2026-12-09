@@ -89,7 +89,7 @@ Les couleurs triadiques forment un triangle équilatéral sur le cercle. Trois c
 **Triades classiques :** Rouge + Jaune + Bleu. Orange + Vert + Violet.
 
 **Comment ça fonctionne en mode :**
-- Une robe rouge avec des chaussures bleues et un clutch jaune (audacieux, mais ça marche quand les saturations sont maîtrisées)
+- Une robe rouge avec des chaussures bleues et une pochette jaune (audacieux, mais ça marche quand les saturations sont maîtrisées)
 - Un cardigan moutarde avec un pantalon olive et un sac prune (la version atténuée, même triade, bien plus portable)
 - Un haut corail, des boucles d'oreilles turquoise et une jupe lavande (la version printanière)
 

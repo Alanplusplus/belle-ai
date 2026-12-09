@@ -8,7 +8,7 @@ image: "/images/blog/color-analysis-myths-tiktok.webp"
 
 ## TikTok a rendu la colorimétrie virale, mais s'est aussi trompé sur beaucoup de choses
 
-TikTok a fait plus pour la sensibilisation à la colorimétrie en deux ans que l'industrie professionnelle du styling en deux décennies. Soudain, tout le monde sait ce qu'est une « saison colorimétrique », et des personnes qui ne se souciaient jamais des sous-tons partagent des reels en demandant « je suis Été doux (Soft Summer) ? »
+TikTok a fait plus pour la sensibilisation à la colorimétrie en deux ans que l'industrie professionnelle du styling en deux décennies. Soudain, tout le monde sait ce qu'est une « saison colorimétrique », et des personnes qui ne se souciaient jamais des sous-tons partagent des vidéos courtes en demandant « je suis Été doux (Soft Summer) ? »
 
 C'est la bonne nouvelle. La mauvaise ? Avec la viralité vient la désinformation. Et une partie du contenu colorimétrique le plus partagé sur TikTok est soit simplifié au point d'être inutile, soit carrément faux.
 
@@ -138,7 +138,7 @@ La comparaison honnête : le drapage professionnel en personne avec un analyste 
 
 Si vous vous êtes formée à la colorimétrie exclusivement sur TikTok, voici un meilleur chemin :
 
-**Étape 1 :** Comprenez ce que le système à 12 saisons mesure réellement : température, profondeur et chroma. Pas des vibes, pas des esthétiques, pas quel tableau Pinterest vous préférez.
+**Étape 1 :** Comprenez ce que le système à 12 saisons mesure réellement : température, profondeur et chroma. Pas des ambiances, pas des esthétiques, pas quel tableau Pinterest vous préférez.
 
 **Étape 2 :** Obtenez un résultat de base avec une méthode ayant une certaine rigueur scientifique, soit une séance de drapage professionnel, soit un outil d'analyse IA utilisant la science des couleurs. Évitez tout ce qui vous demande de « choisir la palette que vous préférez ».
 

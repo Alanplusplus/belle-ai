@@ -9,6 +9,8 @@ image: "/images/blog/what-is-color-analysis.webp"
 faq:
   - q: "What is a color analysis?"
     a: "A color analysis determines which colors suit you best. It assesses the undertone, depth, chroma and contrast of your natural coloring from skin, hair and eyes. The result is a season with a matching color palette for clothing, makeup, hair and jewelry."
+  - q: "What's the difference between a color analysis and a color consultation?"
+    a: "In everyday use the two terms mean about the same. The color analysis is the part where your season is determined. A color consultation often goes further and adds advice on clothing, makeup and hair, and sometimes style and body shape."
   - q: "How much does a color analysis cost?"
     a: "An in-person color analysis with a trained analyst typically costs about $200–$500. Online video consultations are usually cheaper. Free alternatives include a quiz, a self-test with fabric swatches and an AI analysis from a selfie."
   - q: "How does a color analysis work?"
@@ -28,6 +30,16 @@ Color analysis (spelled colour analysis in British English) is a system for dete
 The practice originated with artist Johannes Itten in the 1920s, who noticed his students gravitated toward palettes that matched their natural coloring. It was popularized in the 1980s by Carole Jackson's *Color Me Beautiful* and has since evolved into a sophisticated system used by professional stylists, makeup artists, and fashion consultants worldwide.
 
 Today, color analysis is experiencing a massive resurgence thanks to social media (especially TikTok and Korean beauty culture) and AI technology that makes professional-level analysis accessible to everyone.
+
+### Color Analysis, Color Consultation, Style Consulting: What's the Difference?
+
+The terms overlap a lot:
+
+- **Color analysis:** determining your season and color palette.
+- **Color consultation:** usually the same thing, often with extra advice on clothing, makeup and hair. Many analysts also hand you a **swatch booklet or fan** with your season's colors to take shopping.
+- **Style consulting (image consulting):** goes further and also covers your personal style, body shape and wardrobe.
+
+When this article says "color analysis," it means determining your season. In practice it's the starting point for any color or style consultation.
 
 ## How Color Analysis Works
 
@@ -172,6 +184,10 @@ Our guide [How to Find Your Color Season From a Photo](/blog/color-season-from-p
 ### What is a color analysis?
 
 A color analysis determines which colors suit you best. It assesses the undertone, depth, chroma and contrast of your natural coloring from skin, hair and eyes. The result is a season with a matching color palette for clothing, makeup, hair and jewelry.
+
+### What's the difference between a color analysis and a color consultation?
+
+In everyday use the two terms mean about the same. The color analysis is the part where your season is determined. A color consultation often goes further and adds advice on clothing, makeup and hair, and sometimes style and body shape.
 
 ### How much does a color analysis cost?
 

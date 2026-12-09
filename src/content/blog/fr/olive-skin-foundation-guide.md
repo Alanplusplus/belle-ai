@@ -160,7 +160,7 @@ La bonne teinte échoue si l’application combat.
 2. **Estomper jusqu’au cou :** le décalage olive hurle à la mâchoire.
 3. **Ne jugez pas tout de suite :** laissez poser ; les teintes olive bougent en séchant.
 4. **Lumière du jour :** fenêtre ou dehors bat tout néon de comptoir.
-5. **Poudre transparente :** évitez banana ou pêche lourds qui changent le sous-ton.
+5. **Poudre transparente :** évitez banane ou pêche lourds qui changent le sous-ton.
 6. **Sous-ton de l’anticernes :** aligné sur la famille du fond, pas un rose « éclaircissant » par défaut.
 
 Couches fines plutôt que couvrance épaisse sur olive. Empiler sur un mauvais sous-ton amplifie l’erreur.

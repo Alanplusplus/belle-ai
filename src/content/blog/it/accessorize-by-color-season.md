@@ -150,7 +150,7 @@ Possono sembrare irrilevanti, ma contribuiscono alla coerenza cromatica compless
 
 ---
 
-## Come fare audit degli accessori attuali
+## Come verificare gli accessori attuali
 
 Esercizio rapido:
 

@@ -38,7 +38,7 @@ Kontrast seviyesi saç, cilt ve göz rengi arasındaki görsel farkı tanımlar.
 
 Düşük kontrastlı yüzler (yumuşak saç, yumuşak gözler, nazik cilt tonu geçişleri) aynı yoğunlukta yutulur. Derin Kış (Deep Winter) ünlüsünde «baştan çıkarıcı» okunan şey Yumuşak Yaz (Soft Summer) izleyicisinde «ağır» okunur.
 
-Bu yüzden eğitimdeki siyah kanatlı eyeliner ve kömür crease tonu birinde editorial, diğerinde sert görünebilir. Aynı ürünler. Farklı kontrast kapasitesi.
+Bu yüzden eğitimdeki siyah kanatlı eyeliner ve kömür göz kapağı katı tonu birinde editoryal, diğerinde sert görünebilir. Aynı ürünler. Farklı kontrast kapasitesi.
 
 ### Yüz Şekli: Eğitimlerin Bahsettiği Ama Hafife Aldığı Faktör
 
@@ -66,15 +66,15 @@ Doğal cilt renginizle uyumlu renkler genelde sizde daha iyi durur. Makyaj sadec
 
 ### Faktör 2: Kontrast Seviyesi (Yüksek, Orta veya Düşük)
 
-Yüksek kontrastlı yüzler yüksek kontrastlı makyajı kaldırabilir: cesur dudaklar, keskin eyeliner, derin crease tonları. Makyaj özelliklerinin doğal dramasıyla eşleşir.
+Yüksek kontrastlı yüzler yüksek kontrastlı makyajı kaldırabilir: cesur dudaklar, keskin eyeliner, derin göz kapağı katı tonları. Makyaj özelliklerinin doğal dramasıyla eşleşir.
 
-Düşük kontrastlı yüzler daha yumuşak geçişler ister. Dağılmış kahve eyeliner keskin siyah kanadın yerini alır. Sheer lip stain tam opak kırmızının yerini alır. Makyaj yoğunluğu doğal renk tonunuzda zaten var olan yoğunluğu yansıtmalıdır.
+Düşük kontrastlı yüzler daha yumuşak geçişler ister. Dağılmış kahve eyeliner keskin siyah kanadın yerini alır. Şeffaf dudak lekesi tam opak kırmızının yerini alır. Makyaj yoğunluğu doğal renk tonunuzda zaten var olan yoğunluğu yansıtmalıdır.
 
-Tipik örnek: cesur red carpet dudağı yüksek kontrastlı özelliklerde (Rihanna sık anılır) muhteşem görünürken orta kontrastta tüm yüzü domine edebilir.
+Tipik örnek: cesur kırmızı halı dudağı yüksek kontrastlı özelliklerde (Rihanna sık anılır) muhteşem görünürken orta kontrastta tüm yüzü domine edebilir.
 
 ### Faktör 3: Renk Sezonu (Tam Renk Profiliniz)
 
-Renk sezonu alt ton, kontrast ve derinliği 12 tiplik bir sisteme birleştirir. Sadece sıcak mı soğuk mu olduğunuzu değil, renk tonunuzun ne kadar açık veya derin olduğunu ve özelliklerinizin ne kadar muted veya canlı göründüğünü söyler.
+Renk sezonu alt ton, kontrast ve derinliği 12 tiplik bir sisteme birleştirir. Sadece sıcak mı soğuk mu olduğunuzu değil, renk tonunuzun ne kadar açık veya derin olduğunu ve özelliklerinizin ne kadar soluk veya canlı göründüğünü söyler.
 
 İki kişi sıcak alt ton paylaşabilir ama tamamen farklı makyaja ihtiyaç duyar. Parlak İlkbahar (Bright Spring) canlı mercan dudaklar ve ışıltılı altın kapaklar ister. Yumuşak Sonbahar (Soft Autumn) tozlu şeftali ve mat gri-kahve ister. Aynı sıcaklık. Zıt yoğunluk.
 
@@ -137,7 +137,7 @@ Farklı sezonlar farklı ünlü referansları ister. İsimlerin yanındaki sezon
 
 ### Bu Tabloyu Pratikte Nasıl Kullanırsınız
 
-Sezon satırınızı seçin. O ünlüyü içeren makyaj içeriği izleyin; red carpet hazırlık videoları, güzellik röportajları, hatta makyajı görünen paparazzi çekimleri.
+Sezon satırınızı seçin. O ünlüyü içeren makyaj içeriği izleyin; kırmızı halı hazırlık videoları, güzellik röportajları, hatta makyajı görünen paparazzi çekimleri.
 
 Kalıpları fark edin. Yumuşak Yaz tipleri sürekli bulanık, soluk tonlarda en iyi görünür. Parlak Kış (Bright Winter) tipleri sürekli temiz, doygun renk ve keskin tanımla en iyi görünür.
 
@@ -153,7 +153,7 @@ Aynı ilke sette de evde de geçerli: trend veya ürünlerden önce renk hikayes
 
 Eğitim sezonunuzun dışında bir ünlüyü içerse bile tekniği kurtarabilirsiniz. Renk çevirisi; yapıyı koruyun, tonları değiştirin.
 
-**Adım 1: Her ürünün renk rolünü belirleyin.** Ruj «cesur statement dudak» mı yoksa «dudaklarınızdan daha iyi nude» mü? Far «yumuşak renk yıkaması» mı yoksa «smoky dramatik crease» mi?
+**Adım 1: Her ürünün renk rolünü belirleyin.** Ruj «cesur statement dudak» mı yoksa «dudaklarınızdan daha iyi nude» mü? Far «yumuşak renk yıkaması» mı yoksa «dumanlı dramatik göz kapağı katı» mı?
 
 **Adım 2: Mevsim paletinizde eşdeğer tonu bulun.** Parlak İlkbahar'ın cesur mercan dudağı Yumuşak Yaz'ın soluk gül dudağı olur. Aynı rol, yani dikkat çeken dudak, ama farklı ton.
 
@@ -167,7 +167,7 @@ Yerleşim kalır. Renkler değişir. Orijinal eğitim sezonunuz için olmasa da 
 
 ## Modern Çözümler
 
-Renk sezonunuzu ve ünlü eşleşmenizi bulmak eskiden profesyonel renk analizi randevusu almak ve red carpet arşivlerini saatlerce incelemek demekti. Bugün yapay zeka araçları tek bir fotoğraftan alt ton, kontrast seviyesi ve mevsimi analiz edebilir: ardından renk tonu profilinizi paylaşan ünlüleri gösterebilir.
+Renk sezonunuzu ve ünlü eşleşmenizi bulmak eskiden profesyonel renk analizi randevusu almak ve kırmızı halı arşivlerini saatlerce incelemek demekti. Bugün yapay zeka araçları tek bir fotoğraftan alt ton, kontrast seviyesi ve mevsimi analiz edebilir: ardından renk tonu profilinizi paylaşan ünlüleri gösterebilir.
 
 Tahmin yerine bir başlangıç noktası isterseniz, [aicoloranalysis.io'daki Belle AI](/) özelliklerinizi mevsime uygun tonlara ve referans yüzlere eşleyen [Ünlü eşleştirme](/celebrity-match) ve [Makyaj Analizi](/makeup-analysis) sunar. Bir ürün yanlış hissettirdiğinde aynanıza güvenin, çünkü alt ton ve sezonunuz hakkında ikinci bir görüş, ünlü eğitimlerini bu kadar sinir bozucu yapan deneme-yanılmanın bir kısmını azaltabilir.
 
@@ -193,7 +193,7 @@ Amaç yargınızı dışarıya devretmek değil. Doğru renk çerçevesine daha 
 
 Evrensel talimatlar değiller. Vaka çalışmaları; belirli bir renk tonu profilinde neyin işe yaradığının ayrıntılı belgeleri.
 
-Daha az «onun gibi nasıl görünürüm?», daha çok «*benim* renk tonumda bu nasıl görünür?» deyin. Teknik için eğitim izlemeye ve red carpet görünümlerine hayran kalmaya devam edin; ürün önerilerini önce sezonunuzdan geçirin. Alt ton ve kontrast uyduğunda uzun yeniden yaratmalar aynada kendi yüzünüzle biter.
+Daha az «onun gibi nasıl görünürüm?», daha çok «*benim* renk tonumda bu nasıl görünür?» deyin. Teknik için eğitim izlemeye ve kırmızı halı görünümlerine hayran kalmaya devam edin; ürün önerilerini önce sezonunuzdan geçirin. Alt ton ve kontrast uyduğunda uzun yeniden yaratmalar aynada kendi yüzünüzle biter.
 
 En iyi ünlü makyaj referansı en ünlü olan değil. Doğal renk tonu sizinkiyle eşleşen, yani çünkü onun en iyi görünümleri yüzünüzün neler yapabileceğinin kanıtı zaten.
 

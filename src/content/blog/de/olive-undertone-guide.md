@@ -151,7 +151,7 @@ Die gute Nachricht: Die großen Marken holen bei Oliv-Untertönen endlich auf. A
 
 - Foundations mit „Olive“ im Farbnamen (Marken wie NYX, Rare Beauty und NARS bieten inzwischen solche Nuancen an)
 - Nuancen mit „gelb-grüner“ oder „golden-grüner“ Basis
-- einen winzigen Tropfen grünen Farbkorrektor, den du in die nächstpassende Foundation mischst, um sie „oliver“ zu machen
+- einen winzigen Tropfen grünen Farbkorrektor, den du in die nächstpassende Foundation mischst, um sie „oliviger“ zu machen
 
 **Profi-Tipp:** Teste Foundation an der Kieferlinie bei Tageslicht und warte 10 Minuten. Oliv-Foundations oxidieren anders als die üblichen warmen oder kühlen Formeln, und was im Laden unter Neonlicht passt, kann draußen kippen.
 

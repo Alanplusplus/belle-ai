@@ -82,7 +82,7 @@ Les types **Été doux (Soft Summer)** sont atténués et froids : faible contra
 
 Les types **Automne doux (Soft Autumn)** sont chauds mais atténués : peau dorée, yeux noisette ou brun chauds, cheveux châtain chaud ou blond foncé. Meilleures couleurs : olive, taupe chaud, corail doux, terracotta atténué.
 
-**À voler à leur style :** Jennifer Aniston est la reine des neutres chauds (camel, beige doux, corail atténué, brun chaud). Jamais de noir de la tête aux pieds ni de néon. Si vous êtes Automne doux, son style off-duty est votre masterclass : tons terreux, denim lavé chaud, bijoux dorés.
+**À voler à leur style :** Jennifer Aniston est la reine des neutres chauds (camel, beige doux, corail atténué, brun chaud). Jamais de noir de la tête aux pieds ni de néon. Si vous êtes Automne doux, son style off-duty est votre référence : tons terreux, denim lavé chaud, bijoux dorés.
 
 #### Automne vrai : Julianne Moore, Julia Roberts
 
@@ -104,7 +104,7 @@ Les **Automne profond (Deep Autumn)** allient profondeur et chaleur : cheveux fo
 
 Les types **Hiver profond (Deep Winter)** ont la coloration la plus profonde : cheveux foncés, yeux foncés, fort contraste entre traits et peau. Meilleures couleurs : noir, blanc éclatant, rouge vrai, tons bijou comme émeraude et saphir.
 
-**À voler à leur style :** Lupita Nyong'o est une légende du style Hiver profond. Elle porte des pigments purs (émeraude vive, bleu roi, fuchsia éclatant, rouge vrai), des couleurs qui submergeraient les saisons plus claires mais paraissent naturelles sur elle. Si vous êtes Hiver profond, notez comment elle assume la couleur audacieuse sans jamais paraître « too much ».
+**À voler à leur style :** Lupita Nyong'o est une légende du style Hiver profond. Elle porte des pigments purs (émeraude vive, bleu roi, fuchsia éclatant, rouge vrai), des couleurs qui submergeraient les saisons plus claires mais paraissent naturelles sur elle. Si vous êtes Hiver profond, notez comment elle assume la couleur audacieuse sans jamais paraître « trop ».
 
 #### Hiver vrai : Anne Hathaway, Lily Collins
 
@@ -139,7 +139,7 @@ Le maquillage des célébrités en public est signé par des pros. Observez :
 
 ### 3. Notez aussi leurs « pires » looks
 
-Même avec des stylistes pro, les célébrités se trompent parfois. Les moments « worst dressed » sont souvent des mauvaises couleurs pour leur saison (un camel chaud sur un type aux sous-tons froids, un fuchsia vif sur un Automne doux). Savoir ce qui *ne* fonctionne pas vaut autant que les succès, car vous éviterez les mêmes erreurs en shopping.
+Même avec des stylistes pro, les célébrités se trompent parfois. Les moments « pires tenues » sont souvent des mauvaises couleurs pour leur saison (un camel chaud sur un type aux sous-tons froids, un fuchsia vif sur un Automne doux). Savoir ce qui *ne* fonctionne pas vaut autant que les succès, car vous éviterez les mêmes erreurs en shopping.
 
 ### 4. Adaptez, ne copiez pas
 

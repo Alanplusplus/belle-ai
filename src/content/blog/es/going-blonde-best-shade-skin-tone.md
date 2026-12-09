@@ -160,7 +160,7 @@ Conocer tu tono ideal es la mitad de la batalla. La otra mitad es la ejecución,
 
 **Empieza con una prueba de mechón.** Siempre. Ya sea en salón o con un kit casero, una prueba en cabello de debajo de la coronilla revela cómo aclara tu cabello y qué pigmento subyacente emerge. Este paso evita más desastres que casi cualquier otra cosa.
 
-**Sé honesta sobre tu nivel inicial.** Pasar de casi negro (nivel 1–3) a platino no es un proceso de una cita; quien diga lo contrario te está preparando para roturas. Los plazos realistas para un aclarado significativo suelen ser 2–4 sesiones espaciadas semanas. Decolorar repetidamente en intervalos cortos aumenta el daño cuticular y la porosidad.
+**Sé honesta sobre tu nivel inicial.** Pasar de casi negro (nivel 1–3) a platino no es un proceso de una cita; quien diga lo contrario te está preparando para roturas. Los plazos realistas para un aclarado significativo suelen ser 2–4 sesiones espaciadas semanas. Decolorar repetidamente en intervalos cortos aumenta el daño a la cutícula y la porosidad.
 
 **Lleva lenguaje de subtono, no solo fotos.** En lugar de mostrar una foto de celebridad, di: "Soy subtono frío, estación Verano claro: quiero un rubio ceniza nivel 9 con dimensión sutil." La especificidad te acerca más a tu objetivo que cualquier tablero de Pinterest.
 

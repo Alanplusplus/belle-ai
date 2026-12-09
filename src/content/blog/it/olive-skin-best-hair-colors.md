@@ -158,7 +158,7 @@ Colorazione profonda ad alto contrasto. Colori audaci tendenti al freddo funzion
 
 - Nero soft o nero-blu (se la pelle lo regge bene)
 - Espresso profondo con toni bordeaux freddi
-- Marrone scuro con highlight freddi sottili
+- Marrone scuro con schiariture fredde sottili
 - **Evita:** dorati caldi, rame, biondo miele
 
 ---

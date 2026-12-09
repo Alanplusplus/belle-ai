@@ -12,7 +12,7 @@ Ti ricordi la ruota cromatica alle medie? Colori primari, secondari, forse un ac
 
 In realtà quel grafico circolare è uno degli strumenti di styling più potenti che esistano — e quasi nessuno nel mondo della moda ne parla come si deve.
 
-Stylist professionisti, interior designer e consulenti di brand usano la teoria del colore ogni giorno. Gli stessi principi che rendono armoniosa una tela o affidabile un logo spiegano perché certi outfit sembrano curati senza sforzo e altri «strani» per quanto costosi.
+Stylist professionisti, designer d'interni e consulenti di brand usano la teoria del colore ogni giorno. Gli stessi principi che rendono armoniosa una tela o affidabile un logo spiegano perché certi outfit sembrano curati senza sforzo e altri «strani» per quanto costosi.
 
 È facile pensare che abbinare i colori sia solo istinto — un «senso» che hai o no. Ma c’è teoria vera dietro, e una volta imparate le basi i pezzi iniziano a combaciare. Ci sono regole. Si possono imparare. E funzionano.
 
@@ -78,7 +78,7 @@ Gli analoghi stanno uno accanto all’altro — tipicamente tre colori consecuti
 - Abito corallo con accessori pesca e labbra rosso caldo
 - Cappotto bordeaux su maglione prugna con sciarpa malva
 
-**La regola:** Gli outfit analoghi sono armoniosi e sofisticati. Sono il motivo per cui il tonal dressing sembra elegante senza sforzo — l’occhio scorre senza salti bruschi.
+**La regola:** Gli outfit analoghi sono armoniosi e sofisticati. Sono il motivo per cui l’abbigliamento tonale sembra elegante senza sforzo — l’occhio scorre senza salti bruschi.
 
 **La trappola:** Senza variazione di valore o saturazione, possono sembrare piatti. Assicurati che i tre colori differiscano per chiarezza o luminosità, non solo tonalità. Navy scuro, teal medio e menta chiara sono nella famiglia blu-verde ma creano profondità col contrasto di valore.
 
@@ -112,7 +112,7 @@ Invece del complementare esatto, prendi i due colori adiacenti al complementare.
 
 ### 5. Monocromatico (una tonalità, valori multipli)
 
-Stessa famiglia di colore, livelli diversi di chiarezza e saturazione. Il tonal dressing portato all’estremo.
+Stessa famiglia di colore, livelli diversi di chiarezza e saturazione. L’abbigliamento tonale portato all’estremo.
 
 **Nella moda:**
 - Total blu: cappotto navy, camicia blu media, pantaloni chambray chiaro
@@ -146,7 +146,7 @@ Il valore è quanto un colore è chiaro o scuro, indipendentemente dalla tonalit
 Qui la teoria del colore incontra l’armocromia: **la tua colorazione naturale ha un livello di contrasto di valore intrinseco.**
 
 - **Contrasto alto:** Capelli scuri + pelle chiara + occhi vividi (pensa a Inverno profondo, Inverno brillante). Stai meglio con outfit ad alto contrasto di valore — scuri profondi e chiari luminosi.
-- **Contrasto basso:** Capelli, pelle e occhi in range di luminosità simile (pensa a Estate morbida, Autunno morbido). Meglio outfit a basso contrasto di valore — tonali, smorzati, senza salti bruschi.
+- **Contrasto basso:** Capelli, pelle e occhi in una gamma di luminosità simile (pensa a Estate morbida, Autunno morbido). Meglio outfit a basso contrasto di valore — tonali, smorzati, senza salti bruschi.
 - **Contrasto medio:** Qui cade la maggior parte delle persone. Differenza moderata tra luminosità di capelli, pelle e occhi. Nel guardaroba funziona il contrasto di valore medio.
 
 Per questo una persona può indossare la palette «giusta» della stagione e comunque avere un aspetto spento — se il contrasto di valore nell’outfit non combacia col contrasto personale, qualcosa non torna anche se ogni colore è tecnicamente nella palette.
@@ -237,7 +237,7 @@ Ma se vuoi un punto di partenza? Gli strumenti AI possono analizzare la tua colo
 ## Errori comuni di teoria del colore nella moda
 
 **Errore 1: «Match» invece di coordinare**
-Match significa tutto dello stesso colore. Coordinare significa relazione voluta tra colori. Un total navy con borsa, scarpe e sciarpa navy è «matched». Navy con stivaletti cognac e sciarpa crema è «coordinato». Coordinato è quasi sempre meglio.
+Abbinare tutto al medesimo colore significa uniformità totale. Coordinare significa relazione voluta tra colori. Un total navy con borsa, scarpe e sciarpa navy è «monocromatico». Navy con stivaletti cognac e sciarpa crema è «coordinato». Coordinato è quasi sempre meglio.
 
 **Errore 2: Ignorare il sottotono dentro un’armonia**
 Blu e arancio sono complementari — ma un blu freddo con un arancio caldo funziona meno di un blu freddo con una ruggine fredda, o un blu caldo (teal) con arancio caldo. Il sottotono dentro ogni colore conta.

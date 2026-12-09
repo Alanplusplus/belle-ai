@@ -170,7 +170,7 @@ Connaître la nuance idéale est la moitié du combat. L'autre moitié, c'est l'
 
 **Demandez le plan d'éclaircissement.** Un coloriste compétent explique combien de niveaux il éclaircit par séance et quelle base il vise avant la tonification. S'il ne peut pas l'expliquer clairement, considérez cela comme un signal d'alerte.
 
-**Demandez un gloss ou un toner immédiatement après la décoloration.** Les cheveux décolorés à vif sont jaunes ou orange, et c'est normal. C'est le toner qui crée votre vraie nuance de blond. Sauter cette étape ou la bâcler, c'est comme ça que l'on quitte le salon avec des reflets cuivrés.
+**Demandez un gloss ou une patine immédiatement après la décoloration.** Les cheveux décolorés à vif sont jaunes ou orange, et c'est normal. C'est la patine qui crée votre vraie nuance de blond. Sauter cette étape ou la bâcler, c'est comme ça que l'on quitte le salon avec des reflets cuivrés.
 
 **Vérifiez sous plusieurs lumières.** L'éclairage salon est flatteur et souvent chaud. Sortez ou vérifiez près d'une fenêtre. Beaucoup valident sous lumières salon et découvrent un rendu totalement différent en plein jour.
 
@@ -186,7 +186,7 @@ Connaître la nuance idéale est la moitié du combat. L'autre moitié, c'est l'
 
 ### Réalité de l'entretien
 
-Avant de vous engager sur le blond, comprenez à quoi vous vous inscrivez. Les racines se voient plus vite sur le blond que sur toute autre couleur, en général toutes les 3 à 4 semaines pour un blond uniforme, ou 8 à 12 semaines pour un balayage. Le toner s'estompe en 4 à 6 shampoings, ce qui signifie que la lutte contre le cuivré est constante, sauf si vous êtes rigoureux avec les produits violets.
+Avant de vous engager sur le blond, comprenez à quoi vous vous inscrivez. Les racines se voient plus vite sur le blond que sur toute autre couleur, en général toutes les 3 à 4 semaines pour un blond uniforme, ou 8 à 12 semaines pour un balayage. La patine s'estompe en 4 à 6 shampoings, ce qui signifie que la lutte contre le cuivré est constante, sauf si vous êtes rigoureux avec les produits violets.
 
 Les personnes qui gardent un blond qu'elles aiment sur la durée budgètent de façon réaliste : rendez-vous de tonification au salon toutes les 6 à 8 semaines, un shampoing violet de qualité, un masque hebdomadaire et un protecteur thermique à chaque coiffage. Le blond n'est pas seulement une couleur, c'est un mode de vie d'entretien. Si vous n'êtes pas prêt à investir dans l'entretien, envisagez une option moins exigeante, comme un bronde ou un balayage subtil qui repousse harmonieusement.
 
@@ -195,7 +195,7 @@ Les personnes qui gardent un blond qu'elles aiment sur la durée budgètent de f
 Repérez ces signaux d'alerte pendant votre rendez-vous :
 
 - **Votre cuir chevelu brûle pendant le traitement.** Un léger picotement est normal ; une sensation de brûlure ne l'est pas. Dites-le tout de suite : un sur-traitement abîme les cheveux et le cuir chevelu.
-- **Votre coloriste saute le toner.** Si vous payez pour un blond et repartez avec des cheveux jaunes, le travail n'est pas terminé.
+- **Votre coloriste saute la patine.** Si vous payez pour un blond et repartez avec des cheveux jaunes, le travail n'est pas terminé.
 - **Platine en une séance depuis cheveux foncés.** Coloristes éthiques = attentes réalistes et plan multi-séances.
 - **Superbe au fauteuil, terrible chez vous.** Vérifiez lumière naturelle avant de payer.
 
@@ -209,7 +209,7 @@ Pendant longtemps, choisir une nuance de blond revenait à deviner. Vous feuille
 
 Les outils alimentés par l'IA peuvent désormais prévisualiser différentes nuances de blond sur votre photo réelle, en rendant la dimension, l'interaction avec le sous-ton et les reflets de lumière de façon réaliste, plutôt qu'avec un aplati de couleur. Au lieu d'imaginer comment un blond cendré pourrait se poser sur une peau à sous-ton froid, vous le voyez. Au lieu de vous demander si le miel ou le champagne convient à une coloration Printemps clair, vous les comparez côte à côte.
 
-Des outils gratuits en ligne comme [aicoloranalysis.io](/hair-color-analysis) vous permettent de prévisualiser un changement de couleur capillaire avant de vous lancer dans la décoloration, le toner et trois heures au fauteuil du salon. La technologie analyse le sous-ton de votre peau, tient compte de votre niveau naturel et montre comment des nuances de blond précises interagissent avec vos traits, les mêmes variables qu'évalue un coloriste compétent, mais visibles avant de dépenser un euro.
+Des outils gratuits en ligne comme [aicoloranalysis.io](/hair-color-analysis) vous permettent de prévisualiser un changement de couleur capillaire avant de vous lancer dans la décoloration, la patine et trois heures au fauteuil du salon. La technologie analyse le sous-ton de votre peau, tient compte de votre niveau naturel et montre comment des nuances de blond précises interagissent avec vos traits, les mêmes variables qu'évalue un coloriste compétent, mais visibles avant de dépenser un euro.
 
 Quand vous arrivez au salon avec une référence prévisualisée (« Je veux exactement ce blond beige cendré, niveau 9, avec ce type de dimension »), vous avez plus de chances d'obtenir de meilleurs résultats plus vite. La conversation passe du vague (« fais-moi blonde ») au précis (« cette nuance, cette technique, ce niveau de chaleur »). Cette précision fait la différence entre un blond que vous aimez et un blond que vous tolérez jusqu'à ce que vos racines repoussent.
 

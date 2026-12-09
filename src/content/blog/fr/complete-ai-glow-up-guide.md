@@ -1,6 +1,6 @@
 ---
 title: "Le glow-up IA complet : transformer votre style avec la technologie"
-description: "Couleur, coiffure, lunettes et bijoux : comment l'IA peut orienter un refresh de style complet en quelques minutes."
+description: "Couleur, coiffure, lunettes et bijoux : comment l'IA peut orienter un rafraîchissement de style complet en quelques minutes."
 date: "2026-07-26"
 tags: ["beauté IA", "glow up", "stylisme personnel", "colorimétrie", "technologie beauté"]
 image: "/images/blog/complete-ai-glow-up-guide.webp"
@@ -47,7 +47,7 @@ Il ne s'agit pas de changer qui vous êtes. Il s'agit de comprendre ce qui vous 
 **Impact :** Une garde-robe cohérente où tout se marie, réduisant la fatigue décisionnelle et assurant que vous ayez toujours l'air soignée.
 
 ### 8. Personnalité de style
-**Ce que ça révèle :** Votre archétype esthétique : silhouettes, textures et vibe générale qui s'alignent naturellement avec vos traits et votre énergie.
+**Ce que ça révèle :** Votre archétype esthétique : silhouettes, textures et ambiance générale qui s'alignent naturellement avec vos traits et votre énergie.
 **Impact :** Vous empêche d'acheter des choses superbes sur les autres mais plates sur vous. Vous donne une direction claire en shopping.
 
 ---

@@ -38,7 +38,7 @@ Les outils IA modernes combinent plusieurs technologies qui ont considérablemen
 
 ### 1. Segmentation capillaire
 
-L'IA identifie d'abord précisément quels pixels de votre photo correspondent aux cheveux, par opposition à la peau, à l'arrière-plan ou aux vêtements. Elle utilise des réseaux de neurones convolutifs entraînés sur des millions d'images, la même technologie de base que le mode portrait sur les smartphones, mais spécialisée pour les contours capillaires. Elle gère les mèches rebelles, les baby hairs et les coiffures complexes comme les tresses ou les textures bouclées avec une précision surprenante.
+L'IA identifie d'abord précisément quels pixels de votre photo correspondent aux cheveux, par opposition à la peau, à l'arrière-plan ou aux vêtements. Elle utilise des réseaux de neurones convolutifs entraînés sur des millions d'images, la même technologie de base que le mode portrait sur les smartphones, mais spécialisée pour les contours capillaires. Elle gère les mèches rebelles, les cheveux du contour et les coiffures complexes comme les tresses ou les textures bouclées avec une précision surprenante.
 
 ### 2. Analyse des sous-tons
 
@@ -82,13 +82,13 @@ Utilisée avec discernement, la prévisualisation IA excelle là où deviner fai
 **Là où la prévisualisation est souvent juste**
 
 - **Conflits de sous-ton.** Si un outil signale le cendré froid comme risqué sur peau chaude, au fauteuil le rendu est souvent terne ou boueux, pas lumineux.
-- **Direction chaude.** Caramel ou miel sur base neutre-chaude se rapprochent souvent de l'aperçu quand l'éclaircissement et le toner sont bien faits ; surtout pour valider si cette chaleur flatte le visage.
+- **Direction chaude.** Caramel ou miel sur base neutre-chaude se rapprochent souvent de l'aperçu quand l'éclaircissement et la patine sont bien faits ; surtout pour valider si cette chaleur flatte le visage.
 - **Profondeur et contraste.** Comparer côte à côte aide à voir si un blond plus clair étouffera des traits peu contrastés ou si un bronde plus profond reste harmonieux.
 
 **Là où la prévisualisation faiblit**
 
 - **Décoloration et oxydation.** Les outils rendent bien le jour J ; ils prédisent rarement le cuivre qui vire au rose ou le cendré qui jaunit en deux semaines.
-- **Historique chimique.** Cheveux déjà décolorés, recolorés ou très poreux peuvent absorber le toner autrement qu'une prévisualisation « cheveu vierge ».
+- **Historique chimique.** Cheveux déjà décolorés, recolorés ou très poreux peuvent absorber la patine autrement qu'une prévisualisation « cheveu vierge ».
 - **Éclaircissements en plusieurs séances.** Passer du très foncé au très clair demande des étapes ; après la première séance, le résultat ne correspond pas à une maquette du ton final.
 
 **Vérification rapide avant de réserver**

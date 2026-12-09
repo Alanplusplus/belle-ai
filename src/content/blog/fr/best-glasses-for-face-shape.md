@@ -79,7 +79,7 @@ Au-delà de la forme, la couleur compte. La couleur de la monture doit compléte
 
 ---
 
-## Comment fonctionne le matching lunettes par IA
+## Comment fonctionne le choix de lunettes par IA
 
 Acheter des lunettes traditionnellement signifie essayer des dizaines de montures et deviner. L'IA change la donne :
 
@@ -102,9 +102,9 @@ L'avantage ? Vous vous voyez dans des montures que vous ne prendriez jamais en m
 
 ---
 
-## Essayez le matching lunettes par IA
+## Essayez le choix de lunettes par IA
 
-Vous voulez voir quelles montures conviennent à votre visage sans visiter 10 opticiens ? Notre fonction de matching lunettes par IA analyse votre forme de visage et vous montre des aperçus réalistes, y compris des recommandations de couleur selon votre teint.
+Vous voulez voir quelles montures conviennent à votre visage sans visiter 10 opticiens ? Notre fonction de choix de lunettes par IA analyse votre forme de visage et vous montre des aperçus réalistes, y compris des recommandations de couleur selon votre teint.
 
 Téléchargez votre photo et découvrez vos montures parfaites en quelques secondes.
 

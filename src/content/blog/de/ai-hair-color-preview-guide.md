@@ -58,7 +58,7 @@ Die ausgefeiltesten Tools gehen über passives Try-on hinaus und empfehlen aktiv
 
 Nicht alle KI-Tools sind gleich. Das unterscheidet wirklich nützliche von Gimmick-Tools:
 
-**Must-haves:**
+**Unverzichtbar:**
 
 - **Nutzt dein echtes Foto:** Kein generisches Gesichtsmodell
 - **Erhält Dimension:** Haare sollten weiterhin wie Haare aussehen, nicht wie ein flacher Farbblock
@@ -87,7 +87,7 @@ Sinnvoll genutzt ist die KI-Vorschau am stärksten dort, wo Raten am meisten weh
 
 **Wo Vorschauen schwächeln**
 
-- **Verblassen und Oxidation.** Tools zeigen Tag-eins-Farbe gut; selten sagen sie voraus, wie Kupfer nach zwei Wochen Waschen ins Rosa driftet oder Asch brassy wird.
+- **Verblassen und Oxidation.** Tools zeigen Tag-eins-Farbe gut; selten sagen sie voraus, wie Kupfer nach zwei Wochen Waschen ins Rosa driftet oder Asch goldstichig wird.
 - **Chemische Vorgeschichte.** Vorher gebleichtes, korrigiertes oder poröses Haar kann Toner anders aufnehmen, als eine „frische" Vorschau annimmt.
 - **Mehrstufiges Aufhellen.** Vom sehr Dunklen zum sehr Hellen in Etappen: Nach Sitzung eins entspricht dein Haar selten einem einzelnen Mock-up der Endfarbe.
 

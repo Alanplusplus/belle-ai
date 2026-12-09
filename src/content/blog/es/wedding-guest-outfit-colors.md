@@ -53,7 +53,7 @@ Las cuatro estaciones principales se dividen en tres subestaciones cada una:
 
 **Fortaleza de tu paleta:** colores frescos, cálidos y enérgicos que reflejan la luz.
 
-**Primavera clara:** Piensa en pasteles suaves con calidez: melocotón, coral claro, rosa cálido, amarillo mantequilla, aqua claro. Un vestido de gasa rosa rubor o un wrap dress coral pálido es tu punto dulce. Evita tonos demasiado oscuros o saturados; aplastan tu coloración delicada.
+**Primavera clara:** Piensa en pasteles suaves con calidez: melocotón, coral claro, rosa cálido, amarillo mantequilla, aqua claro. Un vestido de gasa rosa rubor o un vestido cruzado coral pálido es tu punto dulce. Evita tonos demasiado oscuros o saturados; aplastan tu coloración delicada.
 
 **Primavera verdadera:** Tus colores son más cálidos y algo más audaces: salmón, mandarina, amarillo dorado, turquesa cálida, verde primavera. Un midi coral vibrante o un jumpsuit dorado soleado te hace ver viva. Puedes manejar más intensidad que Primavera clara.
 
@@ -67,7 +67,7 @@ Las cuatro estaciones principales se dividen en tres subestaciones cada una:
 
 **Verano claro:** Pasteles suaves con subtono frío: lavanda, azul polvo, rosa suave, malva claro, menta helada. Un midi lavanda o una blusa de seda azul grisáceo suave con pantalones es perfección. Te favorecen los colores que parecen ligeramente escarchados.
 
-**Verano verdadero:** Colores fríos de profundidad media: frambuesa, rosa azulado, pervinca, teal suave, rosa empolvado. Un wrap dress frambuesa o un vestido rosa empolvado frío se siente natural y sofisticado. Quédate en el rango medio, ni muy claro ni muy oscuro.
+**Verano verdadero:** Colores fríos de profundidad media: frambuesa, rosa azulado, pervinca, teal suave, rosa empolvado. Un vestido cruzado frambuesa o un vestido rosa empolvado frío se siente natural y sofisticado. Quédate en el rango medio, ni muy claro ni muy oscuro.
 
 **Verano suave:** Tu magia está en tonos apagados y mezclados: salvia, azul empolvado, malva, cacao, ciruela suave. Un midi verde salvia o un jumpsuit azul empolvado apagado se ve chic sin esfuerzo. Los colores duros y brillantes son tu peor enemigo; compiten con tu coloración naturalmente sutil.
 
@@ -79,7 +79,7 @@ Las cuatro estaciones principales se dividen en tres subestaciones cada una:
 
 **Otoño suave:** Calidez apagada: taupe cálido, verde salvia, melocotón empolvado, terracota suave, oliva apagada. Un vestido de seda taupe cálido o un midi melocotón empolvado con accesorios dorados se ve impresionante sin esforzarse. Tus colores tienen una cualidad "lavada por el sol".
 
-**Otoño verdadero:** Tonos tierra ricos y saturados: naranja quemado, oliva, óxido, teal cálido, mostaza. Un wrap dress color óxido o un midi oliva intenso con joyería de cobre es *de chef*. Eres de las pocas estaciones que genuinamente se ven mejor en naranja que en rosa.
+**Otoño verdadero:** Tonos tierra ricos y saturados: naranja quemado, oliva, óxido, teal cálido, mostaza. Un vestido cruzado color óxido o un midi oliva intenso con joyería de cobre es *de chef*. Eres de las pocas estaciones que genuinamente se ven mejor en naranja que en rosa.
 
 **Otoño profundo:** Tus colores de poder son oscuros y cálidos: marrón chocolate, oliva profundo, burdeos con subtono cálido, teal oscuro, rojo ladrillo. Un vestido teal oscuro o uno burdeos cálido te da presencia dominante. Puedes manejar profundidad que tragaría estaciones más claras.
 

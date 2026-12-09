@@ -78,7 +78,7 @@ Analoge Farben sitzen nebeneinander auf dem Kreis, typischerweise drei aufeinand
 - Ein Korallenkleid mit Pfirsich-Accessoires und einem warmen roten Lippenstift
 - Ein Burgunder-Mantel über einem Pflaumen-Pullover mit einem Mauve-Schal
 
-**Die Regel:** Analoge Outfits wirken harmonisch und sophisticated, deshalb wirkt „Tonal Dressing" so mühelos elegant: Dein Auge gleitet sanft über die Farben, weil es keine ruckartigen Sprünge gibt.
+**Die Regel:** Analoge Outfits wirken harmonisch und raffiniert, deshalb wirkt „Tonal Dressing" so mühelos elegant: Dein Auge gleitet sanft über die Farben, weil es keine ruckartigen Sprünge gibt.
 
 **Die Falle:** Ohne genug Variation in Helligkeit oder Sättigung können analoge Outfits flach wirken. Achte darauf, dass sich deine drei Farben in Helligkeit oder Leuchtkraft unterscheiden, nicht nur im Farbton. Ein dunkles Marineblau, ein mittleres Teal und ein helles Mint sind alle in der Blau-Grün-Familie, schaffen aber durch Helligkeitskontrast Tiefe.
 
@@ -106,7 +106,7 @@ Statt der exakt gegenüberliegenden Farbe nimmst du die beiden Farben neben dem 
 - Ein violetter Mantel über einem Gelb-Grün-Top mit Goldschmuck
 - Teal-Jeans, Korallen-Ohrringe und eine warm-pfirsichfarbene Bluse
 
-**Die Regel:** Split-Komplementär gibt dir das visuelle Interesse komplementärer Farben, aber mit mehr Nuancen und weniger „Kostüm"-Risiko. Es ist eine der leichtesten Harmonien zu tragen, weil sie intentioniert wirkt, ohne zu matchy zu sein.
+**Die Regel:** Split-Komplementär gibt dir das visuelle Interesse komplementärer Farben, aber mit mehr Nuancen und weniger „Kostüm"-Risiko. Es ist eine der leichtesten Harmonien zu tragen, weil sie beabsichtigt wirkt, ohne zu uniform zu sein.
 
 **Die Falle:** Es zu kompliziert machen. Bleib bei einer dominanten Farbe + zwei Akzenten, dann bist du golden.
 
@@ -138,7 +138,7 @@ Du kannst fast jedes Farbpaar harmonisch kombinieren, wenn der Helligkeitskontra
 Helligkeit ist, wie hell oder dunkel eine Farbe ist, unabhängig von ihrem Farbton. Schließ die Augen und stell dir ein Schwarz-Weiß-Foto deines Outfits vor. Die tonalen Unterschiede, die du sehen würdest? Das ist Helligkeitskontrast.
 
 - **Hoher Helligkeitskontrast:** Ein weißes Hemd mit dunkelblauen Hosen. Ein schwarzes Kleid mit Creme-Accessoires. Diese wirken klar und definiert.
-- **Niedriger Helligkeitskontrast:** Ein mittelgrauer Pullover mit mittelblauen Hosen. Ein Camel-Mantel mit olivgrünen Hosen. Diese wirken weich und sophisticated.
+- **Niedriger Helligkeitskontrast:** Ein mittelgrauer Pullover mit mittelblauen Hosen. Ein Camel-Mantel mit olivgrünen Hosen. Diese wirken weich und raffiniert.
 - **Mittlerer Helligkeitskontrast:** Der Sweet Spot, zu dem die meisten Menschen natürlich tendieren, aber es lohnt sich zu verstehen, warum.
 
 ### Helligkeitskontrast und deine persönliche Färbung

@@ -8,7 +8,7 @@ tags: ["armocromia primavera", "primavera chiara", "primavera calda", "primavera
 image: "/images/blog/spring-color-palettes-decoded.webp"
 faq:
   - q: "Come capire se sei Primavera?"
-    a: "Segnali tipici: sottotono caldo con riflessi dorati o pesca, capelli con toni caldi, occhi limpidi e caldi, e colori come corallo o verde caldo che ti danno un aspetto riposato, mentre il nero puro spesso risulta troppo duro. Per una checklist completa usa la guida [che stagione sei?](/blog/what-color-season-am-i)."
+    a: "Segnali tipici: sottotono caldo con riflessi dorati o pesca, capelli con toni caldi, occhi limpidi e caldi, e colori come corallo o verde caldo che ti danno un aspetto riposato, mentre il nero puro spesso risulta troppo duro. Per una lista di controllo completa usa la guida [che stagione sei?](/blog/what-color-season-am-i)."
   - q: "Qual è la differenza tra Primavera chiara, calda e brillante?"
     a: "Tutte e tre hanno sottotono caldo. Primavera brillante ha contrasto alto e colori molto saturi. Primavera calda è la più dorata, con contrasto medio. Primavera chiara è la più delicata, con basso contrasto e tonalità chiare."
   - q: "Quali colori stanno bene alla Primavera?"
@@ -21,7 +21,7 @@ faq:
 
 **Primavera in breve:** nell'armocromia, la stagione Primavera ha sottotono caldo, profondità da chiara a media e un'incarnazione fresca e limpida. Esistono tre sottostagioni: **Primavera chiara** (Light Spring), più delicata e luminosa; **Primavera calda** (Warm/True Spring), dorata e equilibrata; **Primavera brillante** (Bright Spring), calda con contrasto alto. La caldezza è il filo comune: ciò che cambia è quanto contrasto e quanta intensità il tuo incarnato regge.
 
-## Sei Primavera? La checklist
+## Sei Primavera? Lista di controllo
 
 - L'incarnato ha riflessi caldi, dorati o pesca; ti abbronzi con facilità e raramente ti scotti in modo netto.
 - I capelli naturali hanno riflessi caldi: biondo dorato, ramato, rame o castano caldo.
@@ -258,7 +258,7 @@ Vuoi una seconda opinione? Gli strumenti di armocromia AI possono suggerire una 
 
 **Capelli:** resta nel ramo dorato; rame e miele secondo la sottostagione — [colore capelli e stagione](/blog/best-hair-color-for-color-season).
 
-**Guardaroba:** una [capsule wardrobe](/blog/capsule-wardrobe-color-season) in neutri caldi e tre colori d'accento (corallo, verde, turchese) semplifica gli outfit.
+**Guardaroba:** un [guardaroba capsula](/blog/capsule-wardrobe-color-season) in neutri caldi e tre colori d'accento (corallo, verde, turchese) semplifica gli outfit.
 
 ## Punti chiave
 

@@ -58,7 +58,7 @@ Bilinçli çarpıştırmanın en klasik formu, doğrudan renk çemberinden gelir
 
 **İyi yapmanın yolu:**
 - Bir rengi baskın (yüzde 70), diğerini aksan (yüzde 30) tutun
-- Tam doygunluktaki ana renkler yerine mat veya tonal versiyonlar kullanın
+- Tam doygunluktaki ana renkler yerine mat veya tonlu versiyonlar kullanın
 - Pas turuncusu bir üst ile deniz mavisi bir çanta harika; neon turuncu gömlek ile canlı yeşil pantolon ise ciddi özgüven gerektirir
 
 **Gerçek örnek:** Soğuk Yaz tipi, tozlu mavi bir blazer ile terakota tonunda bir şal takar. Terakota "palet dışı" ama maviyi öne çıkaran çarpıcı bir sıcak-soğuk gerilim yaratır.
@@ -202,4 +202,4 @@ Renk analizi size bilimi verir. Stil size sanatı verir. İkisini birlikte kulla
 - [Renk Analizi: Eksiksiz Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey
 - [Sanat Dersindeki Renk Teorisi Kişisel Stilinize Nasıl Uygulanır](/blog/color-theory-personal-style) – Bazı renk kombinasyonlarının neden işe yaradığının arkasındaki bilim
 - [Renk Mevsimize Göre Kapsül Gardırop Nasıl Oluşturulur (Adım Adım Rehber)](/blog/capsule-wardrobe-color-season) – Önce en iyi renklerinizle temel bir gardırop oluşturun
-- [30 günlük mevsim rengi challenge: Uygulanabilir bir plan](/blog/wearing-season-colors-30-days) – 30 gün boyunca yalnızca mevsim renklerini giymek için haftalık plan
+- [30 günlük mevsim rengi denemesi: Uygulanabilir bir plan](/blog/wearing-season-colors-30-days) – 30 gün boyunca yalnızca mevsim renklerini giymek için haftalık plan

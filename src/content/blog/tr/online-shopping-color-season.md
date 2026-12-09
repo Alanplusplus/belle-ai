@@ -24,9 +24,9 @@ Sorunu çözmeden önce, online renklerin *neden* sık sık yanlış olduğunu a
 
 **1. Ürün Fotoğrafçılığı Aydınlatması**
 
-Çoğu e-ticaret stüdyosu strobe ışıkları ve softbox kombinasyonu kullanır. Bu ışıkların renk sıcaklığı stüdyodan stüdyoya, hatta çekimden çekime değişir. 4000K tungsten dengeli ışıkta çekilen bir giysi, 6500K gün ışığı dengeli strobe altında çekilen aynı parçadan daha sıcak görünür.
+Çoğu e-ticaret stüdyosu flaş ışıkları ve softbox kombinasyonu kullanır. Bu ışıkların renk sıcaklığı stüdyodan stüdyoya, hatta çekimden çekime değişir. 4000K tungsten dengeli ışıkta çekilen bir giysi, 6500K gün ışığı dengeli strobe altında çekilen aynı parçadan daha sıcak görünür.
 
-Fast-fashion markalar burada en kötü suçlular. Günde yüzlerce ürünü minimal renk düzeltmesiyle fotoğraflar; aynı "lacivert" bir listede kraliyet mavisi, diğerinde neredeyse siyah görünebilir.
+Hızlı moda markaları burada en kötü suçlular. Günde yüzlerce ürünü minimal renk düzeltmesiyle fotoğraflar; aynı "lacivert" bir listede kraliyet mavisi, diğerinde neredeyse siyah görünebilir.
 
 **2. Monitör Kalibrasyonu**
 

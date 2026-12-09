@@ -12,7 +12,7 @@ Se hai fatto un'armocromia personale, probabilmente hai ricevuto una cartella pa
 
 Le Primavere hanno coralli e pesche. Chi è Inverno ha i toni gioiello. Chi è Estate vive nei pastelli polverosi. Se sei Autunno, il calore terroso è casa per sempre.
 
-Ma c'è ciò che pochi dicono: le persone più stylish al mondo rompono queste regole continuamente — e sembrano *incredibili*.
+Ma c'è ciò che pochi dicono: le persone più eleganti al mondo rompono queste regole continuamente — e sembrano *incredibili*.
 
 Il segreto? Non infrangono le regole a caso. Usano la teoria del colore per creare contrasti *voluti*, outfit inaspettati, d'impatto e comunque valorizzanti.
 
@@ -22,7 +22,7 @@ In questo articolo ti mostro come farlo — senza sembrare vestita al buio.
 
 ## Perché «resta nella palette» è un consiglio incompleto
 
-L'armocromia è davvero utile. Conoscere sottotono, contrasto e famiglia di colori migliori risparmia ore di shopping frustrante e guardaroba pieno di capi «meh».
+L'armocromia è davvero utile. Conoscere sottotono, contrasto e famiglia di colori migliori risparmia ore di shopping frustrante e guardaroba pieno di capi mediocri.
 
 Ma trattare la palette come una prigione perde il punto.
 
@@ -187,7 +187,7 @@ Il filo comune? Nessuna ha abbandonato la colorazione naturale. Lo ha usato come
 
 ## Punti chiave
 
-- La palette della stagione è un **punto di partenza**, non una prigione — gli outfit più stylish spesso includono scelte strategiche fuori palette
+- La palette della stagione è un **punto di partenza**, non una prigione — gli outfit più eleganti spesso includono scelte strategiche fuori palette
 - I **colori complementari** (opposti sulla ruota) creano i contrasti più audaci; il **mix di temperatura** (un accento caldo in outfit freddo) è la strategia quotidiana più facile
 - Tieni i **colori vicino al viso** nella palette — sotto la vita e negli accessori puoi sperimentare di più
 - **Allinea il tuo livello di contrasto** quando osi: tipi ad alto contrasto possono osare con decisione, quelli soft devono restare sottili

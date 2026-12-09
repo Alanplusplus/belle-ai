@@ -38,7 +38,7 @@ Das Kontrastniveau beschreibt, wie groß der visuelle Unterschied zwischen Haar-
 
 Niedrigkontrast-Gesichter (weiches Haar, sanfte Augen, zarte Hautton-Übergänge) werden von derselben Intensität verschluckt. Was bei einem Promi vom Typ Tiefer Winter als « schwülstig » wirkt, liest sich bei einer Zuschauerin vom Typ Sanfter Sommer als « schwer ».
 
-Deshalb kann der schwarze Winged Liner und die Kohle-Crease-Farbe eines Tutorials bei einer Person editorial aussehen und bei einer anderen hart. Dieselben Produkte. Unterschiedliche Kontrastkapazität.
+Deshalb kann der schwarze Winged Liner und die Kohle-Crease-Farbe eines Tutorials bei einer Person redaktionell aussehen und bei einer anderen hart. Dieselben Produkte. Unterschiedliche Kontrastkapazität.
 
 ### Gesichtsform: Der Faktor, den Tutorials erwähnen, aber unterschätzen
 

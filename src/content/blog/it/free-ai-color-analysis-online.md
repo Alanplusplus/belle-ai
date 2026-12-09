@@ -83,7 +83,7 @@ Il nostro [strumento di armocromia AI](/) produce tutto quanto sopra. La prima a
 - **Stagione nelle 12 sottostagioni** — non solo «Autunno» ma il sottotipo preciso
 - **Palette visiva** — oltre 24 colori migliori in formato condivisibile
 - **Consigli make-up** — sottotono del fondotinta, labbra, ombretti
-- **Guida al guardaroba** — colori per categoria (top, bottom, capispalla)
+- **Guida al guardaroba** — colori per categoria (top, parte inferiore, capispalla)
 - **Colori da evitare** — tonalità che ti spengono o stonano
 
 ### Quanto è accurata?

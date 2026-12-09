@@ -53,7 +53,7 @@ Non sai quale sei? Un rapido [armocromia AI](/) può suggerire una probabile sot
 
 **Punto di forza della palette:** Colori freschi, caldi ed energici che riflettono la luce.
 
-**Primavera chiara** — Pastelli morbidi e caldi: pesca, corallo chiaro, rosa caldo, giallo burro, acqua chiara. Un abito chiffon rosa blush o un wrap dress corallo pallido è il tuo punto dolce. Evita tutto troppo scuro o molto saturo — schiaccia la colorazione delicata.
+**Primavera chiara** — Pastelli morbidi e caldi: pesca, corallo chiaro, rosa caldo, giallo burro, acqua chiara. Un abito chiffon rosa blush o un abito a portafoglio corallo pallido è il tuo punto dolce. Evita tutto troppo scuro o molto saturo — schiaccia la colorazione delicata.
 
 **Primavera calda** — Colori più caldi e leggermente più audaci: salmone, mandarino, giallo dorato, turchese caldo, verde primavera. Un midi corallo vibrante o una tuta giallo sole ti dà un aspetto pieno di vita. Reggi più intensità cromatica della Primavera chiara.
 
@@ -67,7 +67,7 @@ Non sai quale sei? Un rapido [armocromia AI](/) può suggerire una probabile sot
 
 **Estate chiara** — Pastelli morbidi a sottotono freddo: lavanda, azzurro polvere, rosa morbido, malva chiara, menta ghiacciata. Un midi lavanda o una blusa seta blu-grigio con pantaloni è perfezione. Stai meglio in colori che sembrano leggermente «ghiacciati».
 
-**Estate fredda** — Colori freddi di profondità media: lampone, rosa bluastro, pervinca, teal morbido, rosa polveroso. Un wrap dress lampone o un abito rosa polveroso freddo è naturale e sofisticato. Resta nella fascia media — non troppo chiaro, non troppo scuro.
+**Estate fredda** — Colori freddi di profondità media: lampone, rosa bluastro, pervinca, teal morbido, rosa polveroso. Un abito a portafoglio lampone o un abito rosa polveroso freddo è naturale e sofisticato. Resta nella fascia media — non troppo chiaro, non troppo scuro.
 
 **Estate morbida** — La magia sta nei toni smorzati e mescolati: salvia, blu polveroso, malva, cacao, prugna morbida. Un midi verde salvia o una tuta blu polveroso smorzato è chic senza sforzo. Colori duri e brillanti sono il peggior nemico — competono con una colorazione naturalmente sottile.
 
@@ -79,7 +79,7 @@ Non sai quale sei? Un rapido [armocromia AI](/) può suggerire una probabile sot
 
 **Autunno morbido** — Calore smorzato: taupe caldo, verde salvia, pesca polverosa, terracotta morbida, oliva smorzata. Un abito seta taupe caldo o un midi pesca polveroso con accessori oro è stupendo senza sembrare forzato. I tuoi colori hanno qualità «baciati dal sole».
 
-**Autunno caldo** — Toni terra ricchi e saturi: arancione bruciato, oliva, ruggine, teal caldo, senape. Un wrap dress ruggine o un midi oliva intenso con gioielli rame è *chef's kiss*. Sei tra le poche stagioni che stanno davvero meglio in arancione che in rosa.
+**Autunno caldo** — Toni terra ricchi e saturi: arancione bruciato, oliva, ruggine, teal caldo, senape. Un abito a portafoglio ruggine o un midi oliva intenso con gioielli rame è perfetto. Sei tra le poche stagioni che stanno davvero meglio in arancione che in rosa.
 
 **Autunno profondo** — I colori di potenza sono scuri e caldi: marrone cioccolato, oliva profonda, bordeaux a sottotono caldo, teal scuro, rosso mattone. Un abito teal profondo o un vestito bordeaux caldo dà presenza. Reggi profondità che inghiotterebbero stagioni più chiare.
 
@@ -89,7 +89,7 @@ Non sai quale sei? Un rapido [armocromia AI](/) può suggerire una probabile sot
 
 **Punto di forza della palette:** Colori freddi, nitidi e ad alto contrasto con intensità.
 
-**Inverno profondo** — Colori scuri e freddi: navy, prugna profonda, smeraldo, rosso vero, antracite. Un column dress prugna scura o un cocktail dress verde smeraldo è d'effetto senza essere vistoso. Padroneggi i colori scuri in modo che altre stagioni non possono.
+**Inverno profondo** — Colori scuri e freddi: navy, prugna profonda, smeraldo, rosso vero, antracite. Un abito a colonna prugna scura o un cocktail dress verde smeraldo è d'effetto senza essere vistoso. Padroneggi i colori scuri in modo che altre stagioni non possono.
 
 **Inverno freddo** — Toni puri, ghiacciati, medi-scuri: blu reale, rosso vero, magenta, verde pino, rosa ghiacciato. Un midi blu reale o un tubino rosso vero è mozzafiato. I tuoi colori sono «puri» — niente calore, niente polvere, solo pigmento nitido.
 
@@ -155,7 +155,7 @@ Un sistema in tre passi evita rimpianti sul colore:
 - I tipi Primavera stanno meglio in colori caldi e freschi; Estate in toni freddi e smorzati; Autunno in terra ricche; Inverno in colori freddi audaci e nitidi
 - Il nero non è universalmente lusinghiero — solo i tipi Inverno lo indossano davvero bene
 - Testa sempre il colore contro il viso alla luce naturale prima di decidere
-- Considera la luce della location: colori più chiari all'aperto, toni più ricchi per serate indoor
+- Considera la luce della location: colori più chiari all'aperto, toni più ricchi per serate al chiuso
 
 Il prossimo invito a un matrimonio non deve scatenare panico da shopping. Conosci la stagione, scegli dalla palette e concentrati su taglio e tessuto. Il colore farà il grosso del lavoro.
 

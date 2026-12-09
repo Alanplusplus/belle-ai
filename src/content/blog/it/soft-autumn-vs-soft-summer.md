@@ -106,7 +106,7 @@ Un confronto rapido per tagliare la confusione:
 |---------|-------------|-------------|
 | **Sottotono** | Caldo-neutro (dorato) | Freddo-neutro (rosa) |
 | **Neutri migliori** | Crema, cammello, beige caldo | Grigio colomba, taupe freddo, bianco soft |
-| **Colore signature** | Verde oliva, terracotta | Rosa polveroso, lavanda |
+| **Colore distintivo** | Verde oliva, terracotta | Rosa polveroso, lavanda |
 | **Peggior colore** | Rosa ghiacciato, bianco brillante | Arancione, giallo senape |
 | **Qualità capelli** | Castano caldo, riflessi dorati | Castano cenere, senza toni dorati |
 

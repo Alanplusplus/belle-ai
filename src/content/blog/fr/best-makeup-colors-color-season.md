@@ -49,7 +49,7 @@ Les saisons Printemps partagent des sous-tons chauds et une coloration claire et
 | Yeux | Champagne, or clair, taupe chaud, pêche douce | Charbon, noir, fumés sombres |
 | Bronzer | Bronze doré clair | Bronzers très orangés ou foncés |
 
-Les Printemps clairs sont les plus flattés lorsque le maquillage rehausse leur chaleur délicate sans l'écraser. Pensez « lueur de golden hour » plutôt que « drama du samedi soir ».
+Les Printemps clairs sont les plus flattés lorsque le maquillage rehausse leur chaleur délicate sans l'écraser. Pensez « lueur d'heure dorée » plutôt que « maquillage du samedi soir ».
 
 **Printemps chaud (Vrai)**
 
@@ -222,7 +222,7 @@ Connaître les meilleures couleurs de maquillage de votre saison n'est utile que
 **En pharmacie ou au comptoir beauté :**
 - Capturez la ligne du tableau correspondant à votre saison
 - Tenez les produits près de votre visage à la lumière naturelle (l'éclairage en magasin ment)
-- Faites un swatch à l'intérieur du poignet, pas au dos de la main : c'est plus proche du sous-ton de votre visage
+- Faites un échantillon de couleur à l'intérieur du poignet, pas au dos de la main : c'est plus proche du sous-ton de votre visage
 
 **Pour constituer une trousse de base :**
 - Commencez par un rouge à lèvres « parfait » dans la teinte phare de votre saison

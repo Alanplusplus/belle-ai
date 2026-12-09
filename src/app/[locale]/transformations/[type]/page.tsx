@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Image from "@/components/SiteImage";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
@@ -31,8 +31,10 @@ export async function generateMetadata({
   const messages = (await import(`@/messages/${locale}.json`)).default;
   const alternates = buildAlternates(locale, `/transformations/${type}`);
 
-  const title = messages.meta.transformationTypeTitle.replace(/\{type\}/g, data.name);
-  const description = messages.meta.transformationTypeDescription.replace(/\{type\}/g, data.name);
+  // 类型名取各语种的译文（data.name 是英文，直接代入会得到「Color Analysis 变身」这种中英混排的标题）
+  const typeName: string = messages.transformations?.[`type_${data.slug}_name`] ?? data.name;
+  const title = messages.meta.transformationTypeTitle.replace(/\{type\}/g, typeName);
+  const description = messages.meta.transformationTypeDescription.replace(/\{type\}/g, typeName);
 
   return {
     title,
@@ -54,9 +56,10 @@ export default async function TransformationTypePage({
   const data = TRANSFORMATION_TYPES.find((t) => t.slug === type);
   if (!data) notFound();
 
+  const tName = await getTranslations({ locale, namespace: "transformations" });
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(locale, [
     { name: "Transformations", path: "/transformations" },
-    { name: data.name, path: `/transformations/${type}` },
+    { name: tName(`type_${data.slug}_name`), path: `/transformations/${type}` },
   ]);
 
   return (
@@ -104,7 +107,7 @@ function TransformationTypeContent({ slug }: { slug: string }) {
                     <div className="relative aspect-[3/4]">
                       <Image
                         src={example.before}
-                        alt={`${data.name} · ${t("before")} — ${example.label}`}
+                        alt={`${t(`type_${data.slug}_name`)} · ${t("before")} — ${t.has(`type_${data.slug}_ex${idx}_label`) ? t(`type_${data.slug}_ex${idx}_label`) : example.label}`}
                         fill
                         className="object-cover"
                         sizes="(max-width: 640px) 100vw, 50vw"
@@ -118,7 +121,7 @@ function TransformationTypeContent({ slug }: { slug: string }) {
                     <div className="relative aspect-[3/4]">
                       <Image
                         src={example.after}
-                        alt={`${data.name} · ${t("after")} — ${example.label}`}
+                        alt={`${t(`type_${data.slug}_name`)} · ${t("after")} — ${t.has(`type_${data.slug}_ex${idx}_label`) ? t(`type_${data.slug}_ex${idx}_label`) : example.label}`}
                         fill
                         className="object-cover"
                         sizes="(max-width: 640px) 100vw, 50vw"

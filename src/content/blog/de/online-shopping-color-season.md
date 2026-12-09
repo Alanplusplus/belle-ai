@@ -160,7 +160,7 @@ Einige Marken stellen Farben online durchgängig genauer dar. Folgendes machen s
 **Rote Flaggen für ungenaue Farben:**
 - Schwere Instagram-Filter auf Produktfotos
 - Nur ein Produktbild pro Farbe
-- Vage oder rein aspirational benannte Farben („Midnight Dream", „Autumn Whisper")
+- Vage oder rein poetisch benannte Farben („Midnight Dream", „Autumn Whisper")
 - Keine Kundenfotos oder Bewertungen
 - Extrem helle oder übersättigte Produktfotografie
 

@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Image from "@/components/SiteImage";
 import { PageHero } from "@/components/PageHero";
 import { SectionNav } from "@/components/SectionNav";
@@ -34,8 +34,11 @@ export async function generateMetadata({
   const messages = (await import(`@/messages/${locale}.json`)).default;
   const alternates = buildAlternates(locale, `/guides/${topic}`);
 
-  const title = messages.meta.guideTopicTitle.replace(/\{topic\}/g, data.name);
-  const description = messages.meta.guideTopicDescription.replace(/\{description\}/g, data.description);
+  // 名称和简介取各语种的译文（data.* 是英文，直接代入会得到「12-Season Color Cheat Sheet——视觉风格指南」这种中英混排）
+  const topicName: string = messages.guides?.[`guide_${data.i18nKey}_name`] ?? data.name;
+  const topicDesc: string = messages.guides?.[`guide_${data.i18nKey}_desc`] ?? data.description;
+  const title = messages.meta.guideTopicTitle.replace(/\{topic\}/g, topicName);
+  const description = messages.meta.guideTopicDescription.replace(/\{description\}/g, topicDesc);
 
   return {
     title,
@@ -57,9 +60,10 @@ export default async function GuideTopicPage({
   const data = GUIDE_TOPICS.find((g) => g.slug === topic);
   if (!data) notFound();
 
+  const tName = await getTranslations({ locale, namespace: "guides" });
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(locale, [
     { name: "Visual Style Guides", path: "/guides" },
-    { name: data.name, path: `/guides/${topic}` },
+    { name: tName.has(`guide_${data.i18nKey}_name`) ? tName(`guide_${data.i18nKey}_name`) : data.name, path: `/guides/${topic}` },
   ]);
 
   return (
@@ -123,7 +127,7 @@ function GuideTopicContent({ slug }: { slug: string }) {
                 <div className={`relative bg-muted ${guideImageAspect(section.image)}`}>
                   <Image
                     src={section.image}
-                    alt={`${data.name} — ${section.title}`}
+                    alt={`${t.has(`guide_${data.i18nKey}_name`) ? t(`guide_${data.i18nKey}_name`) : data.name} — ${t.has(`guide_${data.i18nKey}_s${idx}_title`) ? t(`guide_${data.i18nKey}_s${idx}_title`) : section.title}`}
                     fill
                     className="object-cover"
                     sizes="(max-width: 768px) 100vw, 768px"

@@ -323,7 +323,7 @@ Comprendre votre sous-saison affine votre palette de « généralement chaud » 
 
 **Étape 3 :** Garder hauts, écharpes et tout ce qui est près du visage dans vos meilleures couleurs. Le bas peut être plus flexible.
 
-**Étape 4 :** En cas de doute, drapez la couleur près de votre visage à la lumière naturelle. Si votre peau paraît plus chaude et plus uniforme, c'est un keeper.
+**Étape 4 :** En cas de doute, drapez la couleur près de votre visage à la lumière naturelle. Si votre peau paraît plus chaude et plus uniforme, c'est une valeur sûre.
 
 **Démarrage garde-robe capsule pour peau chaude :**
 - Crème + camel + chocolat est un trio neutre infaillible

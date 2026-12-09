@@ -12,7 +12,7 @@ faq:
   - q: "¿El subtono oliva es cálido o frío?"
     a: "El oliva no es cálido ni frío: es un modificador que se superpone a tu subtono base. Puedes ser oliva-cálido (matiz verde-dorado) u oliva-frío (matiz verde-grisáceo). Por eso los tests estándar de cálido/frío dan resultados confusos."
   - q: "¿Qué colores favorecen más a la piel oliva?"
-    a: "La piel oliva luce mejor con tonos terrosos y apagados como verde oliva, terracota, rosa empolvado, taupes cálidos y azul petróleo profundo. Evita los neones y los pasteles muy claros, que pueden dar un aspecto apagado."
+    a: "La piel oliva luce mejor con tonos terrosos y apagados como verde oliva, terracota, rosa empolvado, tonos topo cálidos y azul petróleo profundo. Evita los neones y los pasteles muy claros, que pueden dar un aspecto apagado."
 ---
 
 ## Por qué nadie habla de los subtonos oliva

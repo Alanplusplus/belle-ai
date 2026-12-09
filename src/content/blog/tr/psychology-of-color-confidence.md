@@ -182,6 +182,6 @@ Ayna eleştirmen yerine müttefik olur. Ve bu kayma gardıroptan fazlasını de�
 ## İlgili Makaleler
 
 - [Kişisel Renk Analizi Rehberi: 12 Mevsimsel Tip Açıklanıyor (Ücretsiz Test Dahil)](/blog/personal-color-analysis-guide) – 12 mevsimden hangisinin doğal renklendirmenize uyduğunu keşfedin
-- [30 günlük mevsim rengi challenge: Uygulanabilir bir plan](/blog/wearing-season-colors-30-days) – 30 gün boyunca yalnızca mevsim renklerinizi giymek için haftalık plan
+- [30 günlük mevsim rengi denemesi: Uygulanabilir bir plan](/blog/wearing-season-colors-30-days) – 30 gün boyunca yalnızca mevsim renklerinizi giymek için haftalık plan
 - [Renk Mevsimize Göre Kapsül Gardırop Nasıl Oluşturulur (Adım Adım Rehber)](/blog/capsule-wardrobe-color-season) – Renk bilginizi pratik, sade bir gardıroba dönüştürün
 - [Kişisel Renk Analizinin Arkasındaki Bilim: Gerçekte Nasıl Çalışır](/blog/science-behind-personal-color-analysis) – Belirli renklerin neden size yakıştığını açıklayan optik bilim

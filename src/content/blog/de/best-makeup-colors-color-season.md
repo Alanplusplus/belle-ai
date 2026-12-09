@@ -256,7 +256,7 @@ Für den Hautunterton können KI-gestützte Farbanalyse-Tools eine hilfreiche Zw
 ## Verwandte Artikel
 
 - [Farbanalyse: Der vollständige Leitfaden](/color-analysis) – Alles, was du wissen musst, um deine besten Farben zu finden
-- [Tiefer Winter Farbpalette: Ihr kompletter Styling-Ratgeber für 2026](/blog/deep-winter-color-palette-guide) – Alles, was Tiefe Wintertypen über ihre Signaturfarben wissen müssen
-- [So finden Sie den perfekten roten Lippenstift für Ihren Hautton](/blog/perfect-red-lipstick-skin-tone) – Ein tiefer Einblick in die Abstimmung roter Lippenstifte auf warme, kühle und neutrale Untertöne
+- [Tiefer Winter Farbpalette: dein kompletter Styling-Ratgeber für 2026](/blog/deep-winter-color-palette-guide) – Alles, was du als Tiefer Winter-Typ über deine Signaturfarben wissen musst
+- [So findest du den perfekten roten Lippenstift für deinen Hautton](/blog/perfect-red-lipstick-skin-tone) – Ein tiefer Einblick in die Abstimmung roter Lippenstifte auf warme, kühle und neutrale Untertöne
 - [Die Wissenschaft hinter der Farbanalyse: Wie sie wirklich funktioniert](/blog/science-behind-personal-color-analysis) – Die Farbwissenschaft verstehen, die saisonale Typisierung möglich macht
 - [Anlass-Make-up-Guide: Der richtige Look für jedes Event](/blog/occasion-makeup-guide-by-event) – Wie du deine Make-up-Intensität an verschiedene Anlässe anpasst

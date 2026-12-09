@@ -24,7 +24,7 @@ Antes de arreglar el problema, conviene entender *por qué* los colores online f
 
 **1. Iluminación del producto**
 
-La mayoría de estudios de e-commerce usan una mezcla de luces de estudio y softboxes. La temperatura de color varía de un estudio a otro e incluso de una toma a otra. Una prenda fotografiada con luz equilibrada a tungsteno de 4000K se verá más cálida que el mismo artículo con strobes equilibrados a luz diurna de 6500K.
+La mayoría de estudios de e-commerce usan una mezcla de luces de estudio y cajas de luz suave. La temperatura de color varía de un estudio a otro e incluso de una toma a otra. Una prenda fotografiada con luz equilibrada a tungsteno de 4000K se verá más cálida que el mismo artículo con flashes equilibrados a luz diurna de 6500K.
 
 Las marcas de fast fashion son las peores. Fotografían cientos de prendas al día con una corrección de color mínima, así que el mismo «marino» puede parecer azul rey en un anuncio y casi negro en otro.
 
@@ -83,7 +83,7 @@ Si eres estación fría (Verano o Invierno), ten cuidado con seda y lino: calien
 
 ### Paso 4: Usa el filtro de reseñas por talla/color
 
-La mayoría de grandes retailers permiten filtrar reseñas por color comprado. Es muy valioso:
+La mayoría de grandes tiendas en línea permiten filtrar reseñas por color comprado. Es muy valioso:
 
 - Busca reseñas que mencionen «color» o «tono»: los compradores suelen comentar la fidelidad del color
 - Fíjate en frases como «más morado en persona» o «más cálido que en la foto»: es corrección de color colaborativa y gratis
@@ -91,7 +91,7 @@ La mayoría de grandes retailers permiten filtrar reseñas por color comprado. E
 
 ### Paso 5: Compara entre tiendas
 
-Muchas marcas venden en varios canales y cada uno fotografía por su cuenta. Busca el mismo artículo en la web de la marca, unos grandes almacenes y un marketplace. Si el color se ve coherente en los tres, puedes confiar más. Si varía mucho, el color real probablemente está en un punto intermedio.
+Muchas marcas venden en varios canales y cada uno fotografía por su cuenta. Busca el mismo artículo en la web de la marca, unos grandes almacenes y un mercado en línea. Si el color se ve coherente en los tres, puedes confiar más. Si varía mucho, el color real probablemente está en un punto intermedio.
 
 ### Paso 6: Aplica la prueba del «peor caso»
 
@@ -136,7 +136,7 @@ Tabla rápida de nombres de color habituales online y lo que *suelen* significar
 
 ## Cuándo la tecnología sí ayuda de verdad
 
-Aquí es donde se pone interesante. El matching tradicional exigía convertirte en un colorímetro humano: entrenar el ojo para detectar subtonos a través de pantallas, telas y distorsiones de luz. Es una habilidad real, pero lleva tiempo.
+Aquí es donde se pone interesante. La combinación tradicional exigía convertirte en un colorímetro humano: entrenar el ojo para detectar subtonos a través de pantallas, telas y distorsiones de luz. Es una habilidad real, pero lleva tiempo.
 
 Las herramientas modernas de colorimetría con IA pueden acortar ese proceso. En lugar de adivinar si un «malva empolvado» encaja con tu paleta de Verano suave, puedes usar herramientas que miran tu foto y valoran cómo se sitúa el color frente a las características de tu estación. Es un juicio visual, no una medición, así que conviene tratarlo como una comprobación rápida en lugar de un veredicto.
 

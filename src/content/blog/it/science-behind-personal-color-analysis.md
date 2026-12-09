@@ -123,7 +123,7 @@ Qui possono aiutare approcci computazionali. Un sensore fotografico, a differenz
 
 Non è che la tecnologia sia perfetta. Qualità della foto, luce nel selfie e bilanciamento del bianco introduscono variabili, e il risultato è un giudizio visivo, non una misura da laboratorio. Ma il vantaggio centrale — **un secondo parere ripetibile che puoi rilanciare su una foto nuova** — aiuta con il punto debole più grande del draping tradizionale: quanto il risultato dipenda da un momento, una stanza e una coppia di occhi.
 
-## Il takeaway pratico: perché questa scienza conta per il guardaroba
+## In sintesi: perché questa scienza conta per il guardaroba
 
 Capire la scienza non è solo curiosità intellettuale — ti dà strumenti pratici:
 

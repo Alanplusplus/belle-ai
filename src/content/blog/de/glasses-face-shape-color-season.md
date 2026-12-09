@@ -76,7 +76,7 @@ Jetzt kommt der Teil, der wirklich den Unterschied macht. Deine Rahmenfarbe sitz
 
 ### Warum die Rahmenfarbe so wichtig ist
 
-Denk mal nach: Du investierst wahrscheinlich Zeit in Make-up, das zu deinem Unterton passt. Du achtest darauf, welche Kleidungsfarben nahe am Gesicht liegen. Aber Brillen? Die meisten wählen «Schwarz» oder «was gerade trendy ist», fertig.
+Denk mal nach: Du investierst wahrscheinlich Zeit in Make-up, das zu deinem Unterton passt. Du achtest darauf, welche Kleidungsfarben nahe am Gesicht liegen. Aber Brillen? Die meisten wählen «Schwarz» oder «was gerade angesagt ist», fertig.
 
 Deine Brillenfassung ist das **dauerhafteste Accessoire in deinem Gesicht**. Du trägst sie öfter als jedes Schmuckstück, öfter als jeden Schal, öfter als jedes Haar-Accessoire. Wenn irgendein Accessoire Farbabstimmung mit der Haut verdient, dann deine Brille.
 

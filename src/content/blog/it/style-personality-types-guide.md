@@ -25,7 +25,7 @@ Pensa a due persone nella stessa stagione cromatica (per esempio Estate morbida)
 ### 2. Drammatica
 **Essenza:** Audace, incisiva, angolare, potente
 **Lineamenti:** Struttura ossea marcata, mascella prominente, tratti angolari, sopracciglia forti, presenza alta o dominante
-**Sta bene in:** Silhouette strutturate, pattern audaci, look monocromatici, spalle marcate, capelli sleek, accessori statement
+**Sta bene in:** Silhouette strutturate, pattern audaci, look monocromatici, spalle marcate, capelli lisci e puliti, accessori statement
 **Da evitare:** Dettagli troppo fronzoli, gioielli minuti, pastelli morbidi (salvo in combinazioni decise), floreali troppo pieni
 
 ### 3. Classica
@@ -43,14 +43,14 @@ Pensa a due persone nella stessa stagione cromatica (per esempio Estate morbida)
 ### 5. Gamine
 **Essenza:** Giocosa, giovane, minuta, energetica
 **Lineamenti:** Proporzioni piccole o minute, tratti misti (es. occhi grandi su viso piccolo), qualità giovanile indipendentemente dall'età
-**Sta bene in:** Lunghezze crop, pezzi aderenti, color blocking, pattern giocosi, capelli corti o pixie, accessori bold in scala piccola
+**Sta bene in:** Lunghezze crop, pezzi aderenti, color blocking, pattern giocosi, capelli corti o pixie, accessori audaci in scala piccola
 **Da evitare:** Abiti lunghi e fluidi, oversize ovunque, tessuti pesanti, abiti da sera ultra formali
 
 ### 6. Eterea
 **Essenza:** Delicata, luminosa, «altrove», aerea
 **Lineamenti:** Tratti allungati, colorazione chiara, struttura ossea fine, qualità «fatata», occhi grandi e chiari
 **Sta bene in:** Tessuti leggeri (chiffon, organza, tulle), lavanda/ghiaccio/perla, gioielli delicati, silhouette fluide, onde morbide, trucco minimale
-**Da evitare:** Colori scuri pesanti, accessori chunky, pezzi rigidi strutturati, look troppo sportivi
+**Da evitare:** Colori scuri pesanti, accessori voluminosi, pezzi rigidi strutturati, look troppo sportivi
 
 ### 7. Creativa
 **Essenza:** Eclettica, artistica, anticonformista, sperimentale
@@ -61,7 +61,7 @@ Pensa a due persone nella stessa stagione cromatica (per esempio Estate morbida)
 ### 8. Sensuale
 **Essenza:** Sicura, magnetica, sofisticata, curata
 **Lineamenti:** Struttura ossea forte con curve femminili, tratti definiti, colorazione ad alto contrasto, presenza magnetica
-**Sta bene in:** Tagli body-conscious, tessuti luxe, colori profondi, pezzi statement, capelli sleek, rossetto deciso
+**Sta bene in:** Tagli aderenti, tessuti di lusso, colori profondi, pezzi statement, capelli lisci e puliti, rossetto deciso
 **Da evitare:** Look troppo casual o disordinati, troppi elementi in competizione, pattern giovanili
 
 ---

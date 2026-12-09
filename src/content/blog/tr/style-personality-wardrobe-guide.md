@@ -30,13 +30,13 @@ Style Personality'nizi henüz belirlemediyseniz [8 Style Personality tipi](/styl
 
 ## Gardırop Çerçevesi: Her Style Personality Ne İhtiyaç Duyar?
 
-Bir parça daha almadan önce bir çerçeveye ihtiyacınız var. Her Style Personality'nin bir «sweet spot»'u vardır: zahmetsizce kendiniz gibi göründüğünüz siluet, doku ve styling detayları aralığı. Çok uzaklaşırsanız pahalı kıyafetler bile uyumsuz görünür.
+Bir parça daha almadan önce bir çerçeveye ihtiyacınız var. Her Style Personality'nin bir «ideal nokta»sı vardır: zahmetsizce kendiniz gibi göründüğünüz siluet, doku ve styling detayları aralığı. Çok uzaklaşırsanız pahalı kıyafetler bile uyumsuz görünür.
 
 Sekiz arketip için hızlı referans:
 
 | Style Personality | Gardırop Özü | Temel Siluetler | Ana Kumaşlar | İmza Detaylar |
 |---|---|---|---|---|
-| **Romantic** | Yumuşak, feminen, duyusal | Dökümlü, vücuda oturan, yuvarlak yakalar | İpek, kaşmir, dantel, jersey | Çiçek desenleri, fırfır, narin takılar |
+| **Romantic** | Yumuşak, feminen, duyusal | Dökümlü, vücuda oturan, yuvarlak yakalar | İpek, kaşmir, dantel, örme kumaş | Çiçek desenleri, fırfır, narin takılar |
 | **Dramatic** | Cesur, çarpıcı, güçlü | Yapılı, köşeli, uzun çizgiler | Deri, yün, sert pamuk | Keskin omuzlar, monokrom, dikkat çekici aksesuarlar |
 | **Classic** | Zamansız, rafine, dengeli | Terzi işi, orta oranlar | Kaliteli yün, pamuk, keten | İnci, yapılı çantalar, temiz çizgiler |
 | **Natural** | Rahat, toprak tonlu, zahmetsiz | Bol, yapısız, rahat kesimler | Keten, pamuk, süet, denim | Toprak tonları, minimal takı, dokulu parçalar |
@@ -73,12 +73,12 @@ Her style personality zahmetsizce karıştır-uyumla 15-20 temel parçaya ihtiya
 
 ### Romantic temel gardırop
 - 2-3 dökümlü bluz (yumuşak yakalar, akan kollar)
-- 1-2 wrap veya A-line etek
+- 1-2 kruvaze veya A kesim etek
 - 1 yumuşak hırka veya kaşmir kazak
-- 1 iyi oturan jean çifti (sert veya aşırı distressed değil)
+- 1 iyi oturan jean çifti (sert veya aşırı yıpratılmış değil)
 - Feminen detaylı 1 midi elbise
 - Narin altın veya gül altını takılar
-- Yumuşak deri flat veya alçak topuklular
+- Yumuşak deri düz tabanlı veya alçak topuklular
 
 ### Dramatic temel gardırop
 - Güçlü omuzlu 1 yapılı blazer
@@ -91,12 +91,12 @@ Her style personality zahmetsizce karıştır-uyumla 15-20 temel parçaya ihtiya
 
 ### Classic temel gardırop
 - 2 terzi işi blazer (lacivert ve nötr)
-- 3-4 kaliteli basic (beyaz gömlek, kaşmir bisiklet yaka, iyi oturan tişört)
+- 3-4 kaliteli temel parça (beyaz gömlek, kaşmir bisiklet yaka, iyi oturan tişört)
 - 1 kalem etek ve 1 terzi pantolon
 - 1 trench coat
 - Yapılı deri el çantası
 - İnci veya sade altın takılar
-- Loafer ve klasik pump
+- Loafer ve klasik topuklu
 
 ### Natural temel gardırop
 - 2-3 rahat keten veya pamuk gömlek

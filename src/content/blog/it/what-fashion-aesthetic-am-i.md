@@ -143,4 +143,4 @@ Sì. Belle AI analizza un tuo selfie, sceglie le 4 estetiche che ti valorizzano 
 - [Qual è la mia stagione armocromatica?](/blog/what-color-season-am-i) — Scopri prima di tutto i tuoi colori naturali
 - [Guida alle personalità di stile](/blog/style-personality-types-guide) — L'altra metà del tuo stile personale
 - [Idee di outfit stagionali per la tua stagione armocromatica](/blog/seasonal-outfit-ideas-color-season) — Trasforma la tua palette in outfit per ogni stagione
-- [Come creare un capsule wardrobe per la tua stagione armocromatica](/blog/capsule-wardrobe-color-season) — Costruisci il guardaroba intorno alla tua estetica
+- [Come creare un guardaroba capsula per la tua stagione armocromatica](/blog/capsule-wardrobe-color-season) — Costruisci il guardaroba intorno alla tua estetica

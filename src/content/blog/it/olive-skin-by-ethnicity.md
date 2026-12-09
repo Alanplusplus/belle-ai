@@ -115,7 +115,7 @@ L'oliva dell'Asia meridionale viene spesso tipizzata come:
 - **«Autunno profondo o Inverno profondo»** — famiglia stagionale corretta, ma senza la sfumatura oliva
 - **«Neutra»** — quando né prodotti caldi né freddi funzionano bene
 
-La scelta del fondotinta è una sfida importante. Molti incarnati dell'Asia meridionale cadono tra range pensati per «medio caldo» o «profondo caldo» senza opzione oliva.
+La scelta del fondotinta è una sfida importante. Molti incarnati dell'Asia meridionale cadono tra gamme pensate per «medio caldo» o «profondo caldo» senza opzione oliva.
 
 ### Stagioni cromatiche tipiche
 
@@ -131,7 +131,7 @@ La moda dell'Asia meridionale include molti colori amici dell'oliva — gioielli
 
 ### Come si presenta
 
-L'oliva medio-orientale copre un ampio range di profondità e sottotoni di base:
+L'oliva medio-orientale copre un'ampia gamma di profondità e sottotoni di base:
 
 - Profondità da chiara a profonda (Fitzpatrick III–V)
 - Spesso base oliva calda con dominante dorato-verde visibile
@@ -192,10 +192,10 @@ Lo stesso modificatore oliva si comporta diversamente a profondità diverse:
 
 - Velo verde **meno visibile** ma influenza comunque l'abbinamento dei colori
 - Superficie calda/dorata; l'oliva è la diagnosi più spesso mancata
-- I range fondotinta spesso saltano l'oliva in profondità
+- Le gamme di fondotinta spesso saltano l'oliva in profondità
 - Stagioni comuni: Autunno profondo, Inverno profondo
 
-**L'insight chiave:** non vedere il velo verde non significa che non ci sia. Se i prodotti caldi diventano arancio e quelli freddi ti danno un aspetto grigio, il sottotono oliva può essere la spiegazione — a qualsiasi profondità.
+**Intuizione chiave:** non vedere il velo verde non significa che non ci sia. Se i prodotti caldi diventano arancio e quelli freddi ti danno un aspetto grigio, il sottotono oliva può essere la spiegazione — a qualsiasi profondità.
 
 ---
 

@@ -93,7 +93,7 @@ Ein Schal ist im Grunde ein Farbfeld, das du direkt neben dein Gesicht legst. Da
 - Echter Winter: Reinweiß, Eisblau, Magenta, leuchtendes Navy
 - Leuchtender Winter: Hot Pink, elektrisches Lila, Kobaltblau, echtes Rot
 
-### Tipps zu Schalmaterial & -finish
+### Tipps zu Schalmaterial und Oberfläche
 
 Das Energieniveau deines Typs bestimmt auch die Stoffwahl:
 
@@ -123,11 +123,11 @@ Taschen sind eine Investition, die richtige Farbe zählt also auch finanziell. S
 | Herbst | Schokolade, Cognac, Olive, Sattelbraun |
 | Winter | Schwarz, knallweiß, Navy, Oxblood |
 
-### Leder-Finish zählt
+### Leder-Oberfläche zählt
 
 - **Warme Typen:** Taschen mit Wärme (Tan, Sattelleder, patiniertes Leder)
 - **Kühle Typen:** Kühltoniges Leder (Grau, Schwarz, Taupe ohne gelben Unterton)
-- **Gedämpfte Typen:** Mattes oder sanft strukturiertes Finish (Wildleder, Nubuk)
+- **Gedämpfte Typen:** Mattes oder sanft strukturiertes Material (Wildleder, Nubuk)
 - **Klare/helle Typen:** Poliertes, glattes oder Lackleder
 
 ---
@@ -136,7 +136,7 @@ Taschen sind eine Investition, die richtige Farbe zählt also auch finanziell. S
 
 Die wirken unbedeutend, tragen aber zur Gesamt-Farbkohärenz bei:
 
-**Gürtelschnallen:** Sollten zu deinem Schmuckmetall passen. Goldene Schnalle mit goldenen Ohrringen schafft subtile Harmonie. Metalle hier zu mischen wirkt zufällig, nicht intentional.
+**Gürtelschnallen:** Sollten zu deinem Schmuckmetall passen. Goldene Schnalle mit goldenen Ohrringen schafft subtile Harmonie. Metalle hier zu mischen wirkt zufällig, nicht bewusst.
 
 **Uhrenarmbänder:** Leder folgt deinen Taschen-Neutralregeln. Metalluhren folgen deinen Schmuck-Metallregeln.
 

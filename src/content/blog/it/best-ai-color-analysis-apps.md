@@ -7,7 +7,7 @@ tags: ["app armocromia", "armocromia AI", "armocromia gratis", "confronto armocr
 image: "/images/blog/best-ai-color-analysis-apps.webp"
 faq:
   - q: "Qual è la migliore armocromia AI gratuita?"
-    a: "Dipende da cosa ti serve. Palette Hunt, Color-Analysis.app e lo strumento web gratis di MyColorAnalysis danno un risultato rapido senza costi. Belle AI offre 3 anteprime gratis con stagione e palette completa; Dressika ha un tier gratuito limitato. Per una prima risposta veloce basta uno strumento web gratis; per trucco, capelli e guardaroba oltre al colore, di solito serve almeno un report a pagamento."
+    a: "Dipende da cosa ti serve. Palette Hunt, Color-Analysis.app e lo strumento web gratis di MyColorAnalysis danno un risultato rapido senza costi. Belle AI offre 3 anteprime gratis con stagione e palette completa; Dressika ha un piano gratuito limitato. Per una prima risposta veloce basta uno strumento web gratis; per trucco, capelli e guardaroba oltre al colore, di solito serve almeno un report a pagamento."
   - q: "Le app armocromia AI sono accurate?"
     a: "Sono un buon punto di partenza, non un verdetto. Il risultato varia con luce, fotocamera e make-up, e nessun test indipendente ha misurato quanto spesso l’AI coincide con un draping professionale. Scatta due o tre foto, confronta due strumenti e conferma i casi limite con un draping semplice o un professionista."
   - q: "Serve caricare una foto per l’armocromia?"
@@ -40,11 +40,11 @@ Sviluppiamo Belle AI: valuta il nostro parere di conseguenza. Per restare equi, 
 
 ## Confronto affiancato
 
-| Strumento | Metodo | Sistema colore | Tier gratuito | Ideale per |
+| Strumento | Metodo | Sistema colore | Piano gratuito | Ideale per |
 |------|--------|--------------|-----------|----------|
 | **Belle AI** | AI da foto + quiz gratis | 12 stagioni | 3 anteprime gratis (stagione + palette completa) | Colore + report trucco e forma del viso |
-| Dressika | AI da foto o quiz manuale | 12 stagioni | Tier gratis limitato, trial premium | Pianificazione guardaroba su iOS e Android |
-| Colorwise | Draping virtuale «scegli i colori» | 4 stagioni | Tier gratis | Imparare le basi sul campo |
+| Dressika | AI da foto o quiz manuale | 12 stagioni | Piano gratuito limitato, trial premium | Pianificazione guardaroba su iOS e Android |
+| Colorwise | Draping virtuale «scegli i colori» | 4 stagioni | Piano gratuito | Imparare le basi sul campo |
 | MyColorAnalysis AI | AI da foto | 12 stagioni | Strumento web gratis, senza account | Punto di partenza gratis a 12 stagioni |
 | Palette Hunt | Check web rapido | Soprattutto 4 stagioni | Gratis | Prima risposta velocissima |
 | Color-Analysis.app | Quiz + foto opzionale | 12 stagioni | Gratis | Approccio gratis, quiz prima |
@@ -59,14 +59,14 @@ I dettagli competitor provengono dalle pagine pubbliche di ogni strumento e da r
 [Belle AI](/) legge il selfie e restituisce un risultato a 12 stagioni con report visivo: palette, colori da evitare, guida trucco e guardaroba. Lo stesso account copre anche forma del viso, colore capelli, occhiali e altri tipi di analisi.
 
 - **Punti di forza:** output a 12 stagioni, report salvabili e condivisibili, nessuna installazione (browser su telefono o desktop), quiz gratis se preferisci non caricare una foto.
-- **Meno forte:** il tier gratuito sono 3 anteprime con stagione e palette completa; capitoli trucco, capelli, styling e Lookbook richiedono acquisto una tantum (nessun abbonamento; vedi la [pagina prezzi](/pricing) per il prezzo attuale). Non c’è opzione revisione esperta.
+- **Meno forte:** il piano gratuito sono 3 anteprime con stagione e palette completa; capitoli trucco, capelli, styling e Lookbook richiedono acquisto una tantum (nessun abbonamento; vedi la [pagina prezzi](/pricing) per il prezzo attuale). Non c’è opzione revisione esperta.
 - **Privacy:** le foto servono solo per creare il report e restano nella cronologia privata, eliminabile su richiesta.
 
 Vedi i confronti diretti: [Belle AI vs Dressika](/vs/dressika), [vs Colorwise](/vs/colorwise), [vs MyColorAnalysis](/vs/mycoloranalysis), [vs Palette Hunt](/vs/palettehunt) e [vs Color-Analysis.app](/vs/color-analysis-app).
 
 ### Dressika
 
-App mobile (iOS e Android) incentrata sulla pianificazione del guardaroba. Puoi fare analisi automatica da foto o quiz manuale, poi usare la palette per outfit, tonalità di make-up e anteprima colore capelli. Sceglila se vuoi un’app per shopping e guardaroba capsula. Ha tier gratis limitato e piano premium opzionale: controlla i prezzi attuali nello store.
+App mobile (iOS e Android) incentrata sulla pianificazione del guardaroba. Puoi fare analisi automatica da foto o quiz manuale, poi usare la palette per outfit, tonalità di make-up e anteprima colore capelli. Sceglila se vuoi un’app per shopping e guardaroba capsula. Ha piano gratuito limitato e piano premium opzionale: controlla i prezzi attuali nello store.
 
 ### Colorwise
 
@@ -112,7 +112,7 @@ Nuovo sull’argomento? La nostra [guida completa all’armocromia](/color-analy
 
 ### Qual è la migliore armocromia AI gratuita?
 
-Dipende da cosa ti serve. Palette Hunt, Color-Analysis.app e lo strumento web gratis di MyColorAnalysis danno un risultato rapido senza costi. Belle AI offre 3 anteprime gratis con stagione e palette completa; Dressika ha un tier gratuito limitato. Per una prima risposta veloce basta uno strumento web gratis; per trucco, capelli e guardaroba oltre al colore, di solito serve almeno un report a pagamento.
+Dipende da cosa ti serve. Palette Hunt, Color-Analysis.app e lo strumento web gratis di MyColorAnalysis danno un risultato rapido senza costi. Belle AI offre 3 anteprime gratis con stagione e palette completa; Dressika ha un piano gratuito limitato. Per una prima risposta veloce basta uno strumento web gratis; per trucco, capelli e guardaroba oltre al colore, di solito serve almeno un report a pagamento.
 
 ### Le app armocromia AI sono accurate?
 

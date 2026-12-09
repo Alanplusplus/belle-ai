@@ -57,7 +57,7 @@ Cada paso permite más color, más brillo, más drama, pero siempre filtrado por
 ### Invitada de boda
 **Objetivo:** Elegante, fotogénica, de larga duración
 **Principios clave:** Te fotografiarán. El flash lava el color. El calor y el baile requieren resistencia.
-**Enfócate en:** Cobertura modulable, fijador, máscara waterproof, colores que se ven bien en fotos
+**Enfócate en:** Cobertura modulable, fijador, máscara resistente al agua, colores que se ven bien en fotos
 **Evita:** SPF (causa flashback), labiales que se transfieren, tendencias que envejecerán mal en fotos
 
 ### Gala nocturna / Etiqueta
@@ -68,9 +68,9 @@ Cada paso permite más color, más brillo, más drama, pero siempre filtrado por
 
 ### Festival / Fiesta
 **Objetivo:** Creativo, expresivo, divertido
-**Principios clave:** Las reglas no aplican. Glitter, color, delineador gráfico: es momento de jugar. Además: todo waterproof.
+**Principios clave:** Las reglas no aplican. Glitter, color, delineador gráfico: es momento de jugar. Además: todo resistente al agua.
 **Enfócate en:** Expresión creativa, color audaz, glitter/gemas, elementos gráficos
-**Evita:** Cualquier cosa aburrida (honestamente), productos no waterproof
+**Evita:** Cualquier cosa aburrida (honestamente), productos no resistentes al agua
 
 ---
 

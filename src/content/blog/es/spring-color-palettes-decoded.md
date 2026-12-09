@@ -152,7 +152,7 @@ Jennifer Aniston, Blake Lively y Gisele Bündchen encarnan la calidez dorada de 
 Esta paleta favorece colores **cálidos, claros y moderadamente nítidos**:
 
 - **Melocotón y coral suaves**: flor de melocotón, salmón claro, rubor cálido
-- **Amarillos cálidos claros**: botón de oro, oro pálido, limón chiffon
+- **Amarillos cálidos claros**: botón de oro, oro pálido, limón gasa
 - **Verdes claros**: pistacho, lima clara, menta cálida
 - **Azules cálidos**: aqua claro, azul cielo (cálido), pervinca
 - **Rosas cálidos suaves**: cuarzo rosa (con tendencia cálida), rosa melocotón, camafeo

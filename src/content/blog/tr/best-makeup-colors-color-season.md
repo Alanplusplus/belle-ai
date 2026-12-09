@@ -115,7 +115,7 @@ Gerçek Yaz, «soğuk soluk» sezonun özüdür. Makyaj paleti alacakaranlıkta 
 | Göz | Yumuşak antrasit, soluk erik, soğuk taupe, smoky mavi | Sıcak metalikler, canlı shimmer |
 | Bronzer | Soluk soğuk-kahve | Sıcak veya parıltılı bronzer |
 
-Yumuşak Yaz (Soft Summer), Yaz ile Sonbahar arasında oturur; en iyi tonları «tozlanmış» hissettirir, sanki bir filtre yoğunluğu yumuşatmış gibi. Mat ve satin bitişlerin gerçekten parladığı sezon budur.
+Yumuşak Yaz (Soft Summer), Yaz ile Sonbahar arasında oturur; en iyi tonları «tozlanmış» hissettirir, sanki bir filtre yoğunluğu yumuşatmış gibi. Mat ve saten bitişlerin gerçekten parladığı sezon budur.
 
 ---
 
@@ -222,7 +222,7 @@ Sezonunuzun en iyi makyaj renklerini bilmek, satın almalara ve rutinlere çevir
 **Eczane veya güzellik reyonunda:**
 - Sezonunuzun tablo satırının ekran görüntüsünü alın
 - Ürünleri doğal ışıkta yüzünüze tutun (mağaza aydınlatması yalan söyler)
-- Bilek içine, el sırtına değil swatch yapın; yüz alt tonunuza daha yakın
+- Bilek içine, el sırtına değil renk örneği uygulayın; yüz alt tonunuza daha yakın
 
 **Başlangıç seti oluştururken:**
 - Sezonunuzun kahraman tonunda bir "mükemmel" rujla başlayın

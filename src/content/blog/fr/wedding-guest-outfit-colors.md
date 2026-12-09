@@ -53,7 +53,7 @@ Vous ne savez pas laquelle vous êtes ? Une [analyse colorimétrique par IA](/) 
 
 **La force de votre palette :** des couleurs fraîches, chaudes et énergiques qui reflètent la lumière.
 
-**Printemps clair (Light Spring) :** Pensez aux pastels doux avec chaleur : pêche, corail clair, rose chaud, jaune beurre, aqua clair. Une robe chiffon rose poudré ou un wrap dress corail pâle, c'est votre zone de confort. Évitez tout ce qui est trop foncé ou trop saturé, car cela écrase votre coloration délicate.
+**Printemps clair (Light Spring) :** Pensez aux pastels doux avec chaleur : pêche, corail clair, rose chaud, jaune beurre, aqua clair. Une robe chiffon rose poudré ou une robe portefeuille corail pâle, c'est votre zone de confort. Évitez tout ce qui est trop foncé ou trop saturé, car cela écrase votre coloration délicate.
 
 **Printemps vrai :** Le type Printemps vrai (True Spring) mise sur des couleurs plus chaudes et légèrement plus affirmées : saumon, mandarine, jaune doré, turquoise chaude, vert printemps. Une robe midi corail vive ou une combinaison jaune ensoleillée vous donne un air éclatant. Vous pouvez supporter plus d'intensité que le Printemps clair.
 

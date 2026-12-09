@@ -53,7 +53,7 @@ Hangisi olduğunuzdan emin değil misiniz? Hızlı bir [yapay zeka renk analizi]
 
 **Palet gücünüz:** Işığı yansıtan taze, sıcak, enerjik renkler.
 
-**Açık İlkbahar (Light Spring)**: Sıcaklık taşıyan yumuşak pastel tonları düşünün: şeftali, açık mercan, sıcak pembe, tereyağı sarısı, açık aqua. Pudra pembesi şifon elbise veya soluk mercan wrap elbise tam yeriniz. Çok koyu veya aşırı doygun olanlardan kaçının; narin renklerinizi bastırır.
+**Açık İlkbahar (Light Spring)**: Sıcaklık taşıyan yumuşak pastel tonları düşünün: şeftali, açık mercan, sıcak pembe, tereyağı sarısı, açık aqua. Pudra pembesi şifon elbise veya soluk mercan kruvaze elbise tam yeriniz. Çok koyu veya aşırı doygun olanlardan kaçının; narin renklerinizi bastırır.
 
 **Gerçek İlkbahar (True Spring)**: Renkleriniz daha sıcak ve biraz daha cesur: somon, mandalina, altın sarısı, sıcak turkuaz, bahar yeşili. Canlı mercan midi elbise veya güneşli altın tulum sizi canlı gösterir. Açık İlkbahar'dan daha fazla renk yoğunluğu taşıyabilirsiniz.
 
@@ -67,7 +67,7 @@ Hangisi olduğunuzdan emin değil misiniz? Hızlı bir [yapay zeka renk analizi]
 
 **Açık Yaz (Light Summer)**: Soğuk alt tonlu yumuşak pastel tonlar: lavanta, pudra mavisi, yumuşak pembe, açık mor, buzlu nane. Lavanta midi elbise veya yumuşak mavi-gri ipek bluz ve pantolon mükemmeldir. Hafif donmuş gibi görünen renklerde en iyi durursunuz.
 
-**Gerçek Yaz (True Summer)**: Orta derinlikte soğuk renkler: ahududu, mavi tonlu pembe, periwinkle, yumuşak teal, toz gül. Ahududu tonlu wrap elbise veya soğuk toz gül elbise doğal ve sofistike durur. Orta aralıkta kalın; ne çok açık ne çok koyu.
+**Gerçek Yaz (True Summer)**: Orta derinlikte soğuk renkler: ahududu, mavi tonlu pembe, periwinkle, yumuşak teal, toz gül. Ahududu tonlu kruvaze elbise veya soğuk toz gül elbise doğal ve sofistike durur. Orta aralıkta kalın; ne çok açık ne çok koyu.
 
 **Yumuşak Yaz (Soft Summer)**: Sihriniz soluk, harmanlanmış tonlarda: adaçayı yeşili, toz mavisi, mor, kakao, yumuşak erik. Adaçayı yeşili midi elbise veya soluk toz mavisi tulum zahmetsizce şık görünür. Sert, parlak renkler en büyük düşmanınızdır, doğal olarak ince renklerinizle rekabet eder.
 
@@ -79,7 +79,7 @@ Hangisi olduğunuzdan emin değil misiniz? Hızlı bir [yapay zeka renk analizi]
 
 **Yumuşak Sonbahar (Soft Autumn)**: Soluk sıcaklık: sıcak taupe, adaçayı yeşili, toz şeftali, yumuşak terracotta, soluk zeytin. Sıcak taupe ipek elbise veya altın aksesuarlarla toz şeftali midi elbise çabalamadan muhteşem görünür. Renkleriniz "güneş yıkamalı" bir kaliteye sahip.
 
-**Gerçek Sonbahar**: Zengin, doygun toprak tonları: yanmış turuncu, zeytin, pas rengi, sıcak teal, hardal. Pas rengi wrap elbise veya bakır takılarla zengin zeytin midi elbise *şefin öpücüğü*. Pembeye göre turuncuda gerçekten daha iyi görünen nadir mevsimlerden birisiniz.
+**Gerçek Sonbahar**: Zengin, doygun toprak tonları: yanmış turuncu, zeytin, pas rengi, sıcak teal, hardal. Pas rengi kruvaze elbise veya bakır takılarla zengin zeytin midi elbise *şefin öpücüğü*. Pembeye göre turuncuda gerçekten daha iyi görünen nadir mevsimlerden birisiniz.
 
 **Derin Sonbahar (Deep Autumn)**: Güç renkleriniz koyu ve sıcak: çikolata kahvesi, koyu zeytin, sıcak alt tonlu bordo, koyu teal, tuğla kırmızısı. Koyu teal elbise veya sıcak bordo elbise size güçlü bir varlık kazandırır. Daha açık mevsimleri yutacak derinliği taşıyabilirsiniz.
 
@@ -89,7 +89,7 @@ Hangisi olduğunuzdan emin değil misiniz? Hızlı bir [yapay zeka renk analizi]
 
 **Palet gücünüz:** Yoğunlukla birlikte yüksek kontrastlı, net, soğuk tonlu renkler.
 
-**Derin Kış (Deep Winter)**: Renkleriniz koyu ve soğuk: lacivert, koyu erik, zümrüt, saf kırmızı, antrasit. Koyu erik column elbise veya zümrüt yeşili kokteyl elbisesi gösterişsiz ama çarpıcı. Diğer mevsimlerin yapamadığı şekilde koyu renkleri sahiplenirsiniz.
+**Derin Kış (Deep Winter)**: Renkleriniz koyu ve soğuk: lacivert, koyu erik, zümrüt, saf kırmızı, antrasit. Koyu erik düz kesim elbise veya zümrüt yeşili kokteyl elbisesi gösterişsiz ama çarpıcı. Diğer mevsimlerin yapamadığı şekilde koyu renkleri sahiplenirsiniz.
 
 **Gerçek Kış (True Winter)**: Saf, buzlu, orta-koyu tonlar: royal mavi, saf kırmızı, magenta, çam yeşili, buzlu pembe. Royal mavi midi elbise veya saf kırmızı sheath elbise nefes kesici. Renkleriniz «saf»: sıcaklık yok, toz yok, sadece net pigment.
 

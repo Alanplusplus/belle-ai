@@ -38,7 +38,7 @@ Zieh Kleidung heraus und sortiere in **in Palette** und **nicht in Palette**. Le
 
 Beim Sortieren fallen oft dieselben Kategorien auf (die genauen Teile hängen von deiner Saison ab):
 
-- **Warme Neutraltöne** (Kamel, Honig, warmes Beige) bei kühler, softer Palette
+- **Warme Neutraltöne** (Kamel, Honig, warmes Beige) bei kühler, weicher Palette
 - **Kräftige, gesättigte Farben**, die eine weiche oder kontrastarme Färbung überstrahlen
 - **Reines Schwarz**, wenn deine Saison in Anthrazit, weichem Navy oder kühlem Dunkelbraun besser wirkt
 

@@ -98,11 +98,11 @@ Fenty ha normalizzato sottotoni oltre caldo/freddo. In Pro Filt'r, la fascia **2
 
 ### NYX
 
-NYX è una delle poche linee drugstore che **nomina l'oliva** nelle descrizioni delle tonalità. Can't Stop Won't Stop e Bare With Me sono ingressi pratici se vuoi sperimentare senza prezzo luxury. Inizia con tonalità esplicitamente taggate oliva o neutro-oliva alla tua profondità, poi correggi con mixer se serve.
+NYX è una delle poche linee da farmacia che **nomina l'oliva** nelle descrizioni delle tonalità. Can't Stop Won't Stop e Bare With Me sono ingressi pratici se vuoi sperimentare senza prezzo luxury. Inizia con tonalità esplicitamente taggate oliva o neutro-oliva alla tua profondità, poi correggi con mixer se serve.
 
 ### Rare Beauty
 
-La fascia Liquid Touch di Rare Beauty nel range **230–370** include diversi neutri compatibili oliva. I sottotoni tendono **morbidi e attenuati** — buon fit se le tonalità calde brillanti tirano sempre arancione su di te.
+La fascia Liquid Touch di Rare Beauty nella gamma **230–370** include diversi neutri compatibili oliva. I sottotoni tendono **morbidi e attenuati** — buon fit se le tonalità calde brillanti tirano sempre arancione su di te.
 
 ### Estée Lauder Double Wear
 
@@ -126,7 +126,7 @@ Le regole del sottotono restano le stesse; **la profondità cambia la bottiglia*
 
 L'oliva chiara viene spesso letta come «neutro» o «freddo» perché il velo verde è sottile. Cerca tonalità **chiaro-medie** con base **grigio-verde o tortora** — non pesca, non rosa. Le mani si abbronzano diversamente dal viso; **abbina sempre mandibola e collo**, non il dorso della mano.
 
-Se la profondità è perfetta ma il sottotono è leggermente fuori, **una goccia di correttore verde per pump** può «olivizzare» una tonalità vicina senza cambiare tutta la base.
+Se la profondità è perfetta ma il sottotono è leggermente fuori, **una goccia di correttore verde per erogazione di fondotinta** può «olivizzare» una tonalità vicina senza cambiare tutta la base.
 
 ### Oliva media
 

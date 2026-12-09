@@ -60,7 +60,7 @@ Queste tre dimensioni formano le 12 stagioni cromatiche. Non serve memorizzarle 
 
 ## Le 4 famiglie tradotte in make-up
 
-Una cheat sheet per il giorno uno. Trova la famiglia più vicina a te e considera le tonalità sotto come lista «sì».
+Una scheda riassuntiva per il giorno uno. Trova la famiglia più vicina a te e considera le tonalità sotto come lista «sì».
 
 | Famiglia stagione | Sottotono | Blush | Labbra | Occhi |
 | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ Prima il sottotono, poi la profondità. Prova tre tonalità in striscia lungo la
 
 Se devi scegliere un solo prodotto che trasforma il viso, sia un blush della tua famiglia stagionale. Il blush dà vita al volto e fa sembrare voluta anche una base minimale. Le formule in crema sono le più facili: le tamponi con le dita e sfumi senza pennelli.
 
-### 3. Una labbra signature
+### 3. Un rossetto di punta
 
 Scegli una tonalità quotidiana dalla riga della tabella e usala finché non ti senti a tuo agio. Balsamo colorato o rossetto satin in stile «labbra migliori ma naturali» è l’opzione più sicura. Poi puoi osare.
 
@@ -117,7 +117,7 @@ Con i cinque prodotti, ecco un flusso semplice:
 2. **Blush (1 minuto):** Tampona il blush in crema sulle mele delle guance e sfuma verso le tempie.
 3. **Occhi (2 minuti):** Stendi il neutro sulla palpebra e, se vuoi, un po’ sulla rima inferiore.
 4. **Sopracciglia (2 minuti):** Riempi le zone rade con tratti corti tipo capello. Pettina per ammorbidire.
-5. **Labbra (1 minuto):** Applica la tonalità signature e tampona una volta.
+5. **Labbra (1 minuto):** Applica la tonalità di punta e tampona una volta.
 6. **Controllo (2 minuti):** Fai un passo indietro in luce naturale. Se qualcosa pesa, sfuma con un dito pulito.
 
 Non serve fare tutti i passi ogni giorno. Spesso blush, sopracciglia e labbra da soli cambiano molto rispetto al viso nudo.
@@ -151,7 +151,7 @@ Per un’introduzione più ampia e senza gergo, c’è una [guida armocromia per
 
 - **Lo stress viene da troppe scelte, non da poca abilità.** Un filtro sistema il problema.
 - **Prima il sottotono.** Allinea caldo, freddo o neutro prima della profondità.
-- **Parti da cinque prodotti:** skin tint, blush in crema, labbra signature, un ombretto, prodotto sopracciglia.
+- **Parti da cinque prodotti:** skin tint, blush in crema, rossetto di punta, un ombretto, prodotto sopracciglia.
 - **Usa la famiglia stagionale come lista «sì».** Compri meno e usi di più.
 - **Prova sul viso, in luce di giorno.** Mano e luci del negozio ingannano.
 
@@ -164,6 +164,6 @@ Il make-up dovrebbe essere divertimento, non un esame che puoi fallire. Quando l
 - [Armocromia trucco: i migliori colori make-up per ogni stagione](/blog/best-makeup-colors-color-season) — Tabella a 12 stagioni per fondotinta, labbra, occhi e blush
 - [Fondotinta e sottotono: perché la tua base non combacia mai](/blog/foundation-undertone-guide) — Correggere gli errori di base
 - [Come capire il sottotono della pelle](/blog/how-to-determine-skin-undertone) — Test semplici per caldo, freddo o neutro
-- [Rossetto rosso perfetto per il tono della pelle](/blog/perfect-red-lipstick-skin-tone) — Dal nude al rosso signature
+- [Rossetto rosso perfetto per il tono della pelle](/blog/perfect-red-lipstick-skin-tone) — Dal nude al rosso di punta
 - [Armocromia per principianti](/color-analysis-for/beginners) — Guida iniziale senza gergo
 - [Armocromia: guida completa](/color-analysis) — Tutto per trovare i tuoi colori migliori

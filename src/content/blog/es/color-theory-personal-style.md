@@ -78,7 +78,7 @@ Los colores análogos se sitúan uno al lado del otro en el círculo, normalment
 - Un vestido coral con accesorios melocotón y un labio rojo cálido
 - Un abrigo burdeos sobre un suéter ciruela con una bufanda malva
 
-**La regla:** Los outfits análogos se sienten armoniosos y sofisticados. Son la razón por la que el «tonal dressing» se ve tan elegantemente natural: tu ojo fluye suavemente entre los colores porque no hay saltos bruscos.
+**La regla:** Los outfits análogos se sienten armoniosos y sofisticados. Son la razón por la que el «vestir tonal» se ve tan elegantemente natural: tu ojo fluye suavemente entre los colores porque no hay saltos bruscos.
 
 **La trampa:** Sin suficiente variación de valor o saturación, los outfits análogos pueden verse planos. Asegúrate de que tus tres colores difieran en luminosidad o brillo, no solo en matiz. Un azul marino oscuro, un teal medio y un menta claro están todos en la familia azul-verde pero crean profundidad a través del contraste de valor.
 
@@ -112,7 +112,7 @@ En lugar del color exactamente opuesto, tomas los dos colores adyacentes al comp
 
 ### 5. Monocromático (un matiz, múltiples valores)
 
-Misma familia de color, distintos niveles de luminosidad y saturación. Es el «tonal dressing» llevado a su conclusión lógica.
+Misma familia de color, distintos niveles de luminosidad y saturación. Es el «vestir tonal» llevado a su conclusión lógica.
 
 **Cómo funciona en moda:**
 - Azul de pies a cabeza: abrigo azul marino, camisa azul medio, pantalones chambray claro

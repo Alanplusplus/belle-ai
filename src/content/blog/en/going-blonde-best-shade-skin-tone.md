@@ -117,11 +117,11 @@ Your color season — determined by the interplay of your undertone, value (ligh
 
 **True Autumn** — Rich, saturated warmth. Golden bronde, deep honey blonde, and warm caramel blonde complement your coloring. Avoid anything with an ash or violet base — it will look dull against your rich skin tones.
 
-**Dark Autumn** — Deep warmth with intensity. Dark caramel blonde, rich honey bronde, and warm toffee blonde maintain the depth your features need. Going too light or too cool makes Dark Autumns look washed out rather than luminous.
+**Deep Autumn** — Deep warmth with intensity. Dark caramel blonde, rich honey bronde, and warm toffee blonde maintain the depth your features need. Going too light or too cool makes Deep Autumns look washed out rather than luminous.
 
 ### Winter Seasons (Cool, Deep, Clear)
 
-**Dark Winter** — Deep, cool, and dramatic. Cool beige blonde, ash bronde, and dark ash blonde work when you want lightness without losing depth. Platinum can work on Dark Winters with high contrast, but it needs to stay icy — never warm.
+**Deep Winter** — Deep, cool, and dramatic. Cool beige blonde, ash bronde, and dark ash blonde work when you want lightness without losing depth. Platinum can work on Deep Winters with high contrast, but it needs to stay icy — never warm.
 
 **True Winter** — High contrast, icy and bold. Platinum blonde, ice blonde, and blue-toned ash blonde are your signature shades. Warm golds and honeys are the fastest route to a color correction appointment.
 
@@ -139,8 +139,8 @@ Your color season — determined by the interplay of your undertone, value (ligh
 | Soft Summer | Soft ash, dusty beige, cool wheat | Bright gold, strawberry |
 | Soft Autumn | Dark honey, caramel, bronde | Platinum, ice blonde |
 | True Autumn | Golden bronde, deep honey | Ash, violet-toned |
-| Dark Autumn | Dark caramel, toffee bronde | Light ash, platinum |
-| Dark Winter | Cool beige, ash bronde | Warm honey, gold |
+| Deep Autumn | Dark caramel, toffee bronde | Light ash, platinum |
+| Deep Winter | Cool beige, ash bronde | Warm honey, gold |
 | True Winter | Platinum, ice, blue-ash | Honey, golden, copper |
 | Bright Winter | Bright platinum, cool champagne | Muted warm, strawberry |
 

@@ -166,7 +166,7 @@ Gli strumenti beauty AI moderni spesso vanno oltre la sola tipizzazione stagiona
 | Abbinamento colori outfit | Colori abbigliamento ordinati per effetto sull'incarnato | Costruire il guardaroba |
 | Consiglio occhiali | Forme e stili di montature | Nuovi occhiali o da sole |
 | Gioielli e accessori | Metalli, pietre, stili orecchini | Liste regalo e shopping gioielli |
-| Personalità di stile | Archetipo e direzione look signature | Definire la tua estetica |
+| Personalità di stile | Archetipo e direzione look distintivo | Definire la tua estetica |
 
 Non serve fare tutto insieme. Parti dall'armocromia personale — è la base su cui si appoggia il resto. Poi approfondisci la categoria più rilevante per te ora.
 
