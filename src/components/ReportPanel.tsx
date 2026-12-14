@@ -277,6 +277,7 @@ export function ReportPanel({
             type="button"
             onClick={() => {
               trackEvent("kit_teaser_clicked");
+              trackEvent("report_unlock_clicked", { surface: "footer" });
               onUnlock();
             }}
             disabled={unlockBusy}

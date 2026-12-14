@@ -19,6 +19,8 @@ The principle is straightforward: **your frames should contrast with your face s
 
 ## The 6 Face Shapes and Their Best Frames
 
+Not sure which shape you have? Take the [free face shape quiz](/tools/face-shape-quiz) or see how [face shape analysis](/face-shape-analysis) works, then come back to the list below.
+
 ### Oval Face
 
 The oval face is the most versatile — balanced proportions with a slightly narrower forehead and jaw. Almost any frame style works, but some choices are still better than others.
@@ -104,7 +106,7 @@ The advantage? You can see yourself in frames you'd never pick up in a store. Ma
 
 ## Try AI Glasses Matching
 
-Want to see which frames suit your face without visiting 10 optical stores? Our AI glasses matching feature analyzes your face shape and shows you realistic previews — including frame color recommendations based on your skin tone.
+Want to see which frames suit your face without visiting 10 optical stores? Our [AI glasses matching](/glasses-analysis) feature analyzes your face shape and shows you realistic previews — including frame color recommendations based on your skin tone.
 
 Upload your photo and discover your perfect frames in seconds.
 

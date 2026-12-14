@@ -126,6 +126,8 @@ async function sendGaPurchase(
                 // 需要在 GA4 里把这两个参数注册为事件级自定义维度才能在报表里按它们拆分
                 referrer_host: metadata.referrer_host,
                 landing_page: metadata.landing,
+                // A/B 实验分组（`unlock_v2:t~blog_quiz:c`）：GA4 里按它拆分付费转化；同样要注册成事件级自定义维度
+                exp: metadata.exp,
                 ...(sessionId ? { session_id: sessionId, engagement_time_msec: 1 } : {}),
               },
             },

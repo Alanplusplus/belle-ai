@@ -5,26 +5,7 @@ import { useTranslations } from "next-intl";
 import { trackEvent } from "@/lib/analytics";
 import { ShareQuizResult } from "@/components/ShareQuizResult";
 import { QuizCta } from "@/components/QuizCta";
-import { UNDERTONE_SWATCHES as SWATCHES, type Undertone } from "@/lib/undertone-data";
-
-type Option = { key: string; score?: Undertone };
-type Question = { key: string; options: Option[] };
-
-// 题干与选项复用色彩测验（colorQuiz）里已有的 4 道底调相关题：手腕血管、首饰金属、白色 vs 米白、脸颊泛红
-const QUESTIONS: Question[] = [
-  { key: "q1", options: [{ key: "q1a", score: "cool" }, { key: "q1b", score: "warm" }, { key: "q1c", score: "neutral" }] },
-  { key: "q2", options: [{ key: "q2a", score: "cool" }, { key: "q2b", score: "warm" }, { key: "q2c", score: "neutral" }] },
-  { key: "q4", options: [{ key: "q4a", score: "cool" }, { key: "q4b", score: "warm" }, { key: "q4c", score: "neutral" }] },
-  { key: "q8", options: [{ key: "q8a", score: "cool" }, { key: "q8b", score: "warm" }, { key: "q8c" }] },
-];
-
-function pickResult(scores: Record<Undertone, number>): Undertone {
-  const { warm, cool, neutral } = scores;
-  if (neutral > warm && neutral > cool) return "neutral";
-  if (warm > cool) return "warm";
-  if (cool > warm) return "cool";
-  return "neutral";
-}
+import { UNDERTONE_QUESTIONS as QUESTIONS, UNDERTONE_SWATCHES as SWATCHES, undertoneFromPicks, type Undertone } from "@/lib/undertone-data";
 
 /** embedded：在别人网站的 iframe 里显示（/embed 路由）。去掉大留白和分享按钮，转化入口改为新标签页 */
 export function UndertoneTestClient({ embedded = false }: { embedded?: boolean }) {
@@ -45,9 +26,7 @@ export function UndertoneTestClient({ embedded = false }: { embedded?: boolean }
       setCurrent(current + 1);
       return;
     }
-    const scores: Record<Undertone, number> = { warm: 0, cool: 0, neutral: 0 };
-    for (const pick of next) if (pick) scores[pick] += 1;
-    const finalResult = pickResult(scores);
+    const finalResult = undertoneFromPicks(next);
     setResult(finalResult);
     trackEvent("undertone_test_completed", { result: finalResult });
   }

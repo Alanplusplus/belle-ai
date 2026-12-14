@@ -21,7 +21,7 @@ faq:
 
 Personal color analysis (also known as seasonal color analysis or color typing) is a method of determining which colors look most harmonious and flattering on you based on your natural coloring — your skin tone, undertone, hair color, and eye color.
 
-The concept was popularized in the 1980s by Carole Jackson's book *Color Me Beautiful*, which introduced the four-season system. Since then, it has evolved into more nuanced systems, with the 12-season model being the most widely used professional standard today.
+The concept was popularized in the 1980s by Carole Jackson's book *Color Me Beautiful*, which introduced the four-season system. Since then, it has evolved into more nuanced systems, with the [12-season color analysis](/color-analysis) model being the most widely used professional standard today.
 
 ## Why Does Color Analysis Matter?
 
@@ -117,11 +117,11 @@ AI-powered apps like Belle AI use an AI image model to judge your undertone, con
 - **Time:** 60 seconds
 - **Accuracy:** A good starting point (varies with lighting and photo quality)
 
-AI analysis has improved significantly and gives most people a useful starting point, making it the most accessible option.
+AI analysis has improved significantly and gives most people a useful starting point, making it the most accessible option. If you'd like a second opinion on your type, a [free AI color analysis](/) on one selfie takes about a minute, and our [personal color analysis](/personal-color-analysis) page shows what the report includes before you upload anything.
 
 ### Method 3: Self-Assessment Quiz
 
-Online quizzes ask you about your coloring characteristics (vein color, jewelry preference, etc.) to estimate your season.
+Online quizzes ask you about your coloring characteristics (vein color, jewelry preference, etc.) to estimate your season. Our [free color analysis quiz](/tools/color-quiz) takes about two minutes and needs no photo.
 
 - **Cost:** Free
 - **Time:** 5 minutes

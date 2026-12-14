@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { trackEvent } from "@/lib/analytics";
 import { startCheckout } from "@/lib/checkout";
+import { markExposed, useExperiment } from "@/lib/experiments";
 import {
   ADDON_CREDITS,
   SINGLE_BONUS_CREDITS,
@@ -128,6 +129,9 @@ export function PricingModal({
   const reportLang = locale === "zh" ? "zh-Hans" : locale;
   const reportMessages = useReportMessages(reportLang);
   const { money } = usePrices();
+  // 实验 unlock_v2（和锁定报告的改版是同一个实验）：实验组里，单份和套装同屏时单份是主选项（边框 / 徽标 / 实心按钮），
+  // 套装退成次选项。之前页面上的按钮写的是单份价（$2.99），弹窗里却是套装（$19.99）被重点推，前后不一致
+  const unlockV2 = useExperiment("unlock_v2") === "test";
   const [loading, setLoading] = useState<ProductKey | null>(null);
   const [error, setError] = useState(false);
   // 在 App 内置浏览器里点付费：先出「保存购买」步骤（填邮箱，可跳过），用户继续后才真正发起结算
@@ -187,7 +191,10 @@ export function PricingModal({
   // 付费漏斗第一步：每次打开付费弹层记一次 view_pricing（/pricing 页在页面里单独记）
   useEffect(() => {
     if (!open) return;
-    trackEvent("view_pricing", { source, surface: "modal", offer: offerLabelFor(source, intent, hasPurchased, upgradeTopup) });
+    const offer = offerLabelFor(source, intent, hasPurchased, upgradeTopup);
+    // 只有单份和套装同屏的弹窗带实验改动：这时才算曝光，先记曝光再发事件，view_pricing 就带着实验分组
+    if (offer === "single+kit") markExposed("unlock_v2");
+    trackEvent("view_pricing", { source, surface: "modal", offer });
     // 退出调查条还挂在屏幕上时，弹窗又被打开：让它先收起
     window.dispatchEvent(new Event(PAYWALL_OPEN_EVENT));
   }, [open, source, intent, hasPurchased, upgradeTopup]);
@@ -222,6 +229,7 @@ export function PricingModal({
   // 低价单份只是「第一次付费」的入口：要买色彩报告、还没买过任何东西的人才看到；
   // 买过的人（单份 / 套装）再来买报告只卖套装——套装才有积分和完整 Lookbook，也避免套装买家再用 $2.99 反复换完整 Lookbook
   const singleOffer = SINGLE_UNLOCK_ENABLED && !upgradeScene && !buyerFirst && !hasPurchased;
+  const singlePrimary = singleOffer && unlockV2;
   // 要买色彩报告的人（不是买积分的老顾客，也不是升级）：把锁在后面的东西逐项说清楚，再放价格锚点
   const showInside = !buyerFirst && !upgradeScene;
   const insideKeys = ["inside1", "inside2", "inside3", singleOffer ? "insideLookSingle" : "insideLook", "inside5"] as const;
@@ -332,10 +340,19 @@ export function PricingModal({
   // 低价入口：只解锁这一份报告的文字内容和色彩试穿，完整 Lookbook 留给套装
   // 桌面上和套装卡左右并排（两张卡等高，按钮对齐在卡片底部）；手机上单份在上、套装在下
   const singleCard = (
-    <div className="flex h-full flex-col rounded-xl border border-primary/40 bg-card p-4 shadow-sm">
+    <div
+      className={`relative flex h-full flex-col rounded-xl bg-card ${
+        singlePrimary ? "border-2 border-primary p-5 shadow-md" : "border border-primary/40 p-4 shadow-sm"
+      }`}
+    >
+      {singlePrimary && (
+        <span className="absolute -top-3 left-5 whitespace-nowrap rounded-full bg-primary px-3 py-0.5 text-xs font-bold text-white">
+          {t("cardBadgeStart")}
+        </span>
+      )}
       <div className="flex items-baseline justify-between gap-3">
-        <h3 className="text-base font-bold">{t("singleName")}</h3>
-        <p className="text-2xl font-bold text-primary">{singlePrice}</p>
+        <h3 className={singlePrimary ? "text-lg font-bold" : "text-base font-bold"}>{t("singleName")}</h3>
+        <p className={singlePrimary ? "text-3xl font-bold text-primary" : "text-2xl font-bold text-primary"}>{singlePrice}</p>
       </div>
       <ul className="mt-2 space-y-1">
         {(["singleItem1", "singleItem2", "singleItem3", "singleItem4"] as const).map((key) => (
@@ -367,13 +384,22 @@ export function PricingModal({
   const modalPerks = KIT_PERKS_BY_PRIORITY.filter((key) => key !== "perk6").slice(0, 4);
 
   const kitCard = (
-    <div className="relative flex h-full flex-col rounded-xl border-2 border-primary bg-card p-5 shadow-md">
-      <span className="absolute -top-3 left-5 whitespace-nowrap rounded-full bg-primary px-3 py-0.5 text-xs font-bold text-white">
-        {singleOffer ? t("cardBadgeBest") : upgradeScene ? t("upgradeBadge") : t("cardBadge")}
+    <div
+      className={`relative flex h-full flex-col rounded-xl bg-card ${
+        singlePrimary ? "border border-primary/40 p-4 shadow-sm" : "border-2 border-primary p-5 shadow-md"
+      }`}
+    >
+      {/* 单份是主选项时，套装的徽标降成描边小标签（只讲「一次性付费」），不再和单份抢「最划算」 */}
+      <span
+        className={`absolute -top-3 left-5 whitespace-nowrap rounded-full px-3 py-0.5 text-xs font-bold ${
+          singlePrimary ? "border border-primary/40 bg-card text-primary" : "bg-primary text-white"
+        }`}
+      >
+        {singlePrimary ? t("cardBadge") : singleOffer ? t("cardBadgeBest") : upgradeScene ? t("upgradeBadge") : t("cardBadge")}
       </span>
       <div className="flex items-baseline justify-between gap-3">
-        <h3 className="text-lg font-bold">{t("cardName")}</h3>
-        <p className="text-3xl font-bold text-primary">{kitCardPrice}</p>
+        <h3 className={singlePrimary ? "text-base font-bold" : "text-lg font-bold"}>{t("cardName")}</h3>
+        <p className={singlePrimary ? "text-2xl font-bold text-primary" : "text-3xl font-bold text-primary"}>{kitCardPrice}</p>
       </div>
       {/* 价格锚点：线下一次专业色彩咨询的行情，让这个价格显得是「划算的那一档」；补差价时改成说清「已付的钱算进去了」 */}
       <div className="mt-1 flex flex-col gap-0.5 text-xs text-muted-foreground sm:flex-row sm:items-start sm:justify-between sm:gap-3">
@@ -394,7 +420,11 @@ export function PricingModal({
           data-buy-cta="kit"
           onClick={() => handleCheckout(kitProduct)}
           disabled={loading !== null}
-          className="min-h-12 w-full rounded-full bg-primary py-2.5 text-sm font-semibold text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark disabled:opacity-50"
+          className={`min-h-12 w-full rounded-full py-2.5 text-sm font-semibold transition disabled:opacity-50 ${
+            singlePrimary
+              ? "border border-primary bg-card text-primary hover:bg-primary/5"
+              : "bg-primary text-white shadow-md shadow-primary/25 hover:bg-primary-dark"
+          }`}
         >
           {loading === kitProduct ? <LoadingDots /> : kitCtaLabel}
         </button>
@@ -619,12 +649,13 @@ export function PricingModal({
         {/* 手机吸底的套装购买条：卡片里的按钮都滚出屏幕后才出现，随时能下单；只在卖套装的场景放，买积分的弹窗一屏就放得下 */}
         {!buyerFirst && ctaOutOfView && (
           <div className="shrink-0 border-t border-border bg-background/95 px-5 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 shadow-[0_-8px_24px_rgba(0,0,0,0.08)] backdrop-blur sm:hidden">
+            {/* 单份是主选项时，吸底条也买单份，和首屏的主按钮一致 */}
             <button
-              onClick={() => handleCheckout(kitProduct, false, undefined, "sticky")}
+              onClick={() => handleCheckout(singlePrimary ? "single" : kitProduct, false, undefined, "sticky")}
               disabled={loading !== null}
               className="min-h-12 w-full rounded-full bg-primary py-2.5 text-sm font-semibold text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark disabled:opacity-50"
             >
-              {loading === kitProduct ? <LoadingDots /> : kitCtaLabel}
+              {loading === (singlePrimary ? "single" : kitProduct) ? <LoadingDots /> : singlePrimary ? t("singleCta", { price: singlePrice }) : kitCtaLabel}
             </button>
           </div>
         )}

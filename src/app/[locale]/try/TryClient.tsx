@@ -36,6 +36,7 @@ import { SITE_URL, ADDON_CREDITS, SINGLE_UNLOCK_ENABLED, UPGRADE_TOPUP_ENABLED, 
 import { formatRetestDate, isCreditsOnlyType, isKitHeroType, remainingFor } from "@/lib/kit";
 import { usePrices } from "@/lib/usePrices";
 import { trackEvent, trackCheckoutEvent, trackFeedbackSubmitted, saveReportFeedback } from "@/lib/analytics";
+import { markExposed, useExperiment } from "@/lib/experiments";
 import { consumeCheckoutContext, startCheckout } from "@/lib/checkout";
 import { detectInAppBrowser } from "@/lib/inAppBrowser";
 import { prepareImageForUpload, snapshotFile, IMAGE_TOO_LARGE, IMAGE_UNREADABLE, IMAGE_UNSUPPORTED } from "@/lib/imageUpload";
@@ -844,17 +845,35 @@ export function TryClient({
    * 额度用完时自动弹付费窗口（用户点「开始分析」被挡下）：带冷却，刚弹过就只把页面上的额度卡片滚到视野里，
    * 不再每点一次弹一次——以前用户关掉窗口再点一下又弹出来，更像是被拦住而不是被邀请。用户自己点卡片上的按钮不受冷却限制。
    */
-  const openQuotaPricing = useCallback((source: string, intent?: "report" | "credits") => {
+  const pulseQuotaCard = useCallback(() => {
+    const card = noQuotaRef.current;
+    scrollToElement(card);
+    // 桌面端卡片就在按钮下面不用滚动：轻轻跳一下，告诉用户「点击有响应，入口在这里」
+    card?.animate?.([{ transform: "scale(1)" }, { transform: "scale(1.025)" }, { transform: "scale(1)" }], { duration: 450, easing: "ease-out" });
+  }, [scrollToElement]);
+
+  // 实验 quota_inline：没买过的人点「开始分析」被额度挡下时，实验组不再自动弹窗，只把页面上的额度卡片带到视野里
+  // （卡片里有价格和购买按钮，点了才开窗）；对照组保持自动弹窗。买过的人、从推荐分析等其它入口来的都不参与
+  const quotaInline = useExperiment("quota_inline") === "test";
+
+  const knownPurchased = userCredits?.hasPurchased ?? false;
+  const openQuotaPricing = useCallback((source: string, intent?: "report" | "credits", hasPurchased?: boolean) => {
+    // hasPurchased：调用方刚从服务端拿到的最新值（比组件状态更新得早）；没传就用页面上已知的
+    const nonBuyerWall = source === "no_quota_generate" && !(hasPurchased ?? knownPurchased);
+    if (nonBuyerWall) markExposed("quota_inline");
+    if (nonBuyerWall && quotaInline) {
+      trackEvent("quota_inline_shown", { source });
+      // 额度卡片是 setPhase("no_quota") 之后才渲染出来的，等一下再找它
+      window.setTimeout(pulseQuotaCard, 150);
+      return;
+    }
     if (!claimQuotaPopup()) {
       trackEvent("quota_popup_suppressed", { source });
-      const card = noQuotaRef.current;
-      scrollToElement(card);
-      // 桌面端卡片就在按钮下面不用滚动：轻轻跳一下，告诉用户「点击有响应，入口在这里」
-      card?.animate?.([{ transform: "scale(1)" }, { transform: "scale(1.025)" }, { transform: "scale(1)" }], { duration: 450, easing: "ease-out" });
+      pulseQuotaCard();
       return;
     }
     openPricing(source, null, null, { intent });
-  }, [openPricing, scrollToElement]);
+  }, [openPricing, pulseQuotaCard, quotaInline, knownPurchased]);
 
   /** 生成 / 解锁之后，从服务端同步最新的三类积分 */
   const refreshCredits = useCallback(async () => {
@@ -1634,7 +1653,8 @@ export function TryClient({
         trackEvent("quota_exhausted", { type: analysisType });
         setPhase("no_quota");
         // 用户点了「开始分析」却被额度挡住：弹出购买窗口，别只在页面上摆一张卡片（桌面端卡片不在视口里，看起来像没反应）；带冷却，不重复弹
-        openQuotaPricing("no_quota_generate", analysisType === "color_analysis" ? "report" : "credits");
+        // （实验 quota_inline 的实验组里，没买过的人改为把页面上的额度卡片带到视野里，见 openQuotaPricing）
+        openQuotaPricing("no_quota_generate", analysisType === "color_analysis" ? "report" : "credits", toUserCredits(data).hasPurchased);
         return;
       }
 
@@ -1738,7 +1758,7 @@ export function TryClient({
         trackEvent("quota_exhausted", { type: analysisType });
         setQuota(taskRes.data?.quota ?? { total: 3, used: 3, remaining: 0 });
         setPhase("no_quota");
-        openQuotaPricing("no_quota_generate", analysisType === "color_analysis" ? "report" : "credits");
+        openQuotaPricing("no_quota_generate", analysisType === "color_analysis" ? "report" : "credits", toUserCredits(data).hasPurchased);
         return;
       }
       if (taskRes.code !== 200 || !taskRes.data?.task_id) {

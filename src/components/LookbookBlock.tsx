@@ -230,6 +230,8 @@ export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, so
   };
   const unlock = (where: string) => {
     trackEvent("lookbook_unlock_clicked", { where });
+    // 和报告里其它解锁入口共用的事件，GA4 里按 surface 比较各个位置带来的点击
+    trackEvent("report_unlock_clicked", { surface: "lookbook" });
     onUnlock?.();
   };
   // 独立工具：点没付费的格子不直接扣额度（容易误触），而是滚到下面写着价格的「试戴」卡片

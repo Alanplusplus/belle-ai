@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { onConsentOpen, openConsentSettings, setConsent, shouldAskConsent, type ConsentValue } from "@/lib/consent";
@@ -12,7 +12,25 @@ import { onConsentOpen, openConsentSettings, setConsent, shouldAskConsent, type 
 export function ConsentBanner() {
   const t = useTranslations("consent");
   const titleId = useId();
+  const ref = useRef<HTMLDivElement>(null);
   const [open, setOpen] = useState(false);
+
+  // 横幅开着的时候，把它占的高度写到 <html> 的 --consent-banner-h：页面底部的吸底按钮（博客的开始分析条、
+  // 报告的解锁条）据此上移，不被横幅盖住。欧盟 / 英国 / 瑞士的新访客第一屏就有这个横幅，
+  // 之前它正好盖在吸底的主按钮上，用户既点不到也没有第二个入口。
+  useEffect(() => {
+    const el = ref.current;
+    if (!open || !el) return;
+    const root = document.documentElement;
+    const publish = () => root.style.setProperty("--consent-banner-h", `${Math.ceil(el.getBoundingClientRect().height) + 24}px`);
+    publish();
+    const observer = new ResizeObserver(publish);
+    observer.observe(el);
+    return () => {
+      observer.disconnect();
+      root.style.removeProperty("--consent-banner-h");
+    };
+  }, [open]);
 
   useEffect(() => {
     // 只能在客户端读 localStorage / 时区：静态页面首屏渲染时一律不显示（避免水合不一致），挂载后再决定要不要弹
@@ -38,6 +56,7 @@ export function ConsentBanner() {
 
   return (
     <div
+      ref={ref}
       role="dialog"
       aria-modal="false"
       aria-labelledby={titleId}

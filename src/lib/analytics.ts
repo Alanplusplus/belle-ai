@@ -1,3 +1,5 @@
+import { getExposureParam } from "./experiments";
+
 type GtagParams = Record<string, string | number | boolean | undefined>;
 
 declare global {
@@ -29,8 +31,15 @@ function withoutReservedParams(params?: GtagParams): GtagParams | undefined {
   return renamed ?? params;
 }
 
+/** 这台设备已经曝光过的实验（见 experiments.ts）：所有事件统一带上 exp，GA4 里按它拆分漏斗 */
+function withExperiments(params?: GtagParams): GtagParams | undefined {
+  const exp = getExposureParam();
+  if (!exp || (params && params.exp !== undefined)) return params;
+  return { ...params, exp };
+}
+
 export function trackEvent(name: string, params?: GtagParams) {
-  window.gtag?.("event", name, withoutReservedParams(params));
+  window.gtag?.("event", name, withoutReservedParams(withExperiments(params)));
 }
 
 /**
@@ -42,7 +51,7 @@ function notifyCheckout(event: string, params?: GtagParams) {
     method: "POST",
     keepalive: true,
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ event, params }),
+    body: JSON.stringify({ event, params: withExperiments(params) }),
   }).catch(() => {});
 }
 

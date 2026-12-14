@@ -1,7 +1,7 @@
 ---
 title: "Subtono oliva piel: guía para identificarlo"
-seoTitle: "¿Tengo subtono oliva? 5 señales, paleta y test con IA gratis"
-description: "¿Ni el oro ni la plata te favorecen y la base sale naranja o rosa? Descubre las 5 señales del subtono oliva, tus mejores colores y haz el test con IA gratis."
+seoTitle: "Piel oliva y subtono oliva: 5 señales para identificarlos"
+description: "¿Ni el oro ni la plata te favorecen y la base sale naranja o rosa? Las 5 señales de la piel y subtono oliva, tus mejores colores y un test con IA gratis."
 date: "2026-07-14"
 updated: "2026-11-12"
 tags: ["subtono oliva", "subtono oliva piel", "tono oliva", "colorimetría personal", "belleza"]

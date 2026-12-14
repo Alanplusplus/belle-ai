@@ -463,6 +463,7 @@
     "singleItem4": "Además, {bonus, plural, one {# crédito} other {# créditos}} para probar otras herramientas: pelo, gafas, looks y más",
     "singleCta": "Descubrir todos mis colores · {price}",
     "cardBadgeBest": "Mejor valor · todo incluido",
+    "cardBadgeStart": "Empieza aquí",
     "upgradeTitle": "Mira cómo te queda cada look",
     "upgradeSubtitle": "Tu informe ya está desbloqueado. El Kit de Color añade tu Lookbook completo: maquillaje, color de pelo, joyas, gafas, outfits y más, todo para que veas cómo te queda.",
     "upgradeBadge": "Mejorar",
@@ -664,6 +665,11 @@
     "faq6Q": "¿Cómo ver mi tono de piel real?",
     "faq6A": "Mira tu rostro sin maquillaje junto a una ventana con luz natural y sostén un papel blanco liso junto a la mandíbula. Evita bombillas cálidas y filtros, que alteran tanto la profundidad como el subtono.",
     "guideCoolWarmLink": "¿No lo tienes claro? Prueba 5 tests de subtono fáciles en casa con fotos"
+  },
+  "miniQuiz": {
+    "title": "¿No sabes cuál es tu subtono? Descúbrelo en 30 segundos",
+    "desc": "4 preguntas rápidas. Sin foto ni registro.",
+    "ctaTitle": "Un test rápido solo te acerca. Descubre tu estación de color completa y tu paleta con una selfie."
   },
   "imageColorPicker": {
     "title": "Selector de color de imagen: ¿te favorece este color?",
@@ -899,6 +905,7 @@
     "sidebarCtaTitle": "Pruébalo tú misma",
     "sidebarCtaDesc": "Sube una foto y descubre tus mejores colores en 60 segundos.",
     "sidebarCtaFree": "Gratis · Sin registro",
+    "ctaNote": "Gratis · Sin registro · Borra tu foto cuando quieras",
     "relatedTools": "Más herramientas de IA gratis",
     "updatedOn": "Actualizado",
     "phoneQr": "Escanea para probarlo en tu móvil",
@@ -5530,6 +5537,11 @@
     "echo_contrast_high": "Eco de tu contraste marcado",
     "echo_contrast_low": "Eco de tu contraste suave",
     "lockedPaletteMore": "{count} mejores colores más, además de tus neutros y los tonos que debes evitar: todo en tu informe completo.",
+    "v2TopTitle": "Tu estación y tus 3 primeros colores son gratis. Al desbloquear verás:",
+    "v2TopItem1": "{count} mejores colores más, además de tus neutros y los tonos que conviene evitar",
+    "v2TopItem2": "Labial, sombra, rubor y color de pelo elegidos para tu estación",
+    "v2TopItem3": "Tú con tus mejores colores, además de notas de estilo",
+    "v2ChapterNote": "Elegido para tu estación. Desbloquea para verlo.",
     "lbUpgradeTitle": "Tu Lookbook tiene mucho más",
     "lbUpgradeDesc": "Tu prueba de color es tuya. El Kit de Color va más allá: maquillaje, color de pelo, joyas, gafas y outfits puestos en ti, para que cada decisión te dé seguridad.",
     "emailTitle": "Guarda tu resultado: envíamelo por correo",

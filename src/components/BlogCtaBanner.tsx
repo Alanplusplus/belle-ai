@@ -6,6 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { trackEvent } from "@/lib/analytics";
 import { UNDERTONE_TEST_HREF } from "@/lib/blogTools";
+import { useExperiment } from "@/lib/experiments";
 import { PhoneQr } from "@/components/PhoneQr";
 
 /** 桌面读者的「用手机试」二维码（见 PhoneQr）：path 是带语种前缀和 utm 的站内路径，label 是二维码下方的说明 */
@@ -202,6 +203,8 @@ export function AnswerCta({
   const track = (location: string) => () =>
     trackEvent("blog_cta_click", { cta_location: location, post: target.postSlug, tool: target.toolType });
   const subLink = "font-medium text-primary underline-offset-4 hover:underline";
+  // 实验 blog_quiz 的实验组：这张卡下面紧跟一个内嵌小测（BlogMiniQuiz），就不再放「去底调测试页」的链接，免得同一个入口出现两次
+  const inlineQuiz = useExperiment("blog_quiz") === "test";
 
   return (
     <aside
@@ -223,7 +226,7 @@ export function AnswerCta({
             <Link href={target.sampleHref} onClick={track(`${placement}_sample`)} className={subLink}>
               {sampleLabel}
             </Link>
-            {quizLabel && (
+            {quizLabel && !inlineQuiz && (
               <Link href={UNDERTONE_TEST_HREF} onClick={track(`${placement}_quiz`)} className={subLink}>
                 {quizLabel} →
               </Link>
@@ -345,7 +348,8 @@ export function StickyBottomCta({ target, button }: { target: CtaTarget; button:
   if (dismissed || !visible) return null;
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-40 animate-in slide-in-from-bottom-4 duration-300">
+    // bottom 跟着 cookie 同意横幅（ConsentBanner 写的 --consent-banner-h）上移：横幅开着时不再盖住这个主按钮
+    <div className="fixed bottom-0 left-0 right-0 z-40 animate-in slide-in-from-bottom-4 duration-300" style={{ bottom: "var(--consent-banner-h, 0px)" }}>
       <div className="border-t border-primary/20 bg-background/95 backdrop-blur-md shadow-[0_-4px_20px_rgba(0,0,0,0.08)]">
         <div className="mx-auto flex max-w-3xl items-center justify-center gap-2 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3">
           <Link

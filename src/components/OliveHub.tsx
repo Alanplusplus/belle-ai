@@ -3,6 +3,8 @@
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { trackEvent } from "@/lib/analytics";
+import { hasUndertoneQuiz } from "@/lib/blogTools";
+import { useExperiment } from "@/lib/experiments";
 import { PhoneQr } from "@/components/PhoneQr";
 
 /**
@@ -52,6 +54,8 @@ export function OliveHub({
 }) {
   const t = useTranslations("blog.oliveHub");
   const links = HUB_LINKS.filter((link) => link.postSlug !== slug).slice(0, MAX_LINKS);
+  // 实验 blog_quiz 的实验组：模块下面紧跟一个内嵌小测（BlogMiniQuiz），就不再放「去底调测试页」的按钮，免得同一个入口出现两次
+  const inlineQuiz = useExperiment("blog_quiz") === "test" && hasUndertoneQuiz(slug);
 
   return (
     <aside aria-label={t("title")} className="not-prose card-tint my-10 p-5 sm:p-6">
@@ -60,13 +64,15 @@ export function OliveHub({
           <p className="text-base font-bold leading-snug sm:text-lg">{t("title")}</p>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t("desc")}</p>
           <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
-            <Link
-              href={UNDERTONE_TEST_HREF}
-              onClick={() => trackEvent("olive_hub_click", { post: slug, target: "undertone_test", placement })}
-              className="inline-flex min-h-11 items-center justify-center rounded-full border border-primary bg-white px-6 py-2.5 text-center text-sm font-semibold leading-tight text-primary transition hover:bg-primary/5 sm:whitespace-nowrap"
-            >
-              {t("cta")} →
-            </Link>
+            {!inlineQuiz && (
+              <Link
+                href={UNDERTONE_TEST_HREF}
+                onClick={() => trackEvent("olive_hub_click", { post: slug, target: "undertone_test", placement })}
+                className="inline-flex min-h-11 items-center justify-center rounded-full border border-primary bg-white px-6 py-2.5 text-center text-sm font-semibold leading-tight text-primary transition hover:bg-primary/5 sm:whitespace-nowrap"
+              >
+                {t("cta")} →
+              </Link>
+            )}
             {selfie && (
               <Link
                 href={selfie.href}

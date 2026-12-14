@@ -3,6 +3,7 @@ import { trackEvent, trackCheckoutEvent } from "./analytics";
 import { getAttribution, getGaClientId, getGaSessionId } from "./attribution";
 import { effectiveConsent } from "./consent";
 import { GA_MEASUREMENT_ID, type ProductKey } from "./constants";
+import { getExposureParam } from "./experiments";
 import { priceAmount } from "./currency";
 import { getCurrentCurrency } from "./usePrices";
 
@@ -136,6 +137,8 @@ export async function startCheckout(params: {
         gaClientId: getGaClientId(),
         gaSessionId: getGaSessionId(GA_MEASUREMENT_ID),
         gaConsent: effectiveConsent() === "granted",
+        // 这台设备参与的 A/B 实验：服务端 purchase 带上它，GA4 里才能按实验组看付费转化
+        exp: getExposureParam(),
         ...(email ? { email } : {}),
       }),
     });

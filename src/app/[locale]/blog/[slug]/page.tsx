@@ -40,6 +40,9 @@ import { AuthorAvatar } from "@/components/AuthorAvatar";
 import { AUTHOR, AUTHOR_PATH, authorArticleJsonLd } from "@/lib/author";
 import { VideoSection } from "@/components/VideoEmbed";
 import { OliveHub } from "@/components/OliveHub";
+import { BlogMiniQuiz } from "@/components/BlogMiniQuiz";
+import { ExtraMessages } from "@/components/ExtraMessages";
+import { UNDERTONE_QUIZ_COLOR_KEYS, UNDERTONE_QUIZ_RESULT_KEYS } from "@/lib/undertone-data";
 import { isOliveClusterPost } from "@/lib/oliveCluster";
 import { getVideoForBlog } from "@/lib/videos";
 
@@ -136,6 +139,17 @@ export default async function BlogPostPage({
     { name: post.title, path: `/blog/${slug}` },
   ]);
 
+  // 底调 / 肤色类文章（占谷歌博客点击的约 75%）带一个内嵌小测的位置，是否显示由实验 blog_quiz 决定
+  let quizMessages: Record<string, unknown> | null = null;
+  if (hasUndertoneQuiz(slug)) {
+    const messages = (await import(`@/messages/${locale}.json`)).default;
+    quizMessages = {
+      miniQuiz: messages.miniQuiz,
+      colorQuiz: pickKeys(messages.colorQuiz, UNDERTONE_QUIZ_COLOR_KEYS),
+      undertoneTest: pickKeys(messages.undertoneTest, UNDERTONE_QUIZ_RESULT_KEYS),
+    };
+  }
+
   const faqJsonLd =
     post.faq.length > 0
       ? {
@@ -168,23 +182,36 @@ export default async function BlogPostPage({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
         />
       )}
-      <BlogPostContent
-        post={post}
-        slug={slug}
-        related={getRelatedPosts(locale, slug, 4)}
-      />
+      {quizMessages ? (
+        // 内嵌小测（实验 blog_quiz）要用的文案：只注入这几十条，不把整个 colorQuiz / undertoneTest 塞进每篇文章
+        <ExtraMessages messages={quizMessages}>
+          <BlogPostContent post={post} slug={slug} related={getRelatedPosts(locale, slug, 4)} miniQuiz />
+        </ExtraMessages>
+      ) : (
+        <BlogPostContent post={post} slug={slug} related={getRelatedPosts(locale, slug, 4)} />
+      )}
     </>
   );
+}
+
+/** 从命名空间里只取需要的 key */
+function pickKeys(source: Record<string, unknown> | undefined, keys: readonly string[]): Record<string, unknown> {
+  const out: Record<string, unknown> = {};
+  for (const key of keys) if (source && key in source) out[key] = source[key];
+  return out;
 }
 
 function BlogPostContent({
   post,
   slug,
   related,
+  miniQuiz = false,
 }: {
   post: { date: string; updated: string; readingTime: string; title: string; tags: string[]; image: string; content: string };
   slug: string;
   related: BlogPost[];
+  /** 底调 / 肤色类文章：在「答案刚给完」的入口后面留一个内嵌小测的位置（是否显示由实验 blog_quiz 决定，见 BlogMiniQuiz） */
+  miniQuiz?: boolean;
 }) {
   const locale = useLocale();
   const t = useTranslations("blog");
@@ -282,7 +309,9 @@ function BlogPostContent({
           <TopCta
             title={cta.title}
             button={cta.button}
-            note={t("sidebarCtaFree")}
+            // 首屏 CTA 的小字多说一句「照片可随时删除」：点了 CTA 的人到 /try 后有 78% 会选照片，流失主要在「没点」这一步，
+            // 上传自拍的隐私顾虑是其中一块（删除确实做得到：见隐私政策第 4–5 节和 /data-controls）
+            note={t("ctaNote")}
             sampleLabel={tt("trySample")}
             image={exampleReportImage(toolType, ctaVariant)}
             target={target}
@@ -372,6 +401,9 @@ function BlogPostContent({
               phoneQr={phoneQr}
               placement={answerSlot ? "after_chart" : "after_answer"}
             />
+          )}
+          {miniQuiz && hasAnswerSlot && (
+            <BlogMiniQuiz slug={slug} tool={toolType} href={target.href} buttonLabel={cta.button} />
           )}
           {bodyAfter && (
             // 前半部分已经渲染过的二级标题数（bodyAfterStartH2），后半部分的标题序号接着往下排，目录锚点才对得上

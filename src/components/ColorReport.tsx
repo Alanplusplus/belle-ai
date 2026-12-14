@@ -23,6 +23,7 @@ import type { LensProfile, LensVerdictItem } from "@/lib/api";
 import { SEASON_SWATCHES, type SwatchGroup } from "@/lib/season-swatches";
 import { fmt, splitItems, useReportMessages, type ReportMessages } from "@/lib/report-messages";
 import { trackEvent } from "@/lib/analytics";
+import { markExposed, useExperiment } from "@/lib/experiments";
 import { LookbookBlock, PairBadges } from "./LookbookBlock";
 
 export interface ColorReportProps {
@@ -104,6 +105,24 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
   const locked = !!report.locked;
   const locale = localeOfReportLang(lang);
 
+  // 实验 unlock_v2：只有拥有者看到的锁定报告参与（分享页的访客没有解锁入口、示例报告没锁）。
+  // 实验组：顶部解锁清单、模糊露出真实的色彩和章节、Lookbook 挪到最佳颜色后面；对照组保持原样。
+  // 曝光 = 打开了这份锁定的报告，两组同一时刻记，比较的是同一批人
+  const unlockExperiment = useExperiment("unlock_v2");
+  const owned = locked && !!onUnlock;
+  const v2 = owned && unlockExperiment === "test";
+  useEffect(() => {
+    if (owned) markExposed("unlock_v2");
+  }, [owned]);
+  /** 每个解锁入口都带上「从哪里点的」，对照组 / 实验组共用，GA4 里才能比较哪个位置真正带来点击 */
+  const unlockFrom = (surface: string) =>
+    onUnlock
+      ? () => {
+          trackEvent("report_unlock_clicked", { surface });
+          onUnlock();
+        }
+      : undefined;
+
   // 用户自己的「色彩试穿」免费预览图（对比主图）：Lookbook 在报告中段，不往下滑就看不到，所以有预览图时直接拿它当封面。
   // 图是异步生成的，出来之前（也可能额度用完 / 生成失败，那就一直不会出来）封面还是用户自己的照片
   const [ownTile, setOwnTile] = useState<{ url: string; pair: CoverPair | null } | null>(null);
@@ -174,6 +193,57 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
   const dropCap = DROP_CAP_LANGS.has(locale);
   // 锁定时只免费露出 FREE_COLOR_COUNT 个推荐色（按这个人的评分排好的前 3 个，和色彩试穿同一批）；其余推荐色、基础色和避雷色在解锁后才出现
   const lockedColorCount = Math.max(0, best.length - FREE_COLOR_COUNT);
+  const revealedIdx = locked ? revealedColorIndexes(report, best.length) : [];
+  const lockedBest = best.filter((_, index) => !revealedIdx.includes(index));
+
+  // Lookbook：把推荐落在用户自己的脸上（AI 生成，异步出图）；未解锁只露出一张预览。
+  // 实验组把它挪到最佳颜色后面（见下面两处）：Lookbook 是锁定报告里最能带来解锁点击的位置，原来埋在报告中段
+  const lookbook =
+    lookbookTaskId || lookbookDemo || lookbookShared ? (
+      <LookbookBlock
+        taskId={lookbookTaskId ?? "demo"}
+        demo={lookbookDemo}
+        demoPersona={lookbookDemoPersona}
+        shared={lookbookShared}
+        lang={lang}
+        ui={ui}
+        seasonName={sd.name ?? slug}
+        locked={locked}
+        sourceImageUrl={sourceImageUrl}
+        onUnlock={onUnlock}
+        unlockLabel={unlockLabel}
+        unlockBusy={unlockBusy}
+        onUpgrade={onUpgrade}
+        upgradeLabel={upgradeLabel}
+        onPreviewTile={handlePreviewTile}
+      />
+    ) : null;
+
+  /** 实验组的模糊章节内容：取这个季型真实的条目、只放前几条，足够让人看出「这里确实有东西」 */
+  const frostedChapter = (no: string): ReactNode => {
+    if (no === "05") {
+      return lips.length + blush.length > 0 ? (
+        <div className="space-y-5">
+          <ChipGroup title={ui("lips")} items={lips} />
+          <ChipGroup title={ui("blush")} items={blush} />
+        </div>
+      ) : null;
+    }
+    if (no === "06") {
+      const hair = hairBest.map((x) => ({ label: x.label as string, hex: x.hex }));
+      return hair.length > 0 ? <ChipGroup title={ui("hairBest")} items={hair} /> : null;
+    }
+    return tips.length > 0 ? (
+      <ul className="space-y-3">
+        {tips.slice(0, 2).map((tip, i) => (
+          <li key={i} className="report-serif flex gap-3 text-[0.95rem] leading-relaxed">
+            <span className="mt-[0.35rem] h-1.5 w-1.5 shrink-0 rotate-45 bg-gold" aria-hidden="true" />
+            <span>{tip}</span>
+          </li>
+        ))}
+      </ul>
+    ) : null;
+  };
 
   return (
     <>
@@ -233,6 +303,17 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
             </div>
           )}
         </div>
+      )}
+
+      {/* 实验组：解锁后多出什么，在封面下面一次说清（用户读完结论之前就知道后面还有什么） */}
+      {v2 && onUnlock && unlockLabel && messages.ui.v2TopTitle && (
+        <UnlockTopStrip
+          title={ui("v2TopTitle")}
+          items={[ui("v2TopItem1", { count: lockedColorCount }), ui("v2TopItem2"), ui("v2TopItem3")].filter(Boolean)}
+          onUnlock={unlockFrom("top_strip") ?? onUnlock}
+          unlockLabel={unlockLabel}
+          busy={unlockBusy}
+        />
       )}
 
       {/* 01 观察到的特征（免费） */}
@@ -303,10 +384,12 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
         <SeasonPlate slug={slug} caption={sd.tagline ? `${name} — ${sd.tagline}` : name} />
         {locked ? (
           <LockedPalette
-            first={revealedColorIndexes(report, best.length).map((index) => best[index])}
+            first={revealedIdx.map((index) => best[index])}
             lockedCount={lockedColorCount}
+            // 实验组：没揭晓的颜色画成模糊的真实色点（而不是灰底小锁），看得到「后面还有颜色」，看不清是哪几个、叫什么
+            frosted={v2 ? lockedBest.map((c) => c.hex) : undefined}
             text={ui("lockedPaletteMore", { count: lockedColorCount })}
-            onUnlock={onUnlock}
+            onUnlock={unlockFrom("palette")}
             unlockLabel={unlockLabel}
             busy={unlockBusy}
           />
@@ -367,6 +450,9 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
         )}
       </section>
 
+      {/* 实验组：Lookbook 紧跟在最佳颜色后面 */}
+      {v2 && lookbook}
+
       {nextStep && <div data-export-hide="" className="px-5 pt-9">{nextStep}</div>}
 
       {/* 04 同季名人：只有文字和色板，不生成名人形象（季型是免费预览就有的结论，所以锁定时也完整显示） */}
@@ -377,37 +463,28 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
         seasonName={(season) => messages.seasons[season]?.name ?? season}
       />
 
-      {/* Lookbook：把推荐落在用户自己的脸上（AI 生成，异步出图）；未解锁只露出一张预览 */}
-      {(lookbookTaskId || lookbookDemo || lookbookShared) && (
-        <LookbookBlock
-          taskId={lookbookTaskId ?? "demo"}
-          demo={lookbookDemo}
-          demoPersona={lookbookDemoPersona}
-          shared={lookbookShared}
-          lang={lang}
-          ui={ui}
-          seasonName={sd.name ?? slug}
-          locked={locked}
-          sourceImageUrl={sourceImageUrl}
-          onUnlock={onUnlock}
-          unlockLabel={unlockLabel}
-          unlockBusy={unlockBusy}
-          onUpgrade={onUpgrade}
-          upgradeLabel={upgradeLabel}
-          onPreviewTile={handlePreviewTile}
-        />
-      )}
+      {!v2 && lookbook}
 
       {locked ? (
         <>
-          {([["05", "makeupTitle", "makeup"], ["06", "hairTitle", "hair"], ["07", "tipsTitle", "style"]] as const).map(([no, key, art]) => (
-            <section key={no} className="px-5 pt-9">
-              <SectionHead no={no} title={ui(key)} art={art} />
-              <LockedSkeleton />
-            </section>
-          ))}
+          {([["05", "makeupTitle", "makeup"], ["06", "hairTitle", "hair"], ["07", "tipsTitle", "style"]] as const).map(([no, key, art]) => {
+            // 实验组：用这个季型真实的内容打码展示（口红 / 腮红色、发色、搭配建议的前几条），而不是灰色占位条
+            const frosted = v2 ? frostedChapter(no) : null;
+            return (
+              <section key={no} className="px-5 pt-9">
+                <SectionHead no={no} title={ui(key)} art={art} />
+                {frosted && messages.ui.v2ChapterNote ? (
+                  <FrostedChapter note={ui("v2ChapterNote")} onUnlock={unlockFrom("chapter")}>
+                    {frosted}
+                  </FrostedChapter>
+                ) : (
+                  <LockedSkeleton />
+                )}
+              </section>
+            );
+          })}
           <div className="px-5 pt-2">
-            <UnlockStrip text={ui("lockedClosingDesc")} onUnlock={onUnlock} unlockLabel={unlockLabel} busy={unlockBusy} />
+            <UnlockStrip text={ui("lockedClosingDesc")} onUnlock={unlockFrom("closing")} unlockLabel={unlockLabel} busy={unlockBusy} />
             {onUnlock && lockedExtra}
           </div>
         </>
@@ -461,7 +538,7 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
 
       {footer && <div data-report-footer="" className="border-t border-gold/30 bg-white/60 px-4 py-4">{footer}</div>}
     </article>
-    {locked && onUnlock && unlockLabel && <StickyUnlockBar label={unlockLabel} onUnlock={onUnlock} busy={unlockBusy} />}
+    {locked && onUnlock && unlockLabel && <StickyUnlockBar label={unlockLabel} onUnlock={unlockFrom("sticky") ?? onUnlock} busy={unlockBusy} />}
     </>
   );
 }
@@ -602,7 +679,7 @@ function LockedSkeleton() {
  * 锁定时的推荐色：前几个照常展示，剩下的画成灰色占位 + 一句话说明还有什么，拥有者再给一个解锁按钮。
  * 分享页的访客（没有 onUnlock）只看到占位和说明，不会被推销。
  */
-function LockedPalette({ first, lockedCount, text, onUnlock, unlockLabel, busy }: { first: { hex: string; label: string }[]; lockedCount: number; text: string; onUnlock?: () => void; unlockLabel?: string; busy?: boolean }) {
+function LockedPalette({ first, lockedCount, frosted, text, onUnlock, unlockLabel, busy }: { first: { hex: string; label: string }[]; lockedCount: number; /** 实验组：没揭晓的颜色（真实色值），模糊画出来代替灰色小锁 */ frosted?: string[]; text: string; onUnlock?: () => void; unlockLabel?: string; busy?: boolean }) {
   return (
     <>
       <ol className="mt-5 grid grid-cols-3 gap-2 rounded-xl border border-gold/40 bg-white/70 px-3 pb-4 pt-4">
@@ -619,13 +696,29 @@ function LockedPalette({ first, lockedCount, text, onUnlock, unlockLabel, busy }
       </ol>
       {lockedCount > 0 && (
         <div data-export-hide="" className="mt-3 rounded-xl border border-dashed border-gold/50 bg-white/50 px-3 py-4">
-          <div className="flex flex-wrap justify-center gap-1.5 sm:gap-2" aria-hidden="true">
-            {Array.from({ length: lockedCount }, (_, i) => (
-              <span key={i} className="flex h-8 w-8 items-center justify-center rounded-full bg-foreground/[0.07] text-gold-deep sm:h-9 sm:w-9">
-                <LockGlyph />
+          {frosted && frosted.length > 0 ? (
+            // 模糊的是色点本身：看得出后面还有一串颜色、大致什么色调，但看不清是哪几个、也没有名字
+            <div className="relative" aria-hidden="true">
+              <div className="flex flex-wrap justify-center gap-2 blur-[3px]">
+                {frosted.map((hex, i) => (
+                  <span key={i} className="block h-9 w-9 rounded-full shadow-[inset_0_0_0_1px_rgba(0,0,0,0.08)] sm:h-10 sm:w-10" style={{ background: hex }} />
+                ))}
+              </div>
+              <span className="absolute inset-0 flex items-center justify-center">
+                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/90 text-gold-deep shadow">
+                  <LockGlyph />
+                </span>
               </span>
-            ))}
-          </div>
+            </div>
+          ) : (
+            <div className="flex flex-wrap justify-center gap-1.5 sm:gap-2" aria-hidden="true">
+              {Array.from({ length: lockedCount }, (_, i) => (
+                <span key={i} className="flex h-8 w-8 items-center justify-center rounded-full bg-foreground/[0.07] text-gold-deep sm:h-9 sm:w-9">
+                  <LockGlyph />
+                </span>
+              ))}
+            </div>
+          )}
           <p className="report-serif mx-auto mt-3 max-w-sm text-center text-sm leading-relaxed text-foreground/80">{text}</p>
           {onUnlock && unlockLabel && (
             <div className="mt-3 flex justify-center">
@@ -643,6 +736,66 @@ function LockedPalette({ first, lockedCount, text, onUnlock, unlockLabel, busy }
         </div>
       )}
     </>
+  );
+}
+
+/** 实验组：封面下面的「解锁后多出什么」清单。免费的东西先说（季型 + 3 个颜色），再列锁在后面的 3 件事，按钮和页面其它解锁入口同一个 */
+function UnlockTopStrip({ title, items, onUnlock, unlockLabel, busy }: { title: string; items: string[]; onUnlock: () => void; unlockLabel: string; busy?: boolean }) {
+  return (
+    <div data-export-hide="" data-unlock-anchor="" className="mx-5 mt-4 rounded-xl border border-gold/50 bg-gradient-to-br from-white to-muted/60 px-4 py-3.5">
+      <p className="report-serif flex items-start gap-2 text-sm font-semibold leading-snug">
+        <span className="mt-0.5 text-gold-deep"><LockGlyph /></span>
+        {title}
+      </p>
+      <ul className="mt-2.5 space-y-1.5">
+        {items.map((item) => (
+          <li key={item} className="report-serif flex gap-2.5 text-[0.85rem] leading-snug text-foreground/85">
+            <span className="mt-[0.4rem] h-1.5 w-1.5 shrink-0 rotate-45 bg-gold" aria-hidden="true" />
+            <span>{item}</span>
+          </li>
+        ))}
+      </ul>
+      <button
+        type="button"
+        onClick={onUnlock}
+        disabled={busy}
+        className="mt-3.5 inline-flex min-h-11 w-full items-center justify-center rounded-full bg-primary px-6 text-sm font-semibold text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark disabled:opacity-60"
+      >
+        {unlockLabel}
+      </button>
+    </div>
+  );
+}
+
+/**
+ * 实验组的锁定章节：把这个季型真实的内容（口红 / 腮红色、发色、搭配建议）模糊后摆出来，上面盖一句说明；
+ * 整块可以点，点了走和其它入口一样的解锁流程。内容对同一季型的所有人都一样（公开的色板页上也有），模糊只是让人知道「这里有东西」。
+ */
+function FrostedChapter({ children, note, onUnlock }: { children: ReactNode; note: string; onUnlock?: () => void }) {
+  return (
+    <div data-export-hide="" className="relative mt-4 overflow-hidden rounded-xl border border-gold/30 bg-white/60">
+      <div className="pointer-events-none select-none px-4 py-4 blur-[5px]" aria-hidden="true" inert>
+        {children}
+      </div>
+      <div className="absolute inset-0 flex items-center justify-center bg-gradient-to-b from-white/20 via-white/45 to-white/70 px-4">
+        {onUnlock ? (
+          <button
+            type="button"
+            data-unlock-anchor=""
+            onClick={onUnlock}
+            className="report-serif inline-flex min-h-11 max-w-full items-center gap-2 rounded-full border border-gold/50 bg-white/95 px-4 py-2 text-left text-xs font-medium leading-snug text-gold-deep shadow-sm transition hover:border-gold"
+          >
+            <LockGlyph />
+            <span>{note}</span>
+          </button>
+        ) : (
+          <p className="report-serif inline-flex items-center gap-2 rounded-full bg-white/95 px-4 py-2 text-xs font-medium text-gold-deep shadow-sm">
+            <LockGlyph />
+            <span>{note}</span>
+          </p>
+        )}
+      </div>
+    </div>
   );
 }
 
@@ -705,7 +858,8 @@ function StickyUnlockBar({ label, onUnlock, busy }: { label: string; onUnlock: (
   // 挂到 body 上：报告常在弹窗（历史记录里打开）里，弹窗自带 backdrop-filter，会让里面的 fixed 元素跟着内容一起滚走；
   // z-index 要盖过弹窗（100）、低于付费弹窗（200）
   return createPortal(
-    <div data-export-hide="" className="fixed inset-x-0 bottom-0 z-[150] border-t border-primary/20 bg-background/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] backdrop-blur-md sm:hidden">
+    // bottom 跟着 cookie 同意横幅（ConsentBanner 写的 --consent-banner-h）上移，横幅开着时不盖住解锁按钮
+    <div data-export-hide="" className="fixed inset-x-0 bottom-0 z-[150] border-t border-primary/20 bg-background/95 px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3 shadow-[0_-4px_20px_rgba(0,0,0,0.08)] backdrop-blur-md sm:hidden" style={{ bottom: "var(--consent-banner-h, 0px)" }}>
       <button
         type="button"
         onClick={() => {
