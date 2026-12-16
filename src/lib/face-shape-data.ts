@@ -37,6 +37,11 @@ export const FACE_SHAPE_SLUGS = [
 
 export type FaceShapeSlug = (typeof FACE_SHAPE_SLUGS)[number];
 
+/** 句子中间引用脸型名：西 / 法 / 意 / 俄语的名称在标签里首字母大写，放进句子里要小写（ovalado、ovale、овальное） */
+export function inlineShapeName(locale: string, name: string): string {
+  return ["es", "fr", "it", "ru"].includes(locale) ? name.toLocaleLowerCase(locale) : name;
+}
+
 export const FACE_SHAPES: Record<string, FaceShapeData> = {
   oval: {
     slug: "oval",

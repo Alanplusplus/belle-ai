@@ -86,6 +86,7 @@ a,
   }
 
   .animate-in,
+  .quiz-step-in,
   .animate-bounce,
   .animate-ping,
   .animate-pulse {
@@ -149,6 +150,21 @@ html:lang(ko) h2 {
   height: 6px;
   transform: rotate(45deg);
   background: currentColor;
+}
+
+/* 测验翻题 / 出结果时内容轻轻上浮淡入（用 key 触发重播；「减少动态效果」下关闭，见上面的 media 块） */
+@keyframes quiz-step-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.quiz-step-in {
+  animation: quiz-step-in 0.35s ease-out both;
 }
 
 /* ===== 内页（季型、lookbook、人群、指南、明星等长页面）的共用外观 ===== */

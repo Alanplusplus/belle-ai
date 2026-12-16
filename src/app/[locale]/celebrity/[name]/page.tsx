@@ -4,6 +4,8 @@ import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { ResultCta } from "@/components/ResultCta";
+import { StickyTryCta } from "@/components/StickyTryCta";
+import { useFeatureCtaCopy } from "@/components/FeatureCta";
 import { routing } from "@/i18n/routing";
 import { buildBreadcrumbJsonLd, canonicalUrl, ogLocale } from "@/lib/seo";
 import { localizedPageSeo } from "@/lib/untranslated";
@@ -107,6 +109,8 @@ export default async function CelebrityPage({
 }
 
 function CelebrityContent({ slug }: { slug: string }) {
+  const cta = useFeatureCtaCopy("color_analysis");
+  const tp = useTranslations("tryPage");
   const t = useTranslations("celebrityPseo");
   const ct = useTranslations(`celeb.${slug}`);
   const bt = useTranslations("blogTitles");
@@ -191,7 +195,7 @@ function CelebrityContent({ slug }: { slug: string }) {
           <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">
             {description}
           </p>
-          <ResultCta type="celebrity_match" from="celebrity" className="mx-auto mt-8 max-w-3xl text-left" />
+          <ResultCta type="color_analysis" from="celebrity" season={data.season} className="mx-auto mt-8 max-w-3xl text-left" />
         </div>
       </section>
 
@@ -480,6 +484,7 @@ function CelebrityContent({ slug }: { slug: string }) {
           </div>
         </section>
       </div>
+      <StickyTryCta tool="color_analysis" from="celebrity" button={cta.button} close={tp("close")} />
     </>
   );
 }

@@ -46,8 +46,6 @@ const CLIENT_NAMESPACES = [
   "features",
   "pricing",
   "quiz",
-  // QuizCta 在站内也会渲染（只是不取 embed 的文案），命名空间很小，放进来免得客户端报缺失
-  "embed",
 ] as const;
 
 // tryPage 里全站组件用到的 key：Header（taskGetCredits）、BlogCtaBanner（close）。

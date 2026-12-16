@@ -108,13 +108,24 @@ function pauseClarity(revokeConsent: boolean) {
   clarity("pause");
 }
 
+/**
+ * 本机开发 / 预览（localhost、127.0.0.1）不加载 GA 和 Clarity：开发时点出来的测试事件不该混进线上的 GA4 数据。
+ * 没加载时 window.gtag 不存在，trackEvent 等调用自然是空操作，页面功能不受影响。
+ * 确实要在本机联调统计时，把 NEXT_PUBLIC_ALLOW_LOCAL_ANALYTICS 设为 1。
+ */
+function isLocalHost(): boolean {
+  if (process.env.NEXT_PUBLIC_ALLOW_LOCAL_ANALYTICS === "1") return false;
+  const host = window.location.hostname;
+  return host === "localhost" || host === "127.0.0.1" || host === "[::1]" || host.endsWith(".localhost");
+}
+
 export function Analytics({ gaId }: { gaId: string }) {
   const pathname = usePathname();
 
   useEffect(() => {
     const apply = () => {
       if (effectiveConsent() === "granted") {
-        loadGoogleAnalytics(gaId);
+        if (!isLocalHost()) loadGoogleAnalytics(gaId);
         // 访客在落地页上点了「接受」：这时 URL 里的 UTM 和 document.referrer 还在，补记首次来源
         captureAttribution();
       } else {
@@ -130,7 +141,7 @@ export function Analytics({ gaId }: { gaId: string }) {
   useEffect(() => {
     if (!CLARITY_ID) return;
     const apply = () => {
-      if (effectiveConsent() === "granted" && clarityAllowed(pathname)) loadClarity(CLARITY_ID);
+      if (effectiveConsent() === "granted" && clarityAllowed(pathname) && !isLocalHost()) loadClarity(CLARITY_ID);
       else pauseClarity(false);
     };
     apply();

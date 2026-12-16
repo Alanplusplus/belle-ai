@@ -9,6 +9,7 @@ import { PaletteCardDownload, PaletteCardImage, PaletteCardLarge } from "@/compo
 import { PageHero } from "@/components/PageHero";
 import { FeatureHeroActions, useFeatureCtaCopy } from "@/components/FeatureCta";
 import { ResultCta } from "@/components/ResultCta";
+import { StickyTryCta } from "@/components/StickyTryCta";
 import { SectionNav } from "@/components/SectionNav";
 import { ParentArchTrio, SeasonPhotoCollage } from "@/components/SeasonHeroVisuals";
 import { ColorTextList } from "@/components/ColorTextList";
@@ -159,6 +160,7 @@ export default async function SeasonPalettePage({
 
 function SeasonPaletteContent({ slug }: { slug: string }) {
   const cta = useFeatureCtaCopy("color_analysis");
+  const tp = useTranslations("tryPage");
   const t = useTranslations("seasonPalette");
   const sd = useTranslations(`sd.${slug}`);
   const bt = useTranslations("blogTitles");
@@ -415,12 +417,14 @@ function SeasonPaletteContent({ slug }: { slug: string }) {
           </div>
         </section>
       </div>
+      <StickyTryCta tool="color_analysis" from="palette" button={cta.button} close={tp("close")} />
     </>
   );
 }
 
 function ParentSeasonContent({ parent }: { parent: string }) {
   const cta = useFeatureCtaCopy("color_analysis");
+  const tp = useTranslations("tryPage");
   const t = useTranslations("seasonHub");
   const sh = useTranslations(`sh.${parent}`);
   const bt = useTranslations("blogTitles");
@@ -584,6 +588,7 @@ function ParentSeasonContent({ parent }: { parent: string }) {
           </div>
         </section>
       </div>
+      <StickyTryCta tool="color_analysis" from="palette" button={cta.button} close={tp("close")} />
     </>
   );
 }

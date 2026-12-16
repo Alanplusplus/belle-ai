@@ -81,7 +81,7 @@ export function FeatureHeroActions({
   const base = "inline-flex min-h-12 items-center justify-center rounded-full px-7 py-2.5 text-center leading-snug transition";
   const secondaryClass = `${base} border border-border text-sm font-medium hover:bg-muted`;
   return (
-    <div className="flex flex-col items-center gap-2.5 lg:items-start">
+    <div data-try-cta="" className="flex flex-col items-center gap-2.5 lg:items-start">
       <div className="flex min-w-[17rem] max-w-full flex-col gap-3">
         <FunnelLink
           href={toolHref(tool)}
@@ -163,7 +163,7 @@ export function FeatureCta({
 }) {
   if (variant === "band") {
     return (
-      <div className={`${CARD_SURFACE} my-6 p-5 text-center sm:p-6 ${className}`}>
+      <div data-try-cta="" className={`${CARD_SURFACE} my-6 p-5 text-center sm:p-6 ${className}`}>
         <BandBody tool={tool} copy={copy} from={from} season={season} />
       </div>
     );
@@ -172,7 +172,7 @@ export function FeatureCta({
   if (variant === "end") {
     return (
       <section className={`mx-auto max-w-4xl px-4 pb-12 sm:pb-16 ${className}`}>
-        <div className={`${CARD_SURFACE} p-5 text-center sm:p-6`}>
+        <div data-try-cta="" className={`${CARD_SURFACE} p-5 text-center sm:p-6`}>
           <BandBody tool={tool} copy={copy} from={from} season={season} />
         </div>
       </section>
@@ -180,7 +180,7 @@ export function FeatureCta({
   }
 
   return (
-    <div className={`flex items-start gap-3 p-3 text-left sm:items-center sm:gap-5 sm:p-4 ${CARD_SURFACE} ${className}`}>
+    <div data-try-cta="" className={`flex items-start gap-3 p-3 text-left sm:items-center sm:gap-5 sm:p-4 ${CARD_SURFACE} ${className}`}>
       <FunnelLink href={sampleHref(tool, season)} from={from} tool={tool} kind="sample" className="relative shrink-0">
         <span className="sr-only">{copy.sampleLabel}</span>
         <Image

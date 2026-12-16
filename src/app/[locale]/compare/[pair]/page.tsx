@@ -4,6 +4,8 @@ import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { ResultCta } from "@/components/ResultCta";
+import { StickyTryCta } from "@/components/StickyTryCta";
+import { useFeatureCtaCopy } from "@/components/FeatureCta";
 import { routing } from "@/i18n/routing";
 import { buildAlternates, buildBreadcrumbJsonLd, ogLocale } from "@/lib/seo";
 import { SEASON_PALETTES } from "@/lib/color-palette-data";
@@ -108,6 +110,8 @@ export default async function ComparePage({
 }
 
 function CompareContent({ slug }: { slug: string }) {
+  const cta = useFeatureCtaCopy("color_analysis");
+  const tp = useTranslations("tryPage");
   const t = useTranslations("comparePage");
   const cmp = useTranslations(`cmp.${slug}`);
   const cmpAll = useTranslations("cmp");
@@ -385,6 +389,7 @@ function CompareContent({ slug }: { slug: string }) {
           </div>
         </section>
       </div>
+      <StickyTryCta tool="color_analysis" from="compare" button={cta.button} close={tp("close")} />
     </>
   );
 }

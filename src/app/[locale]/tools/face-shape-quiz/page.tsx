@@ -9,8 +9,11 @@ import type { Metadata } from "next";
 import { FaceShapeQuizClient } from "./FaceShapeQuizClient";
 import { ClampedIntro } from "@/components/ClampedIntro";
 import { ExtraMessages } from "@/components/ExtraMessages";
+import { FeatureCta, getFeatureCtaCopy } from "@/components/FeatureCta";
+import { DaylightVisual, FaceMeasureDiagram, FaceShapeGlyph, JawVisual, WidestPartVisual } from "@/components/quiz-visuals";
 import { ToolFaq, ToolGuide, ToolRelated, type GuideBlock } from "@/components/ToolPageSections";
-import { FACE_SHAPES, FACE_SHAPE_SLUGS } from "@/lib/face-shape-data";
+import type { FaceShapeKey } from "@/lib/face-shape-paths";
+import { FACE_SHAPES, FACE_SHAPE_SLUGS, inlineShapeName } from "@/lib/face-shape-data";
 import { getTranslations } from "next-intl/server";
 
 export async function generateMetadata({
@@ -54,6 +57,20 @@ export default async function FaceShapeQuizPage({
   const quiz = await getTranslations({ locale, namespace: "quiz" });
   const bt = await getTranslations({ locale, namespace: "blog" });
   const embed = await getTranslations({ locale, namespace: "embed" });
+  const fc = await getTranslations({ locale, namespace: "face" });
+  const shapeName = (slug: string) => {
+    const key = `shape${FACE_SHAPES[slug].name}`;
+    return fc.has(key) ? fc(key) : FACE_SHAPES[slug].name;
+  };
+  // 结果页「脸型详细指南」链接的文案 = 该脸型页自己的标题（"Oval Face Shape: Best Hairstyles, Glasses & Makeup Tips"），所有语种现成，不用新译文
+  const shapeLinks: Record<string, string> = Object.fromEntries(
+    FACE_SHAPE_SLUGS.map((slug) => [
+      slug,
+      (messages.meta.faceShapeTitle as string).replace(/\{shape\}/g, inlineShapeName(locale, shapeName(slug))),
+    ]),
+  );
+  // 结果页的转化卡：和功能页 / 季型页 / 博客同一套（示例报告缩略图 + 结果型按钮 + 先看示例）
+  const ctaCopy = await getFeatureCtaCopy(locale, "face_shape");
   const related = [
     { href: "/face-shape-analysis", label: nav("faceAnalysis") },
     { href: "/glasses-analysis", label: nav("glassesMatch") },
@@ -70,16 +87,30 @@ export default async function FaceShapeQuizPage({
   // 答案块（怎么判断 / 7 种脸型一览 / 测验还是照片）：哪个语种写了就显示；脸型表直接读现有的 fs.<slug> 数据，和 /face-shape/* 页面一致
   const guideSections: { title: string; blocks: GuideBlock[] }[] = [];
   if (t.has("guideStepsTitle")) {
-    const fc = await getTranslations({ locale, namespace: "face" });
     const fsAll = await getTranslations({ locale, namespace: "fs" });
-    const shapeName = (slug: string) => {
-      const key = `shape${FACE_SHAPES[slug].name}`;
-      return fc.has(key) ? fc(key) : FACE_SHAPES[slug].name;
-    };
+    const fp = await getTranslations({ locale, namespace: "faceShapePage" });
     const proportions = (slug: string) =>
       fsAll.has(`${slug}.proportions`) ? fsAll(`${slug}.proportions`) : FACE_SHAPES[slug].characteristics.proportions;
+    // 四步各配一个小图：自然光下的镜子 → 量四个尺寸 → 找最宽处 → 看下颌和下巴
+    const stepIcons = [
+      <DaylightVisual key="daylight" className="h-12 w-12" />,
+      <FaceShapeGlyph key="measure" shape="oval" measure className="h-14 w-11" />,
+      <WidestPartVisual key="widest" kind="cheek" className="h-14 w-11" />,
+      <JawVisual key="jaw" kind="round" className="h-14 w-11" />,
+    ];
     guideSections.push(
-      { title: t("guideStepsTitle"), blocks: [{ type: "steps", items: [1, 2, 3, 4].map((n) => t(`guideStep${n}`)) }] },
+      {
+        title: t("guideStepsTitle"),
+        blocks: [
+          { type: "steps", items: [1, 2, 3, 4].map((n) => t(`guideStep${n}`)), icons: stepIcons },
+          // 第 2 步里说的四个尺寸：额头 / 颧骨 / 下颌的宽度和脸长；图例字母 A–D（和步骤编号区分开），词全部来自现有译文
+          {
+            type: "visual",
+            node: <FaceMeasureDiagram className="h-64 w-64" />,
+            caption: `A ${fp("forehead")} · B ${fp("cheekbones")} · C ${fp("jawline")} · D ${t("guideMeasureLength")}`,
+          },
+        ],
+      },
       {
         title: t("guideShapesTitle"),
         blocks: [
@@ -89,6 +120,7 @@ export default async function FaceShapeQuizPage({
             rows: FACE_SHAPE_SLUGS.map((slug) => ({
               cells: [shapeName(slug), proportions(slug)],
               href: `/face-shape/${slug}`,
+              lead: <FaceShapeGlyph shape={slug as FaceShapeKey} className="h-14 w-11" />,
             })),
           },
         ],
@@ -124,7 +156,10 @@ export default async function FaceShapeQuizPage({
 
       {/* faceQuiz 命名空间只在这个页面的客户端组件里用，不放进 layout 的全站语言包（见 layout.tsx 的 CLIENT_NAMESPACES） */}
       <ExtraMessages messages={{ faceQuiz: messages.faceQuiz }}>
-        <FaceShapeQuizClient />
+        <FaceShapeQuizClient
+          shapeLinks={shapeLinks}
+          cta={<FeatureCta tool="face_shape" copy={ctaCopy} from="face_quiz" variant="card" />}
+        />
       </ExtraMessages>
 
       <ClampedIntro text={t("seoIntro")} moreLabel={bt("readMore")} />
