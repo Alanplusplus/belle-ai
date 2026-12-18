@@ -6,7 +6,7 @@ date: "2026-12-18"
 tags: ["asiatischer Hautunterton", "Hautunterton", "asiatische Hauttöne", "Oliv-Unterton", "persönliche Farbanalyse"]
 image: "/images/blog/asian-skin-undertone-guide.webp"
 faq:
-  - q: "Haben Asiat:innen einen warmen oder kühlen Unterton?"
+  - q: "Hat asiatische Haut einen warmen oder kühlen Unterton?"
     a: "Beides – und auch neutral und oliv. Der Unterton unterscheidet sich von Mensch zu Mensch, und kein Unterton gehört zu einer Region oder Ethnie. Am sinnvollsten testest du deine eigene ungeschminkte Haut bei Tageslicht: mit Weißpapier-Test, Gold versus Silber und einem Zwei-Farben-Drape."
   - q: "Ist gelblich wirkende Haut dasselbe wie ein warmer Unterton?"
     a: "Nein. Gelblich beschreibt, wie die Oberfläche gerade wirkt – durch natürliche Farbe, Bräune oder Licht. Gelblich wirkende Haut kann trotzdem kühl, neutral, warm oder oliv sein. Entscheide deshalb nicht allein nach dem Gelbstich, sondern prüfe mit Gold versus Silber."
@@ -24,7 +24,7 @@ faq:
 
 Wer nach „asiatischer Hautunterton“ oder „Unterton bestimmen asiatische Haut“ sucht, will meist eine Frage klären: Bin ich warm, kühl – oder etwas anderes? Die verbreitetste Annahme lautet: asiatische Haut wirkt gelblich, also muss der Unterton warm sein. Das klingt plausibel – und ist oft falsch.
 
-Asien umfasst unter anderem Ost-, Südost-, Süd- und Zentralasien, und keinem dieser Räume gehört ein Unterton. Ein Label sagt nicht, was deine Haut wirklich tut, aber ein paar einfache Tests schon. Dieser Ratgeber zeigt, wie du sie anwendest, welche Tests bei asiatischer Haut besonders täuschen und was du tust, wenn die Ergebnisse nicht zusammenpassen.
+Asien umfasst unter anderem Ost-, Südost-, Süd- und Zentralasien, und kein Unterton gehört nur einer dieser Regionen. Ein Label sagt nicht, was deine Haut wirklich tut, aber ein paar einfache Tests schon. Dieser Ratgeber zeigt, wie du sie anwendest, welche Tests bei asiatischer Haut besonders täuschen und was du tust, wenn die Ergebnisse nicht zusammenpassen.
 
 Dieser Artikel geht nur um den Unterton. Willst du zusätzlich die Tiefe (hell, mittel oder tief) und Nuancennamen, findest du sie in unserer [Tabelle asiatischer Hauttöne](/blog/asian-skin-tone-chart).
 
@@ -35,7 +35,7 @@ Dieser Artikel geht nur um den Unterton. Willst du zusätzlich die Tiefe (hell, 
 Zwei verschiedene Dinge werden „Hautfarbe“ genannt – und die Vermischung sorgt für den größten Teil der Verwirrung:
 
 - **Oberflächenfarbe** ist, wie deine Haut gerade wirkt: gelblich, beige, rosa, gebräunt. Sie ändert sich durch Sonne, Rötung, Müdigkeit, Make-up und Licht.
-- **Unterton** ist der beständige Schimmer darunter: kühl (rosa, rötlich oder bläulich), warm (gelblich, pfirsichfarben oder golden), neutral (beides im Gleichgewicht) oder oliv (gedämpfter grau-grüner oder khakifarbener Cast).
+- **Unterton** ist der beständige Schimmer darunter: kühl (rosa, rötlich oder bläulich), warm (gelblich, pfirsichfarben oder golden), neutral (beides im Gleichgewicht) oder oliv (gedämpfter grau-grüner oder khakifarbener Schimmer).
 
 „Gelblich wirkend“ beschreibt die Oberfläche. Haut kann gelblich aussehen und trotzdem jeden der vier Untertöne haben – deshalb entscheidet der Gelbstich allein nichts.
 
@@ -49,7 +49,7 @@ Nutze die Tabelle, um zu vergleichen, was du im Spiegel siehst. Sie dient der Be
 
 | Unterton | Bei Tageslicht, ungeschminkt | Gold vs. Silber | Farben, die ihn oft bestätigen | Oft verwechselt mit |
 |---|---|---|---|---|
-| Kühl | Rosa, rötlicher oder rötlich-brauner Schimmer. Wangen röteln klar rosa-rot. | Silber wirkt frischer; Gold kann flach wirken. | Himbeer, Rosé und kühles Rosa wirken klar und lebendig. | Warm, wenn die Oberfläche gelblich wirkt. |
+| Kühl | Rosa, rosiger oder rötlich-brauner Schimmer. Die Wangen röten sich klar rosa-rot. | Silber wirkt frischer; Gold kann flach wirken. | Himbeer, Rosé und kühles Rosa wirken klar und lebendig. | Warm, wenn die Oberfläche gelblich wirkt. |
 | Neutral | Weder Rosa noch Gold dominiert klar. Wirkt neben weißem Papier ausgeglichen. | Beides passt gut. | Weiches Koralle und weiches Rosé funktionieren halbwegs. | Fast allem, weil Tests gemischt ausfallen. |
 | Warm | Goldener, pfirsichfarbener oder honigfarbener Glanz. Wirkt neben weißem Papier cremig. | Gold wirkt reichhaltiger. | Koralle, Pfirsich, Kamel und warmes Braun wirken lebendig. | Oliv, wenn die Oberfläche gelblich ist. |
 | Oliv | Gedämpfter grau-grüner oder khakifarbener Schimmer, am Kiefer und Hals am leichtesten sichtbar. | Keins gewinnt klar, oder beides wirkt leicht fahl. | Gedämpfte Erdtöne und tiefe Juwelenfarben wirken klarer als grelle. | Warm oder neutral. |
@@ -63,8 +63,8 @@ Bereite dich vor – Licht verändert jedes Ergebnis. Stell dich ans Fenster ode
 1. **Weißpapier-Test.** Halte ein schlichtes weißes Blatt neben dein Gesicht. Wirkt die Haut dagegen gelblich oder golden, deutet das warm. Rosa oder rötlich deutet kühl. Ausgeglichen deutet neutral. Stumpf, grau oder khakifarben deutet oliv.
 2. **Gold versus Silber.** Halte einen goldenen und einen silbernen Gegenstand an den Kiefer. Was deine Haut gesünder wirken lässt, zeigt den Unterton. Wenn beides gut aussieht, denke an neutral. Wenn beides leicht fahl wirkt, denke an oliv.
 3. **Zwei-Farben-Drape.** Halte erst Korallen- oder Pfirsichstoff unter das Kinn, dann Himbeer- oder Roséstoff. Nimm die Farbe, die dein Gesicht klarer und weniger schattig wirken lässt.
-4. **Ruhige Zonen, nicht die Wangen.** Vergleiche Haut entlang des Kiefers, am Hals und am Unterarm innen. Wangen röteln, bräunen und tragen Make-up – sie sind der unzuverlässigste Ort.
-5. **Foundation als Hinweis.** Denk an Nuancen, die schiefgingen. Foundation, die orange wirkt, weist von warm-gelblichen Familien weg; wird sie grau oder aschig, fehlt oft der Oliv-Schimmer.
+4. **Ruhige Zonen, nicht die Wangen.** Vergleiche Haut entlang des Kiefers, am Hals und am Unterarm innen. Die Wangen röten sich, bräunen und tragen Make-up – sie sind der unzuverlässigste Ort.
+5. **Foundation als Hinweis.** Denk an Nuancen, die schiefgingen. Foundation, die orange wirkt, weist von warm-gelblichen Familien weg; ein grauer oder aschiger Ton ist ein häufiges Zeichen für einen übersehenen Oliv-Schimmer.
 
 Notiere jede Testantwort und vertraue dem Ergebnis, das sich wiederholt – nicht dem, das dir am besten gefällt. Für eine geführte Variante ohne Foto-Upload probiere unseren kostenlosen [Hautunterton-Test](/tools/undertone-test).
 
@@ -79,13 +79,13 @@ Die meisten Fehlzuordnungen kommen von einer kurzen Liste vorhersehbarer Fallen 
 - **Bräune und Sonnenbrand.** Wie deine Haut auf Sonne reagiert, ist eine eigene Skala neben dem Unterton, manchmal als Fitzpatrick-Typ bezeichnet. Wer leicht bräunt, kann kühl, neutral, warm oder oliv sein.
 - **Rötung.** Rosa Rötung kann auf neutral oder oliv liegen und kühl vortäuschen. Schau auf ruhige Haut, nicht direkt nach Sport oder in der Kälte.
 - **Fotos und Filter.** Smartphone-Kameras passen den Weißabgleich automatisch an. Nutze einen Spiegel bei Tageslicht oder ein Foto mit weißem Papier im Bild als Referenz.
-- **Marken-Farbnamen.** Die „Neutrale“ Nuance einer Marke ist bei einer anderen „Warm“ – nutze Namen als Hinweis, nicht als Beweis.
+- **Marken-Farbnamen.** „Neutral“ bei einer Marke ist bei einer anderen „Warm“ – nutze die Namen als Hinweis, nicht als Beweis.
 
 ---
 
-## Haben Asiat:innen olivfarbene Haut? So erkennst du einen Oliv-Schimmer
+## Kann asiatische Haut olivfarben sein? So erkennst du einen Oliv-Schimmer
 
-Ja, manche schon. Oliv ist ein Unterton, keine Ethnie – er kommt bei jeder Herkunft und jeder Tiefe vor, auch in Ost-, Südost- und Südasien. Am häufigsten wird er als „warm“ etikettiert, weil olivfarbene Haut an der Oberfläche oft gelblich oder golden wirkt. Den breiteren Überblick liefert unser Ratgeber [Olivfarbene Haut nach Herkunft](/blog/olive-skin-by-ethnicity).
+Ja, manche schon. Oliv ist ein Unterton, keine Ethnie – er kommt bei jeder Herkunft und jeder Tiefe vor, auch in Ost-, Südost- und Südasien. Er wird am häufigsten fälschlich als „warm“ etikettiert, weil olivfarbene Haut an der Oberfläche oft gelblich oder golden wirkt. Den breiteren Überblick liefert unser Ratgeber [Olivfarbene Haut nach Herkunft](/blog/olive-skin-by-ethnicity).
 
 Anzeichen, die du an dir prüfen kannst:
 
@@ -120,7 +120,7 @@ Bleibst du nach zwei Tagen hängen, ist das bei neutral und oliv normal. Mach al
 Sobald du eine Richtung hast, werden drei Dinge einfacher.
 
 - **Foundation:** Der Unterton bestimmt, welche Nuancenfamilie du probierst; die Tiefe grenzt innerhalb der Familie ein. Swatche am Kiefer bei Tageslicht, nicht am Handgelenk. Unser [Foundation-Unterton-Ratgeber](/blog/foundation-undertone-guide) führt Schritt für Schritt durch das Matching.
-- **Farben und Saisons:** Der Unterton zeigt Richtung zu warmen, kühlen, neutralen oder gedämpften Paletten. Saisonale Systeme sind in Ostasien fest verankert – in Korea als 퍼스널컬러, in Japan als パーソナルカラー –; unser Artikel zur [koreanischen Farbanalyse](/blog/korean-personal-color-analysis) erklärt, wie sie funktionieren. Für Vorschläge nahe am Gesicht siehe [Farbanalyse für asiatische Hauttöne](/color-analysis-for/asian-skin).
+- **Farben und Saisons:** Der Unterton zeigt Richtung zu warmen, kühlen, neutralen oder gedämpften Paletten. Saisonale Systeme sind in Ostasien fest verankert – in Korea als 퍼스널컬러, in Japan als パーソナルカラー. Unser Artikel zur [koreanischen Farbanalyse](/blog/korean-personal-color-analysis) erklärt, wie sie funktionieren. Für Vorschläge nahe am Gesicht siehe [Farbanalyse für asiatische Hauttöne](/color-analysis-for/asian-skin).
 - **Zweitmeinung:** Mach ein Selfie bei weichem Tageslicht ohne Make-up und lass es eine [KI-Farbanalyse](/) bewerten. Das ist eine visuelle Einschätzung eines Fotos, keine Messung; Licht und Kameraeinstellungen können das Ergebnis verschieben – bestätige mit Weißpapier-Test oder Draping. Du kannst es in etwa einer Minute [kostenlos mit einem Selfie testen](/try).
 
 ---

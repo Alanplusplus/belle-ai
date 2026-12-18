@@ -11,7 +11,7 @@ faq:
   - q: "Sarımsı görünen ten sıcak alt tonla aynı şey midir?"
     a: "Hayır. Sarılık, cildinizin yüzeyinin nasıl göründüğünü anlatır; doğal renginizden, bronzlaşmadan veya ışıktan kaynaklanabilir. Sarımsı görünen ten soğuk, nötr, sıcak veya zeytin alt tona sahip olabilir; karar vermeden önce altın–gümüş testi yapın."
   - q: "Asya cildi zeytin alt tonuna sahip olabilir mi?"
-    a: "Evet. Zeytin alt tonu her geçmişte görülür; Doğu, Güneydoğu ve Güney Asya dâhil tüm bölgelerde vardır. Sık görülen işaretler çene ve boyunda soluk gri-yeşil veya haki yansıma ile sıcak etiketli fondötenin turuncu veya gri durmasıdır."
+    a: "Evet. Zeytin alt tonu her geçmişte görülür; Doğu, Güneydoğu ve Güney Asya dâhil her yerde görülebilir. Sık görülen işaretler çene ve boyunda soluk gri-yeşil veya haki yansıma ile sıcak etiketli fondötenin turuncu veya gri durmasıdır."
   - q: "Siyah saç ve koyu gözle alt tonumu nasıl bulurum?"
     a: "Yalnızca cildi değerlendirin. Saç ve göz rengi kontrastı etkiler, alt tonu değil; çok koyu saç karşılaştırmayla cildi daha açık veya daha sarımsı gösterebilir. Makyajsız, gün ışığında çenenize beyaz kağıt veya altın–gümüş nesne tutarak test edin."
   - q: "Alt ton testlerim karışık sonuç veriyorsa ne yapmalıyım?"
@@ -52,7 +52,7 @@ Aynadaki görüntünüzü karşılaştırmak için bu tabloyu kullanın. Cildi t
 | Soğuk | Pembe, gülkurusu veya kırmızımsı kahverengi yansıma. Yanaklar belirgin pembe-kırmızı kızarır. | Gümüş daha taze; altın düz kalabilir. | Ahududu, gül ve soğuk pembe net ve canlı durur. | Yüzey sarımsı görününce sıcak. |
 | Nötr | Ne pembe ne altın net önde. Beyaz kağıdın yanında dengeli. | İkisi de iyi. | Yumuşak mercan ve yumuşak gül yarı yarıya işe yarar. | Testler karışık verince hemen her şey. |
 | Sıcak | Altın, şeftali veya bal ışıltısı. Beyaz kağıdın yanında kremimsi. | Altın daha zengin durur. | Mercan, şeftali, deve ve sıcak kahverengi canlı görünür. | Yüzey sarıyken zeytin. |
-| Zeytin | Soluk gri-yeşil veya haki yansıma; çene ve boyunda en kolay görülür. | İkisi de net kazanmaz veya ikisi de hafif sapsarı gösterir. | Soluk toprak tonları ve derin mücevher tonları parlaklardan daha berrak durur. | Sıcak veya nötr. |
+| Zeytin | Soluk gri-yeşil veya haki yansıma; çene ve boyunda en kolay görülür. | İkisi de net kazanmaz veya ikisi de hafif solgun gösterir. | Soluk toprak tonları ve derin mücevher tonları parlaklardan daha berrak durur. | Sıcak veya nötr. |
 
 ---
 
@@ -61,7 +61,7 @@ Aynadaki görüntünüzü karşılaştırmak için bu tabloyu kullanın. Cildi t
 Önce ortamı ayarlayın; ışık her sonucu değiştirir. Pencereye dönük veya açık gölgede durun, yüzünüzü makyajsız ve filtresiz bırakın; yıkadıktan sonra birkaç dakika bekleyin ki kızarıklık sakinleşsin. [Işığın renklerinizi nasıl etkilediğini](/blog/how-lighting-affects-your-colors) anlatan rehberimiz sıcak ampul veya ekranın görüntüyü ne kadar kaydırdığını gösterir.
 
 1. **Beyaz kağıt testi.** Düz beyaz bir kağıdı yüzünüzün yanına tutun. Kağıda karşı sarı veya altın görünüyorsanız sıcak düşünün. Pembe veya gülkurusu soğuğa işaret eder. Dengeli görünüyorsa nötr. Donuk, gri veya haki görünüyorsa zeytin.
-2. **Altın ve gümüş.** Altın ve gümüş bir nesneyi çenenize yaklaştırın. Cildinizi daha sağlıklı gösteren alt tonunuza işaret eder. İkisi de iyi görünüyorsa nötr düşünün. İkisi de hafif sapsarı gösteriyorsa zeytin düşünün.
+2. **Altın ve gümüş.** Altın ve gümüş bir nesneyi çenenize yaklaştırın. Cildinizi daha sağlıklı gösteren alt tonunuza işaret eder. İkisi de iyi görünüyorsa nötr düşünün. İkisi de hafif solgun gösteriyorsa zeytin düşünün.
 3. **İki renkli draping.** Çenenizin altına mercan veya şeftali, ardından ahududu veya gül rengi bir kumaş tutun. Yüzünüzü daha net ve daha az gölgeli göstereni seçin.
 4. **Sakin bölgeler, yanaklar değil.** Çene hattı, boyun ve iç kol cildini karşılaştırın. Yanaklar kızarır, bronzlanır ve makyaj taşır; en az güvenilir bölgedir.
 5. **Fondöten ipucu.** Yanlış giden tonları düşünün. Turuncuya dönen fondöten sıcak-sarı ailelerden uzaklaştırır; gri veya kül gibi duran fondöten kaçırılmış zeytin yansımasının yaygın işaretidir.
@@ -90,10 +90,10 @@ Evet, olabilir. Zeytin bir alt tondur, etnik köken değil; her geçmişte ve he
 Kendinizde kontrol etmeye değer işaretler:
 
 - Gün ışığında çene, boyun veya iç kolda soluk gri-yeşil veya haki yansıma.
-- Sarı görünen tenin altın, turuncu veya hardal renklerde sapsarı veya yorgun durması.
+- Sarı görünen tenin altın, turuncu veya hardal renklerde solgun veya yorgun durması.
 - Altın ve gümüşün ikisinin de hafif donuk kalması veya roze altının en iyi durması.
 - Sıcak etiketli fondötenin turuncu, soğuk etiketlinin pembe veya gri durması.
-- Adaçayı, tozlu teal ve sıcak taupe gibi yumuşak, soluk renklerin parlak sıcak veya buz gibi soğuk tonlardan daha iyi gitmesi.
+- Adaçayı, tozlu petrol mavisi ve sıcak taupe gibi yumuşak, soluk renklerin parlak sıcak veya buz gibi soğuk tonlardan daha iyi gitmesi.
 
 Bunlardan ikisi veya üçü bir aradaysa zeytini ciddi test etmek için iyi bir nedendir. Zeytin ile nötrü ayıramıyorsanız [zeytin ve nötr alt ton karşılaştırmamız](/blog/olive-vs-neutral-undertone) draping farklarını adım adım anlatır.
 
@@ -105,10 +105,10 @@ Bunlardan ikisi veya üçü bir aradaysa zeytini ciddi test etmek için iyi bir 
 
 | Tekrar eden görüntü | En olası alt ton | Sırada denenecekler |
 |---|---|---|
-| Gümüş, ahududu ve gül en iyi; kağıda karşı cilt pembemsi | Soğuk | Soğuk pembe, gül ve bordo tonları |
+| Gümüş, ahududu ve gül en iyi; kağıda karşı cilt pembemsi | Soğuk | Soğuk pembe, gül ve ahududu-böğürtlen tonları |
 | Altın, mercan ve şeftali en iyi; kağıda karşı cilt altın görünür | Sıcak | Mercan, şeftali, deve ve sıcak kahverengi |
 | İki metal ve iki draping iyi; net kazanan yok | Nötr | Her iki taraftan yumuşak, orta yoğunluklu renkler |
-| İki metal de yakıştırmıyor, parlak renkler tuhaf, soluk toprak tonları berrak | Zeytin | Soluk yeşiller, terrakota, teal ve sıcak taupe |
+| İki metal de yakıştırmıyor, parlak renkler tuhaf, soluk toprak tonları berrak | Zeytin | Soluk yeşiller, terrakota, petrol mavisi ve sıcak taupe |
 | Sonuçlar sıcak ile soğuk arasında eşit bölünüyor | Nötr veya zeytin | Bir kez daha tekrarlayın, ardından yukarıdaki zeytin işaretlerine bakın |
 
 İki gün sonra hâlâ sıkıştıysanız bu nötr ve zeytin için normaldir. Üçüncü kez test etmek yerine fotoğrafla kontrole geçin.

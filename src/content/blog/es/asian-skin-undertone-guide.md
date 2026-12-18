@@ -7,7 +7,7 @@ tags: ["subtono piel asiática", "subtono de piel", "tono de piel asiática", "s
 image: "/images/blog/asian-skin-undertone-guide.webp"
 faq:
   - q: "¿La piel asiática es de subtono cálido o frío?"
-    a: "Puede ser cualquiera de los dos, además de neutra u oliva. El subtono varía de persona a persona y no pertenece a una región ni a una etnia. La forma fiable de conocer el tuyo es probar tu piel limpia a la luz del día, con la prueba del papel blanco, oro frente a plata y un drapeado de dos colores."
+    a: "Puede ser cualquiera de los dos, además de neutra u oliva. El subtono varía de persona a persona y no pertenece a una región ni a una etnia. La forma fiable de conocer el tuyo es probar tu piel sin maquillaje a la luz del día, con la prueba del papel blanco, oro frente a plata y un drapeado de dos colores."
   - q: "¿Piel amarillenta significa subtono cálido?"
     a: "No. El amarillo describe cómo se ve la superficie de la piel y puede venir del color natural, del bronceado o de la luz. La piel que se ve amarillenta puede tener subtono frío, neutro, cálido u oliva; compruébalo con oro frente a plata antes de decidir."
   - q: "¿La piel asiática puede tener subtono oliva?"
@@ -22,9 +22,9 @@ faq:
 
 **Respuesta rápida:** La piel asiática puede tener subtono frío, neutro, cálido u oliva, y verse amarillenta no define cuál es el tuyo. Compruébalo a la luz del día con la cara sin maquillaje: prueba del papel blanco, oro frente a plata y drapeado de dos colores. Si los resultados no coinciden, lo más probable es que tu subtono sea neutro u oliva.
 
-Quien busca «subtono piel asiática» o «tono de piel asiática subtono» suele querer responder una sola pregunta: ¿soy cálida, fría o otra cosa? El consejo más repetido es que la piel asiática se ve amarillenta, así que debe ser cálida. Es una suposición razonable, y a menudo incorrecta.
+Quien busca «subtono piel asiática» o «piel asiática cálida o fría» suele querer responder una sola pregunta: ¿mi subtono es cálido, frío u otro? El consejo más repetido es que la piel asiática se ve amarillenta, así que debe ser cálida. Es una suposición razonable, y a menudo incorrecta.
 
-Asia abarca el este, el sureste, el sur y otras regiones, entre otras, y ningún subtono le pertenece a una sola de ellas. Una etiqueta no puede decirte qué hace tu propia piel, pero unas pruebas sencillas sí pueden orientarte. Esta guía explica cómo hacerlas, qué pruebas suelen engañar en piel asiática y qué hacer cuando los resultados no encajan.
+Asia abarca, entre otras, las regiones del este, el sureste, el sur y el centro, y ningún subtono pertenece a una sola de ellas. Una etiqueta no puede decirte qué hace tu propia piel, pero unas pruebas sencillas sí pueden orientarte. Esta guía explica cómo hacerlas, qué pruebas suelen engañar en piel asiática y qué hacer cuando los resultados no encajan.
 
 Este artículo trata solo del subtono. Si también quieres la profundidad (clara, media o profunda) y los nombres de tono, están en nuestra [tabla de tonos de piel asiática](/blog/asian-skin-tone-chart).
 
@@ -50,7 +50,7 @@ Usa esta tabla para comparar lo que ves en el espejo. Es una referencia para des
 | Subtono | A la luz del día, cara sin maquillaje | Oro frente a plata | Colores que suelen confirmarlo | Confundido a menudo con |
 |---|---|---|---|---|
 | Frío | Matiz rosado, rosáceo o marrón rojizo. Las mejillas enrojecen en un rosa rojizo claro. | La plata refresca; el dorado puede verse apagado. | Frambuesa, rosa y rosa frío se ven claros y vivos. | Cálido, cuando la superficie se ve amarillenta. |
-| Neutro | Ni el rosa ni el dorado ganan con claridad. Se ve equilibrada junto al papel blanco. | Ambos metalistas van bien. | Coral suave y rosa suave funcionan a medias. | Casi cualquiera, porque las pruebas dan resultados mixtos. |
+| Neutro | Ni el rosa ni el dorado ganan con claridad. Se ve equilibrada junto al papel blanco. | Ambos metales van bien. | Coral suave y rosa suave funcionan a medias. | Casi cualquiera, porque las pruebas dan resultados mixtos. |
 | Cálido | Brillo dorado, melocotón o miel. Se ve cremosa junto al papel blanco. | El dorado se ve más rico. | Coral, melocotón, camel y marrón cálido animan el rostro. | Oliva, cuando la superficie es amarillenta. |
 | Oliva | Matiz apagado verde grisáceo o caqui, más fácil de ver en mandíbula y cuello. | Ninguno gana con claridad, o ambos te amarillean un poco. | Tonos terrosos apagados y joya profunda lucen mejor que los muy vivos. | Cálido o neutro. |
 
@@ -64,7 +64,7 @@ Prepara el entorno primero, porque la luz cambia cada resultado. Párate frente 
 2. **Oro frente a plata.** Acerca un objeto dorado y otro plateado a la mandíbula. El que haga que la piel se vea más sana señala el subtono. Si ambos van bien, piensa en neutro. Si ambos te amarillean un poco, piensa en oliva.
 3. **Drapeado de dos colores.** Sostén bajo la barbilla un paño coral o melocotón, y después uno frambuesa o rosa. Elige el que deje el rostro más claro y con menos sombra.
 4. **Zonas en calma, no las mejillas.** Compara la piel a lo largo de la mandíbula, el cuello y el antebrazo interior. Las mejillas se enrojecen, se broncean y suelen llevar maquillaje; son la zona menos fiable.
-5. **Pista de la base.** Piensa en tonos que te han ido mal. Una base que se vuelve naranja aleja de familias cálido-amarillas, y una que se ve gris o ceniza suele indicar un matiz oliva pasado por alto.
+5. **Pista de la base.** Piensa en las bases que no te han funcionado. Una base que se vuelve naranja aleja de familias cálido-amarillas, y una que se ve gris o ceniza suele indicar un matiz oliva pasado por alto.
 
 Anota la respuesta de cada prueba y confía en la que se repite, no en la que más te gustó. Para una versión guiada sin subir foto, prueba nuestro [test gratuito de subtono](/tools/undertone-test).
 
@@ -76,7 +76,7 @@ La mayoría de errores vienen de una lista corta de fallos previsibles, y alguno
 
 - **Venas de la muñeca.** La prueba de las venas es popular, pero cuesta leerla en piel media, profunda u oliva. No dejes que anule las pruebas de arriba.
 - **Color del pelo y de los ojos.** Afectan el contraste, no el subtono. Un pelo muy oscuro puede hacer que la piel se vea más clara o más amarillenta por comparación; juzga la piel por sí sola.
-- **Bronceado y quemaduras.** Cómo reacciona tu piel al sol es una escala aparte del subtono, a veces llamada tipo Fitzpatrick. Quien se broncea con facilidad puede ser fría, neutra, cálida u oliva.
+- **Bronceado y quemaduras.** Cómo reacciona tu piel al sol es una escala aparte del subtono, a veces llamada tipo Fitzpatrick. Quien se broncea con facilidad puede tener subtono frío, neutro, cálido u oliva.
 - **Enrojecimiento.** El rojo rosado puede superponerse a una base neutra u oliva y hacerte leer como fría. Mira la piel en calma, no tras ejercicio o con frío.
 - **Fotos y filtros.** Las cámaras del móvil ajustan el balance de blancos solos. Usa un espejo a la luz del día, o una foto con papel blanco en el encuadre como referencia.
 - **Nombres de tono por marca.** El «neutro» de una marca puede ser el «cálido» de otra; úsalos como pista, no como prueba.
@@ -85,7 +85,7 @@ La mayoría de errores vienen de una lista corta de fallos previsibles, y alguno
 
 ## ¿La piel asiática puede ser oliva? Cómo ver el matiz oliva
 
-Sí, en parte de la población. La oliva es un subtono, no una etnia, y aparece en cualquier procedencia y profundidad, también en el este, el sureste y el sur de Asia. Es además el subtono que más se etiqueta como «cálido», porque la piel oliva a menudo se ve amarillenta o dorada en la superficie. El panorama más amplio está en nuestra guía de [piel oliva según etnia](/blog/olive-skin-by-ethnicity).
+Sí, algunas personas lo tienen. La oliva es un subtono, no una etnia, y aparece en cualquier procedencia y profundidad, también en el este, el sureste y el sur de Asia. Es además el subtono que con más frecuencia se etiqueta por error como «cálido», porque la piel oliva a menudo se ve amarillenta o dorada en la superficie. El panorama más amplio está en nuestra guía de [piel oliva según etnia](/blog/olive-skin-by-ethnicity).
 
 Señales que merece la pena comprobar en ti:
 
@@ -111,7 +111,7 @@ Resultados que chocan entre sí también informan; no son un fallo. Repite las p
 | Ningún metal favorece, los colores vivos desentonan, los terrosos apagados aclaran el rostro | Oliva | Verdes apagados, terracota, verde azulado y topo cálido |
 | Resultados repartidos a medias entre cálido y frío | Neutro u oliva | Repite una vez más y usa las señales oliva de arriba como desempate |
 
-Si tras dos días sigues atascada, es normal en piel neutra u oliva. Pasa a una comprobación con foto en lugar de probar una tercera vez.
+Si tras dos días sigues sin decidirte, es normal en piel neutra u oliva. Pasa a una comprobación con foto en lugar de probar una tercera vez.
 
 ---
 

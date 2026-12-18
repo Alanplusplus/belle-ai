@@ -13,7 +13,7 @@ faq:
   - q: "Une peau d'origine asiatique peut-elle avoir un sous-ton olive ?"
     a: "Oui. L'olive apparaît à toutes les origines, y compris en Asie de l'Est, du Sud-Est et du Sud. Les signes habituels sont une nuance gris-vert ou kaki atténuée le long de la mâchoire et du cou, et un fond de teint chaud qui tire à l'orange ou au gris."
   - q: "Comment trouver mon sous-ton avec des cheveux noirs et des yeux foncés ?"
-    a: "Jugez la peau pour elle-même. Cheveux et yeux influencent le contraste, pas le sous-ton, et des cheveux très foncés peuvent faire paraître la peau plus claire ou plus jaune par comparaison. Testez à la lumière du jour, visage nu, avec une feuille blanche ou de l'or et de l'argent contre la mâchoire."
+    a: "Jugez la peau pour elle-même. Les cheveux et les yeux influencent le contraste, pas le sous-ton, et des cheveux très foncés peuvent faire paraître la peau plus claire ou plus jaune par comparaison. Testez à la lumière du jour, visage nu, avec une feuille blanche ou de l'or et de l'argent contre la mâchoire."
   - q: "Et si mes tests de sous-ton donnent des résultats mitigés ?"
     a: "Des résultats contradictoires orientent en général vers un sous-ton neutre ou olive plutôt qu'une erreur de méthode. Refaites les tests un autre jour à la même lumière, comptez la réponse qui revient le plus souvent, et voyez si les couleurs atténuées vous vont mieux que le chaud ou le froid très vif."
 ---
@@ -22,9 +22,9 @@ faq:
 
 **Réponse rapide :** La peau d'origine asiatique peut avoir un sous-ton froid, neutre, chaud ou olive, et une surface jaunâtre ne tranche pas la question. Vérifiez le vôtre à la lumière du jour, visage nu, avec le test du papier blanc, l'or face à l'argent et un drapage bicolore. Si les résultats se contredisent, vous êtes très probablement neutre ou olive.
 
-Les recherches du type « sous-ton peau asiatique » répondent souvent à une seule question : suis-je chaude, froide, ou autre chose ? Le conseil le plus répandu est que la peau asiatique paraît jaune, donc elle serait chaude. C'est une intuition compréhensible, et souvent une erreur.
+Celles et ceux qui cherchent « sous-ton peau asiatique » veulent souvent répondre à une seule question : mon sous-ton est-il chaud, froid ou autre chose ? Le conseil le plus répandu est que la peau asiatique paraît jaune, donc elle serait chaude. C'est une intuition compréhensible, et souvent une erreur.
 
-L'Asie couvre l'Est, le Sud-Est, le Sud, l'Asie centrale et bien d'autres régions : aucun sous-ton ne leur est réservé. Une étiquette ne dit pas ce que fait votre propre peau, mais quelques tests simples le peuvent. Ce guide explique comment les mener, quels tests induisent le plus d'erreurs sur les peaux d'origine asiatique, et quoi faire quand vos réponses ne s'accordent pas.
+L'Asie comprend notamment l'Asie de l'Est, du Sud-Est, du Sud et centrale, et aucun sous-ton n'est réservé à l'une d'elles. Une étiquette ne dit pas ce que fait votre propre peau, mais quelques tests simples le peuvent. Ce guide explique comment les mener, quels tests induisent le plus d'erreurs sur les peaux d'origine asiatique, et quoi faire quand vos réponses ne s'accordent pas.
 
 Cet article ne traite que du sous-ton. Si vous voulez aussi la profondeur (clair, moyen ou foncé) et des noms de teinte, tout est dans notre [nuancier des teints asiatiques](/blog/asian-skin-tone-chart).
 
@@ -51,7 +51,7 @@ Servez-vous du tableau pour comparer ce que vous voyez dans le miroir. C'est une
 |---|---|---|---|---|
 | Froid | Dominante rose, rosée ou brun-rosé. Les joues rougissent d'un rose-rouge net. | L'argent paraît plus frais ; l'or peut aplatir le teint. | Framboise, rose et rose froid ressortent clairs et vifs. | Chaud, quand la surface paraît jaune. |
 | Neutre | Ni le rose ni le doré ne l'emporte clairement. Paraît équilibrée à côté d'un papier blanc. | Les deux conviennent. | Corail doux et rose doux fonctionnent à moitié chacun. | Presque tout, parce que les tests se contredisent. |
-| Chaud | Éclat doré, pêche ou miel. Paraît crème à côté d'un papier blanc. | L'or paraît plus riche. | Corail, pêche, chameau et brun chaud donnent vie au visage. | Olive, quand la surface est jaunâtre. |
+| Chaud | Éclat doré, pêche ou miel. Paraît crème à côté d'un papier blanc. | L'or paraît plus riche. | Corail, pêche, camel et brun chaud donnent vie au visage. | Olive, quand la surface est jaunâtre. |
 | Olive | Nuance gris-vert ou kaki atténuée, plus lisible le long de la mâchoire et du cou. | Aucun des deux ne l'emporte nettement, ou les deux vous ternissent légèrement. | Tons terreux atténués et tons bijou profonds ressortent mieux que les couleurs trop vives. | Chaud ou neutre. |
 
 ---
@@ -60,11 +60,11 @@ Servez-vous du tableau pour comparer ce que vous voyez dans le miroir. C'est une
 
 Préparez d'abord la lumière, car elle modifie chaque résultat. Placez-vous face à une fenêtre ou à l'ombre, visage nu et sans filtre, et attendez quelques minutes après le nettoyage pour que les rougeurs se calment. Notre guide sur [l'impact de l'éclairage sur vos couleurs](/blog/how-lighting-affects-your-colors) montre à quel point une ampoule chaude ou un écran peut décaler ce que vous voyez.
 
-1. **Test du papier blanc.** Tenez une feuille blanche uni près du visage. Peau qui paraît jaune ou dorée → chaud. Rose ou rosée → froid. Équilibrée → neutre. Terne, grise ou kaki → olive.
+1. **Test du papier blanc.** Tenez une feuille blanche unie près du visage. Peau qui paraît jaune ou dorée → chaud. Rose ou rosée → froid. Équilibrée → neutre. Terne, grise ou kaki → olive.
 2. **Or face à l'argent.** Placez un bijou doré puis argenté contre la mâchoire. Celui qui vous met le mieux en valeur oriente vers votre sous-ton. Si les deux conviennent, pensez neutre. Si les deux vous jaunissent ou ternissent légèrement, pensez olive.
 3. **Drapage bicolore.** Tenez un tissu corail ou pêche sous le menton, puis framboise ou rose. Retenez celui qui éclaire le visage et atténue les ombres.
 4. **Zones calmes, pas les joues.** Comparez la peau le long de la mâchoire, du cou et de l'avant-bras intérieur. Les joues rougissent, bronzent et portent du maquillage : c'est la zone la moins fiable.
-5. **Indice du fond de teint.** Pensez aux teintes qui ont mal tourné. Un fond de teint qui tire à l'orange s'éloigne des familles chaudes trop jaunes ; un qui devient gris ou cendré signale souvent une dominante olive manquée.
+5. **Indice du fond de teint.** Pensez aux teintes qui ont mal tourné. Un fond de teint qui tire à l'orange oriente loin des familles chaudes à base jaune ; un qui devient gris ou cendré signale souvent une dominante olive manquée.
 
 Notez la réponse de chaque test et retenez celle qui se répète, pas celle que vous préfériez. Pour une version guidée sans envoyer de photo, essayez notre [test de sous-ton gratuit](/tools/undertone-test).
 
@@ -77,9 +77,9 @@ La plupart des mauvaises réponses viennent d'une courte liste d'erreurs prévis
 - **Veines au poignet.** Le test des veines est populaire, mais difficile à lire sur les teints moyens, foncés et olive. Ne le laissez pas primer sur les tests ci-dessus.
 - **Couleur des cheveux et des yeux.** Ils influencent le contraste, pas le sous-ton. Des cheveux très foncés peuvent faire paraître la peau plus claire ou plus jaune par comparaison : jugez la peau seule.
 - **Bronzage et coups de soleil.** La façon dont la peau réagit au soleil est une échelle à part, parfois appelée type Fitzpatrick. Quelqu'un qui bronze facilement peut être froid, neutre, chaud ou olive.
-- **Rougeurs.** Un rose de rougeur peut recouvrir une base neutre ou olive et donner l'impression d'un froid. Regardez la peau calme, pas celle après l'effort ou le froid.
+- **Rougeurs.** Une rougeur rosée peut recouvrir une base neutre ou olive et vous faire passer pour un sous-ton froid. Regardez la peau calme, pas celle après l'effort ou le froid.
 - **Photos et filtres.** Les téléphones ajustent la balance des blancs automatiquement. Utilisez un miroir à la lumière du jour, ou une photo avec du papier blanc dans le cadre comme repère.
-- **Noms de teinte des marques.** Le « neutre » d'une marque est le « chaud » d'une autre : servez-vous-en comme d'indices, pas comme de preuves.
+- **Noms de teinte des marques.** Le « neutre » d'une marque est le « chaud » d'une autre : prenez-les comme des indices, pas comme des preuves.
 
 ---
 
@@ -106,12 +106,12 @@ Des réponses qui s'opposent sont une information, pas un échec. Refaites les t
 | Ce qui revient souvent | Sous-ton le plus probable | À essayer ensuite |
 |---|---|---|
 | L'argent, la framboise et le rose conviennent le mieux ; la peau paraît rosée à côté du papier | Froid | Roses froids, rose et baies |
-| L'or, le corail et la pêche conviennent le mieux ; la peau paraît dorée à côté du papier | Chaud | Corail, pêche, chameau et brun chaud |
+| L'or, le corail et la pêche conviennent le mieux ; la peau paraît dorée à côté du papier | Chaud | Corail, pêche, camel et brun chaud |
 | Les deux métaux et les deux draps conviennent ; rien ne l'emporte clairement | Neutre | Couleurs douces, d'intensité moyenne, des deux familles |
 | Aucun métal ne flatte, les couleurs vives décalent le teint, les tons terreux atténués ressortent | Olive | Verts atténués, terre cuite, bleu canard et taupe chaud |
 | Résultats partagés entre chaud et froid | Neutre ou olive | Refaire une fois, puis utiliser les signes olive ci-dessus comme arbitrage |
 
-Si vous êtes encore bloquée après deux jours, c'est courant pour les sous-tons neutres et olive. Passez à une vérification par photo plutôt qu'un troisième round de tests.
+Si vous n'arrivez toujours pas à trancher après deux jours, c'est courant pour les sous-tons neutres et olive. Passez à une vérification par photo plutôt qu'un troisième round de tests.
 
 ---
 
@@ -127,7 +127,7 @@ Une fois le sous-ton repéré, trois choses deviennent plus simples.
 
 ## L'essentiel à retenir
 
-- **Une peau jaunâtre n'est pas automatiquement chaude.** Cela décrit la surface, et l'un des quatre sous-tons peut paraître jaune.
+- **Une peau jaunâtre n'est pas automatiquement chaude.** Cela décrit la surface, et n'importe lequel des quatre sous-tons peut paraître jaune.
 - **Aucun sous-ton n'appartient à une région.** La peau d'origine asiatique peut être froide, neutre, chaude ou olive : testez-vous plutôt que de présumer.
 - **Utilisez plusieurs tests, à la lumière du jour.** Papier blanc, or face à l'argent et drapage bicolore, refaits un autre jour.
 - **Des résultats mixtes signifient souvent neutre ou olive.** Vérifiez les signes olive avant un troisième round de tests.
