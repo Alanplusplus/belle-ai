@@ -1,7 +1,7 @@
 ---
 title: "Olive Skin Foundation Guide: How to Find Your Perfect Match"
-seoTitle: "Foundation for Olive Skin: Why Warm and Cool Both Look Wrong"
-description: "Warm foundation turns orange, cool turns pink? Olive undertones need yellow-green bases. See which brands carry olive shades and how to match."
+seoTitle: "Foundation for Olive Undertone Skin: Why Warm and Cool Fail"
+description: "Warm foundation turns orange, cool turns pink? Olive undertone skin needs a yellow-green base. See which brands carry olive shades and how to match."
 date: "2026-09-18"
 tags: ["olive undertone", "foundation", "makeup", "skin undertone", "beauty tips"]
 image: "/images/blog/olive-skin-foundation-guide.webp"
