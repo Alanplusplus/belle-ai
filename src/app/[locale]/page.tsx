@@ -72,7 +72,8 @@ function HomeContent() {
     };
 
   // 前 6 条所有语种都有；第 7 条起是按各语种真实搜索说法补的问答，哪个语种写了就显示哪条
-  const faqs = [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  // 第 10 条（目前只有 en："What is AI color analysis?"）是定义型问答，排在最前面承接 "ai color analysis" 这类入口词
+  const faqs = [10, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     .filter((n) => t.has(`faq${n}Q`))
     .map((n) => ({ q: t(`faq${n}Q`), a: t(`faq${n}A`) }));
 
