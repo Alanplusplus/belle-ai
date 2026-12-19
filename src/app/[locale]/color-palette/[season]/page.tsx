@@ -55,8 +55,16 @@ export async function generateMetadata({
 
   if (isParentSeason(season)) {
     const label = season.charAt(0).toUpperCase() + season.slice(1);
-    const title = messages.meta.seasonHubTitle.replace(/\{season\}/g, label);
-    const description = messages.meta.seasonHubDescription.replace(/\{season\}/g, label);
+    // 日语版把大类写成「イエベ春（スプリング）」（通称在前，日本人搜的是イエベ春 / ブルベ夏 …）：
+    // 写了 seasonPalette.baseAlias<大类> 和 seasonHub.parentLabel 的语种才用，其他语种仍是英文名，title / description 不变
+    const alias: string = messages.seasonPalette?.[`baseAlias${label}`] ?? "";
+    const parentLabel: string | undefined = messages.seasonHub?.parentLabel;
+    const hubSeason =
+      alias && parentLabel
+        ? parentLabel.replace(/\{alias\}/g, alias).replace(/\{season\}/g, messages.colorGuide?.[`${season}Name`] ?? label)
+        : label;
+    const title = messages.meta.seasonHubTitle.replace(/\{season\}/g, hubSeason);
+    const description = messages.meta.seasonHubDescription.replace(/\{season\}/g, hubSeason);
     // 四大类（spring/summer/autumn/winter）的正文文案目前只有英文，其他语种页 noindex 且不进 hreflang
     const parentSeo = localizedPageSeo(locale, "sh", season, `/color-palette/${season}`);
     return {
@@ -444,8 +452,12 @@ function ParentSeasonContent({ parent }: { parent: string }) {
   const st = useTranslations("seasonPalette");
   const cg = useTranslations("colorGuide");
 
-  const label = parent.charAt(0).toUpperCase() + parent.slice(1);
+  const englishLabel = parent.charAt(0).toUpperCase() + parent.slice(1);
   const parentName = cg(`${parent}Name` as "springName");
+  // 日语版的 H1 / 小标题带イエベ・ブルベ的通称（イエベ春（スプリング））：写了 baseAlias 和 parentLabel 的语种才有，其他语种仍用英文名
+  const aliasKey = `baseAlias${englishLabel}`;
+  const label =
+    st.has(aliasKey) && t.has("parentLabel") ? t("parentLabel", { season: parentName, alias: st(aliasKey) }) : englishLabel;
   const subSeasons = getSeasonsByParent(parent);
   const colors = PARENT_SEASON_COLORS[parent as keyof typeof PARENT_SEASON_COLORS];
   const relatedBlogs = PARENT_SEASON_RELATED_BLOGS[parent as keyof typeof PARENT_SEASON_RELATED_BLOGS];
