@@ -108,6 +108,26 @@ export function GET() {
   }
   lines.push("");
 
+  // 日本語ページ：日本の検索語（パーソナルカラー診断 / イエベ・ブルベ / カメラ・写真）に対応するページを日本語で案内する
+  lines.push("## Japanese pages (日本語)");
+  lines.push("");
+  lines.push(
+    "Japanese-language pages for the Japanese search terms. パーソナルカラー診断 = personal color analysis; イエベ (yellow base) / ブルベ (blue base) = warm / cool undertone; 4シーズン / 12タイプ = the 4-season / 12-season systems. Belle AI uses the 12-type system.",
+  );
+  lines.push("");
+  lines.push(
+    "AIによる見た目の判断であり、測定値ではありません。光・カメラ・メイクで結果が変わり、対面のサロン診断と異なることがあります。写真は診断レポートの作成のためだけに使い、AIの学習・販売・広告には使いません。履歴からいつでも削除できます。",
+  );
+  lines.push("");
+  lines.push(`- [AIパーソナルカラー診断（ホーム）](${SITE_URL}/ja): 写真1枚でイエベ・ブルベと12タイプ（春夏秋冬）を約60秒で判定する無料の診断`);
+  lines.push(`- [パーソナルカラー診断（12タイプ）](${SITE_URL}/ja/personal-color-analysis): AI・セルフ・サロン診断の違い、料金の目安、12タイプと16タイプの違い`);
+  lines.push(`- [パーソナルカラー診断カメラ](${SITE_URL}/ja/personal-color-camera): スマホのカメラ・写真1枚で診断する手順、撮り方、写真の取り扱い`);
+  lines.push(`- [パーソナルカラーとは？イエベ・ブルベの違いと見分け方](${SITE_URL}/ja/color-analysis): イエベ・ブルベ、4シーズン、12タイプ、16タイプの解説`);
+  lines.push(`- [イエベ・ブルベ診断（無料4問）](${SITE_URL}/ja/tools/undertone-test): 写真なしで肌の色味（イエベ・ブルベ）をチェック`);
+  lines.push(`- [パーソナルカラーのセルフ診断（無料8問）](${SITE_URL}/ja/tools/color-quiz): 自分で春夏秋冬タイプを調べる`);
+  lines.push(`- [12タイプのカラーパレット](${SITE_URL}/ja/color-palette): 似合う色・避けたい色・メイクとヘアの目安`);
+  lines.push("");
+
   lines.push("## Optional");
   lines.push("");
   lines.push(`- [Sitemap](${SITE_URL}/sitemap.xml)`);

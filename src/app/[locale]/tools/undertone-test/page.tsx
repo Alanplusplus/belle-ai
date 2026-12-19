@@ -67,7 +67,7 @@ export default async function UndertoneTestPage({
   const ctaCopy = { ...baseCta, title: bt("cta.skin.title"), button: bt("cta.skin.button") };
 
   // 前 3 条所有语种都有；第 4 条起是按搜索问句补的问答，哪个语种写了就显示哪条
-  const faqs = [1, 2, 3, 4, 5, 6]
+  const faqs = [1, 2, 3, 4, 5, 6, 7, 8, 9]
     .filter((n) => t.has(`faq${n}Q`))
     .map((n) => ({ q: t(`faq${n}Q`), a: t(`faq${n}A`) }));
 
@@ -172,6 +172,8 @@ export default async function UndertoneTestPage({
     { href: "/tools/image-color-picker", label: nav("imageColorPicker") },
     { href: "/color-analysis", label: nav("colorAnalysisGuide") },
     { href: "/personal-color-analysis", label: nav("colorAnalysis") },
+    // 写真・カメラ診断の専用ページ（只有日语版有，哪个语种写了链接文案就显示）
+    ...(t.has("relatedCamera") ? [{ href: "/personal-color-camera", label: t("relatedCamera") }] : []),
     { href: "/try?type=color_analysis", label: bt("cta.color_analysis.button") },
     { href: "/tools/embed", label: embed("linkLabel") },
   ];

@@ -163,6 +163,17 @@ export function Footer() {
                   {nav("undertoneTest")}
                 </FooterLink>
               </li>
+              {/* 写真・カメラ診断の専用ページ：只有日语版有，哪个语种写了 footer.cameraDiagnosis 就显示 */}
+              {ft.has("cameraDiagnosis") && (
+                <li>
+                  <FooterLink
+                    href="/personal-color-camera"
+                    className="text-muted-foreground hover:text-foreground"
+                  >
+                    {ft("cameraDiagnosis")}
+                  </FooterLink>
+                </li>
+              )}
               <li>
                 <FooterLink
                   href="/tools/image-color-picker"

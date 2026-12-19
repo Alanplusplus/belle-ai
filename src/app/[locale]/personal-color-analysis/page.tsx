@@ -4,7 +4,7 @@ import { FeatureCta, FeatureHeroActions, getFeatureCtaCopy } from "@/components/
 import { FeatureHero } from "@/components/FeatureHero";
 import { cdn } from "@/lib/cdn";
 import { FeatureWhy } from "@/components/FeatureWhy";
-import { ToolFaq } from "@/components/ToolPageSections";
+import { ToolFaq, ToolGuide, type GuideBlock } from "@/components/ToolPageSections";
 import {
   buildAlternates,
   buildBreadcrumbJsonLd,
@@ -71,11 +71,30 @@ export default async function PersonalColorAnalysisPage({
   const cp = await getTranslations({ locale, namespace: "colorPage" });
   const kt = await getTranslations({ locale, namespace: "kit" });
 
-  const faqCount = 5;
-  const faqs = Array.from({ length: faqCount }, (_, i) => ({
-    q: t(`faq${i + 1}Q`),
-    a: t(`faq${i + 1}A`),
-  }));
+  // 前 5 条所有语种都有；第 6 条起是按搜索问句补的问答，哪个语种写了就显示哪条
+  const faqs = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    .filter((n) => t.has(`faq${n}Q`))
+    .map((n) => ({ q: t(`faq${n}Q`), a: t(`faq${n}A`) }));
+
+  // 答案块（AI / 测验 / 沙龙三种诊断方式的对照表）：哪个语种写了就显示。沙龙价格是各国市场的行情，目前只有日语版
+  const guideSections: { title: string; blocks: GuideBlock[] }[] = [];
+  if (t.has("cmpTitle")) {
+    guideSections.push({
+      title: t("cmpTitle"),
+      blocks: [
+        { type: "text", paragraphs: [t("cmpLead")] },
+        {
+          type: "table",
+          head: [t("cmpColItem"), t("cmpColAi"), t("cmpColQuiz"), t("cmpColSalon")],
+          rows: [1, 2, 3, 4, 5, 6].map((n) => ({
+            cells: [t(`cmpRow${n}Label`), t(`cmpRow${n}Ai`), t(`cmpRow${n}Quiz`), t(`cmpRow${n}Salon`)],
+          })),
+          note: t("cmpNote"),
+          nowrapFirst: true,
+        },
+      ],
+    });
+  }
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -247,6 +266,8 @@ export default async function PersonalColorAnalysisPage({
         </div>
       </section>
 
+      <ToolGuide sections={guideSections} />
+
       <ToolFaq title={t("faqTitle")} faqs={faqs} />
 
       <FeatureCta variant="end" tool="color_analysis" copy={cta} from="feature_end" />
@@ -266,6 +287,22 @@ export default async function PersonalColorAnalysisPage({
           <span className="ml-4 shrink-0 text-primary transition group-hover:translate-x-1">&rarr;</span>
         </Link>
       </section>
+
+      {/* 写真・カメラ診断の専用ページ（只有日语版有，哪个语种写了横幅文案就显示） */}
+      {t.has("cameraBannerTitle") && (
+        <section className="mx-auto max-w-4xl px-4 pb-10">
+          <Link
+            href="/personal-color-camera"
+            className="group flex items-center justify-between rounded-2xl border border-primary/20 bg-gradient-to-r from-primary/5 to-gold/5 px-6 py-5 transition hover:border-primary/40 hover:shadow-md sm:px-8"
+          >
+            <div>
+              <h2 className="font-serif text-lg font-bold group-hover:text-primary sm:text-xl">{t("cameraBannerTitle")}</h2>
+              <p className="mt-1 text-sm text-muted-foreground">{t("cameraBannerDesc")}</p>
+            </div>
+            <span className="ml-4 shrink-0 text-primary transition group-hover:translate-x-1">&rarr;</span>
+          </Link>
+        </section>
+      )}
 
       <section className="max-w-4xl mx-auto px-4 pb-16">
         <h2 className="text-2xl font-bold mb-6">{rt("relatedArticles")}</h2>

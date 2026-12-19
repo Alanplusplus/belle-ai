@@ -118,6 +118,15 @@ html:lang(ja) h1,
 html:lang(ja) h2 {
   font-family: var(--font-serif), "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP", "Noto Serif CJK JP", "Source Han Serif JP", "MS PMincho", serif;
 }
+/* 日语标题：按「文节」换行，不要把「診断」「パーソナルカラー」这类词从中间拆开（Chrome 的 auto-phrase；不支持的浏览器忽略，行为和以前一样），
+   并让多行标题的每行长度更均衡。必须同时写 overflow-wrap: anywhere：只写 auto-phrase 时，一个放不下的长词会把 grid / flex 的最小宽度撑大，
+   手机上标题和按钮会被撑出屏幕；加上之后放不下的词仍会在任意位置折行 */
+html:lang(ja) h1,
+html:lang(ja) h2 {
+  word-break: auto-phrase;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
 html:lang(ko) .font-serif,
 html:lang(ko) h1,
 html:lang(ko) h2 {

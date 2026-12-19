@@ -142,6 +142,9 @@ const guideLastModified = maxDate(
   gitLastModified("src/lib/guide-data.ts")
 );
 
+// 只有日语版的页面（写真・カメラ診断）：日本特有的搜索说法，没有别的语种版本
+const jaCameraLastModified = gitLastModified("src/app/[locale]/personal-color-camera/page.tsx");
+
 function localePath(locale: string, path: string): string {
   const isDefault = locale === routing.defaultLocale;
   return isDefault
@@ -206,6 +209,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       });
     }
   }
+
+  // 日语专属页：hreflang 只列自己，不进其他语种的 sitemap（其他语种访问该路径是 404）
+  entries.push({
+    url: localePath("ja", "/personal-color-camera"),
+    lastModified: jaCameraLastModified,
+    ...localeSitemapMeta(0.8, "weekly"),
+    alternates: { languages: { ja: localePath("ja", "/personal-color-camera") } },
+  });
 
   for (const slug of COMPETITOR_SLUGS) {
     pushTranslatedFamilyEntries(entries, "vs", slug, `/vs/${slug}`, vsLastModified, 0.7, "monthly");

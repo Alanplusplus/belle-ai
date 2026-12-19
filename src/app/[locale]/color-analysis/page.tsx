@@ -15,6 +15,8 @@ import {
   PARENT_SEASON_ORDER,
   getSeasonsByParent,
 } from "@/lib/color-palette-data";
+import { PARENT_SEASON_COLORS } from "@/lib/parent-season-data";
+import { SwatchRow } from "@/components/quiz-visuals";
 import { ATTRIBUTES } from "@/lib/color-analysis-for-data";
 import { FACE_SHAPE_SLUGS, FACE_SHAPES } from "@/lib/face-shape-data";
 import { CELEBRITY_SLUGS, CELEBRITY_DATA } from "@/lib/celebrity-data";
@@ -33,6 +35,7 @@ const LAST_UPDATED = "2026-10-17";
 /** 个别语种的文案单独改过时，在这里登记它自己的更新日期；没登记的语种沿用 LAST_UPDATED */
 const LAST_UPDATED_BY_LOCALE: Record<string, string> = {
   de: "2026-12-08",
+  ja: "2026-12-19",
 };
 
 /** 12 季型对比表的单元格只取「—」/「:」之前的要点，去掉括号里的补充说明 */
@@ -86,11 +89,22 @@ export default async function ColorAnalysisPillarPage({
   const adT = await getTranslations({ locale, namespace: "ad" });
   const ph = await getTranslations({ locale, namespace: "paletteHub" });
   const fc = await getTranslations({ locale, namespace: "face" });
+  const cq = await getTranslations({ locale, namespace: "colorQuiz" });
 
-  const faqs = Array.from({ length: 10 }, (_, i) => ({
-    q: t(`faq${i + 1}Q`),
-    a: t(`faq${i + 1}A`),
-  }));
+  // 前 10 条所有语种都有；第 11 条起是按搜索问句补的问答，哪个语种写了就显示哪条
+  const faqs = Array.from({ length: 16 }, (_, i) => i + 1)
+    .filter((n) => t.has(`faq${n}Q`))
+    .map((n) => ({ q: t(`faq${n}Q`), a: t(`faq${n}A`) }));
+
+  // 「イエベ・ブルベ」「12 タイプと 16 タイプ」两节：哪个语种写了文案就显示（目前只有日语：日本搜索这组词的人要先拿到答案）
+  const hasYb = t.has("ybTitle");
+  const hasTypes = t.has("typesTitle");
+  const ybSeasons = [
+    { parent: "spring", nameKey: "ybSeasonSpring", baseKey: "ybBaseWarm", lookKey: "guideSpringLook" },
+    { parent: "summer", nameKey: "ybSeasonSummer", baseKey: "ybBaseCool", lookKey: "guideSummerLook" },
+    { parent: "autumn", nameKey: "ybSeasonAutumn", baseKey: "ybBaseWarm", lookKey: "guideAutumnLook" },
+    { parent: "winter", nameKey: "ybSeasonWinter", baseKey: "ybBaseCool", lookKey: "guideWinterLook" },
+  ] as const;
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -194,10 +208,17 @@ export default async function ColorAnalysisPillarPage({
       ).flatMap((item) => (getPostBySlug(locale, item.slug) && t.has(item.labelKey) ? [{ slug: item.slug, label: t(item.labelKey) }] : []))
     : [];
 
-  const tocItems = Array.from({ length: 8 }, (_, i) => t(`toc${i + 1}`));
-  const tocAnchors = [
-    "#what-is", "#how-it-works", "#4-season", "#12-season",
-    "#find-your-season", "#use-results", "#by-skin-tone", "#faq",
+  const toc = [
+    { label: t("toc1"), anchor: "#what-is" },
+    ...(hasYb ? [{ label: t("toc9"), anchor: "#yb" }] : []),
+    { label: t("toc2"), anchor: "#how-it-works" },
+    { label: t("toc3"), anchor: "#4-season" },
+    { label: t("toc4"), anchor: "#12-season" },
+    ...(hasTypes ? [{ label: t("toc10"), anchor: "#types" }] : []),
+    { label: t("toc5"), anchor: "#find-your-season" },
+    { label: t("toc6"), anchor: "#use-results" },
+    { label: t("toc7"), anchor: "#by-skin-tone" },
+    { label: t("toc8"), anchor: "#faq" },
   ];
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(locale, [
@@ -234,8 +255,8 @@ export default async function ColorAnalysisPillarPage({
         <div className="mx-auto max-w-4xl px-4">
           <h2 className="text-lg font-semibold">{t("tocTitle")}</h2>
           <nav className="mt-4 grid gap-1 text-sm sm:grid-cols-2">
-            {tocItems.map((label, i) => (
-              <a key={tocAnchors[i]} href={tocAnchors[i]} className="rounded-lg px-3 py-2 transition hover:bg-muted">{label}</a>
+            {toc.map((item) => (
+              <a key={item.anchor} href={item.anchor} className="rounded-lg px-3 py-2 transition hover:bg-muted">{item.label}</a>
             ))}
           </nav>
         </div>
@@ -259,6 +280,69 @@ export default async function ColorAnalysisPillarPage({
             })}
           </p>
         </section>
+
+        {/* イエベ・ブルベ：日本搜索「イエベ ブルベ とは / 違い / 見分け方」的人在这里直接拿到答案（只有写了文案的语种显示） */}
+        {hasYb && (
+          <section id="yb" className="scroll-mt-20 border-t border-border py-16">
+            <h2 className="text-3xl font-bold">{t("ybTitle")}</h2>
+            <p className="mt-4 text-muted-foreground leading-relaxed">{t("ybLead")}</p>
+
+            <h3 className="mt-10 text-xl font-semibold">{t("ybCheckTitle")}</h3>
+            <div className="mt-4 -mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+              <table className="w-full min-w-[520px] border-collapse text-left text-sm">
+                <thead>
+                  <tr className="border-b border-border text-xs tracking-wide text-muted-foreground">
+                    <th scope="col" className="py-2 pr-3 font-semibold">{t("ybColCheck")}</th>
+                    <th scope="col" className="py-2 pr-3 font-semibold">{t("ybColWarm")}</th>
+                    <th scope="col" className="py-2 font-semibold">{t("ybColCool")}</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-border">
+                  {[1, 2, 3, 4].map((n) => (
+                    <tr key={n}>
+                      <th scope="row" className="py-2 pr-3 align-top font-medium">{t(`ybRow${n}Label`)}</th>
+                      <td className="py-2 pr-3 align-top text-muted-foreground">{t(`ybRow${n}Warm`)}</td>
+                      <td className="py-2 align-top text-muted-foreground">{t(`ybRow${n}Cool`)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4 text-sm text-muted-foreground leading-relaxed">{t("ybNote")}</p>
+            <p className="mt-3">
+              <Link href="/tools/undertone-test" className="text-sm font-medium text-primary hover:underline">{t("ybQuizLink")} →</Link>
+            </p>
+
+            <h3 className="mt-10 text-xl font-semibold">{t("ybSeasonTitle")}</h3>
+            <p className="mt-4 text-muted-foreground leading-relaxed">{t("ybSeasonLead")}</p>
+            <div className="mt-4 -mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+              <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+                <thead>
+                  <tr className="border-b border-border text-xs tracking-wide text-muted-foreground">
+                    <th scope="col" className="py-2 pr-3 font-semibold">{t("ybColSeason")}</th>
+                    <th scope="col" className="py-2 pr-3 font-semibold">{t("ybColBase")}</th>
+                    <th scope="col" className="py-2 pr-3 font-semibold">{t("ybColLook")}</th>
+                    <th scope="col" className="py-2 font-semibold">{t("ybColColors")}</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-border">
+                  {ybSeasons.map((s) => (
+                    <tr key={s.parent}>
+                      <th scope="row" className="py-3 pr-3 align-middle font-medium">
+                        <Link href={`/color-palette/${s.parent}`} className="text-primary hover:underline">{t(s.nameKey)}</Link>
+                      </th>
+                      <td className="py-3 pr-3 align-middle text-muted-foreground">{t(s.baseKey)}</td>
+                      <td className="py-3 pr-3 align-middle text-muted-foreground">{cq(s.lookKey)}</td>
+                      <td className="py-3 align-middle">
+                        <SwatchRow colors={PARENT_SEASON_COLORS[s.parent].map((c) => c.hex)} size="sm" />
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
 
         {/* How It Works */}
         <section id="how-it-works" className="scroll-mt-20 border-t border-border py-16">
@@ -394,6 +478,18 @@ export default async function ColorAnalysisPillarPage({
             );
           })}
         </section>
+
+        {/* 12 タイプと 16 タイプ：サロンの体系との関係を先に説明しておく（只有写了文案的语种显示） */}
+        {hasTypes && (
+          <section id="types" className="scroll-mt-20 border-t border-border py-16">
+            <h2 className="text-3xl font-bold">{t("typesTitle")}</h2>
+            <p className="mt-4 text-muted-foreground leading-relaxed">{t("typesP1")}</p>
+            <p className="mt-4 text-muted-foreground leading-relaxed">{t("typesP2")}</p>
+            <p className="mt-4">
+              <Link href="/personal-color-analysis" className="text-sm font-medium text-primary hover:underline">{t("typesLink")} →</Link>
+            </p>
+          </section>
+        )}
 
         {/* Find Your Season */}
         <section id="find-your-season" className="scroll-mt-20 border-t border-border py-16">

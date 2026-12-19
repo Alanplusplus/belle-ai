@@ -1,4 +1,4 @@
-import { hasLocale, useTranslations } from "next-intl";
+import { hasLocale, useLocale, useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { Link } from "@/i18n/navigation";
@@ -48,6 +48,7 @@ export default async function HomePage({
 }
 
 function HomeContent() {
+  const locale = useLocale();
   const t = useTranslations("home");
   const ft = useTranslations("features");
   const cg = useTranslations("colorGuide");
@@ -111,6 +112,7 @@ function HomeContent() {
     name: "Belle AI",
     url: SITE_URL,
     description: t("heroDescription"),
+    inLanguage: locale,
     applicationCategory: "LifestyleApplication",
     operatingSystem: "Any (web browser)",
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
@@ -371,6 +373,9 @@ function HomeContent() {
               quiz: inlineLink("/tools/color-quiz"),
               personal: inlineLink("/personal-color-analysis"),
               free: inlineLink("/blog/free-ai-color-analysis-online"),
+              // 下面两个只有日语版的文案用到（写真・カメラ診断页 / イエベ・ブルベ診断）；其他语种的文案里没有这两个标签，传了也不会渲染
+              camera: inlineLink("/personal-color-camera"),
+              undertone: inlineLink("/tools/undertone-test"),
             })}
           </p>
         </div>

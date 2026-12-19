@@ -74,8 +74,16 @@ export async function generateMetadata({
 
   const localName = messages.sd?.[season]?.name ?? data.name.split(" (")[0];
 
-  const title = messages.meta.seasonPaletteTitle.replace(/\{season\}/g, localName);
-  const description = messages.meta.seasonPaletteDescription.replace(/\{season\}/g, localName);
+  // 日语版的标题 / 描述里带イエベ・ブルベ的通称（{alias}，イエベ春 / ブルベ夏 …）：取 seasonPalette.baseAlias<大类>，没写的语种留空
+  const parentKey = data.parentSeason.charAt(0).toUpperCase() + data.parentSeason.slice(1);
+  const alias: string = messages.seasonPalette?.[`baseAlias${parentKey}`] ?? "";
+  const fill = (template: string) =>
+    template
+      .replace(/\{season\}/g, localName)
+      .replace(/\{alias\}/g, alias)
+      .replace(/（\s*）|\(\s*\)/g, "");
+  const title = fill(messages.meta.seasonPaletteTitle);
+  const description = fill(messages.meta.seasonPaletteDescription);
 
   return {
     title,
@@ -169,6 +177,10 @@ function SeasonPaletteContent({ slug }: { slug: string }) {
   const data = SEASON_PALETTES[slug];
   const displayName = sd("name");
   const parentLabel = data.parentSeason.charAt(0).toUpperCase() + data.parentSeason.slice(1);
+  // 日语版的 H1 带イエベ・ブルベ的通称（ライトスプリング（イエベ春））：写了 baseAlias 和 titleWithAlias 的语种才有
+  const aliasKey = `baseAlias${parentLabel}`;
+  const heroTitle =
+    t.has(aliasKey) && t.has("titleWithAlias") ? t("titleWithAlias", { season: displayName, alias: t(aliasKey) }) : displayName;
 
   const siblings = getSeasonsByParent(data.parentSeason).filter((s) => s.slug !== slug);
 
@@ -235,7 +247,7 @@ function SeasonPaletteContent({ slug }: { slug: string }) {
             <Link href={`/color-palette/${data.parentSeason}`} className="hover:underline">{parentLabel}</Link>
           </>
         }
-        title={displayName}
+        title={heroTitle}
         subtitle={sd("tagline")}
         description={sd("desc")}
         actions={<FeatureHeroActions tool="color_analysis" copy={cta} season={slug} from="palette" />}

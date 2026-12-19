@@ -88,12 +88,14 @@ export default async function ColorQuizPage({
     { href: "/color-analysis", label: nav("colorAnalysisGuide") },
     { href: "/personal-color-analysis", label: nav("colorAnalysis") },
     { href: "/tools/undertone-test", label: nav("undertoneTest") },
+    // 写真・カメラ診断の専用ページ（只有日语版有，哪个语种写了链接文案就显示）
+    ...(t.has("relatedCamera") ? [{ href: "/personal-color-camera", label: t("relatedCamera") }] : []),
     { href: "/lookbook", label: nav("lookbook") },
     { href: "/tools/embed", label: embed("linkLabel") },
   ];
 
   // 前 4 条所有语种都有；第 5 条起是按搜索问句补的问答，哪个语种写了就显示哪条
-  const faqs = [1, 2, 3, 4, 5, 6, 7, 8]
+  const faqs = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
     .filter((n) => t.has(`faq${n}Q`))
     .map((n) => ({ q: t(`faq${n}Q`), a: t(`faq${n}A`) }));
 

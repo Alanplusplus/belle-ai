@@ -40,7 +40,7 @@ export type GuideTableRow = {
 export type GuideBlock =
   | { type: "text"; paragraphs: string[]; link?: { href: string; label: string } }
   | { type: "steps"; items: string[]; icons?: ReactNode[] }
-  | { type: "table"; head: string[]; rows: GuideTableRow[]; note?: string }
+  | { type: "table"; head: string[]; rows: GuideTableRow[]; note?: string; nowrapFirst?: boolean }
   | { type: "visual"; node: ReactNode; caption?: string };
 
 function StepsList({ items, icons }: { items: string[]; icons?: ReactNode[] }) {
@@ -74,7 +74,18 @@ function StepsList({ items, icons }: { items: string[]; icons?: ReactNode[] }) {
   );
 }
 
-function GuideTable({ head, rows, note }: { head: string[]; rows: GuideTableRow[]; note?: string }) {
+/** nowrapFirst：第一列是几个字的行标题（中日文的「所要時間」这类）时不让它折行，避免被右边长文字挤成一字一行 */
+function GuideTable({
+  head,
+  rows,
+  note,
+  nowrapFirst = false,
+}: {
+  head: string[];
+  rows: GuideTableRow[];
+  note?: string;
+  nowrapFirst?: boolean;
+}) {
   const rich = rows.some((r) => r.lead || r.cellVisuals || r.swatches);
   // 带图的表格有 3 列以上时，手机上每一行改成一张小卡（列标题用 data-label 显示在每格上方），
   // 不再整张表左右滑动、把色块藏到屏幕外；桌面和不带图的老表格保持原样
@@ -123,7 +134,14 @@ function GuideTable({ head, rows, note }: { head: string[]; rows: GuideTableRow[
                       );
                     if (!rich) {
                       return (
-                        <td key={ci} className={ci === 0 ? "px-3 py-2 font-medium text-foreground" : "px-3 py-2"}>
+                        <td
+                          key={ci}
+                          className={
+                            ci === 0
+                              ? `px-3 py-2 font-medium text-foreground${nowrapFirst ? " whitespace-nowrap" : ""}`
+                              : "px-3 py-2"
+                          }
+                        >
                           {text}
                         </td>
                       );
@@ -190,7 +208,9 @@ export function ToolGuide({ sections }: { sections: { title: string; blocks: Gui
           <div className="space-y-4 leading-relaxed text-muted-foreground">
             {section.blocks.map((block, bi) => {
               if (block.type === "steps") return <StepsList key={bi} items={block.items} icons={block.icons} />;
-              if (block.type === "table") return <GuideTable key={bi} head={block.head} rows={block.rows} note={block.note} />;
+              if (block.type === "table") {
+                return <GuideTable key={bi} head={block.head} rows={block.rows} note={block.note} nowrapFirst={block.nowrapFirst} />;
+              }
               if (block.type === "visual") {
                 return (
                   <figure

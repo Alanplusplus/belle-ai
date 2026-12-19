@@ -138,6 +138,8 @@ export default async function LocaleLayout({
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "Belle AI",
+    // 日语版另给一个日文别名（AIパーソナルカラー診断 Belle AI）：让日本搜索结果的站点名、AI 回答里的引用名能和「パーソナルカラー診断」关联起来；没写 siteAlternateName 的语种不输出
+    ...(meta?.siteAlternateName ? { alternateName: meta.siteAlternateName } : {}),
     url: SITE_URL,
     description: meta?.homeDescription ?? "Free AI-powered personal color analysis.",
   };
