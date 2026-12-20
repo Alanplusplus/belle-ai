@@ -555,7 +555,7 @@ for (const g of ctrGroups.slice(0, 10)) {
   if (verdict) aiLevels[verdict.level] += 1;
   line(`${star ? "★ " : ""}${pg.label}（${famTag(pg)}）${cd ? `（冷却中，${liveOf(cd) || cd.committed} 改过）` : ""}`, `词「${top.q}」`, `曝光${top.imp} 点击${top.clicks} CTR ${pct(top.ctr)} 排名${top.pos.toFixed(1)}`, exp == null ? "无曲线" : `预期点击≈${exp.toFixed(1)} p=${p.toFixed(3)}`, `另有${g.rows.length - 1}个词`);
   let cur;
-  if (pg.family === "blog_post") { const fm = frontmatter(pg.loc, pg.slug)?.data || {}; cur = `seoTitle: ${fm.seoTitle}\n    description: ${clip(fm.description, 160)}\n    最近更新: ${readDate(fm.updated) || "（无）"}`; }
+  if (pg.family === "blog_post") { const fm = frontmatter(pg.loc, pg.slug)?.data || {}; cur = `title(H1): ${fm.title}\n    seoTitle: ${fm.seoTitle}\n    description: ${clip(fm.description, 160)}\n    最近更新: ${readDate(fm.updated) || "（无）"}`; }
   else if (!hasFlag("no-live") && metaFetched < 6) { metaFetched += 1; const m = await liveMeta(pageUrl(pg)); cur = `线上 title: ${m.title}\n    线上 description: ${clip(m.description, 170)}`; }
   console.log(`    ${cur || "（未抓线上标题；去掉 --no-live 可抓）"}${chk ? `\n    已核查 ${chk.date}：AIO=${chk.aio} 引用我们=${chk.citedUs} 其他=${chk.other || "-"}` : ""}`);
   if (ai || verdict) console.log(`    ${ai ? `AI 引用：该页 AI 功能曝光 ${ai.ai}/${ai.total}（${(ai.share * 100).toFixed(0)}%）` : "AI 引用：无导出"}${verdict ? `｜${verdict.text}` : ""}`);
