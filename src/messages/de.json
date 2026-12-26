@@ -5431,6 +5431,7 @@
     "lbAfter": "Nachher",
     "lbLockedTitle": "Sei sicher, bevor du kaufst, färbst oder schneidest",
     "lbLockedDesc": "Dein komplettes Lookbook zeigt Make-up, Haarfarbe, Schmuck, Brillen und Outfits an dir, damit du nur zu dem Ja sagst, was dir wirklich steht.",
+    "lbHeroNote": "Sieh deine 3 besten Farben und 3, die du meiden solltest, einzeln an dir. Dazu {count} weitere Bestfarben.",
     "lbTileLocked": "Gesperrt",
     "lbSkipped": "Schalte frei, um jeden Look an dir zu sehen.",
     "lbStyling": "Wird erstellt…",

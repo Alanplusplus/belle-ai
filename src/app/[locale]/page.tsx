@@ -14,6 +14,7 @@ import { getPublishedVideos } from "@/lib/videos";
 import { FunnelLink } from "@/components/FunnelLink";
 import { sampleHref } from "@/lib/blogTools";
 import { cdn } from "@/lib/cdn";
+import { showcaseFor } from "@/lib/demo-personas";
 import { PricedFill } from "@/components/PricedFill";
 
 export async function generateMetadata({
@@ -58,6 +59,7 @@ function HomeContent() {
   const tp = useTranslations("tryPage");
   const cp = useTranslations("colorPage");
   const videos = getPublishedVideos();
+  const showcase = showcaseFor(locale);
   // 首屏的「免费范围 + 价格」一行：只有打开了单份报告入口、且这个语言写了 heroPriceNote 才显示（价格按访客币种渲染）
   const showHeroPrice = SINGLE_UNLOCK_ENABLED && t.has("heroPriceNote");
 
@@ -118,8 +120,20 @@ function HomeContent() {
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
   };
 
+  // 告诉 Google 搜索结果缩略图优先用哪张（og:image 是纯文字卡片，Google 不建议拿它当缩略图）
+  const webPageJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    url: `${SITE_URL}${locale === routing.defaultLocale ? "" : `/${locale}`}`,
+    primaryImageOfPage: cdn(showcase.selfie),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
@@ -161,7 +175,7 @@ function HomeContent() {
               </Link>
               {/* 次按钮不再是「免费测验」（会把人带去另一条路），而是「先看示例」：落地 /try 就是完整示例结果 */}
               <FunnelLink
-                href={sampleHref("color_analysis")}
+                href={sampleHref("color_analysis", null, showcase.persona)}
                 from="home_hero"
                 tool="color_analysis"
                 kind="sample"
@@ -179,9 +193,11 @@ function HomeContent() {
           </div>
 
           <HeroPreview
-            cardAlt={ph("cardAltParent", { season: cg("autumnName") })}
+            selfie={showcase.selfie}
+            cardSlug={showcase.parent}
+            cardAlt={ph("cardAltParent", { season: cg(`${showcase.parent}Name`) })}
             selfieAlt={t("resultsColorLabel")}
-            seasonName={sd("soft-autumn.name")}
+            seasonName={sd(`${showcase.season}.name`)}
           />
         </div>
       </section>
@@ -200,7 +216,7 @@ function HomeContent() {
             {HOME_REPORT_PAGES.map((page) => (
               <FunnelLink
                 key={page.key}
-                href={sampleHref("color_analysis")}
+                href={sampleHref("color_analysis", null, showcase.persona)}
                 from="home_report"
                 tool="color_analysis"
                 kind="sample"
@@ -208,7 +224,7 @@ function HomeContent() {
               >
                 <div className="relative aspect-[3/4] overflow-hidden rounded-2xl border border-border bg-card shadow-md shadow-black/5 transition group-hover:-translate-y-1 group-hover:shadow-xl group-hover:shadow-primary/15">
                   <Image
-                    src={cdn(page.image)}
+                    src={cdn(showcase[page.image])}
                     alt={cp(`${page.key}t`)}
                     fill
                     className="object-cover object-top"
@@ -227,7 +243,7 @@ function HomeContent() {
               {ft("tryItFree")}
             </Link>
             <FunnelLink
-              href={sampleHref("color_analysis")}
+              href={sampleHref("color_analysis", null, showcase.persona)}
               from="home_report"
               tool="color_analysis"
               kind="sample"
@@ -456,10 +472,14 @@ function HomeContent() {
 
 /** 首屏右侧的成品预览：一张自拍、一张该季型的色板卡片、一枚季型标签（示例，和下面「查看效果」里的示例报告同一人） */
 function HeroPreview({
+  selfie,
+  cardSlug,
   cardAlt,
   selfieAlt,
   seasonName,
 }: {
+  selfie: string;
+  cardSlug: string;
   cardAlt: string;
   selfieAlt: string;
   seasonName: string;
@@ -468,7 +488,7 @@ function HeroPreview({
     <div className="relative mx-auto aspect-[6/7] w-full max-w-[22rem] sm:max-w-[26rem] lg:max-w-[27rem]">
       <div className="absolute right-0 top-0 w-[64%] rotate-[3deg]">
         <PaletteCardImage
-          slug="autumn"
+          slug={cardSlug}
           alt={cardAlt}
           sizes="(min-width: 1024px) 300px, 60vw"
           priority
@@ -479,7 +499,7 @@ function HeroPreview({
       <div className="absolute bottom-0 left-0 w-[47%] -rotate-[3deg]">
         <div className="relative aspect-[3/4] overflow-hidden rounded-t-full rounded-b-2xl border-[5px] border-white bg-card shadow-xl shadow-primary/20">
           <Image
-            src={cdn("/images/showcase/before-color.webp")}
+            src={cdn(selfie)}
             alt={selfieAlt}
             fill
             className="object-cover"
@@ -538,15 +558,15 @@ function StepCard({
   );
 }
 
-// 首页展示的四页真实报告截图（public/images/examples/color_*.webp），key 对应 messages.colorPage.r<N>t。
+// 首页展示的四页真实报告截图，title 对应 messages.colorPage.r<N>t；图按语言取哪一套见 showcaseFor。
 // 选图标准：缩略尺寸下一眼能看懂、而且不能把人脸裁掉——第一张用报告封面（披布对比图 + 季型标题），
 // 不用整页都是文字胶囊的妆容页；color_thumb_* 是专为缩略图重裁的文件（personal-color-analysis 页的整页长图仍用 color_season_v2 / color_avoid）。
-// 封面图换版时（披布对比图）重截的 _v2 文件，换文件名是因为 CDN 缓存 7 天
+// 换图要换文件名：CDN 缓存 7 天
 const HOME_REPORT_PAGES = [
-  { key: "r1", image: "/images/examples/color_thumb_season_v2.webp" },
-  { key: "r3", image: "/images/examples/color_palette.webp" },
-  { key: "r4", image: "/images/examples/color_thumb_avoid.webp" },
-  { key: "r7", image: "/images/examples/color_lookbook.webp" },
+  { key: "r1", image: "cover" },
+  { key: "r3", image: "palette" },
+  { key: "r4", image: "avoid" },
+  { key: "r7", image: "lookbook" },
 ] as const;
 
 // 首页「全部分析类型」网格：色彩分析排第一（主打产品），其余沿用原来的先后顺序。

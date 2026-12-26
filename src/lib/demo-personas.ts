@@ -48,6 +48,37 @@ const DEFAULT_BY_LOCALE: Record<string, DemoPersonaId> = {
   tr: "p6",
 };
 
+/**
+ * 首页、试用页预览条里那几张静态成品图（自拍 + 四页报告截图）：只做了两套。
+ * 中日韩用东亚人物，其余语言用欧美人物（付费用户主要在美国和欧洲）；首页这张自拍同时是搜索结果缩略图。
+ */
+const SHOWCASE = {
+  p1: {
+    persona: "p1",
+    season: "soft-autumn",
+    parent: "autumn",
+    selfie: "/images/showcase/before-color.webp",
+    cover: "/images/examples/color_thumb_season_v2.webp",
+    palette: "/images/examples/color_palette.webp",
+    avoid: "/images/examples/color_thumb_avoid.webp",
+    lookbook: "/images/examples/color_lookbook.webp",
+  },
+  p3: {
+    persona: "p3",
+    season: "warm-spring",
+    parent: "spring",
+    selfie: "/images/showcase/before-color-p3.webp",
+    cover: "/images/examples/color_thumb_season_p3.webp",
+    palette: "/images/examples/color_palette_p3.webp",
+    avoid: "/images/examples/color_thumb_avoid_p3.webp",
+    lookbook: "/images/examples/color_lookbook_p3.webp",
+  },
+} as const;
+
+export function showcaseFor(locale: string) {
+  return SHOWCASE[DEFAULT_BY_LOCALE[locale] === "p1" ? "p1" : "p3"];
+}
+
 export function defaultPersona(locale: string): DemoPersonaId {
   return DEFAULT_BY_LOCALE[locale] ?? "p3";
 }

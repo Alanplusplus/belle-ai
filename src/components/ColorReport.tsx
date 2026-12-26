@@ -24,6 +24,7 @@ import { SEASON_SWATCHES, type SwatchGroup } from "@/lib/season-swatches";
 import { fmt, splitItems, useReportMessages, type ReportMessages } from "@/lib/report-messages";
 import { trackEvent } from "@/lib/analytics";
 import { markExposed, useExperiment } from "@/lib/experiments";
+import { usePreviewSeen } from "@/lib/usePreviewSeen";
 import { LookbookBlock, PairBadges } from "./LookbookBlock";
 
 export interface ColorReportProps {
@@ -135,6 +136,8 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
   );
   // 图片加载完才换封面（不会先露出一半 / 空白）；加载失败就一直是照片封面；换了新图时保持旧的，直到新的加载好
   const previewCover = useLoadedTile(ownTile);
+  // 封面就是这张对比图：很多人只看到这里，不往下翻到 Lookbook
+  const coverRef = usePreviewSeen<HTMLElement>(owned && previewCover ? (lookbookTaskId ?? null) : null, "cover");
   const openLookbook = () => {
     trackEvent("report_cover_tile_clicked", { locked });
     document.getElementById("report-lookbook")?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -213,6 +216,7 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
         onUnlock={onUnlock}
         unlockLabel={unlockLabel}
         unlockBusy={unlockBusy}
+        heroNote={lockedColorCount > 0 && messages.ui.lbHeroNote ? ui("lbHeroNote", { count: lockedColorCount }) : undefined}
         onUpgrade={onUpgrade}
         upgradeLabel={upgradeLabel}
         onPreviewTile={handlePreviewTile}
@@ -259,7 +263,7 @@ function ReportBody({ report, lang, onLangChange, langBusy, languages, sourceIma
       <div className="rp-rule mx-5 mt-3" />
 
       {/* 封面 */}
-      <section data-report-cover="" className="relative mt-3">
+      <section ref={coverRef} data-report-cover="" className="relative mt-3">
         {previewCover ? (
           <PreviewCover tile={previewCover} name={name} headline={prose?.headline} ui={ui} onOpen={openLookbook} />
         ) : (

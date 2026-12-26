@@ -12,6 +12,7 @@ import { effectiveConsent, onConsentChange } from "./consent";
  *   （格式 `id:t~id:c`，t = 实验组，c = 对照组），结算和服务端 purchase 也带上，GA4 里按 exp 拆开漏斗。
  *   需要在 GA4 后台把 exp、exp_id、exp_variant 注册成事件级自定义维度。
  * - 关掉某个实验：把下面它的占比设为 0（所有人回到对照组）；想全量上线：设为 1。
+ *   全量之后它就不再是实验：所有访客（包括没给统计授权的）都看新版，不分组、不记曝光、事件也不再带它的参数。
  */
 export type ExperimentId = "unlock_v2" | "quota_inline" | "blog_quiz";
 export type Variant = "control" | "test";
@@ -19,7 +20,8 @@ export type Variant = "control" | "test";
 /** 进入实验组的比例（0–1）。0 = 关闭（所有人对照），1 = 全量 */
 const TEST_SHARE: Record<ExperimentId, number> = {
   // 锁定报告的解锁体验（顶部解锁条、模糊预览、Lookbook 前移）+ 定价弹窗里单份报告当主选项
-  unlock_v2: 0.5,
+  // 2026-12-26 全量：12-14～12-25 解锁点击 12.4%（36/290）对 5.0%（14/278）
+  unlock_v2: 1,
   // 额度用完时，没买过的人不再被自动弹出定价窗口，改成滚到页面上的额度卡片
   quota_inline: 0.5,
   // 底调 / 肤色类博客文章里的 30 秒内嵌小测
@@ -62,11 +64,16 @@ function canRun(): boolean {
   return typeof window !== "undefined" && effectiveConsent() === "granted";
 }
 
-/** 这台设备在某个实验里的组；没有统计授权或实验已关闭时一律是对照组 */
+/** 还在分组对比中（既没关掉也没全量） */
+function isRunning(id: ExperimentId): boolean {
+  return TEST_SHARE[id] > 0 && TEST_SHARE[id] < 1;
+}
+
+/** 这台设备在某个实验里的组；已全量的一律是实验组；进行中的实验，没有统计授权时是对照组 */
 export function getVariant(id: ExperimentId): Variant {
-  if (!canRun()) return "control";
   const share = TEST_SHARE[id];
-  if (share <= 0) return "control";
+  if (share >= 1) return "test";
+  if (share <= 0 || !canRun()) return "control";
   const store = read();
   let assigned = store.a[id] ?? memory[id];
   if (!assigned) {
@@ -79,7 +86,7 @@ export function getVariant(id: ExperimentId): Variant {
 }
 
 /**
- * 给组件用：服务端渲染 / 水合时一律是对照组（和静态页面一致，不会水合不一致），
+ * 给组件用：进行中的实验，服务端渲染 / 水合时一律是对照组（和静态页面一致，不会水合不一致），
  * 水合完成后立刻按这台设备的分组切换；只在客户端渲染的组件（比如报告）第一次渲染就是真实分组，不闪烁。
  * 访客中途改了统计授权会重新判断。
  */
@@ -87,7 +94,7 @@ export function useExperiment(id: ExperimentId): Variant {
   return useSyncExternalStore(
     (notify) => onConsentChange(notify),
     () => getVariant(id),
-    () => "control" as Variant,
+    () => (TEST_SHARE[id] >= 1 ? "test" : "control") as Variant,
   );
 }
 
@@ -96,7 +103,7 @@ export function getExposureParam(): string | undefined {
   if (!canRun()) return undefined;
   const store = read();
   const parts = (Object.keys(store.e) as ExperimentId[])
-    .filter((id) => TEST_SHARE[id] > 0 && store.e[id] && (store.a[id] ?? memory[id]))
+    .filter((id) => isRunning(id) && store.e[id] && (store.a[id] ?? memory[id]))
     .map((id) => `${id}:${store.a[id] ?? memory[id]}`);
   return parts.length > 0 ? parts.join("~").slice(0, MAX_PARAM_LENGTH) : undefined;
 }
@@ -119,7 +126,7 @@ function sendExposure(id: ExperimentId, variant: Variant, tries = 0) {
  * 事件直接走 window.gtag 而不是 trackEvent：analytics.ts 要读上面的 getExposureParam，反过来引用会循环。
  */
 export function markExposed(id: ExperimentId): void {
-  if (!canRun() || TEST_SHARE[id] <= 0) return;
+  if (!canRun() || !isRunning(id)) return;
   const store = read();
   const assigned = store.a[id] ?? memory[id];
   if (!assigned || store.e[id]) return;

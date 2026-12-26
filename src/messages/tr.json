@@ -5430,6 +5430,7 @@
     "lbAfter": "Sonra",
     "lbLockedTitle": "Satın almadan, boyatmadan, kestirmeden önce emin olun",
     "lbLockedDesc": "Tam Lookbook; makyajı, saç rengini, takıyı, gözlüğü ve kombinleri üzerinizde gösterir, böylece yalnızca size gerçekten yakışana evet dersiniz.",
+    "lbHeroNote": "En iyi 3 rengini ve kaçınman gereken 3 rengi tek tek kendi üzerinde gör. Ayrıca {count} güzel renk daha.",
     "lbTileLocked": "Kilitli",
     "lbSkipped": "Her görünümü üzerinde görmek için kilidi açın.",
     "lbStyling": "Hazırlanıyor…",

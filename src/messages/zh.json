@@ -5430,6 +5430,7 @@
     "lbAfter": "之后",
     "lbLockedTitle": "买之前、染之前、剪之前，先心里有数",
     "lbLockedDesc": "完整 Lookbook 会展示彩妆、发色、首饰、眼镜和穿搭在你身上的效果，让你只对真正适合的说“好”。",
+    "lbHeroNote": "解锁后，在你自己脸上逐个看最适合的 3 个颜色和要避开的 3 个颜色，还有另外 {count} 个适合你的颜色。",
     "lbTileLocked": "未解锁",
     "lbSkipped": "解锁后可查看每一套造型的效果。",
     "lbStyling": "搭配中…",

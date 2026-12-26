@@ -23,6 +23,7 @@ import { ReportEmailCapture } from "./ReportEmailCapture";
 import { useDemoLookbook, withOccasionExample } from "@/lib/demo-lookbook";
 import { DEMO_PERSONAS, type DemoPersonaId } from "@/lib/demo-personas";
 import { useDialogA11y } from "@/lib/useDialogA11y";
+import { usePreviewSeen } from "@/lib/usePreviewSeen";
 
 type Ui = (key: string, vars?: Record<string, string | number>) => string;
 
@@ -39,6 +40,8 @@ export interface LookbookBlockProps {
   onUnlock?: () => void;
   unlockLabel?: string;
   unlockBusy?: boolean;
+  /** 锁定报告：对比主图正下方的一句「解锁后还能看到什么」，和解锁按钮一起显示 */
+  heroNote?: string;
   /** 单份报告（只开放了色彩试穿）：升级成完整 Lookbook 的入口和按钮文案 */
   onUpgrade?: () => void;
   upgradeLabel?: string;
@@ -153,7 +156,7 @@ const LOCK_ICON = (
   </svg>
 );
 
-export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, sourceImageUrl, onUnlock, unlockLabel, unlockBusy, onUpgrade, upgradeLabel, onPreviewTile, lens, onBuyCredits, demo = false, demoPersona = DEMO_PERSONAS[0].id, demoOccasion, shared }: LookbookBlockProps) {
+export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, sourceImageUrl, onUnlock, unlockLabel, unlockBusy, heroNote, onUpgrade, upgradeLabel, onPreviewTile, lens, onBuyCredits, demo = false, demoPersona = DEMO_PERSONAS[0].id, demoOccasion, shared }: LookbookBlockProps) {
   const isShared = !!shared;
   // 示例和分享页都是只读：数据是现成的，没有解锁 / 试戴 / 重新生成 / 保存
   const readOnly = demo || isShared;
@@ -230,8 +233,8 @@ export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, so
   };
   const unlock = (where: string) => {
     trackEvent("lookbook_unlock_clicked", { where });
-    // 和报告里其它解锁入口共用的事件，GA4 里按 surface 比较各个位置带来的点击
-    trackEvent("report_unlock_clicked", { surface: "lookbook" });
+    // 和报告里其它解锁入口共用的事件，GA4 里按 surface 比较各个位置带来的点击（主图下的按钮单独算一个位置）
+    trackEvent("report_unlock_clicked", { surface: where === "hero" ? "lookbook_hero" : "lookbook" });
     onUnlock?.();
   };
   // 独立工具：点没付费的格子不直接扣额度（容易误触），而是滚到下面写着价格的「试戴」卡片
@@ -246,6 +249,12 @@ export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, so
     if (outcome === "ok") setTryOnStarted(true);
     return outcome;
   };
+
+  // 只给拥有这份锁定报告的人（单份已解锁的、示例、分享页都没有）
+  const heroCta: HeroCta | undefined =
+    !unlocked && !lite && !readOnly && onUnlock && unlockLabel && heroNote
+      ? { note: heroNote, label: unlockLabel, busy: unlockBusy, onClick: () => unlock("hero"), seenKey: taskId }
+      : undefined;
 
   const body = (key: LookbookSheetKey): ReactNode => {
     const sheet = sheets.get(key);
@@ -271,7 +280,7 @@ export function LookbookBlock({ taskId, lang, ui: baseUi, seasonName, locked, so
     switch (key) {
       case "drape":
         // 新版：对比主图 + 6 格网格；旧版和示例（没有 hero 标记）仍是 6 格网格
-        return sheet.hero ? <DrapeBlock {...ctx} /> : <TileGrid {...ctx} />;
+        return sheet.hero ? <DrapeBlock {...ctx} cta={heroCta} /> : <TileGrid {...ctx} />;
       case "hair":
       case "glasses":
       case "cuts":
@@ -923,18 +932,45 @@ function TileGrid({ sheet, ui, analysis, open, onUnlock, notes }: SheetCtx & { n
   );
 }
 
+interface HeroCta {
+  note: string;
+  label: string;
+  busy?: boolean;
+  onClick: () => void;
+  /** 「预览图被看到」按它去重（任务 ID） */
+  seenKey: string;
+}
+
 /**
  * 色彩试穿（新版）：tiles[0] 是对比主图（左边最适合的颜色 | 右边要避开的颜色），全宽放在最上面；
  * tiles[1..6] 是 6 张单色，排在下面的 3×2 网格里（上排最适合、下排要避开，每张有自己的「最佳 / 避开」角标）。
  * 免费预览只有主图是清晰的，网格里 6 格都是按色值染色的未解锁占位块。
  */
-function DrapeBlock({ sheet, ui, open, onUnlock }: SheetCtx) {
+function DrapeBlock({ sheet, ui, open, onUnlock, cta }: SheetCtx & { cta?: HeroCta }) {
   const aspect = tileAspect(sheet.layout);
   const [heroTile, ...gridTiles] = sheet.tiles;
+  const showCta = !!cta && !!heroTile?.url && !heroTile.locked;
+  const heroRef = usePreviewSeen<HTMLDivElement>(showCta ? cta.seenKey : null, "lookbook");
   return (
     <div className="mt-4">
       {heroTile && (
-        <LookTile url={heroTile.url} aspect={1} tile={heroTile} item={sheet.items[0]} ui={ui} index={0} onOpen={open} onUnlock={onUnlock} freeLabel={freeLabelFor(sheet, 0, ui)} />
+        <div ref={heroRef}>
+          <LookTile url={heroTile.url} aspect={1} tile={heroTile} item={sheet.items[0]} ui={ui} index={0} onOpen={open} onUnlock={onUnlock} freeLabel={freeLabelFor(sheet, 0, ui)} />
+        </div>
+      )}
+      {showCta && (
+        // 刚看完「自己穿这个颜色」的地方就放付费入口；data-unlock-anchor：它在屏幕上时底部悬浮条让开
+        <div data-export-hide="" data-unlock-anchor="" className="mb-5 mt-3 flex flex-col items-center gap-2.5 text-center">
+          <p className="report-serif max-w-sm text-sm leading-relaxed text-foreground/80">{cta.note}</p>
+          <button
+            type="button"
+            onClick={cta.onClick}
+            disabled={cta.busy}
+            className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 text-sm font-semibold text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark disabled:opacity-60"
+          >
+            {cta.label}
+          </button>
+        </div>
       )}
       <div className="mt-2 grid gap-2" style={{ gridTemplateColumns: `repeat(${sheet.layout.cols}, minmax(0, 1fr))` }}>
         {gridTiles.map((tile, i) => (

@@ -62,23 +62,12 @@ import { DevUnlockToggle } from "@/components/DevUnlockToggle";
 import { isSeasonSlug, type ColorReportData } from "@/lib/color-report";
 import { useReportMessages } from "@/lib/report-messages";
 import { loadDemoReport, useDemoPersonaData, type DemoPersonaData } from "@/lib/demo-report";
-import { personaPhoto, personaSeason, resolvePersona, type DemoPersonaId } from "@/lib/demo-personas";
+import { personaPhoto, personaSeason, resolvePersona, showcaseFor, type DemoPersonaId } from "@/lib/demo-personas";
 import { SamplePersonaPicker } from "@/components/SamplePersonaPicker";
 import { WebcamCaptureModal } from "@/components/WebcamCaptureModal";
 import { PhoneHandoff } from "@/components/PhoneHandoff";
 import { useDesktopTools } from "@/lib/useDesktopTools";
 import Image from "@/components/SiteImage";
-
-/**
- * 桌面端上传卡里「你的报告长这样」的缩略图。右栏只有 ~215px 宽：三张比四张大一圈，
- * 而且只放缩到很小也一眼能看懂的页（完整整脸的季型 hero / 色板插画 / 整脸 Lookbook 网格），不放整页文字的页。
- * 和首页是同一份真实报告里的页面。
- */
-const REPORT_PREVIEW_IMAGES = [
-  cdn("/images/examples/color_thumb_season_v2.webp"),
-  cdn("/images/examples/color_palette.webp"),
-  cdn("/images/examples/color_lookbook.webp"),
-] as const;
 
 const MAX_PHOTO_BYTES = 25 * 1024 * 1024;
 
@@ -2662,10 +2651,11 @@ export function TryClient({
                 {analysisType === "color_analysis" && !previewUrl && !demoMode && (
                   <div className="hidden sm:block" aria-hidden="true">
                     <p className="mb-1.5 text-xs font-medium text-muted-foreground">{t("previewStrip")}</p>
+                    {/* 右栏只有 ~215px 宽：只放三张缩到很小也看得懂的页（季型封面 / 色板插画 / Lookbook 网格），和首页同一套 */}
                     <div className="grid grid-cols-3 gap-2.5">
-                      {REPORT_PREVIEW_IMAGES.map((src) => (
-                        <div key={src} className="relative aspect-[3/4] overflow-hidden rounded-lg border border-border bg-muted/30 shadow-sm">
-                          <Image src={src} alt="" fill sizes="140px" loading="lazy" className="object-cover object-top" />
+                      {[showcaseFor(locale).cover, showcaseFor(locale).palette, showcaseFor(locale).lookbook].map((path) => (
+                        <div key={path} className="relative aspect-[3/4] overflow-hidden rounded-lg border border-border bg-muted/30 shadow-sm">
+                          <Image src={cdn(path)} alt="" fill sizes="140px" loading="lazy" className="object-cover object-top" />
                         </div>
                       ))}
                     </div>
