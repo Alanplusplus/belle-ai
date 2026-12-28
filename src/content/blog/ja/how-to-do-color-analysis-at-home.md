@@ -214,4 +214,4 @@ faq:
 - [パーソナルカラー診断とは？完全初心者ガイド（2027年版）](/blog/what-is-color-analysis) — 初心者向けガイド
 - [私は何シーズン？カラーシーズンを見つけよう（スプリング・サマー・オータム・ウィンター）](/blog/what-color-season-am-i) — 結果をシーズンに当てはめる
 - [無料AIカラー診断オンライン：3万円の診断を0円で受ける方法](/blog/free-ai-color-analysis-online) — AIで結果をダブルチェック
-- [おすすめAIカラー診断アプリ比較（2026）：正直なレビュー](/blog/best-ai-color-analysis-apps) — 主要ツールの正直な比較
+- [おすすめAIカラー診断アプリ比較（2027）：正直なレビュー](/blog/best-ai-color-analysis-apps) — 主要ツールの正直な比較

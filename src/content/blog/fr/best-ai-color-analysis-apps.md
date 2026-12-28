@@ -1,13 +1,14 @@
 ---
-title: "Meilleures apps et outils de colorimétrie IA (2026) : comparatif honnête"
-seoTitle: "Meilleures apps colorimétrie IA 2026 : comparatif outils"
+title: "Meilleures apps et outils de colorimétrie IA (2027) : comparatif honnête"
+seoTitle: "Meilleures apps colorimétrie IA 2027 : comparatif outils"
 description: "Comparatif des meilleures apps et outils gratuits de colorimétrie IA : Belle AI, Dressika, Colorwise, MyColorAnalysis et Palette Hunt. Fonctions, tarifs et pour qui."
 date: "2026-10-17"
+updated: "2026-12-28"
 tags: ["meilleure colorimétrie IA", "app colorimétrie IA", "colorimétrie gratuite", "comparatif colorimétrie", "colorimétrie en ligne"]
 image: "/images/blog/best-ai-color-analysis-apps.webp"
 faq:
   - q: "Quelle est la meilleure colorimétrie IA gratuite ?"
-    a: "Cela dépend de vos besoins. Palette Hunt, Color-Analysis.app et l'outil web gratuit de MyColorAnalysis donnent un résultat rapide sans frais. Belle AI propose 3 aperçus gratuits qui incluent déjà votre saison et votre palette complète, et Dressika offre une offre gratuite limitée. Pour une première réponse rapide, un outil web gratuit suffit ; pour des conseils maquillage, cheveux et garde-robe en plus, comptez payer au moins un rapport."
+    a: "Cela dépend de votre besoin. Pour un résultat gratuit à partir d'une photo et sans compte, essayez Colorwise ou l'analyse gratuite de MyColorAnalysis AI ; les deux utilisent 12 saisons. Belle AI offre 3 aperçus gratuits avec votre saison et la palette complète, et Dressika propose des fonctions de base gratuites. Les options payantes ajoutent des rapports plus complets, des outils de garde-robe ou davantage d'aperçus."
   - q: "Les apps de colorimétrie IA sont-elles fiables ?"
     a: "Elles sont un bon point de départ, pas un verdict. Les résultats varient selon la lumière, l'appareil photo et le maquillage, et aucun test indépendant n'a mesuré à quelle fréquence l'IA correspond à un drapé professionnel. Prenez deux ou trois photos, comparez deux outils, et confirmez les cas limites avec un simple test au drapé ou un professionnel."
   - q: "Faut-il envoyer une photo pour une colorimétrie ?"
@@ -20,16 +21,16 @@ faq:
 
 Il n'existe pas un seul meilleur outil, car chacun remplit un rôle différent. Voici l'essentiel :
 
-- **Vérification gratuite la plus rapide :** un outil web gratuit comme Palette Hunt, Color-Analysis.app ou l'outil gratuit de MyColorAnalysis.
+- **Analyse photo gratuite, sans compte :** Colorwise ou l'analyse gratuite de MyColorAnalysis AI.
 - **App garde-robe et shopping :** Dressika, qui ajoute une garde-robe capsule et un essai virtuel de couleur de cheveux.
-- **Un humain pour recouper l'IA :** MyColorAnalysis propose en option une relecture par un expert, ou réservez une séance de drapé professionnelle.
+- **Un humain pour recouper l'IA :** réservez une séance de drapé professionnelle, en personne ou avec un analyste en ligne.
 - **Couleur, maquillage et forme du visage dans un seul rapport :** Belle AI, l'outil que nous développons (voir la divulgation ci-dessous).
 
 Si le sujet vous est tout nouveau, lisez d'abord [ce qu'est la colorimétrie](/blog/what-is-color-analysis), ou passez le [quiz couleur gratuit](/tools/color-quiz) avant d'envoyer une photo n'importe où.
 
 ## Divulgation et méthode de comparaison
 
-Nous développons Belle AI, donc tenez compte de notre point de vue. Pour rester équitable, chaque outil est jugé sur les mêmes six critères, et nous indiquons où Belle AI est le moins fort. Les fonctionnalités et les prix changent souvent : vérifiez toujours le site officiel ou la fiche store avant de payer. Cette comparaison a été mise à jour pour la dernière fois en octobre 2026.
+Nous développons Belle AI, donc tenez compte de notre point de vue. Pour rester équitable, chaque outil est jugé sur les mêmes six critères, et nous indiquons où Belle AI est le moins fort. Les fonctionnalités et les prix changent souvent : vérifiez toujours le site officiel ou la fiche store avant de payer. Cette comparaison a été mise à jour pour la dernière fois en décembre 2026.
 
 1. **Méthode :** IA photo, quiz ou drapé manuel.
 2. **Système colorimétrique :** 4 saisons ou 12 saisons.
@@ -43,14 +44,14 @@ Nous développons Belle AI, donc tenez compte de notre point de vue. Pour rester
 | Outil | Méthode | Système colorimétrique | Offre gratuite | Idéal pour |
 |------|--------|--------------|-----------|----------|
 | **Belle AI** | IA photo + quiz gratuit | 12 saisons | 3 aperçus gratuits (saison + palette complète) | Rapports couleur + maquillage + forme du visage |
-| Dressika | IA photo ou quiz manuel | 12 saisons | Offre gratuite limitée, essai premium | Planification de garde-robe sur iOS et Android |
-| Colorwise | Drapé virtuel en choisissant vos couleurs | 4 saisons | Offre gratuite | Apprendre les bases en pratiquant |
-| MyColorAnalysis AI | IA photo | 12 saisons | Outil web gratuit, sans compte | Point de départ 12 saisons gratuit |
-| Palette Hunt | Vérification web rapide | Surtout 4 saisons | Gratuit | Une première réponse très rapide |
-| Color-Analysis.app | Quiz + photo optionnelle | 12 saisons | Gratuit | Sans frais, démarche quiz d'abord |
+| Dressika | IA photo ou quiz manuel | 12 saisons | Fonctions de base gratuites ; Premium payant | Planification de garde-robe sur iOS et Android |
+| Colorwise | IA photo + drapé virtuel | 12 saisons | Analyse IA gratuite, sans compte | Un résultat gratuit à comparer par drapé |
+| MyColorAnalysis AI | IA photo | 12 saisons | Résultat gratuit sans inscription ; rapport 29 $ | Voir les comparaisons derrière le résultat |
+| Palette Hunt | Quiz gratuit ou IA photo payante | 4 saisons (quiz), 12 (photo) | Quiz seulement | Paiement unique avec aperçus photo |
+| Color-Analysis.app | Quiz + photo optionnelle | 12 saisons | Quiz gratuit ; essai à 1 $ puis abonnement | Commencer par un quiz |
 | Drapé professionnel | En personne | 12 à 16 saisons | Aucune | Coloration limite ou atypique |
 
-Les détails sur les concurrents proviennent des pages publiques de chaque outil et d'avis indépendants au moment de la rédaction. Les outils évoluent : vérifiez avant de payer.
+Les informations sur les concurrents proviennent du site, de la fiche boutique ou des conditions de chaque outil, consultés en décembre 2026. Les prix sont ceux des États-Unis et peuvent changer : vérifiez avant de payer.
 
 ## Outil par outil
 
@@ -66,23 +67,23 @@ Voir les pages comparatives complètes : [Belle AI vs Dressika](/vs/dressika), [
 
 ### Dressika
 
-Une app mobile (iOS et Android) centrée sur la planification de garde-robe. Vous pouvez lancer une analyse photo automatique ou répondre à un quiz manuel, puis utiliser votre palette pour les tenues, les teintes de maquillage et les aperçus de couleur de cheveux. Choisissez-la si vous voulez une app téléphone pour le shopping et la construction d'une garde-robe capsule. Elle propose une offre gratuite limitée et un abonnement premium en option : vérifiez les tarifs actuels dans votre store.
+Une application mobile (iOS et Android) axée sur la garde-robe. Vous pouvez lancer une analyse photo automatique ou répondre à un quiz manuel, puis utiliser votre palette pour les tenues, les teintes de maquillage et les essais de couleur de cheveux. Les fonctions de base sont gratuites ; Premium se vend en abonnement ou en achat unique, vérifiez donc le prix dans votre boutique. À choisir si vous voulez une application pour le shopping et la garde-robe capsule.
 
 ### Colorwise
 
-Les avis indépendants le décrivent comme un outil pratique où vous choisissez vous-même les couleurs de peau, cheveux et yeux et jugez le résultat face aux palettes saisonnières, plutôt que de recevoir un verdict de l'IA. Il est aussi lié à une app de style. Choisissez-le si vous aimez apprendre le système en le faisant vous-même. Rappelez-vous qu'un résultat 4 saisons est moins précis qu'un résultat 12 saisons.
+Un outil web avec une analyse IA gratuite, sans compte. Il indique une saison principale dans le système à 12 saisons, ajoute une seconde correspondance le cas échéant et liste les couleurs à essayer et à éviter. Selon Colorwise, l'analyse web traite votre selfie dans votre navigateur. Le drapé virtuel et une sélection de teintes de maquillage s'essaient gratuitement, et la formule payante Colorwise One ajoute des palettes personnelles et des outils premium. À choisir si vous voulez un résultat gratuit et aimez comparer les saisons vous-même.
 
 ### MyColorAnalysis AI
 
-Un outil web gratuit qui renvoie un résultat 12 saisons sans compte. Il propose aussi en option une analyse relue par un humain (environ 39 $ au moment de la rédaction), ce qui est la principale raison de le choisir : une personne vérifie la réponse de l'IA. Les conseils maquillage et forme du visage sont plus légers que dans un rapport beauté complet.
+Un outil web qui affiche gratuitement et sans inscription votre type parmi 12 saisons, un niveau de confiance, une deuxième option et vos meilleures et moins bonnes couleurs sur votre propre photo. Le rapport complet, en option, coûte 29 $ une seule fois et ajoute une palette de 38 couleurs, des aperçus coiffure et maquillage, des tenues et un PDF. À choisir si vous voulez comprendre le choix de la saison.
 
 ### Palette Hunt
 
-Une vérification web rapide et gratuite, facile à essayer en quelques minutes. Mieux vaut l'utiliser comme première impression ou second avis, pas comme réponse définitive.
+Le quiz gratuit pose quelques questions et donne une estimation préliminaire sur quatre saisons. L'analyse photo est payante : 29 $, 39 $ ou 59 $ aux États-Unis, en une fois et sans abonnement ; les deux formules supérieures ajoutent un shooting IA et des essais virtuels. À choisir si vous voulez vous voir dans vos couleurs et préférez payer une seule fois.
 
 ### Color-Analysis.app
 
-Une web app gratuite (installable en PWA) avec un parcours quiz d'abord et une photo en option. Elle propose aussi une grande bibliothèque d'articles sur la couleur. Bonne option sans frais si vous préférez ne pas envoyer de photo.
+Une application web qui commence par un quiz, avec photo facultative. Le quiz se lance gratuitement, mais ses conditions décrivent un essai de 7 jours à 1 $ des fonctions premium, reconduit en abonnement sauf résiliation : lisez la formule avant de payer. Elle propose aussi de nombreux articles sur la couleur.
 
 ## Quelle fiabilité pour les outils de colorimétrie IA ?
 
@@ -112,7 +113,7 @@ Nouveau sur le sujet ? Notre [guide complet de colorimétrie](/color-analysis) e
 
 ### Quelle est la meilleure colorimétrie IA gratuite ?
 
-Cela dépend de vos besoins. Palette Hunt, Color-Analysis.app et l'outil web gratuit de MyColorAnalysis donnent un résultat rapide sans frais. Belle AI propose 3 aperçus gratuits qui incluent déjà votre saison et votre palette complète, et Dressika offre une offre gratuite limitée. Pour une première réponse rapide, un outil web gratuit suffit ; pour des conseils maquillage, cheveux et garde-robe en plus, comptez payer au moins un rapport.
+Cela dépend de votre besoin. Pour un résultat gratuit à partir d'une photo et sans compte, essayez Colorwise ou l'analyse gratuite de MyColorAnalysis AI ; les deux utilisent 12 saisons. Belle AI offre 3 aperçus gratuits avec votre saison et la palette complète, et Dressika propose des fonctions de base gratuites. Les options payantes ajoutent des rapports plus complets, des outils de garde-robe ou davantage d'aperçus.
 
 ### Les apps de colorimétrie IA sont-elles fiables ?
 

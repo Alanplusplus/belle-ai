@@ -170,4 +170,4 @@ AI가 강한 점:
 - [12시즌 퍼스널컬러 진단: 완벽 가이드](/color-analysis) — 잘 어울리는 색을 찾는 데 알아야 할 모든 것
 - [퍼스널컬러 진단이란? 완벽 초보자 가이드 (2027)](/blog/what-is-color-analysis) — 4시즌·12시즌 시스템 작동 방식
 - [나는 무슨 계절? 퍼스널컬러 시즌 찾기 (봄·여름·가을·겨울)](/blog/what-color-season-am-i) — 무료 퀴즈로 내 시즌 찾기
-- [최고의 AI 퍼스널컬러 진단 앱·도구 (2026): 솔직 비교](/blog/best-ai-color-analysis-apps) — 주요 도구 솔직 비교
+- [최고의 AI 퍼스널컬러 진단 앱·도구 (2027): 솔직 비교](/blog/best-ai-color-analysis-apps) — 주요 도구 솔직 비교

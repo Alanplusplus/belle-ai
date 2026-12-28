@@ -219,4 +219,4 @@ AI 컬러 진단은 쓸 만한 출발점이지만, 결과가 대면 상담과 �
 - [무료 AI 퍼스널컬러 진단 온라인: 30만원 들이지 않고 베스트 컬러 찾기](/blog/free-ai-color-analysis-online) — 스타일리스트 비용 없이 베스트 컬러 찾기
 - [나는 무슨 계절? 퍼스널컬러 시즌 찾기 (봄·여름·가을·겨울)](/blog/what-color-season-am-i) — 단계별로 시즌 확인하기
 - [집에서 퍼스널컬러 진단하는 법: DIY 가이드 (스타일리스트 불필요)](/blog/how-to-do-color-analysis-at-home) — 간단한 테스트가 담긴 DIY 가이드
-- [최고의 AI 퍼스널컬러 진단 앱·도구 (2026): 솔직 비교](/blog/best-ai-color-analysis-apps) — 주요 도구 솔직 비교
+- [최고의 AI 퍼스널컬러 진단 앱·도구 (2027): 솔직 비교](/blog/best-ai-color-analysis-apps) — 주요 도구 솔직 비교

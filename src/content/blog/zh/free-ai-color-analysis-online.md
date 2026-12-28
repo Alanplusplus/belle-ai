@@ -170,4 +170,4 @@ AI 擅长的方面：
 - [色彩分析：完全指南](/color-analysis)——找到最适合你的颜色所需的一切
 - [什么是色彩分析？](/blog/what-is-color-analysis)——四季型与 12 季型系统如何运作
 - [我是什么季型？](/blog/what-color-season-am-i)——用免费测验找到你的季型
-- [最佳 AI 色彩分析应用与工具（2026）](/blog/best-ai-color-analysis-apps)——主流工具的客观对比
+- [最佳 AI 色彩分析应用与工具（2027）](/blog/best-ai-color-analysis-apps)——主流工具的客观对比

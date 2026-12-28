@@ -214,4 +214,4 @@ faq:
 - [什么是色彩分析？完整入门指南（2027）](/blog/what-is-color-analysis)——新手入门指南
 - [我是什么季型？找到你的色彩季节（春夏秋冬）](/blog/what-color-season-am-i)——对照你的结果所属季型
 - [免费在线 AI 色彩分析：如何不花 $300 找到你的最佳颜色](/blog/free-ai-color-analysis-online)——用 AI 复核自评结果
-- [最佳 AI 色彩分析 App 与工具（2026）：真实对比](/blog/best-ai-color-analysis-apps)——主流工具客观对比
+- [最佳 AI 色彩分析 App 与工具（2027）：真实对比](/blog/best-ai-color-analysis-apps)——主流工具客观对比

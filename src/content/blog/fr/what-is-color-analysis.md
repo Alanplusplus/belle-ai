@@ -219,4 +219,4 @@ Vous préférez ne pas envoyer de photo ? [Faites le quiz couleur gratuit →](/
 - [Colorimétrie IA gratuite en ligne](/blog/free-ai-color-analysis-online) – Trouvez vos couleurs sans payer de styliste
 - [Quelle saison suis-je ?](/blog/what-color-season-am-i) – Déterminez votre saison pas à pas
 - [Comment faire sa colorimétrie à la maison](/blog/how-to-do-color-analysis-at-home) – Guide DIY avec des tests simples
-- [Meilleures apps et outils de colorimétrie IA (2026)](/blog/best-ai-color-analysis-apps) – Comparatif honnête des principaux outils
+- [Meilleures apps et outils de colorimétrie IA (2027)](/blog/best-ai-color-analysis-apps) – Comparatif honnête des principaux outils

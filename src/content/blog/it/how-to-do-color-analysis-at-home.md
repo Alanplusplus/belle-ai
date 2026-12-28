@@ -213,4 +213,4 @@ Sì, entrambi. La luce artificiale aggiunge una dominante cromatica e anche un t
 - [Cos'è l'armocromia?](/blog/what-is-color-analysis) — Guida per principianti
 - [Che stagione sono?](/blog/what-color-season-am-i) — Abbina i risultati a una stagione
 - [Armocromia AI gratuita online](/blog/free-ai-color-analysis-online) — Controlla il risultato con l'AI
-- [Migliori app di armocromia AI (2026)](/blog/best-ai-color-analysis-apps) — Confronto onesto degli strumenti principali
+- [Migliori app di armocromia AI (2027)](/blog/best-ai-color-analysis-apps) — Confronto onesto degli strumenti principali

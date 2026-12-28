@@ -170,4 +170,4 @@ Oui. Un outil en quiz pose des questions sur vos veines, vos préférences en bi
 - [Colorimétrie en 12 saisons : le guide complet](/color-analysis) – Tout ce qu'il faut pour trouver vos meilleures couleurs
 - [Qu'est-ce que la colorimétrie ?](/blog/what-is-color-analysis) – Comment fonctionnent les systèmes à 4 et 12 saisons
 - [Quelle saison suis-je ?](/blog/what-color-season-am-i) – Trouvez votre saison avec un quiz gratuit
-- [Meilleures apps et outils de colorimétrie IA (2026)](/blog/best-ai-color-analysis-apps) – Comparatif honnête des principaux outils
+- [Meilleures apps et outils de colorimétrie IA (2027)](/blog/best-ai-color-analysis-apps) – Comparatif honnête des principaux outils

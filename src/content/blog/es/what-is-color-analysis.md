@@ -219,4 +219,4 @@ Si conoces tus mejores colores, compras con más criterio, combinas la ropa con 
 - [Colorimetría con IA gratis online](/blog/free-ai-color-analysis-online) – Encuentra tus colores sin pagar a un estilista
 - [¿Qué estación soy?](/blog/what-color-season-am-i) – Determina tu estación paso a paso
 - [Cómo hacer análisis de color en casa: Guía DIY (sin estilista)](/blog/how-to-do-color-analysis-at-home) – Guía DIY con pruebas sencillas
-- [Mejores apps y herramientas de colorimetría con IA (2026): comparativa honesta](/blog/best-ai-color-analysis-apps) – Comparativa honesta de las principales herramientas
+- [Mejores apps y herramientas de colorimetría con IA (2027): comparativa honesta](/blog/best-ai-color-analysis-apps) – Comparativa honesta de las principales herramientas

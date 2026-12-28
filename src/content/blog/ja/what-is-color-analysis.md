@@ -219,4 +219,4 @@ AIパーソナルカラー診断は参考になる出発点ですが、結果は
 - [無料AIパーソナルカラー診断オンライン](/blog/free-ai-color-analysis-online) — スタイリスト代をかけずに似合う色を見つける
 - [私は何シーズン？](/blog/what-color-season-am-i) — ステップごとにシーズンを見つける
 - [自宅でカラー診断する方法：DIYガイド（スタイリスト不要）](/blog/how-to-do-color-analysis-at-home) — 簡単なテスト付きDIYガイド
-- [おすすめAIカラー診断アプリ比較（2026）：正直なレビュー](/blog/best-ai-color-analysis-apps) — 主要ツールの正直な比較
+- [おすすめAIカラー診断アプリ比較（2027）：正直なレビュー](/blog/best-ai-color-analysis-apps) — 主要ツールの正直な比較

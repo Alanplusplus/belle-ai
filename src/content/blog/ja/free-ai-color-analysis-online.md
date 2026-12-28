@@ -170,4 +170,4 @@ AIが助けになる点：
 - [12シーズン・パーソナルカラー診断：完全ガイド](/color-analysis) — 似合う色を見つけるために知っておきたいことすべて
 - [パーソナルカラー診断とは？](/blog/what-is-color-analysis) — 4シーズンと12シーズンの仕組み
 - [私は何シーズン？](/blog/what-color-season-am-i) — 無料クイズでシーズンを見つける
-- [おすすめAIカラー診断アプリ比較（2026）：正直なレビュー](/blog/best-ai-color-analysis-apps) — 主要ツールの正直な比較
+- [おすすめAIカラー診断アプリ比較（2027）：正直なレビュー](/blog/best-ai-color-analysis-apps) — 主要ツールの正直な比較

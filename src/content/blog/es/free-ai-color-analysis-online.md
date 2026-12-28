@@ -170,4 +170,4 @@ Sí. Una herramienta basada en test pregunta por tus venas, tu preferencia de jo
 - [Colorimetría: la guía completa](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores
 - [¿Qué es la colorimetría?](/blog/what-is-color-analysis) – Cómo funcionan los sistemas de 4 y 12 estaciones
 - [¿Qué estación soy?](/blog/what-color-season-am-i) – Encuentra tu estación con un test gratis
-- [Mejores apps y herramientas de colorimetría con IA (2026): comparativa honesta](/blog/best-ai-color-analysis-apps) – Comparativa honesta de las principales herramientas
+- [Mejores apps y herramientas de colorimetría con IA (2027): comparativa honesta](/blog/best-ai-color-analysis-apps) – Comparativa honesta de las principales herramientas

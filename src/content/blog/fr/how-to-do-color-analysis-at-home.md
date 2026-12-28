@@ -214,4 +214,4 @@ Oui, les deux. La lumière artificielle ajoute une dominante et même un maquill
 - [Qu'est-ce que l'analyse de couleur ? Guide complet pour débutants (2027)](/blog/what-is-color-analysis) – Le guide pour débutantes
 - [Quelle saison suis-je ? Trouvez votre saison de couleur](/blog/what-color-season-am-i) – Faites correspondre vos résultats à une saison
 - [Analyse de couleur IA gratuite en ligne : Trouvez vos couleurs sans payer 300€](/blog/free-ai-color-analysis-online) – Recoupez votre résultat avec l'IA
-- [Meilleures apps et outils de colorimétrie IA (2026) : comparatif honnête](/blog/best-ai-color-analysis-apps) – Comparatif honnête des principaux outils
+- [Meilleures apps et outils de colorimétrie IA (2027) : comparatif honnête](/blog/best-ai-color-analysis-apps) – Comparatif honnête des principaux outils

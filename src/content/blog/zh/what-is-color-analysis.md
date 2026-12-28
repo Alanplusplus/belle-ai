@@ -219,4 +219,4 @@ AI 色彩分析是一个有用的起点，但结果可能与面对面咨询不�
 - [免费在线 AI 色彩分析：如何不花 $300 找到你的最佳颜色](/blog/free-ai-color-analysis-online)——无需付费找造型师也能找到你的颜色
 - [我是什么季型？找到你的色彩季节（春夏秋冬）](/blog/what-color-season-am-i)——一步步判断你的季型
 - [如何在家做色彩分析：DIY 指南（无需造型师）](/blog/how-to-do-color-analysis-at-home)——附简单测试的 DIY 指南
-- [最佳 AI 色彩分析 App 与工具（2026）：真实对比](/blog/best-ai-color-analysis-apps)——主流工具的客观对比
+- [最佳 AI 色彩分析 App 与工具（2027）：真实对比](/blog/best-ai-color-analysis-apps)——主流工具的客观对比
