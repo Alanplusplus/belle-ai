@@ -1,9 +1,9 @@
 ---
-title: "What Is Color Analysis? The Complete Beginner's Guide (2027)"
-seoTitle: "What Is Color Analysis? The Complete Guide (2027)"
+title: "Color Analysis: What It Is + Free Test (2027)"
+seoTitle: "Color Analysis: What It Is + Free Test (2027)"
 description: "What is color analysis? Learn how it works, the 4-season vs 12-season systems, how to find your undertone and your best colors. Free quiz included."
 date: "2026-07-24"
-updated: "2026-10-17"
+updated: "2026-12-28"
 tags: ["color analysis", "what is color analysis", "seasonal color analysis", "beginner guide", "color theory"]
 image: "/images/blog/what-is-color-analysis.webp"
 faq:
@@ -19,9 +19,13 @@ faq:
     a: "Yes. In daylight and without makeup you can check your undertone and contrast, hold colored fabrics up to your face, take an online quiz or have AI read a selfie. Our guide How to Do Color Analysis at Home walks you through it step by step."
   - q: "Is a color analysis worth it?"
     a: "If you know your best colors, you shop more deliberately, combine clothes more easily and avoid mistakes with makeup and hair color. The result is guidance, not a strict rule: you can still wear favorite colors outside your palette, for example farther from your face."
+  - q: "Can ChatGPT do your color analysis?"
+    a: "Yes, you can upload a selfie to ChatGPT and ask it for a season. Treat the answer as a rough visual opinion, because it can change with the lighting, the camera and how you word the question. Try it twice or compare with a second tool, then check the colors near your face in daylight."
+  - q: "Is there a free color analysis online?"
+    a: "Yes. Quizzes are free and need no photo, and some tools read a selfie at no cost. Our color quiz is free, and Belle AI also gives 3 free photo previews that show your season and full palette. A free result is a starting point, so confirm a borderline season with a drape test."
 ---
 
-**In short:** A color analysis (also called personal color analysis or seasonal color analysis) finds out which colors suit your natural coloring. It assesses the undertone, depth, chroma and contrast of your skin, hair and eyes and assigns you to one of four seasons: Spring, Summer, Autumn or Winter. The finer 12-season system distinguishes three sub-seasons per season.
+**In short:** A color analysis (also called personal color analysis or seasonal color analysis) finds out which colors suit your natural coloring. It assesses the undertone, depth, chroma and contrast of your skin, hair and eyes and assigns you to one of four seasons: Spring, Summer, Autumn or Winter. The finer 12-season system distinguishes three sub-seasons per season. To find yours, take the [free color quiz](/tools/color-quiz) or try a [free AI color analysis](/) from one selfie.
 
 ## What Is Color Analysis?
 
@@ -205,6 +209,14 @@ Yes. In daylight and without makeup you can check your undertone and contrast, h
 
 If you know your best colors, you shop more deliberately, combine clothes more easily and avoid mistakes with makeup and hair color. The result is guidance, not a strict rule: you can still wear favorite colors outside your palette, for example farther from your face.
 
+### Can ChatGPT do your color analysis?
+
+Yes, you can upload a selfie to ChatGPT and ask it for a season. Treat the answer as a rough visual opinion, because it can change with the lighting, the camera and how you word the question. Try it twice or compare with a second tool, then check the colors near your face in daylight.
+
+### Is there a free color analysis online?
+
+Yes. Quizzes are free and need no photo, and some tools read a selfie at no cost. Our color quiz is free, and Belle AI also gives 3 free photo previews that show your season and full palette. A free result is a starting point, so confirm a borderline season with a drape test.
+
 ## Get Your Free Color Analysis
 
 Ready to discover your seasonal color type? Our AI-powered tool analyzes your photo and previews your color profile in about 60 seconds — free to try with no signup. The free version already shows your season and full palette; a one-time purchase unlocks the makeup, hair and styling chapters, your Lookbook photos and the PDF.
@@ -215,7 +227,7 @@ Or prefer no photo? [Take the Free Color Quiz →](/tools/color-quiz)
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Free AI Color Analysis Online](/blog/free-ai-color-analysis-online) — Find your colors without paying for a stylist
 - [What Season Am I?](/blog/what-color-season-am-i) — Work out your season step by step
 - [How to Do Color Analysis at Home](/blog/how-to-do-color-analysis-at-home) — A DIY guide with simple tests

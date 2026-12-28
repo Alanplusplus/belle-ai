@@ -166,4 +166,4 @@ Makeup is supposed to be fun, not a test you can fail. When your shades are work
 - [How to Determine Your Skin Undertone](/blog/how-to-determine-skin-undertone) — Simple at-home tests for warm, cool, or neutral
 - [How to Find the Perfect Red Lipstick for Your Skin Tone](/blog/perfect-red-lipstick-skin-tone) — Graduate from nude lips to your signature red
 - [Color Analysis for Beginners](/color-analysis-for/beginners) — A jargon-free starter guide
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors

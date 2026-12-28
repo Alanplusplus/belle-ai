@@ -3,7 +3,7 @@ title: "¿Qué es la colorimetría? Guía completa para principiantes (2027)"
 seoTitle: "¿Qué es la colorimetría? La guía completa (2027)"
 description: "¿Qué es la colorimetría? Aprende cómo funciona, el sistema de 4 vs. 12 estaciones, cómo hallar tu subtono y tus mejores colores. Incluye test gratis."
 date: "2026-07-24"
-updated: "2026-10-17"
+updated: "2026-12-28"
 tags: ["colorimetría", "qué es la colorimetría", "colorimetría estacional", "guía para principiantes", "teoría del color"]
 image: "/images/blog/what-is-color-analysis.webp"
 faq:
@@ -19,9 +19,13 @@ faq:
     a: "Sí. Con luz diurna y sin maquillaje puedes comprobar tu subtono y contraste, acercar telas de colores al rostro, hacer un cuestionario online o dejar que la IA lea un selfie. Nuestra guía Cómo hacer colorimetría en casa: guía DIY (sin estilista) te guía paso a paso."
   - q: "¿Merece la pena hacerse una colorimetría?"
     a: "Si conoces tus mejores colores, compras con más criterio, combinas la ropa con más facilidad y evitas errores con maquillaje y tinte. El resultado es orientación, no una regla estricta: puedes seguir llevando colores favoritos fuera de tu paleta, por ejemplo lejos del rostro."
+  - q: "¿Puede ChatGPT hacerte la colorimetría?"
+    a: "Sí, puedes subir un selfi a ChatGPT y preguntarle por tu estación. Toma la respuesta como una opinión visual aproximada, porque puede cambiar con la luz, la cámara y la forma de preguntar. Pruébalo dos veces o compáralo con otra herramienta y revisa los colores junto a tu rostro con luz natural."
+  - q: "¿Hay alguna colorimetría online gratis?"
+    a: "Sí. Los test son gratis y no necesitan foto, y algunas herramientas analizan un selfi sin coste. Nuestro test de color es gratis y Belle AI ofrece además 3 vistas previas gratis con foto, con tu estación y la paleta completa. Un resultado gratis es un punto de partida: si dudas entre dos estaciones, confírmalo con telas."
 ---
 
-**En resumen:** La colorimetría personal (también llamada colorimetría estacional) averigua qué colores armonizan con tu coloración natural. Valora el subtono, la profundidad, el croma y el contraste de tu piel, cabello y ojos y te asigna a una de cuatro estaciones: Primavera, Verano, Otoño o Invierno. El sistema más fino de 12 estaciones distingue tres subestaciones por estación.
+**En resumen:** La colorimetría personal (también llamada colorimetría estacional) averigua qué colores armonizan con tu coloración natural. Valora el subtono, la profundidad, el croma y el contraste de tu piel, cabello y ojos y te asigna a una de cuatro estaciones: Primavera, Verano, Otoño o Invierno. El sistema más fino de 12 estaciones distingue tres subestaciones por estación. Para encontrar la tuya, haz el [test de color gratis](/tools/color-quiz) o prueba una [colorimetría con IA gratis](/) con un selfi.
 
 ## ¿Qué es la colorimetría?
 
@@ -204,6 +208,14 @@ Sí. Con luz diurna y sin maquillaje puedes comprobar tu subtono y contraste, ac
 ### ¿Merece la pena hacerse una colorimetría?
 
 Si conoces tus mejores colores, compras con más criterio, combinas la ropa con más facilidad y evitas errores con maquillaje y tinte. El resultado es orientación, no una regla estricta: puedes seguir llevando colores favoritos fuera de tu paleta, por ejemplo lejos del rostro.
+
+### ¿Puede ChatGPT hacerte la colorimetría?
+
+Sí, puedes subir un selfi a ChatGPT y preguntarle por tu estación. Toma la respuesta como una opinión visual aproximada, porque puede cambiar con la luz, la cámara y la forma de preguntar. Pruébalo dos veces o compáralo con otra herramienta y revisa los colores junto a tu rostro con luz natural.
+
+### ¿Hay alguna colorimetría online gratis?
+
+Sí. Los test son gratis y no necesitan foto, y algunas herramientas analizan un selfi sin coste. Nuestro test de color es gratis y Belle AI ofrece además 3 vistas previas gratis con foto, con tu estación y la paleta completa. Un resultado gratis es un punto de partida: si dudas entre dos estaciones, confírmalo con telas.
 
 ## Obtén tu colorimetría gratis
 

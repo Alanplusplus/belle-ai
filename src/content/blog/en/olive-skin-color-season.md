@@ -23,7 +23,7 @@ Many people with olive undertones finish a color season quiz — sometimes they 
 
 Soft Autumn feels close until terracotta near the face makes you look washed out. The algorithm suggests True Winter, but icy pink lipstick turns skin ash-grey. Worst of all is "Neutral" with no palette attached, as if olive skin has no colors at all.
 
-If that sounds familiar, you are not doing anything wrong. Classic seasonal color analysis was designed for skin that reads clearly warm or clearly cool, without a green-grey layer on top. Olive undertone is a modifier, not a neat third box on a chart. Once you treat it that way, the four seasons below start to click.
+If that sounds familiar, you are not doing anything wrong. Classic [seasonal color analysis](/blog/what-is-color-analysis) was designed for skin that reads clearly warm or clearly cool, without a green-grey layer on top. Olive undertone is a modifier, not a neat third box on a chart. Once you treat it that way, the four seasons below start to click.
 
 In this guide I explain why olive skin resists quick typing, which four seasons fit most often, and what to wear, apply, and dye for each. I also cover seasons olive rarely belongs to, plus a home test you can run before you rebuild your wardrobe.
 

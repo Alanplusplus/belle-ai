@@ -159,4 +159,4 @@ You can't control every part of an interview, but you can control how you look w
 - [How to Build a Capsule Wardrobe for Your Color Season (Step-by-Step)](/blog/capsule-wardrobe-color-season) — Build a work wardrobe that always flatters
 - [Occasion Makeup Guide: The Right Look for Every Event](/blog/occasion-makeup-guide-by-event) — Makeup that matches the occasion
 - [The Psychology of Color: Why Wearing Your Best Colors Boosts Confidence](/blog/psychology-of-color-confidence) — The confidence side of color
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors

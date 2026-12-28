@@ -148,3 +148,4 @@ Your undertone doesn't, but your surface tone does. A tan adds melanin and redne
 - [Best Colors for Cool Undertones](/blog/best-colors-for-cool-undertones) — Complete style guide for cool-toned people
 - [Cool Undertone: Are You a Summer or a Winter?](/blog/cool-undertone-summer-or-winter) — Cool is only half the answer; here's how to tell your season
 - [Personal Color Analysis: 12 Types Explained](/blog/personal-color-analysis-guide) — Go beyond undertone to find your full seasonal type
+- [Color Analysis: What It Is + Free Test](/blog/what-is-color-analysis) — How seasons work and how to find yours

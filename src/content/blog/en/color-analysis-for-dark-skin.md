@@ -155,5 +155,5 @@ Ready to find your seasonal color type? Our AI gives you a starting point for an
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Color Analysis for Dark Skin – Full Guide](/color-analysis-for/dark-skin) — Detailed guide for dark skin tones

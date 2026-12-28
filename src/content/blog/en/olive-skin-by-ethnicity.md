@@ -77,7 +77,7 @@ Soft Autumn and Warm Autumn are most common. Deep Autumn for darker Mediterranea
 
 ### Cultural Context
 
-Mediterranean beauty traditions naturally favor many olive-friendly colors — terracotta, olive green, warm earth tones — even without formal color analysis. The challenge is more often in makeup matching than wardrobe.
+Mediterranean beauty traditions naturally favor many olive-friendly colors — terracotta, olive green, warm earth tones — even without formal [color analysis](/blog/what-is-color-analysis). The challenge is more often in makeup matching than wardrobe.
 
 ---
 

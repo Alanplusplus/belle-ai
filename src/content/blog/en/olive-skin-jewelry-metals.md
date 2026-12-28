@@ -223,3 +223,4 @@ About 60 seconds, free to preview, no signup — personalized direction for meta
 - [Olive Undertone Guide](/blog/olive-undertone-guide) — The complete guide to identifying and styling olive skin
 - [Olive Skin Best Hair Colors](/blog/olive-skin-best-hair-colors) — Flattering hair shades for olive undertones
 - [Olive Skin Color Season Guide](/blog/olive-skin-color-season) — Which seasonal type olive skin typically falls into
+- [Color Analysis: What It Is + Free Test](/blog/what-is-color-analysis) — How seasons work and how to find yours

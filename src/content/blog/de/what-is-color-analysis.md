@@ -3,7 +3,7 @@ title: "Was ist eine Farbanalyse? Farbtypen, Ablauf & Kosten erklärt (2027)"
 seoTitle: "Was ist eine Farbanalyse? Ablauf, Farbtypen & Kosten"
 description: "Was ist eine Farbanalyse und wie läuft sie ab? Hautunterton, 4 und 12 Farbtypen, Kosten einer Farbberatung und die kostenlose KI-Option im Überblick."
 date: "2026-07-24"
-updated: "2026-12-08"
+updated: "2026-12-28"
 tags: ["Farbanalyse", "was ist Farbanalyse", "Farbberatung", "Farbtypen", "Farbtheorie"]
 image: "/images/blog/what-is-color-analysis.webp"
 faq:
@@ -19,9 +19,13 @@ faq:
     a: "Ja. Du kannst bei Tageslicht und ohne Make-up Hautunterton und Kontrast prüfen, farbige Tücher an dein Gesicht halten, ein Online-Quiz machen oder ein Selfie von einer KI einschätzen lassen. Wie das Schritt für Schritt geht, erklärt unsere Anleitung zur Farbanalyse zu Hause."
   - q: "Lohnt sich eine Farbanalyse?"
     a: "Wer seine besten Farben kennt, kauft gezielter ein, kombiniert Kleidung leichter und vermeidet Fehlkäufe bei Make-up und Haarfarbe. Das Ergebnis ist eine Orientierung und keine feste Regel: Auch Lieblingsfarben außerhalb deiner Palette darfst du tragen, zum Beispiel weiter weg vom Gesicht."
+  - q: "Kann ChatGPT eine Farbanalyse machen?"
+    a: "Ja, du kannst ein Selfie bei ChatGPT hochladen und nach deinem Farbtyp fragen. Sieh die Antwort als grobe visuelle Einschätzung, denn sie kann sich mit Licht, Kamera und Fragestellung ändern. Frag zweimal oder vergleiche mit einem zweiten Tool und prüfe die Farben dann bei Tageslicht am Gesicht."
+  - q: "Gibt es eine kostenlose Farbanalyse online?"
+    a: "Ja. Quiz sind kostenlos und brauchen kein Foto, und manche Tools werten ein Selfie gratis aus. Unser Farbquiz ist kostenlos, und Belle AI bietet außerdem 3 kostenlose Foto-Vorschauen mit Farbtyp und voller Palette. Ein Gratis-Ergebnis ist ein Ausgangspunkt: Zwischen zwei Farbtypen hilft ein Test mit Tüchern."
 ---
 
-**Kurz erklärt:** Eine Farbanalyse (auch Farbberatung, Farbtypberatung oder persönliche Farbanalyse genannt) findet heraus, welche Farben zu deiner natürlichen Färbung passen. Dabei werden Hautunterton, Helligkeit, Intensität und Kontrast von Haut, Haaren und Augen beurteilt, und du wirst einem von vier Farbtypen zugeordnet: Frühlings-, Sommer-, Herbst- oder Wintertyp. Feiner unterscheidet das 12-Typen-System drei Subtypen pro Farbtyp.
+**Kurz erklärt:** Eine Farbanalyse (auch Farbberatung, Farbtypberatung oder persönliche Farbanalyse genannt) findet heraus, welche Farben zu deiner natürlichen Färbung passen. Dabei werden Hautunterton, Helligkeit, Intensität und Kontrast von Haut, Haaren und Augen beurteilt, und du wirst einem von vier Farbtypen zugeordnet: Frühlings-, Sommer-, Herbst- oder Wintertyp. Feiner unterscheidet das 12-Typen-System drei Subtypen pro Farbtyp. Deinen findest du mit dem [kostenlosen Farbquiz](/tools/color-quiz) oder einer [kostenlosen KI-Farbanalyse](/) mit einem Selfie.
 
 ## Was ist eine Farbanalyse?
 
@@ -211,6 +215,14 @@ Ja. Du kannst bei Tageslicht und ohne Make-up Hautunterton und Kontrast prüfen,
 ### Lohnt sich eine Farbanalyse?
 
 Wer seine besten Farben kennt, kauft gezielter ein, kombiniert Kleidung leichter und vermeidet Fehlkäufe bei Make-up und Haarfarbe. Das Ergebnis ist eine Orientierung und keine feste Regel: Auch Lieblingsfarben außerhalb deiner Palette darfst du tragen, zum Beispiel weiter weg vom Gesicht.
+
+### Kann ChatGPT eine Farbanalyse machen?
+
+Ja, du kannst ein Selfie bei ChatGPT hochladen und nach deinem Farbtyp fragen. Sieh die Antwort als grobe visuelle Einschätzung, denn sie kann sich mit Licht, Kamera und Fragestellung ändern. Frag zweimal oder vergleiche mit einem zweiten Tool und prüfe die Farben dann bei Tageslicht am Gesicht.
+
+### Gibt es eine kostenlose Farbanalyse online?
+
+Ja. Quiz sind kostenlos und brauchen kein Foto, und manche Tools werten ein Selfie gratis aus. Unser Farbquiz ist kostenlos, und Belle AI bietet außerdem 3 kostenlose Foto-Vorschauen mit Farbtyp und voller Palette. Ein Gratis-Ergebnis ist ein Ausgangspunkt: Zwischen zwei Farbtypen hilft ein Test mit Tüchern.
 
 ## Deine kostenlose Farbanalyse
 

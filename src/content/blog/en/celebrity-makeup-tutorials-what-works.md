@@ -204,4 +204,4 @@ The best celebrity makeup reference isn't the most famous one. It's the one whos
 - [Which Celebrity Has Your Color Season? Find Your Style Twin](/blog/celebrity-color-season-style-twin) — Find your celebrity color match
 - [How to Decode Any Celebrity's Color Season (And Steal Their Best Style Moves)](/blog/decode-celebrity-color-season-style) — Decode celebrity style logic
 - [The Best Makeup Colors for Every Color Season: A Complete Chart](/blog/best-makeup-colors-color-season) — Your complete makeup color guide
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors

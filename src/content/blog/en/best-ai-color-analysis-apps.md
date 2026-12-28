@@ -129,7 +129,7 @@ A 12-season tool is more useful. The 4-season system lumps very different palett
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Free AI Color Analysis](/) — Upload a selfie and get your 12-season palette in about 60 seconds
 - [Free AI Color Analysis Online](/blog/free-ai-color-analysis-online) — What you can get without paying for a stylist
 - [AI vs Professional Color Analysis](/blog/ai-vs-professional-color-analysis) — Where each method excels

@@ -233,7 +233,7 @@ AI can estimate undertone, contrast and chroma from a selfie taken in daylight a
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [What Is Color Analysis?](/blog/what-is-color-analysis) — The beginner's guide to seasonal color theory
 - [Free AI Color Analysis Online](/blog/free-ai-color-analysis-online) — Find your season from a selfie
 - [How to Do Color Analysis at Home](/blog/how-to-do-color-analysis-at-home) — Simple tests you can run yourself

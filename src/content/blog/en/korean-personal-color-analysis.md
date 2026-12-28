@@ -23,7 +23,7 @@ In South Korea, knowing your personal color is nearly as common as knowing your 
 
 ### Cultural factors driving adoption:
 
-1. **K-beauty culture** — Koreans already invest heavily in looking their best. Color analysis is a logical extension.
+1. **K-beauty culture** — Koreans already invest heavily in looking their best. [Color analysis](/blog/what-is-color-analysis) is a logical extension.
 2. **K-pop influence** — Fans analyze their favorite idols' colors, creating viral content.
 3. **Social media** — Before/after color draping videos perform extremely well on Korean platforms.
 4. **Dating culture** — Many Korean dating profiles include personal color type.
@@ -150,4 +150,4 @@ Our AI uses the same 12-season framework as Korean salon-style analysis to give 
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors

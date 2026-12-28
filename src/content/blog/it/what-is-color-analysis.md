@@ -3,7 +3,7 @@ title: "Cos'è l'armocromia? Guida completa per principianti (2027)"
 seoTitle: "Armocromia significato: cos'è e come funziona"
 description: "Cos'è l'armocromia e che significato ha? Scopri come funziona, le 4 stagioni e le 12 sottostagioni, il sottotono e i colori che ti valorizzano. Prova gratis."
 date: "2026-07-24"
-updated: "2026-10-17"
+updated: "2026-12-28"
 tags: ["armocromia", "cos'è l'armocromia", "armocromia significato", "stagione cromatica", "test armocromia"]
 image: "/images/blog/what-is-color-analysis.webp"
 faq:
@@ -19,9 +19,13 @@ faq:
     a: "Sì. In luce diurna e senza trucco puoi controllare sottotono e contrasto, avvicinare tessuti colorati al viso, fare un quiz online o farti leggere un selfie dall'AI. La nostra guida Armocromia fai da te: come fare il test armocromia a casa ti accompagna passo passo."
   - q: "Vale la pena fare un'armocromia?"
     a: "Se conosci i tuoi colori migliori, acquisti con più criterio, abbini i capi con meno tentativi ed eviti errori con trucco e tinta. Il risultato è una guida, non una regola rigida: puoi continuare a indossare i colori che ami anche fuori palette, per esempio lontano dal viso."
+  - q: "ChatGPT può fare l’armocromia?"
+    a: "Sì, puoi caricare un selfie su ChatGPT e chiedere la tua stagione. Prendi la risposta come un parere visivo approssimativo, perché può cambiare con la luce, la fotocamera e il modo in cui fai la domanda. Prova due volte o confronta con un altro strumento, poi verifica i colori vicino al viso alla luce naturale."
+  - q: "Esiste un’armocromia online gratis?"
+    a: "Sì. I quiz sono gratuiti e non richiedono foto, e alcuni strumenti analizzano un selfie senza costi. Il nostro quiz colore è gratis e Belle AI offre anche 3 anteprime gratuite da foto con stagione e palette completa. Un risultato gratuito è un punto di partenza: se sei tra due stagioni, verifica con i tessuti."
 ---
 
-**In breve:** L'armocromia (detta anche analisi del colore personale o analisi stagionale dei colori) serve a capire quali tonalità valorizzano la tua colorazione naturale. Valuta sottotono, profondità, croma e contrasto di pelle, capelli e occhi e ti assegna a una delle quattro stagioni: Primavera, Estate, Autunno o Inverno. Il sistema più fine a 12 stagioni distingue tre sottostagioni per ogni stagione.
+**In breve:** L'armocromia (detta anche analisi del colore personale o analisi stagionale dei colori) serve a capire quali tonalità valorizzano la tua colorazione naturale. Valuta sottotono, profondità, croma e contrasto di pelle, capelli e occhi e ti assegna a una delle quattro stagioni: Primavera, Estate, Autunno o Inverno. Il sistema più fine a 12 stagioni distingue tre sottostagioni per ogni stagione. Per trovare la tua, fai il [quiz colore gratuito](/tools/color-quiz) o prova un’[armocromia con AI gratis](/) da un selfie.
 
 ## Cos'è l'armocromia?
 
@@ -207,6 +211,14 @@ Sì. In luce diurna e senza trucco puoi controllare sottotono e contrasto, avvic
 ### Vale la pena fare un'armocromia?
 
 Se conosci i tuoi colori migliori, acquisti con più criterio, abbini i capi con meno tentativi ed eviti errori con trucco e tinta. Il risultato è una guida, non una regola rigida: puoi continuare a indossare i colori che ami anche fuori palette, per esempio lontano dal viso.
+
+### ChatGPT può fare l’armocromia?
+
+Sì, puoi caricare un selfie su ChatGPT e chiedere la tua stagione. Prendi la risposta come un parere visivo approssimativo, perché può cambiare con la luce, la fotocamera e il modo in cui fai la domanda. Prova due volte o confronta con un altro strumento, poi verifica i colori vicino al viso alla luce naturale.
+
+### Esiste un’armocromia online gratis?
+
+Sì. I quiz sono gratuiti e non richiedono foto, e alcuni strumenti analizzano un selfie senza costi. Il nostro quiz colore è gratis e Belle AI offre anche 3 anteprime gratuite da foto con stagione e palette completa. Un risultato gratuito è un punto di partenza: se sei tra due stagioni, verifica con i tessuti.
 
 ## Ottieni la tua armocromia gratis
 

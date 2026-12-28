@@ -162,5 +162,5 @@ Once you can name your depth and undertone, shopping for foundation and colors s
 - [Color Analysis for Asian Skin](/color-analysis-for/asian-skin) — Seasons and colors that suit Asian skin tones
 - [How to Determine Your Skin Undertone](/blog/how-to-determine-skin-undertone) — Simple at-home tests for warm, cool or neutral
 - [Korean Personal Color Analysis](/blog/korean-personal-color-analysis) — How 퍼스널컬러 works and how it compares with the 12 seasons
-- [Olive Skin by Ethnicity](/blog/olive-skin-by-ethnicity) — How olive undertones appear across cultures
 - [Olive Undertone Guide](/blog/olive-undertone-guide) — The complete guide to identifying and styling olive skin
+- [Color Analysis: What It Is + Free Test](/blog/what-is-color-analysis) — How seasons work and how to find yours

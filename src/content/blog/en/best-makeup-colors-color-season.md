@@ -255,7 +255,7 @@ For undertone, AI-powered color analysis tools can be a helpful second opinion w
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Deep Winter Color Palette: Your Complete Style Guide](/blog/deep-winter-color-palette-guide) — Everything Deep Winters need to know about their signature colors
 - [How to Find the Perfect Red Lipstick for Your Skin Tone](/blog/perfect-red-lipstick-skin-tone) — A deep dive into matching red lipstick shades to warm, cool, and neutral undertones
 - [The Science Behind Personal Color Analysis](/blog/science-behind-personal-color-analysis) — Understanding the color science that makes seasonal typing work

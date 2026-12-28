@@ -198,7 +198,8 @@ Free to preview, about a minute, no signup. See your undertone and makeup-friend
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Olive Undertone Guide](/blog/olive-undertone-guide) — The complete guide to identifying and styling olive skin
 - [Olive Skin Lip Color Guide](/blog/olive-skin-lip-color-guide) — Best lipsticks and lip colors for olive undertones
 - [Olive vs Neutral Undertone](/blog/olive-vs-neutral-undertone) — How to tell olive apart from neutral skin
+- [Color Analysis: What It Is + Free Test](/blog/what-is-color-analysis) — How seasons work and how to find yours

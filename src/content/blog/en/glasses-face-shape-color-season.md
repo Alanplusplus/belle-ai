@@ -236,4 +236,4 @@ Your glasses are the most visible accessory you own. Getting both the shape and 
 - [Best Glasses for Your Face Shape: The Complete Guide](/blog/best-glasses-for-face-shape) — Deep dive into frame shapes for every face type
 - [How to Accessorize Based on Your Color Season: Jewelry, Scarves & More](/blog/accessorize-by-color-season) — The complete accessories guide for your color palette
 - [Best Earring Styles for Every Face Shape — A Visual Guide](/blog/best-earring-styles-face-shape) — Another face shape × accessories deep dive
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors

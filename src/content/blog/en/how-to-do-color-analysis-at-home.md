@@ -210,7 +210,7 @@ Yes, both. Artificial light adds a color cast and even light makeup changes how 
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [What Is Color Analysis?](/blog/what-is-color-analysis) — The beginner's guide
 - [What Season Am I?](/blog/what-color-season-am-i) — Match your results to a season
 - [Free AI Color Analysis Online](/blog/free-ai-color-analysis-online) — Double-check your result with AI

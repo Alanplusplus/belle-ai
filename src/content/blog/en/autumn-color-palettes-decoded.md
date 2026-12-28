@@ -294,7 +294,7 @@ Can't tell which Autumn you are from descriptions alone? Our [free AI color anal
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Soft Autumn Color Palette](/color-palette/soft-autumn) — Full palette, makeup & wardrobe guide
 - [Warm Autumn Color Palette](/color-palette/warm-autumn) — Full palette, makeup & wardrobe guide
 - [Deep Autumn Color Palette](/color-palette/deep-autumn) — Full palette, makeup & wardrobe guide

@@ -167,7 +167,7 @@ Yes. A quiz-based tool asks about your veins, jewelry preference and sun reactio
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [What Is Color Analysis?](/blog/what-is-color-analysis) — How the 4-season and 12-season systems work
 - [What Season Am I?](/blog/what-color-season-am-i) — Find your season with a free quiz
 - [Best AI Color Analysis Apps & Tools (2027)](/blog/best-ai-color-analysis-apps) — Honest comparison of the leading tools

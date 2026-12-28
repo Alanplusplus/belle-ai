@@ -171,4 +171,5 @@ Running a selfie through an AI color analysis tool can flag your undertone and a
 - [The Best Makeup Colors for Every Color Season: A Complete Chart](/blog/best-makeup-colors-color-season) — Lip, eye, and blush shades matched to your seasonal type
 - [Am I Warm or Cool Toned? The Definitive Undertone Guide (2027)](/blog/how-to-determine-skin-undertone) — Confirm your undertone before choosing a red
 - [Best Colors for Warm Undertones: Your Complete Style Guide (2027)](/blog/best-colors-for-warm-undertones) — Full wardrobe palette for warm-toned skin
+- [Color Analysis: What It Is + Free Test](/blog/what-is-color-analysis) — How seasons work and how to find yours
 

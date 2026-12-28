@@ -187,4 +187,4 @@ Brown might be the quietest hair color, but the right one can change how your sk
 - [The Complete Guide to Going Blonde: Which Blonde Shade Works for Your Skin Tone](/blog/going-blonde-best-shade-skin-tone) — The lighter side of the hair color spectrum
 - [Best Hair Colors for Olive Skin: A Complete Shade Guide](/blog/olive-skin-best-hair-colors) — Hair color picks for olive undertones
 - [How AI Hair Color Preview Can Save You From a Bad Dye Job](/blog/ai-hair-color-preview-guide) — Why previewing with AI beats guessing
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors

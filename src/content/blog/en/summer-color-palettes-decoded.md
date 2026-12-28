@@ -289,7 +289,7 @@ Still unsure which Summer you are? Our [free AI color analysis](/) can suggest y
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Light Summer Color Palette](/color-palette/light-summer) — Full palette, makeup & wardrobe guide
 - [Cool Summer Color Palette](/color-palette/cool-summer) — Full palette, makeup & wardrobe guide (True Summer)
 - [Soft Summer Color Palette](/color-palette/soft-summer) — Full palette, makeup & wardrobe guide

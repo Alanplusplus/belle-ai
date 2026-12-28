@@ -290,7 +290,7 @@ Descriptions aren't enough? Our [free AI color analysis](/) suggests your likely
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Deep Winter Color Palette](/color-palette/deep-winter) — Full palette, makeup & wardrobe guide
 - [Cool Winter Color Palette](/color-palette/cool-winter) — Full palette, makeup & wardrobe guide
 - [Bright Winter Color Palette](/color-palette/bright-winter) — Full palette, makeup & wardrobe guide

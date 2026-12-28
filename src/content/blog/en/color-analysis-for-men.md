@@ -143,5 +143,5 @@ Or answer quick questions: [Take the Free Quiz →](/tools/color-quiz)
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Color Analysis for Men – Full Guide](/color-analysis-for/men) — Detailed guide for men's color analysis

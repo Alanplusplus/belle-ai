@@ -364,7 +364,8 @@ The quickest test is the vein test: look at the veins on your inner wrist in nat
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Cool Tone vs Warm Tone: 5 Easy Tests](/blog/cool-tone-vs-warm-tone) — Confirm whether you're actually warm-toned
 - [Am I Warm or Cool Toned? 7 Methods](/blog/how-to-determine-skin-undertone) — The definitive undertone guide
 - [Personal Color Analysis: 12 Types Explained](/blog/personal-color-analysis-guide) — Understand all 12 seasonal types
+- [Color Analysis: What It Is + Free Test](/blog/what-is-color-analysis) — How seasons work and how to find yours

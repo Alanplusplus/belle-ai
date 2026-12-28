@@ -288,7 +288,7 @@ The best approach: know your season, research shades within your palette, bring 
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Personal Color Analysis Guide: All 12 Seasonal Types Explained](/blog/personal-color-analysis-guide)
 - [How to Determine Your Skin Undertone](/blog/how-to-determine-skin-undertone)
 - [Cool Tone vs Warm Tone: 5 Easy Tests](/blog/cool-tone-vs-warm-tone)

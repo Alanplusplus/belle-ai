@@ -220,4 +220,4 @@ That said, technology is a starting point, not a replacement for intuition. Use 
 
 - [8 Style Personality Types: Which One Are You?](/blog/style-personality-types-guide) — Discover the 8 style archetypes and which one matches your features
 - [How to Build a Capsule Wardrobe for Your Color Season](/blog/capsule-wardrobe-color-season) — Step-by-step wardrobe building with your best colors
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors

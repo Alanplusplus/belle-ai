@@ -232,4 +232,4 @@ This doesn't replace a great colorist. Bleaching, toning, and maintaining blonde
 - [How to Find Your Best Hair Color Based on Your Color Season](/blog/best-hair-color-for-color-season) — A comprehensive guide to choosing hair color by season
 - [Balayage, Highlights, or All-Over Color? How to Choose](/blog/hair-coloring-technique-color-season) — Comparing coloring techniques for each season
 - [How AI Hair Color Preview Can Save You From a Bad Dye Job](/blog/ai-hair-color-preview-guide) — Why previewing with AI beats guessing
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors

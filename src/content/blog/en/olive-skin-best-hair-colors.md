@@ -123,7 +123,7 @@ Going from dark to light blonde in one session rarely works on olive skin. The l
 
 ## Hair Color Recommendations by Season
 
-In seasonal color analysis, olive skin appears most often in Soft Autumn, Soft Summer, Deep Autumn, and Deep Winter. Your season refines which hair colors look best.
+In [seasonal color analysis](/blog/what-is-color-analysis), olive skin appears most often in Soft Autumn, Soft Summer, Deep Autumn, and Deep Winter. Your season refines which hair colors look best.
 
 ### Soft Autumn Olive
 
@@ -206,7 +206,7 @@ Not sure whether you're warm olive or cool olive? Our free AI color analysis sug
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Olive Undertone Guide](/blog/olive-undertone-guide) — The complete guide to identifying and styling olive skin
 - [Olive Skin Color Season Guide](/blog/olive-skin-color-season) — Which seasonal type olive skin typically falls into
 - [Olive Skin Jewelry & Metals Guide](/blog/olive-skin-jewelry-metals) — Gold, silver, and rose gold for olive undertones

@@ -251,7 +251,7 @@ Want a second opinion? Our [free AI color analysis](/) suggests your likely Spri
 
 ## Related Articles
 
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
 - [Light Spring Color Palette](/color-palette/light-spring) — Full palette, makeup & wardrobe guide
 - [Warm Spring Color Palette](/color-palette/warm-spring) — Full palette, makeup & wardrobe guide
 - [Bright Spring Color Palette](/color-palette/bright-spring) — Full palette, makeup & wardrobe guide

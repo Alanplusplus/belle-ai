@@ -141,6 +141,6 @@ Start with the white paper test and gold versus silver tonight, repeat them tomo
 
 - [12-Season Color Analysis: The Complete Guide](/color-analysis) — How the 12 seasons work and how to find yours
 - [Color Analysis for Asian Skin](/color-analysis-for/asian-skin) — Seasons and colors that suit Asian skin tones
-- [Asian Skin Tone Chart: Shades, Names and How to Find Yours](/blog/asian-skin-tone-chart) — 12 reference shades by depth and undertone
 - [How to Determine Your Skin Undertone](/blog/how-to-determine-skin-undertone) — Simple at-home tests for warm, cool or neutral
 - [Olive Undertone Guide](/blog/olive-undertone-guide) — The complete guide to identifying and styling olive skin
+- [Color Analysis: What It Is + Free Test](/blog/what-is-color-analysis) — How seasons work and how to find yours

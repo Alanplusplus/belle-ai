@@ -162,7 +162,7 @@ Getting typed correctly matters because wearing the wrong season's palette — e
 
 ## Not Sure If You're Deep Winter?
 
-Color analysis can feel confusing because so many variables are at play — lighting, surrounding colors, even your mood can affect how you perceive your own coloring. Traditional methods like draping (holding fabric swatches next to your face) require trained eyes and controlled lighting.
+[Color analysis](/blog/what-is-color-analysis) can feel confusing because so many variables are at play — lighting, surrounding colors, even your mood can affect how you perceive your own coloring. Traditional methods like draping (holding fabric swatches next to your face) require trained eyes and controlled lighting.
 
 If you suspect you're a Deep Winter, start by testing the core principle: **do deep, cool, high-contrast colors make your skin look clearer and your eyes brighter?** If yes, you're very likely in Winter territory — and the depth of your natural coloring will tell you whether you're Deep, True, or Bright.
 

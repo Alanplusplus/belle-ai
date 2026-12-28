@@ -3,7 +3,7 @@ title: "Renk Analizi Nedir? Eksiksiz Başlangıç Rehberi (2027)"
 seoTitle: "Renk Analizi Nedir? Eksiksiz Rehber (2027)"
 description: "Renk analizi ne işe yarar, nasıl çalışır? 4 ve 12 mevsim sistemleri, alt tonunuz ve ücretsiz yapay zeka aracıyla en iyi renklerinizi keşfedin."
 date: "2026-07-24"
-updated: "2026-10-17"
+updated: "2026-12-28"
 tags: ["renk analizi", "renk analizi nedir", "mevsimsel renk analizi", "başlangıç rehberi", "renk teorisi"]
 image: "/images/blog/what-is-color-analysis.webp"
 faq:
@@ -19,9 +19,13 @@ faq:
     a: "Evet. Gün ışığında ve makyajsız alt tonunuzu ve kontrastınızı kontrol edebilir, yüzünüze renkli kumaşlar tutabilir, çevrimiçi quiz çözebilir veya bir selfie'yi yapay zekaya okutabilirsiniz. Evde Renk Analizi Nasıl Yapılır: DIY Rehber (Stilist Gerekmez) rehberimiz adım adım anlatıyor."
   - q: "Renk analizi buna değer mi?"
     a: "En iyi renklerinizi bildiğinizde daha bilinçli alışveriş yapar, kıyafetleri daha kolay birleştirir, makyaj ve saç renginde hata riskini azaltırsınız. Sonuç rehberliktir, katı kural değil: paletinizin dışındaki sevdiğiniz renkleri, örneğin yüzünüzden uzakta, yine giyebilirsiniz."
+  - q: "ChatGPT renk analizi yapabilir mi?"
+    a: "Evet, ChatGPT’ye bir selfie yükleyip mevsiminizi sorabilirsiniz. Yanıtı kaba bir görsel görüş olarak alın; ışığa, kameraya ve soruyu nasıl sorduğunuza göre değişebilir. İki kez deneyin veya başka bir araçla karşılaştırın, sonra renkleri gün ışığında yüzünüzün yanında kontrol edin."
+  - q: "Ücretsiz online renk analizi var mı?"
+    a: "Evet. Testler ücretsizdir ve fotoğraf gerektirmez; bazı araçlar selfie’yi de ücretsiz inceler. Renk testimiz ücretsizdir; Belle AI ayrıca mevsiminizi ve tam paleti gösteren 3 ücretsiz fotoğraf önizlemesi sunar. Ücretsiz sonuç bir başlangıçtır; iki mevsim arasında kaldıysanız kumaş testiyle doğrulayın."
 ---
 
-**Kısaca:** Renk analizi (kişisel renk analizi veya mevsimsel renk analizi de denir), doğal renklendirmenize hangi renklerin yakıştığını bulur. Cildinizin, saçınızın ve gözlerinizin alt tonunu, derinliğini, kromasını ve kontrastını değerlendirir ve sizi dört mevsimden birine yerleştirir: İlkbahar, Yaz, Sonbahar veya Kış. Daha ince 12 mevsim sistemi her mevsimde üç alt mevsimi ayırır.
+**Kısaca:** Renk analizi (kişisel renk analizi veya mevsimsel renk analizi de denir), doğal renklendirmenize hangi renklerin yakıştığını bulur. Cildinizin, saçınızın ve gözlerinizin alt tonunu, derinliğini, kromasını ve kontrastını değerlendirir ve sizi dört mevsimden birine yerleştirir: İlkbahar, Yaz, Sonbahar veya Kış. Daha ince 12 mevsim sistemi her mevsimde üç alt mevsimi ayırır. Sizinkini bulmak için [ücretsiz renk testini](/tools/color-quiz) çözün veya tek bir selfie ile [ücretsiz AI renk analizi](/) deneyin.
 
 ## Renk Analizi Nedir?
 
@@ -204,6 +208,14 @@ Evet. Gün ışığında ve makyajsız alt tonunuzu ve kontrastınızı kontrol 
 ### Renk analizi buna değer mi?
 
 En iyi renklerinizi bildiğinizde daha bilinçli alışveriş yapar, kıyafetleri daha kolay birleştirir, makyaj ve saç renginde hata riskini azaltırsınız. Sonuç rehberliktir, katı kural değil: paletinizin dışındaki sevdiğiniz renkleri, örneğin yüzünüzden uzakta, yine giyebilirsiniz.
+
+### ChatGPT renk analizi yapabilir mi?
+
+Evet, ChatGPT’ye bir selfie yükleyip mevsiminizi sorabilirsiniz. Yanıtı kaba bir görsel görüş olarak alın; ışığa, kameraya ve soruyu nasıl sorduğunuza göre değişebilir. İki kez deneyin veya başka bir araçla karşılaştırın, sonra renkleri gün ışığında yüzünüzün yanında kontrol edin.
+
+### Ücretsiz online renk analizi var mı?
+
+Evet. Testler ücretsizdir ve fotoğraf gerektirmez; bazı araçlar selfie’yi de ücretsiz inceler. Renk testimiz ücretsizdir; Belle AI ayrıca mevsiminizi ve tam paleti gösteren 3 ücretsiz fotoğraf önizlemesi sunar. Ücretsiz sonuç bir başlangıçtır; iki mevsim arasında kaldıysanız kumaş testiyle doğrulayın.
 
 ## Ücretsiz Renk Analizinizi Alın
 

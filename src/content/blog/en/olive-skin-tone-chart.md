@@ -163,5 +163,5 @@ Once you can name your depth and base, shopping for foundation and colors stops 
 - [Color Analysis for Olive Skin](/color-analysis-for/olive-skin) — Seasons and colors that suit olive undertones
 - [Olive Undertone Guide](/blog/olive-undertone-guide) — The complete guide to identifying and styling olive skin
 - [Olive Skin Color Season Guide](/blog/olive-skin-color-season) — Which seasons olive skin most often belongs to
-- [Olive vs Neutral Undertone](/blog/olive-vs-neutral-undertone) — How to tell the difference between the two
 - [Asian Skin Tone Chart](/blog/asian-skin-tone-chart) — A depth-by-undertone chart for Asian skin tones
+- [Color Analysis: What It Is + Free Test](/blog/what-is-color-analysis) — How seasons work and how to find yours

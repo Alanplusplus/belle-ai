@@ -176,4 +176,4 @@ Jewelry is one of the easiest ways to express personality, and once you know the
 - [How to Accessorize Based on Your Color Season: Jewelry, Scarves & More](/blog/accessorize-by-color-season) — Hardware, glasses, scarves, and more
 - [Best Earring Styles for Every Face Shape — A Visual Guide](/blog/best-earring-styles-face-shape) — Choose earrings that frame your face
 - [Olive Skin Jewelry Guide: Gold, Silver, or Rose Gold?](/blog/olive-skin-jewelry-metals) — A special guide for olive undertones
-- [Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors
+- [12-Season Color Analysis: The Complete Guide](/color-analysis) — Everything you need to know about finding your best colors

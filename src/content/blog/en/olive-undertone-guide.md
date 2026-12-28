@@ -231,3 +231,4 @@ Understanding your olive undertone is genuinely liberating. Once you stop trying
 - [How to Determine Your Skin Undertone](/blog/how-to-determine-skin-undertone) — The full undertone guide with 7 testing methods
 - [Cool Tone vs Warm Tone: 5 Easy Tests](/blog/cool-tone-vs-warm-tone) — Compare cool and warm basics
 - [Best Colors for Cool Undertones](/blog/best-colors-for-cool-undertones) — Specifically for cool-toned skin
+- [Color Analysis: What It Is + Free Test](/blog/what-is-color-analysis) — How seasons work and how to find yours
