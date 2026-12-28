@@ -3,7 +3,7 @@ title: "¿Qué estación soy? Encuentra tu estación de color"
 seoTitle: "¿Qué estación soy? Encuentra tu estación (test gratis)"
 description: "¿Qué estación soy? Aprende a distinguir Primavera, Verano, Otoño e Invierno en colorimetría y haz el test gratis o prueba la colorimetría con IA."
 date: "2026-07-20"
-updated: "2026-10-17"
+updated: "2026-12-28"
 tags: ["qué estación soy", "estación de color", "primavera verano otoño invierno", "tipo de color estacional", "test de colorimetría"]
 image: "/images/blog/what-color-season-am-i.webp"
 faq:
@@ -199,7 +199,7 @@ Para una segunda opinión rápida, sube una selfie clara y deja que la IA sugier
 
 [Colorimetría con IA gratis →](/try)
 
-Sin registro para la vista previa. Tu estación aparece en unos 60 segundos; la versión gratuita ya muestra tu paleta completa, y una compra única desbloquea los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook y el PDF.
+Sin registro para la vista previa. Tu estación aparece en unos 60 segundos; la versión gratuita muestra tu estación y los 3 primeros colores, y una compra única desbloquea la paleta completa, los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook y el PDF.
 
 El resultado es una estimación visual basada en tu foto, no una medición, y no sustituye al draping en persona. Para saber cómo hacer una foto que dé un resultado fiable, consulta [Descubre tu estación de color con una foto: las reglas del selfie que sí funcionan](/blog/color-season-from-photo-guide).
 

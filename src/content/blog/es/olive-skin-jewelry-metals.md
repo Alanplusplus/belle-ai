@@ -3,7 +3,7 @@ title: "Guía de joyas para piel oliva: ¿oro, plata u oro rosa?"
 seoTitle: "¿Oro o plata para piel oliva? La respuesta sorprendente"
 description: "¿Ni el oro ni la plata convencen con piel oliva? Metales que armonizan con subtono oliva y por qué el oro rosa suele ganar."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["subtono oliva", "joyería", "accesorios", "colorimetría personal", "guía de estilo"]
 image: "/images/blog/olive-skin-jewelry-metals.webp"
 ---
@@ -215,7 +215,7 @@ Adivinar entre oro y plata hace perder tiempo y dinero cuando el **subtipo oliva
 
 [Prueba gratis la colorimetría con IA →](/try)
 
-Unos 60 segundos, vista previa gratis, sin registro: orientación personalizada para metales, gemas y tu paleta más amplia.
+Unos 60 segundos, vista previa gratis, sin registro: descubre tu estación y los 3 primeros colores.
 
 ## Artículos relacionados
 

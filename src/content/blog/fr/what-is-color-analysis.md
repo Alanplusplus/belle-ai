@@ -22,7 +22,7 @@ faq:
   - q: "ChatGPT peut-il faire votre colorimétrie ?"
     a: "Oui, vous pouvez envoyer un selfie à ChatGPT et lui demander votre saison. Prenez la réponse comme un avis visuel approximatif, car elle peut changer selon la lumière, l'appareil et la formulation de la question. Essayez deux fois ou comparez avec un autre outil, puis vérifiez les couleurs près du visage à la lumière du jour."
   - q: "Existe-t-il une colorimétrie gratuite en ligne ?"
-    a: "Oui. Les quiz sont gratuits et sans photo, et certains outils analysent un selfie sans frais. Notre quiz couleur est gratuit, et Belle AI offre aussi 3 aperçus photo gratuits avec votre saison et la palette complète. Un résultat gratuit reste un point de départ : entre deux saisons, confirmez avec des tissus."
+    a: "Oui. Les quiz sont gratuits et sans photo, et certains outils analysent un selfie sans frais. Notre quiz couleur est gratuit, et Belle AI offre aussi 3 aperçus photo gratuits avec votre saison et vos 3 premières couleurs. Un résultat gratuit reste un point de départ : entre deux saisons, confirmez avec des tissus."
 ---
 
 **En bref :** La colorimétrie (aussi appelée analyse colorimétrique personnelle ou colorimétrie saisonnière) détermine quelles couleurs conviennent à votre coloration naturelle. Elle évalue le sous-ton, la profondeur, la chroma et le contraste de votre peau, de vos cheveux et de vos yeux, et vous place dans l'une des quatre saisons : Printemps, Été, Automne ou Hiver. Le système affiné des 12 saisons distingue trois sous-saisons par saison. Pour trouver la vôtre, faites le [quiz couleur gratuit](/tools/color-quiz) ou essayez une [colorimétrie IA gratuite](/) à partir d'un selfie.
@@ -215,11 +215,11 @@ Oui, vous pouvez envoyer un selfie à ChatGPT et lui demander votre saison. Pren
 
 ### Existe-t-il une colorimétrie gratuite en ligne ?
 
-Oui. Les quiz sont gratuits et sans photo, et certains outils analysent un selfie sans frais. Notre quiz couleur est gratuit, et Belle AI offre aussi 3 aperçus photo gratuits avec votre saison et la palette complète. Un résultat gratuit reste un point de départ : entre deux saisons, confirmez avec des tissus.
+Oui. Les quiz sont gratuits et sans photo, et certains outils analysent un selfie sans frais. Notre quiz couleur est gratuit, et Belle AI offre aussi 3 aperçus photo gratuits avec votre saison et vos 3 premières couleurs. Un résultat gratuit reste un point de départ : entre deux saisons, confirmez avec des tissus.
 
 ## Obtenez votre colorimétrie gratuite
 
-Envie de découvrir votre type de couleur saisonnier ? Notre outil IA analyse votre photo et prévisualise votre profil chromatique en environ 60 secondes, gratuit à essayer et sans inscription. La version gratuite montre déjà votre saison et votre palette complète ; un achat unique débloque les chapitres maquillage, cheveux et style, les photos Lookbook et le PDF.
+Envie de découvrir votre type de couleur saisonnier ? Notre outil IA analyse votre photo et prévisualise votre profil chromatique en environ 60 secondes, gratuit à essayer et sans inscription. La version gratuite montre votre saison et vos 3 premières couleurs ; un achat unique débloque la palette complète, les chapitres maquillage, cheveux et style, les photos Lookbook et le PDF.
 
 [Lancer l'aperçu de colorimétrie IA gratuit →](/try)
 

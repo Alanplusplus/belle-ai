@@ -3,12 +3,12 @@ title: "Farbanalyse kostenlos mit KI: Farbtyp online per Foto bestimmen"
 seoTitle: "Farbanalyse kostenlos mit KI: Farbtyp per Foto bestimmen"
 description: "Farbanalyse kostenlos mit KI: Selfie hochladen und in 60 Sekunden Farbtyp und Palette sehen. Ohne Anmeldung, mit ehrlichen Infos zu Genauigkeit und Grenzen."
 date: "2026-07-23"
-updated: "2026-12-08"
+updated: "2026-12-28"
 tags: ["Farbanalyse kostenlos", "KI-Farbanalyse", "Farbanalyse online", "Farbtyp per Foto", "Farbberatung online"]
 image: "/images/blog/free-ai-color-analysis-online.webp"
 faq:
   - q: "Ist eine Farbanalyse online wirklich kostenlos?"
-    a: "Die Vorschau ist kostenlos und braucht keine Anmeldung: Du siehst deinen Farbtyp, warum er zu dir passt, und deine Farbpalette. Die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF-Bericht schaltest du mit einem Einmalkauf frei. Das sagen wir lieber offen, als einen „komplett kostenlosen“ Bericht zu versprechen."
+    a: "Die Vorschau ist kostenlos und braucht keine Anmeldung: Du siehst deinen Farbtyp und die ersten 3 Farben. Die Begründung, die volle Palette, die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF-Bericht schaltest du mit einem Einmalkauf frei. Das sagen wir lieber offen, als einen „komplett kostenlosen“ Bericht zu versprechen."
   - q: "Wie genau ist eine KI-Farbanalyse?"
     a: "Eine KI-Farbanalyse ist eine visuelle Einschätzung deines Fotos, keine Messung. Das ist ein brauchbarer Ausgangspunkt, vor allem bei Hautunterton, Kontrast und Helligkeit. Bei Grenzfällen zwischen zwei Farbtypen oder bei Fotos mit schlechtem Licht kann das Ergebnis von einer Beratung vor Ort abweichen."
   - q: "Kann ChatGPT eine Farbanalyse machen?"
@@ -21,7 +21,7 @@ faq:
     a: "Dein Foto wird nur für deinen Bericht verwendet, privat gespeichert und auf Anfrage jederzeit gelöscht. Mehr dazu steht in der [Datenschutzerklärung](/privacy)."
 ---
 
-**Kurz erklärt:** Ja, du kannst ein Selfie in ein kostenloses KI-Farbanalyse-Tool laden und in etwa 60 Sekunden dein 12-Typen-Ergebnis sehen, ohne Termin und ohne Konto. Bei den meisten Tools ist die Vorschau kostenlos und der Vollbericht kostenpflichtig. Unser Tool [Belle AI](/try) ist ähnlich aufgebaut, aber großzügiger: Die kostenlose Vorschau zeigt schon deinen Farbtyp, warum er zu dir passt und deine komplette Palette; ein Einmalkauf (ohne Abo) schaltet die Kapitel zu Make-up, Haaren und Styling, deine Lookbook-Fotos und den PDF-Bericht frei.
+**Kurz erklärt:** Ja, du kannst ein Selfie in ein kostenloses KI-Farbanalyse-Tool laden und in etwa 60 Sekunden dein 12-Typen-Ergebnis sehen, ohne Termin und ohne Konto. Bei den meisten Tools ist die Vorschau kostenlos und der Vollbericht kostenpflichtig. Unser Tool [Belle AI](/try) funktioniert genauso: Die kostenlose Vorschau zeigt deinen Farbtyp und die ersten 3 Farben; ein Einmalkauf (ohne Abo) schaltet die Begründung, deine komplette Palette, die Kapitel zu Make-up, Haaren und Styling, deine Lookbook-Fotos und den PDF-Bericht frei.
 
 ## Warum professionelle Farbberatung 200–500 Dollar kostet
 
@@ -82,7 +82,7 @@ Der Vollbericht enthält unter anderem:
 
 ## Belle AI: Kostenlose Farbanalyse in 60 Sekunden
 
-Unser [KI-Farbanalyse-Tool](/) liefert alles, was oben steht. Die erste Analyse kannst du ohne Anmeldung kostenlos in der Vorschau sehen; dort erscheinen schon dein Farbtyp, die Begründung und deine komplette Palette. Mit einem Einmalkauf schaltest du die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF-Bericht frei, ohne Abo. Lieber sagen wir das gleich offen, als einen „komplett kostenlosen“ Bericht zu versprechen.
+Unser [KI-Farbanalyse-Tool](/) liefert alles, was oben steht. Die erste Analyse kannst du ohne Anmeldung kostenlos in der Vorschau sehen; dort erscheinen dein Farbtyp und die ersten 3 Farben. Mit einem Einmalkauf schaltest du die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF-Bericht frei, ohne Abo. Lieber sagen wir das gleich offen, als einen „komplett kostenlosen“ Bericht zu versprechen.
 
 ### Was der Vollbericht enthält
 
@@ -153,7 +153,7 @@ Welche Farben zu welchem Farbtyp gehören, siehst du in unserem [Leitfaden zur F
 
 ### Ist eine Farbanalyse online wirklich kostenlos?
 
-Die Vorschau ist kostenlos und braucht keine Anmeldung: Du siehst deinen Farbtyp, warum er zu dir passt, und deine Farbpalette. Die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF-Bericht schaltest du mit einem Einmalkauf frei.
+Die Vorschau ist kostenlos und braucht keine Anmeldung: Du siehst deinen Farbtyp und die ersten 3 Farben. Die Begründung, die volle Palette, die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF-Bericht schaltest du mit einem Einmalkauf frei.
 
 ### Wie genau ist eine KI-Farbanalyse?
 
@@ -185,7 +185,7 @@ Lade ein Selfie hoch und sieh in etwa 60 Sekunden deinen Farbtyp.
 
 [Meine kostenlose Farbanalyse starten →](/try)
 
-Für die Vorschau brauchst du weder Anmeldung noch Kreditkarte. Die kostenlose Version zeigt schon deinen Farbtyp und deine komplette Palette; ein Einmalkauf schaltet die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF frei.
+Für die Vorschau brauchst du weder Anmeldung noch Kreditkarte. Die kostenlose Version zeigt deinen Farbtyp und die ersten 3 Farben; ein Einmalkauf schaltet die komplette Palette, die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF frei.
 
 Kein Foto zur Hand? Dann mach das [kostenlose Farbtyp-Quiz](/tools/color-quiz).
 

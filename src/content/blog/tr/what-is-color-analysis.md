@@ -22,7 +22,7 @@ faq:
   - q: "ChatGPT renk analizi yapabilir mi?"
     a: "Evet, ChatGPT’ye bir selfie yükleyip mevsiminizi sorabilirsiniz. Yanıtı kaba bir görsel görüş olarak alın; ışığa, kameraya ve soruyu nasıl sorduğunuza göre değişebilir. İki kez deneyin veya başka bir araçla karşılaştırın, sonra renkleri gün ışığında yüzünüzün yanında kontrol edin."
   - q: "Ücretsiz online renk analizi var mı?"
-    a: "Evet. Testler ücretsizdir ve fotoğraf gerektirmez; bazı araçlar selfie’yi de ücretsiz inceler. Renk testimiz ücretsizdir; Belle AI ayrıca mevsiminizi ve tam paleti gösteren 3 ücretsiz fotoğraf önizlemesi sunar. Ücretsiz sonuç bir başlangıçtır; iki mevsim arasında kaldıysanız kumaş testiyle doğrulayın."
+    a: "Evet. Testler ücretsizdir ve fotoğraf gerektirmez; bazı araçlar selfie’yi de ücretsiz inceler. Renk testimiz ücretsizdir; Belle AI ayrıca mevsiminizi ve ilk 3 rengi gösteren 3 ücretsiz fotoğraf önizlemesi sunar. Ücretsiz sonuç bir başlangıçtır; iki mevsim arasında kaldıysanız kumaş testiyle doğrulayın."
 ---
 
 **Kısaca:** Renk analizi (kişisel renk analizi veya mevsimsel renk analizi de denir), doğal renklendirmenize hangi renklerin yakıştığını bulur. Cildinizin, saçınızın ve gözlerinizin alt tonunu, derinliğini, kromasını ve kontrastını değerlendirir ve sizi dört mevsimden birine yerleştirir: İlkbahar, Yaz, Sonbahar veya Kış. Daha ince 12 mevsim sistemi her mevsimde üç alt mevsimi ayırır. Sizinkini bulmak için [ücretsiz renk testini](/tools/color-quiz) çözün veya tek bir selfie ile [ücretsiz AI renk analizi](/) deneyin.
@@ -215,11 +215,11 @@ Evet, ChatGPT’ye bir selfie yükleyip mevsiminizi sorabilirsiniz. Yanıtı kab
 
 ### Ücretsiz online renk analizi var mı?
 
-Evet. Testler ücretsizdir ve fotoğraf gerektirmez; bazı araçlar selfie’yi de ücretsiz inceler. Renk testimiz ücretsizdir; Belle AI ayrıca mevsiminizi ve tam paleti gösteren 3 ücretsiz fotoğraf önizlemesi sunar. Ücretsiz sonuç bir başlangıçtır; iki mevsim arasında kaldıysanız kumaş testiyle doğrulayın.
+Evet. Testler ücretsizdir ve fotoğraf gerektirmez; bazı araçlar selfie’yi de ücretsiz inceler. Renk testimiz ücretsizdir; Belle AI ayrıca mevsiminizi ve ilk 3 rengi gösteren 3 ücretsiz fotoğraf önizlemesi sunar. Ücretsiz sonuç bir başlangıçtır; iki mevsim arasında kaldıysanız kumaş testiyle doğrulayın.
 
 ## Ücretsiz Renk Analizinizi Alın
 
-Mevsimsel renk tipinizi keşfetmeye hazır mısınız? Yapay zeka destekli aracımız fotoğrafınızı analiz eder ve 60 saniyede renk profilinizin önizlemesini sunar. Denemesi ücretsiz, kayıt gerekmez. Ücretsiz sürüm mevsiminizi ve tam paletinizi gösterir; makyaj, saç ve stil bölümlerinin, Lookbook fotoğraflarının ve PDF'in kilidini tek seferlik satın alma ile açabilirsiniz.
+Mevsimsel renk tipinizi keşfetmeye hazır mısınız? Yapay zeka destekli aracımız fotoğrafınızı analiz eder ve 60 saniyede renk profilinizin önizlemesini sunar. Denemesi ücretsiz, kayıt gerekmez. Ücretsiz sürüm mevsiminizi ve ilk 3 rengi gösterir; tam paletin, makyaj, saç ve stil bölümlerinin, Lookbook fotoğraflarının ve PDF'in kilidini tek seferlik satın alma ile açabilirsiniz.
 
 [Ücretsiz Yapay Zeka Renk Analizi Önizlemesine Başlayın →](/try)
 

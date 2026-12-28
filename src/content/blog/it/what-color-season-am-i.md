@@ -3,7 +3,7 @@ title: "Armocromia: che stagione sei? Test e guida alle 12 stagioni"
 seoTitle: "Armocromia: che stagione sei? Test e guida"
 description: "Che stagione sei? Scopri la tua stagione cromatica con il test armocromia in 3 passi, le 12 sottostagioni e l'armocromia AI gratis da selfie."
 date: "2026-07-20"
-updated: "2026-11-27"
+updated: "2026-12-28"
 tags: ["armocromia", "test armocromia", "che stagione sono", "armocromia 12 stagioni", "stagione cromatica", "come capire la propria stagione"]
 image: "/images/blog/what-color-season-am-i.webp"
 faq:
@@ -165,7 +165,7 @@ Dopo il test manuale, se ti chiedi ancora «che stagione sono?», l'**armocromia
 
 [Prova l'armocromia AI gratis →](/try)
 
-Per l'anteprima non serve registrarsi; in circa 60 secondi vedi stagione e palette base. Trucco, capelli e Lookbook si sbloccano se scegli l'upgrade nel report.
+Per l'anteprima non serve registrarsi; in circa 60 secondi vedi stagione e primi 3 colori. Palette completa, trucco, capelli e Lookbook si sbloccano se scegli l'upgrade nel report.
 
 **Privacy:** la foto serve solo al tuo report, viene conservata in privato e puoi chiederne la cancellazione. Dettagli nella [informativa privacy](/privacy).
 

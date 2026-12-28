@@ -3,7 +3,7 @@ title: "Saison chromatique peau olive : laquelle êtes-vous ?"
 seoTitle: "Peau olive et saison : Automne doux, Hiver profond ou autre ?"
 description: "La peau olive entre rarement dans une seule saison via un quiz. Comparez Automne doux, Été doux, Automne profond et Hiver profond avec un test pas à pas."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["sous-ton olive", "saison chromatique", "colorimétrie", "couleur saisonnière", "beauté"]
 image: "/images/blog/olive-skin-color-season.webp"
 faq:
@@ -262,7 +262,7 @@ Pas sûre de votre case ? Belle AI détecte les sous-tons olive et vous assigne 
 
 [Essayer l’analyse colorimétrique IA gratuite →](/try)
 
-Environ 60 secondes, aperçu gratuit, sans inscription : votre palette personnalisée prête à l’emploi.
+Environ 60 secondes, aperçu gratuit, sans inscription : découvrez votre saison et vos 3 premières couleurs.
 
 ---
 

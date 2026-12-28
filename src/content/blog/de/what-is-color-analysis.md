@@ -22,7 +22,7 @@ faq:
   - q: "Kann ChatGPT eine Farbanalyse machen?"
     a: "Ja, du kannst ein Selfie bei ChatGPT hochladen und nach deinem Farbtyp fragen. Sieh die Antwort als grobe visuelle Einschätzung, denn sie kann sich mit Licht, Kamera und Fragestellung ändern. Frag zweimal oder vergleiche mit einem zweiten Tool und prüfe die Farben dann bei Tageslicht am Gesicht."
   - q: "Gibt es eine kostenlose Farbanalyse online?"
-    a: "Ja. Quiz sind kostenlos und brauchen kein Foto, und manche Tools werten ein Selfie gratis aus. Unser Farbquiz ist kostenlos, und Belle AI bietet außerdem 3 kostenlose Foto-Vorschauen mit Farbtyp und voller Palette. Ein Gratis-Ergebnis ist ein Ausgangspunkt: Zwischen zwei Farbtypen hilft ein Test mit Tüchern."
+    a: "Ja. Quiz sind kostenlos und brauchen kein Foto, und manche Tools werten ein Selfie gratis aus. Unser Farbquiz ist kostenlos, und Belle AI bietet außerdem 3 kostenlose Foto-Vorschauen mit Farbtyp und den ersten 3 Farben. Ein Gratis-Ergebnis ist ein Ausgangspunkt: Zwischen zwei Farbtypen hilft ein Test mit Tüchern."
 ---
 
 **Kurz erklärt:** Eine Farbanalyse (auch Farbberatung, Farbtypberatung oder persönliche Farbanalyse genannt) findet heraus, welche Farben zu deiner natürlichen Färbung passen. Dabei werden Hautunterton, Helligkeit, Intensität und Kontrast von Haut, Haaren und Augen beurteilt, und du wirst einem von vier Farbtypen zugeordnet: Frühlings-, Sommer-, Herbst- oder Wintertyp. Feiner unterscheidet das 12-Typen-System drei Subtypen pro Farbtyp. Deinen findest du mit dem [kostenlosen Farbquiz](/tools/color-quiz) oder einer [kostenlosen KI-Farbanalyse](/) mit einem Selfie.
@@ -222,11 +222,11 @@ Ja, du kannst ein Selfie bei ChatGPT hochladen und nach deinem Farbtyp fragen. S
 
 ### Gibt es eine kostenlose Farbanalyse online?
 
-Ja. Quiz sind kostenlos und brauchen kein Foto, und manche Tools werten ein Selfie gratis aus. Unser Farbquiz ist kostenlos, und Belle AI bietet außerdem 3 kostenlose Foto-Vorschauen mit Farbtyp und voller Palette. Ein Gratis-Ergebnis ist ein Ausgangspunkt: Zwischen zwei Farbtypen hilft ein Test mit Tüchern.
+Ja. Quiz sind kostenlos und brauchen kein Foto, und manche Tools werten ein Selfie gratis aus. Unser Farbquiz ist kostenlos, und Belle AI bietet außerdem 3 kostenlose Foto-Vorschauen mit Farbtyp und den ersten 3 Farben. Ein Gratis-Ergebnis ist ein Ausgangspunkt: Zwischen zwei Farbtypen hilft ein Test mit Tüchern.
 
 ## Deine kostenlose Farbanalyse
 
-Bereit, deinen Farbtyp zu entdecken? Unser KI-Tool analysiert dein Foto und zeigt dir in etwa 60 Sekunden eine Vorschau deines Farbprofils – kostenlos und ohne Anmeldung. Die kostenlose Version zeigt schon deinen Farbtyp und deine komplette Palette; ein Einmalkauf schaltet die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF-Bericht frei.
+Bereit, deinen Farbtyp zu entdecken? Unser KI-Tool analysiert dein Foto und zeigt dir in etwa 60 Sekunden eine Vorschau deines Farbprofils – kostenlos und ohne Anmeldung. Die kostenlose Version zeigt deinen Farbtyp und die ersten 3 Farben; ein Einmalkauf schaltet die komplette Palette, die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF-Bericht frei.
 
 [Starte die kostenlose KI-Farbanalyse-Vorschau →](/try)
 

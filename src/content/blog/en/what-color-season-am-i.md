@@ -3,7 +3,7 @@ title: "What Season Am I? Find Your Color Season (Spring, Summer, Autumn, Winter
 seoTitle: "What Season Am I? Find Your Color Season (Free Quiz)"
 description: "Wondering what season you are? Learn how to tell Spring, Summer, Autumn or Winter in color analysis, then take the free quiz or try AI color analysis."
 date: "2026-07-20"
-updated: "2026-10-17"
+updated: "2026-12-28"
 tags: ["what season am I", "color season", "spring summer autumn winter", "seasonal color type", "color analysis quiz"]
 image: "/images/blog/what-color-season-am-i.webp"
 faq:
@@ -199,7 +199,7 @@ For a quick second opinion, upload a clear selfie and let AI suggest your 12-sea
 
 [Free AI Color Analysis →](/try)
 
-No signup needed to preview. Your season appears in about 60 seconds; the free version already shows your full palette, and a one-time purchase unlocks the makeup, hair and styling chapters, your Lookbook photos and the PDF.
+No signup needed to preview. Your season appears in about 60 seconds; the free version shows your season and first 3 colors, and a one-time purchase unlocks the full palette, the makeup, hair and styling chapters, your Lookbook photos and the PDF.
 
 The result is a visual estimate based on your photo, not a measurement, and no substitute for in-person draping. For how to take a photo that gives a reliable result, see [How to Find Your Color Season From a Photo: The Selfie Rules](/blog/color-season-from-photo-guide).
 

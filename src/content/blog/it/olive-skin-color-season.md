@@ -3,7 +3,7 @@ title: "Pelle olivastra e armocromia: in quale stagione cromatica sei?"
 seoTitle: "Stagione pelle olivastra: le 4 stagioni a confronto"
 description: "Pelle olivastra e armocromia: Autunno morbido, Estate morbida, Autunno profondo o Inverno profondo. Confronto in tabella e test draping in 6 passi."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["sottotono oliva", "stagione cromatica", "armocromia", "pelle olivastra", "beauty"]
 image: "/images/blog/olive-skin-color-season.webp"
 faq:
@@ -262,7 +262,7 @@ Non sai in quale gruppo rientri? L'armocromia Belle AI è pensata per rilevare i
 
 [Prova l'armocromia AI gratis →](/try)
 
-Circa 60 secondi, anteprima gratuita, senza registrazione — la tua palette personalizzata pronta all'uso.
+Circa 60 secondi, anteprima gratuita, senza registrazione — scopri la tua stagione e i primi 3 colori.
 
 ---
 

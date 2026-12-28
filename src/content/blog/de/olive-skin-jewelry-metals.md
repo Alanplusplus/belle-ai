@@ -3,7 +3,7 @@ title: "Schmuckguide für olivfarbenen Teint: Gold, Silber oder Roségold?"
 seoTitle: "Gold oder Silber bei olivfarbenem Teint? Chart nach Oliv-Variante + Steine"
 description: "Weder Gold noch Silber wirkt bei olivfarbenem Teint richtig? So geht’s, plus Metall-Chart für warmes, kühles und neutrales Oliv und passende Edelsteine."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["olivfarbener Unterton", "Schmuck", "Accessoires", "persönliche Farbanalyse", "Stilguide"]
 image: "/images/blog/olive-skin-jewelry-metals.webp"
 ---
@@ -215,7 +215,7 @@ Zwischen Gold und Silber zu raten kostet Zeit und Geld, solange **Oliv-Variante*
 
 [Kostenlose KI-Farbanalyse testen →](/try)
 
-Etwa 60 Sekunden, kostenlose Vorschau, ohne Anmeldung: personalisierte Orientierung für Metalle, Edelsteine und deine breitere Palette.
+Etwa 60 Sekunden, kostenlose Vorschau, ohne Anmeldung: sieh deinen Farbtyp und die ersten 3 Farben.
 
 ## Verwandte Artikel
 

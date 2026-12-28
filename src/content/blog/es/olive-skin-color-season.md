@@ -3,7 +3,7 @@ title: "Estación cromática con piel oliva: ¿cuál es la tuya?"
 seoTitle: "Piel oliva y estación cromática: guía para encontrar la tuya"
 description: "La piel oliva rara vez encaja en una sola estación. Compara Otoño suave, Verano suave, Otoño profundo e Invierno profundo con una prueba paso a paso."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["subtono oliva", "estación cromática", "colorimetría personal", "color estacional", "belleza"]
 image: "/images/blog/olive-skin-color-season.webp"
 faq:
@@ -262,7 +262,7 @@ Acertar la estación no reduce tu estilo. Te da una lista más corta de colores 
 
 [Prueba gratis el análisis de color con IA →](/try)
 
-Unos 60 segundos, vista previa gratis, sin registro: tu paleta personalizada lista para usar.
+Unos 60 segundos, vista previa gratis, sin registro: descubre tu estación y los 3 primeros colores.
 
 ---
 

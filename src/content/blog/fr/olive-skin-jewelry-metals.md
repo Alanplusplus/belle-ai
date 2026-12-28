@@ -3,7 +3,7 @@ title: "Guide bijoux peau olive : or, argent ou or rose ?"
 seoTitle: "Or ou argent pour peau olive ? La réponse surprenante"
 description: "Sur peau olive, ni or ni argent ? Quels métaux harmonisent le sous-ton olive et pourquoi l'or rose convient souvent."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["sous-ton olive", "bijoux", "accessoires", "colorimétrie personnelle", "guide style"]
 image: "/images/blog/olive-skin-jewelry-metals.webp"
 ---
@@ -215,7 +215,7 @@ Deviner entre or et argent fait perdre temps et argent lorsque **sous-type olive
 
 [Essayer la colorimétrie IA gratuite →](/try)
 
-Environ 60 secondes, aperçu gratuit, sans inscription : orientation personnalisée pour métaux, pierres et votre palette élargie.
+Environ 60 secondes, aperçu gratuit, sans inscription : découvrez votre saison et vos 3 premières couleurs.
 
 ## Articles connexes
 

@@ -8,7 +8,7 @@ tags: ["mejor colorimetría con IA", "app colorimetría IA", "colorimetría grat
 image: "/images/blog/best-ai-color-analysis-apps.webp"
 faq:
   - q: "¿Cuál es la mejor colorimetría con IA gratis?"
-    a: "Depende de lo que necesites. Para un resultado gratis con foto y sin cuenta, prueba Colorwise o el análisis gratuito de MyColorAnalysis AI; ambos usan 12 estaciones. Belle AI da 3 vistas previas gratis con tu estación y la paleta completa, y Dressika tiene funciones básicas gratuitas. Las opciones de pago añaden informes más completos, herramientas de armario o más vistas previas."
+    a: "Depende de lo que necesites. Para un resultado gratis con foto y sin cuenta, prueba Colorwise o el análisis gratuito de MyColorAnalysis AI; ambos usan 12 estaciones. Belle AI da 3 vistas previas gratis con tu estación y los 3 primeros colores, y Dressika tiene funciones básicas gratuitas. Las opciones de pago añaden informes más completos, herramientas de armario o más vistas previas."
   - q: "¿Son precisas las apps de colorimetría con IA?"
     a: "Son un buen punto de partida, no un veredicto. Los resultados cambian según la luz, la cámara y el maquillaje, y ninguna prueba independiente ha medido con qué frecuencia la IA coincide con un draping profesional. Haz dos o tres fotos, compara dos herramientas y confirma los casos límite con un draping sencillo o con un profesional."
   - q: "¿Tengo que subir una foto para una colorimetría?"
@@ -43,7 +43,7 @@ Desarrollamos Belle AI, así que tómalo en cuenta al leer nuestra opinión. Par
 
 | Herramienta | Método | Sistema de color | Nivel gratis | Ideal para |
 |------|--------|--------------|-----------|----------|
-| **Belle AI** | IA con foto + test gratuito | 12 estaciones | 3 vistas previas gratis (estación + paleta completa) | Informes de color, maquillaje y forma del rostro |
+| **Belle AI** | IA con foto + test gratuito | 12 estaciones | 3 vistas previas gratis (estación + 3 primeros colores) | Informes de color, maquillaje y forma del rostro |
 | Dressika | IA con foto o test manual | 12 estaciones | Funciones básicas gratis; Premium de pago | Planificar el armario en iOS y Android |
 | Colorwise | IA con foto + draping virtual | 12 estaciones | Análisis con IA gratis, sin cuenta | Un resultado gratis para comparar con draping |
 | MyColorAnalysis AI | IA con foto | 12 estaciones | Resultado gratis sin registro; informe $29 | Ver las comparaciones de color del resultado |
@@ -60,7 +60,7 @@ Los datos de la competencia proceden de la web, la ficha de la tienda o las cond
 [Belle AI](/) lee tu selfie y devuelve un resultado de 12 estaciones con un informe visual: paleta, colores a evitar, y guía de maquillaje y armario. La misma cuenta también cubre forma del rostro, color de cabello, gafas y otros tipos de análisis.
 
 - **A favor:** resultado de 12 estaciones, informes que puedes guardar y compartir, sin instalación (funciona en el navegador del móvil o del ordenador) y un test gratuito si prefieres no subir foto.
-- **En contra:** el nivel gratis son 3 vistas previas con tu estación y paleta completa; los capítulos de maquillaje, cabello y estilo y el Lookbook de Estilo requieren un pago único (no hace falta suscripción; mira la [página de precios](/pricing) para el precio actual). No hay opción de revisión por experto.
+- **En contra:** el nivel gratis son 3 vistas previas con tu estación y los 3 primeros colores; la paleta completa, los capítulos de maquillaje, cabello y estilo y el Lookbook de Estilo requieren un pago único (no hace falta suscripción; mira la [página de precios](/pricing) para el precio actual). No hay opción de revisión por experto.
 - **Privacidad:** las fotos solo se usan para crear tu informe y se guardan en tu historial privado, que puedes borrar si lo pides.
 
 Consulta las comparativas completas: [Belle AI vs Dressika](/vs/dressika), [vs Colorwise](/vs/colorwise), [vs MyColorAnalysis](/vs/mycoloranalysis), [vs Palette Hunt](/vs/palettehunt) y [vs Color-Analysis.app](/vs/color-analysis-app).
@@ -113,7 +113,7 @@ Para profundizar en dónde se separan la IA y los profesionales, lee [IA vs aná
 
 ### ¿Cuál es la mejor colorimetría con IA gratis?
 
-Depende de lo que necesites. Para un resultado gratis con foto y sin cuenta, prueba Colorwise o el análisis gratuito de MyColorAnalysis AI; ambos usan 12 estaciones. Belle AI da 3 vistas previas gratis con tu estación y la paleta completa, y Dressika tiene funciones básicas gratuitas. Las opciones de pago añaden informes más completos, herramientas de armario o más vistas previas.
+Depende de lo que necesites. Para un resultado gratis con foto y sin cuenta, prueba Colorwise o el análisis gratuito de MyColorAnalysis AI; ambos usan 12 estaciones. Belle AI da 3 vistas previas gratis con tu estación y los 3 primeros colores, y Dressika tiene funciones básicas gratuitas. Las opciones de pago añaden informes más completos, herramientas de armario o más vistas previas.
 
 ### ¿Son precisas las apps de colorimetría con IA?
 

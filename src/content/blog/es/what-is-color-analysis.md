@@ -22,7 +22,7 @@ faq:
   - q: "¿Puede ChatGPT hacerte la colorimetría?"
     a: "Sí, puedes subir un selfi a ChatGPT y preguntarle por tu estación. Toma la respuesta como una opinión visual aproximada, porque puede cambiar con la luz, la cámara y la forma de preguntar. Pruébalo dos veces o compáralo con otra herramienta y revisa los colores junto a tu rostro con luz natural."
   - q: "¿Hay alguna colorimetría online gratis?"
-    a: "Sí. Los test son gratis y no necesitan foto, y algunas herramientas analizan un selfi sin coste. Nuestro test de color es gratis y Belle AI ofrece además 3 vistas previas gratis con foto, con tu estación y la paleta completa. Un resultado gratis es un punto de partida: si dudas entre dos estaciones, confírmalo con telas."
+    a: "Sí. Los test son gratis y no necesitan foto, y algunas herramientas analizan un selfi sin coste. Nuestro test de color es gratis y Belle AI ofrece además 3 vistas previas gratis con foto, con tu estación y los 3 primeros colores. Un resultado gratis es un punto de partida: si dudas entre dos estaciones, confírmalo con telas."
 ---
 
 **En resumen:** La colorimetría personal (también llamada colorimetría estacional) averigua qué colores armonizan con tu coloración natural. Valora el subtono, la profundidad, el croma y el contraste de tu piel, cabello y ojos y te asigna a una de cuatro estaciones: Primavera, Verano, Otoño o Invierno. El sistema más fino de 12 estaciones distingue tres subestaciones por estación. Para encontrar la tuya, haz el [test de color gratis](/tools/color-quiz) o prueba una [colorimetría con IA gratis](/) con un selfi.
@@ -215,11 +215,11 @@ Sí, puedes subir un selfi a ChatGPT y preguntarle por tu estación. Toma la res
 
 ### ¿Hay alguna colorimetría online gratis?
 
-Sí. Los test son gratis y no necesitan foto, y algunas herramientas analizan un selfi sin coste. Nuestro test de color es gratis y Belle AI ofrece además 3 vistas previas gratis con foto, con tu estación y la paleta completa. Un resultado gratis es un punto de partida: si dudas entre dos estaciones, confírmalo con telas.
+Sí. Los test son gratis y no necesitan foto, y algunas herramientas analizan un selfi sin coste. Nuestro test de color es gratis y Belle AI ofrece además 3 vistas previas gratis con foto, con tu estación y los 3 primeros colores. Un resultado gratis es un punto de partida: si dudas entre dos estaciones, confírmalo con telas.
 
 ## Obtén tu colorimetría gratis
 
-¿Listo para descubrir tu tipo de color estacional? Nuestra herramienta con IA analiza tu foto y te muestra una vista previa de tu perfil cromático en unos 60 segundos, gratis para probar y sin registro. La versión gratuita ya muestra tu estación y tu paleta completa; una compra única desbloquea los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook y el PDF.
+¿Listo para descubrir tu tipo de color estacional? Nuestra herramienta con IA analiza tu foto y te muestra una vista previa de tu perfil cromático en unos 60 segundos, gratis para probar y sin registro. La versión gratuita muestra tu estación y los 3 primeros colores; una compra única desbloquea la paleta completa, los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook y el PDF.
 
 [Empezar vista previa de colorimetría con IA gratis →](/try)
 

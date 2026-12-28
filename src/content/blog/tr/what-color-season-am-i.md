@@ -3,7 +3,7 @@ title: "Ben Hangi Mevsimim? Renk Mevsiminizi Bulun (İlkbahar, Yaz, Sonbahar, K�
 seoTitle: "Ben Hangi Mevsimim? Renk Mevsiminizi Bulun (Ücretsiz Quiz)"
 description: "«Ben hangi mevsimim?» Kişisel renk analiziyle İlkbahar, Yaz, Sonbahar veya Kış olup olmadığınızı öğrenin. Ücretsiz quiz ve yapay zeka analizi dahil."
 date: "2026-07-20"
-updated: "2026-10-17"
+updated: "2026-12-28"
 tags: ["ben hangi mevsimim", "renk mevsimi", "ilkbahar yaz sonbahar kış", "mevsimsel renk tipi", "renk analizi quizi"]
 image: "/images/blog/what-color-season-am-i.webp"
 faq:
@@ -201,7 +201,7 @@ Hızlı bir ikinci görüş için net bir selfie yükleyin ve yapay zekanın 12 
 
 [Ücretsiz Yapay Zeka Renk Analizi →](/try)
 
-Önizleme için kayıt gerekmez. Mevsiminiz yaklaşık 60 saniyede görünür; ücretsiz sürüm tam paletinizi zaten gösterir, makyaj, saç ve stil bölümlerinin, Stil Lookbook fotoğraflarının ve PDF'in kilidi tek seferlik satın alma ile açılır.
+Önizleme için kayıt gerekmez. Mevsiminiz yaklaşık 60 saniyede görünür; ücretsiz sürüm mevsiminizi ve ilk 3 rengi gösterir; tam paletin, makyaj, saç ve stil bölümlerinin, Stil Lookbook fotoğraflarının ve PDF'in kilidi tek seferlik satın alma ile açılır.
 
 Sonuç, fotoğrafınıza dayalı görsel bir tahmindir; ölçüm değildir ve yüz yüze draping'in yerini tutmaz. Güvenilir sonuç için selfie nasıl çekilir, [Fotoğraftan renk mevsimini bulma: gerçekten işe yarayan selfie kuralları](/blog/color-season-from-photo-guide) rehberinde anlatılıyor.
 

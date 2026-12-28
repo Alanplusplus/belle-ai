@@ -8,7 +8,7 @@ tags: ["app armocromia", "armocromia AI", "armocromia gratis", "confronto armocr
 image: "/images/blog/best-ai-color-analysis-apps.webp"
 faq:
   - q: "Qual è la migliore armocromia AI gratuita?"
-    a: "Dipende da cosa ti serve. Per un risultato gratis da foto senza account, prova Colorwise o l’analisi gratuita di MyColorAnalysis AI; entrambi usano 12 stagioni. Belle AI offre 3 anteprime gratis con stagione e palette completa, e Dressika ha funzioni di base gratuite. Le opzioni a pagamento aggiungono report più completi, strumenti per il guardaroba o più anteprime."
+    a: "Dipende da cosa ti serve. Per un risultato gratis da foto senza account, prova Colorwise o l’analisi gratuita di MyColorAnalysis AI; entrambi usano 12 stagioni. Belle AI offre 3 anteprime gratis con stagione e primi 3 colori, e Dressika ha funzioni di base gratuite. Le opzioni a pagamento aggiungono report più completi, strumenti per il guardaroba o più anteprime."
   - q: "Le app armocromia AI sono accurate?"
     a: "Sono un buon punto di partenza, non un verdetto. Il risultato varia con luce, fotocamera e make-up, e nessun test indipendente ha misurato quanto spesso l’AI coincide con un draping professionale. Scatta due o tre foto, confronta due strumenti e conferma i casi limite con un draping semplice o un professionista."
   - q: "Serve caricare una foto per l’armocromia?"
@@ -43,7 +43,7 @@ Sviluppiamo Belle AI: valuta il nostro parere di conseguenza. Per restare equi, 
 
 | Strumento | Metodo | Sistema colore | Piano gratuito | Ideale per |
 |------|--------|--------------|-----------|----------|
-| **Belle AI** | AI da foto + quiz gratis | 12 stagioni | 3 anteprime gratis (stagione + palette completa) | Colore + report trucco e forma del viso |
+| **Belle AI** | AI da foto + quiz gratis | 12 stagioni | 3 anteprime gratis (stagione + primi 3 colori) | Colore + report trucco e forma del viso |
 | Dressika | AI da foto o quiz manuale | 12 stagioni | Funzioni base gratis; Premium a pagamento | Pianificazione guardaroba su iOS e Android |
 | Colorwise | AI da foto + draping virtuale | 12 stagioni | Analisi AI gratis, senza account | Risultato gratis da confrontare col draping |
 | MyColorAnalysis AI | AI da foto | 12 stagioni | Risultato gratis senza registrazione; report $29 | Vedere i confronti dietro il risultato |
@@ -60,7 +60,7 @@ I dati sugli altri strumenti provengono dai loro siti, dalle schede negli store 
 [Belle AI](/) legge il selfie e restituisce un risultato a 12 stagioni con report visivo: palette, colori da evitare, guida trucco e guardaroba. Lo stesso account copre anche forma del viso, colore capelli, occhiali e altri tipi di analisi.
 
 - **Punti di forza:** output a 12 stagioni, report salvabili e condivisibili, nessuna installazione (browser su telefono o desktop), quiz gratis se preferisci non caricare una foto.
-- **Meno forte:** il piano gratuito sono 3 anteprime con stagione e palette completa; capitoli trucco, capelli, styling e Lookbook richiedono acquisto una tantum (nessun abbonamento; vedi la [pagina prezzi](/pricing) per il prezzo attuale). Non c’è opzione revisione esperta.
+- **Meno forte:** il piano gratuito sono 3 anteprime con stagione e primi 3 colori; palette completa, capitoli trucco, capelli, styling e Lookbook richiedono acquisto una tantum (nessun abbonamento; vedi la [pagina prezzi](/pricing) per il prezzo attuale). Non c’è opzione revisione esperta.
 - **Privacy:** le foto servono solo per creare il report e restano nella cronologia privata, eliminabile su richiesta.
 
 Vedi i confronti diretti: [Belle AI vs Dressika](/vs/dressika), [vs Colorwise](/vs/colorwise), [vs MyColorAnalysis](/vs/mycoloranalysis), [vs Palette Hunt](/vs/palettehunt) e [vs Color-Analysis.app](/vs/color-analysis-app).
@@ -113,7 +113,7 @@ Nuovo sull’argomento? La nostra [guida completa all’armocromia](/color-analy
 
 ### Qual è la migliore armocromia AI gratuita?
 
-Dipende da cosa ti serve. Per un risultato gratis da foto senza account, prova Colorwise o l’analisi gratuita di MyColorAnalysis AI; entrambi usano 12 stagioni. Belle AI offre 3 anteprime gratis con stagione e palette completa, e Dressika ha funzioni di base gratuite. Le opzioni a pagamento aggiungono report più completi, strumenti per il guardaroba o più anteprime.
+Dipende da cosa ti serve. Per un risultato gratis da foto senza account, prova Colorwise o l’analisi gratuita di MyColorAnalysis AI; entrambi usano 12 stagioni. Belle AI offre 3 anteprime gratis con stagione e primi 3 colori, e Dressika ha funzioni di base gratuite. Le opzioni a pagamento aggiungono report più completi, strumenti per il guardaroba o più anteprime.
 
 ### Le app armocromia AI sono accurate?
 

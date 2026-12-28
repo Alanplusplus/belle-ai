@@ -8,7 +8,7 @@ tags: ["best AI color analysis", "AI color analysis app", "free color analysis",
 image: "/images/blog/best-ai-color-analysis-apps.webp"
 faq:
   - q: "What is the best free AI color analysis?"
-    a: "It depends on what you need. For a free photo-based result without an account, try Colorwise or the free analysis from MyColorAnalysis AI; both place you in a 12-season system. Belle AI gives 3 free previews that include your season and full palette, and Dressika has free basic features. Paid options add fuller reports, wardrobe tools or more previews."
+    a: "It depends on what you need. For a free photo-based result without an account, try Colorwise or the free analysis from MyColorAnalysis AI; both place you in a 12-season system. Belle AI gives 3 free previews that include your season and first 3 colors, and Dressika has free basic features. Paid options add fuller reports, wardrobe tools or more previews."
   - q: "Are AI color analysis apps accurate?"
     a: "They are a good starting point, not a verdict. Results change with lighting, camera and makeup, and no independent test has measured how often AI matches a professional draping. Take two or three photos, compare two tools, and confirm borderline results with a simple draping test or a professional."
   - q: "Do I need to upload a photo for a color analysis?"
@@ -43,7 +43,7 @@ We make Belle AI, so treat our opinion accordingly. To keep this fair, every too
 
 | Tool | Method | Color system | Free tier | Best for |
 |------|--------|--------------|-----------|----------|
-| **Belle AI** | Photo AI + free quiz | 12-season | 3 free previews (season + full palette) | Color + makeup + face shape reports |
+| **Belle AI** | Photo AI + free quiz | 12-season | 3 free previews (season + first 3 colors) | Color + makeup + face shape reports |
 | Dressika | Photo AI or manual quiz | 12-season | Free basic features; Premium is paid | Wardrobe planning on iOS and Android |
 | Colorwise | Photo AI + virtual draping | 12-season | AI analysis free, no account | A free result you can compare by draping |
 | MyColorAnalysis AI | Photo AI | 12-season | Free result, no signup; full report $29 | Seeing the drape comparisons behind a result |
@@ -60,7 +60,7 @@ Competitor details come from each tool’s own website, store listing or terms, 
 [Belle AI](/) reads your selfie and returns a 12-season result with a visual report: palette, colors to avoid, makeup and wardrobe guidance. The same account also covers face shape, hair color, glasses and other analysis types.
 
 - **Good:** 12-season output, reports you can save and share, no installation (it works in a phone or desktop browser), and a free quiz if you would rather not upload a photo.
-- **Less good:** the free tier is 3 previews that show your season and full palette, so the makeup, hair and styling chapters and the Lookbook need a one-time purchase (no subscription is required; see the [pricing page](/pricing) for the current price). There is no expert-review option.
+- **Less good:** the free tier is 3 previews that show your season and first 3 colors, so the full palette, the makeup, hair and styling chapters and the Lookbook need a one-time purchase (no subscription is required; see the [pricing page](/pricing) for the current price). There is no expert-review option.
 - **Privacy:** photos are used only to create your report and are kept in your private history, which you can delete on request.
 
 See the full head-to-head pages: [Belle AI vs Dressika](/vs/dressika), [vs Colorwise](/vs/colorwise), [vs MyColorAnalysis](/vs/mycoloranalysis), [vs Palette Hunt](/vs/palettehunt) and [vs Color-Analysis.app](/vs/color-analysis-app).
@@ -113,7 +113,7 @@ New to the topic? Our [complete color analysis guide](/color-analysis) explains 
 
 ### What is the best free AI color analysis?
 
-It depends on what you need. For a free photo-based result without an account, try Colorwise or the free analysis from MyColorAnalysis AI; both place you in a 12-season system. Belle AI gives 3 free previews that include your season and full palette, and Dressika has free basic features. Paid options add fuller reports, wardrobe tools or more previews.
+It depends on what you need. For a free photo-based result without an account, try Colorwise or the free analysis from MyColorAnalysis AI; both place you in a 12-season system. Belle AI gives 3 free previews that include your season and first 3 colors, and Dressika has free basic features. Paid options add fuller reports, wardrobe tools or more previews.
 
 ### Are AI color analysis apps accurate?
 

@@ -3,7 +3,7 @@ title: "Olive Skin Jewelry Guide: Gold, Silver, or Rose Gold?"
 seoTitle: "Gold or Silver for Olive Skin? Chart by Subtype + Gems"
 description: "Neither gold nor silver looks right on olive skin? Here's why, plus a one-glance metal chart for warm, cool and neutral olive and the gemstones that flatter."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["olive undertone", "jewelry", "accessories", "personal color analysis", "style guide"]
 image: "/images/blog/olive-skin-jewelry-metals.webp"
 ---
@@ -215,7 +215,7 @@ Guessing between gold and silver wastes time and money when **olive subtype** an
 
 [Try Free AI Color Analysis →](/try)
 
-About 60 seconds, free to preview, no signup — personalized direction for metals, gems, and your wider palette.
+About 60 seconds, free to preview, no signup — see your season and first 3 colors.
 
 ## Related Articles
 

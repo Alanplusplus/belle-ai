@@ -3,7 +3,7 @@ title: "Zeytin teni renk sezonu: hangi sezonsunuz?"
 seoTitle: "Zeytin teni renk sezonu: Yumuşak Sonbahar mı, Derin Kış mı?"
 description: "Zeytin teni nadiren tek bir test sonucuna sığar. Yumuşak Sonbahar, Yumuşak Yaz, Derin Sonbahar ve Derin Kış'ı karşılaştırın, adım adım testi uygulayın."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["zeytin alt tonu", "renk sezonu", "kişisel renk analizi", "mevsimsel renk", "güzellik"]
 image: "/images/blog/olive-skin-color-season.webp"
 faq:
@@ -262,7 +262,7 @@ Hangi grupta olduğunuzdan emin değil misiniz? Belle AI renk analizi zeytin alt
 
 [Ücretsiz yapay zeka renk analizini deneyin →](/try)
 
-Yaklaşık 60 saniye, ücretsiz önizleme, kayıt yok; kişisel paletiniz hazır.
+Yaklaşık 60 saniye, ücretsiz önizleme, kayıt yok; mevsiminizi ve ilk 3 rengi görün.
 
 ---
 

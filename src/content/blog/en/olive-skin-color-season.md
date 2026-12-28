@@ -3,7 +3,7 @@ title: "Olive Skin Color Season: Which Season Are You?"
 seoTitle: "What Season Is Olive Skin? 4 Seasons Compared + 6-Step Test"
 description: "Olive skin often fits Soft Autumn, Soft Summer, Deep Autumn, or Deep Winter. Compare all four in one table, then narrow yours with a 6-step drape test."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["olive undertone", "color season", "personal color analysis", "seasonal color", "beauty"]
 image: "/images/blog/olive-skin-color-season.webp"
 faq:
@@ -262,7 +262,7 @@ Not sure which bucket you are in? Belle AI color analysis is built to detect oli
 
 [Try Free AI Color Analysis →](/try)
 
-About 60 seconds, free to preview, no signup — your personalized palette ready to use.
+About 60 seconds, free to preview, no signup — see your season and first 3 colors.
 
 ---
 

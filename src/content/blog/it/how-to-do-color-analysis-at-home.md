@@ -3,7 +3,7 @@ title: "Armocromia fai da te: come fare il test armocromia a casa"
 seoTitle: "Armocromia fai da te: test armocromia a casa"
 description: "Scopri come fare l'armocromia a casa con test semplici: sottotono, profondità e draping in luce naturale. Guida fai da te al test armocromia, passo dopo passo."
 date: "2026-07-21"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["armocromia fai da te", "test armocromia", "armocromia a casa", "sottotono pelle", "armocromia"]
 image: "/images/blog/color-analysis-at-home.webp"
 faq:
@@ -187,7 +187,7 @@ La nostra AI valuta gli stessi segnali cromatici di un professionista — sottot
 
 [Inizia l'armocromia AI gratuita →](/try)
 
-Anteprima gratuita senza account. La versione free mostra già stagione e palette completa; con un acquisto una tantum sblocchi trucco, capelli, styling, foto Lookbook e PDF.
+Anteprima gratuita senza account. La versione free mostra stagione e primi 3 colori; con un acquisto una tantum sblocchi la palette completa, trucco, capelli, styling, foto Lookbook e PDF.
 
 ## Domande frequenti
 

@@ -3,7 +3,7 @@ title: "橄榄肤首饰指南：金、银还是玫瑰金？"
 seoTitle: "橄榄肤戴金还是银？亚型对照表+宝石"
 description: "橄榄肌戴金、银都不对劲？原因在这里。了解哪些金属衬橄榄底色，以及玫瑰金为何常是最佳选择。"
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["橄榄底色", "首饰", "配饰", "个人色彩分析", "穿搭指南"]
 image: "/images/blog/olive-skin-jewelry-metals.webp"
 ---
@@ -215,7 +215,7 @@ image: "/images/blog/olive-skin-jewelry-metals.webp"
 
 [免费体验 AI 色彩分析 →](/try)
 
-约 60 秒，免费预览，无需注册——为金属、宝石与更广配色提供个性化方向。
+约 60 秒，免费预览，无需注册——查看你的季型和前 3 个颜色。
 
 ## 相关文章
 

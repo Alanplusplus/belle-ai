@@ -3,7 +3,7 @@ title: "Farbsaison bei Olivhaut: Welche Saison bist du?"
 seoTitle: "Farbsaison bei Olivhaut: Sanfter Herbst oder Tiefer Winter?"
 description: "Olivhaut passt selten per Quiz in eine Saison. Vergleiche Sanfter Herbst, Sanfter Sommer, Tiefer Herbst und Tiefer Winter mit einem Schritt-für-Schritt-Test."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["Oliv-Unterton", "Farbsaison", "persönliche Farbanalyse", "saisonale Farben", "Beauty"]
 image: "/images/blog/olive-skin-color-season.webp"
 faq:
@@ -262,7 +262,7 @@ Unsicher, in welcher Schublade du landest? Belle AI sucht Oliv-Unterton in einem
 
 [Kostenlose KI-Farbanalyse testen →](/try)
 
-Etwa 60 Sekunden, kostenlose Vorschau, ohne Anmeldung: deine personalisierte Palette sofort nutzbar.
+Etwa 60 Sekunden, kostenlose Vorschau, ohne Anmeldung: sieh deinen Farbtyp und die ersten 3 Farben.
 
 ---
 

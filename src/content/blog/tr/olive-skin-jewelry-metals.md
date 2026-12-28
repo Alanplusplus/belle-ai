@@ -3,7 +3,7 @@ title: "Zeytin Teni Takı Rehberi: Altın mı, Gümüş mü, Rose Altın mı?"
 seoTitle: "Zeytin Teninde Altın mı Gümüş mü? Şaşırtıcı Cevap"
 description: "Zeytin tende altın da gümüş de tam oturmuyor mu? Alt tonunuzu tamamlayan metalleri ve rose altının neden sıkça en iyi seçenek olduğunu öğrenin."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["zeytin alt ton", "takı", "aksesuar", "kişisel renk analizi", "stil rehberi"]
 image: "/images/blog/olive-skin-jewelry-metals.webp"
 ---
@@ -215,7 +215,7 @@ Altın ile gümüş arasında tahmin etmek, **zeytin alt tipi** ve **renk mevsim
 
 [Ücretsiz Yapay Zeka Renk Analizi Deneyin →](/try)
 
-Yaklaşık 60 saniye, ücretsiz önizleme, kayıt yok: metaller, taşlar ve daha geniş paletiniz için kişisel yön.
+Yaklaşık 60 saniye, ücretsiz önizleme, kayıt yok: mevsiminizi ve ilk 3 rengi görün.
 
 ## İlgili Yazılar
 

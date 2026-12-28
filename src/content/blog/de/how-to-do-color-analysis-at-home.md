@@ -3,7 +3,7 @@ title: "Farbanalyse zu Hause machen: DIY-Anleitung (ohne Stylist)"
 seoTitle: "Farbanalyse zu Hause (DIY-Anleitung, ohne Stylist)"
 description: "Farbanalyse zu Hause mit einfachen Tests: Hautunterton finden, Saison eingrenzen und beste Farben bestimmen – DIY ohne Stylist-Termin."
 date: "2026-07-21"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["Farbanalyse zu Hause", "DIY Farbanalyse", "Selbst-Farbanalyse", "Farben finden", "Hautunterton-Test"]
 image: "/images/blog/color-analysis-at-home.webp"
 faq:
@@ -188,7 +188,7 @@ Unsere KI beurteilt dieselben Farbsignale wie eine professionelle Beratung (Haut
 
 [Kostenlose KI-Farbanalyse starten →](/try)
 
-Die Vorschau ist kostenlos, ein Konto ist nicht nötig. Die kostenlose Version zeigt schon deinen Farbtyp und deine komplette Palette; die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF-Bericht schaltest du mit einem Einmalkauf frei.
+Die Vorschau ist kostenlos, ein Konto ist nicht nötig. Die kostenlose Version zeigt deinen Farbtyp und die ersten 3 Farben; die komplette Palette, die Kapitel zu Make-up, Haaren und Styling, die Lookbook-Fotos und den PDF-Bericht schaltest du mit einem Einmalkauf frei.
 
 ## Häufig gestellte Fragen
 

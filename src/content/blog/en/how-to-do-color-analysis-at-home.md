@@ -3,7 +3,7 @@ title: "How to Do Color Analysis at Home: DIY Guide (No Stylist Needed)"
 seoTitle: "How to Do Color Analysis at Home (DIY Guide, No Stylist)"
 description: "Learn how to do your own color analysis at home with simple tests. Find your undertone, work out your season and your best colors without a stylist."
 date: "2026-07-21"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["color analysis at home", "DIY color analysis", "self color analysis", "find your colors", "undertone test"]
 image: "/images/blog/color-analysis-at-home.webp"
 faq:
@@ -188,7 +188,7 @@ Our AI judges the same color signals a professional looks at — undertone, dept
 
 [Start Free AI Color Analysis →](/try)
 
-Free to preview with no account needed. The free version already shows your season and full palette; a one-time purchase unlocks the makeup, hair and styling chapters, your Lookbook photos and the PDF.
+Free to preview with no account needed. The free version shows your season and first 3 colors; a one-time purchase unlocks the full palette, the makeup, hair and styling chapters, your Lookbook photos and the PDF.
 
 ## Frequently Asked Questions
 

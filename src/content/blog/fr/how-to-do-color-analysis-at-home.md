@@ -3,7 +3,7 @@ title: "Comment faire sa colorimétrie à la maison : guide DIY (sans coloriste)
 seoTitle: "Comment faire sa colorimétrie à la maison (guide DIY, sans coloriste)"
 description: "Apprenez à faire votre colorimétrie à la maison avec des tests simples. Trouvez votre sous-ton, votre saison et vos meilleures couleurs sans coloriste."
 date: "2026-07-21"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["colorimétrie à la maison", "colorimétrie DIY", "auto-colorimétrie", "trouver vos couleurs", "test de sous-ton"]
 image: "/images/blog/color-analysis-at-home.webp"
 faq:
@@ -188,7 +188,7 @@ Notre IA juge les mêmes signaux chromatiques qu'un professionnel (sous-ton, pro
 
 [Lancer la colorimétrie IA gratuite →](/try)
 
-Aperçu gratuit, sans compte. La version gratuite montre déjà votre saison et votre palette complète ; un achat unique débloque les chapitres maquillage, cheveux et style, les photos du Lookbook et le PDF.
+Aperçu gratuit, sans compte. La version gratuite montre votre saison et vos 3 premières couleurs ; un achat unique débloque la palette complète, les chapitres maquillage, cheveux et style, les photos du Lookbook et le PDF.
 
 ## Foire aux questions
 

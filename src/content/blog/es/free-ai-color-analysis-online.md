@@ -3,7 +3,7 @@ title: "Colorimetría con IA gratis online: cómo encontrar tus colores sin paga
 seoTitle: "Colorimetría con IA gratis online: encuentra tus colores en 60 s"
 description: "Colorimetría con IA gratis online en unos 60 segundos. Descubre tu estación, tu mejor paleta y consejos de estilo con un selfie, sin cita previa."
 date: "2026-07-23"
-updated: "2026-10-17"
+updated: "2026-12-28"
 tags: ["colorimetría gratis", "colorimetría con IA", "colorimetría online", "herramienta de colorimetría", "gratis"]
 image: "/images/blog/free-ai-color-analysis-online.webp"
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "Sí. Una herramienta basada en test pregunta por tus venas, tu preferencia de joyas y tu reacción al sol. Es menos específica que un análisis con foto, pero sirve para contrastar un resultado de IA o empezar sin subir nada."
 ---
 
-**Respuesta rápida:** sí. Puedes subir un selfie a una herramienta de colorimetría con IA gratis y ver tu resultado de las 12 estaciones en unos 60 segundos, sin cita ni cuenta. En la mayoría de herramientas la parte gratis es la vista previa y el informe completo es de pago. Nuestra herramienta, [Belle AI](/try), funciona de forma similar pero es más generosa: la vista previa gratis ya muestra tu estación, por qué te favorece y tu paleta completa, y una compra única (sin suscripción) añade los capítulos de maquillaje, cabello y estilo, tus fotos completas del Lookbook y el PDF.
+**Respuesta rápida:** sí. Puedes subir un selfie a una herramienta de colorimetría con IA gratis y ver tu resultado de las 12 estaciones en unos 60 segundos, sin cita ni cuenta. En la mayoría de herramientas la parte gratis es la vista previa y el informe completo es de pago. Nuestra herramienta, [Belle AI](/try), funciona de la misma forma: la vista previa gratis muestra tu estación y los 3 primeros colores, y una compra única (sin suscripción) añade por qué te favorece, tu paleta completa, los capítulos de maquillaje, cabello y estilo, tus fotos completas del Lookbook y el PDF.
 
 ## Por qué la colorimetría profesional cuesta entre 200 y 500 dólares
 
@@ -76,7 +76,7 @@ El informe completo incluye:
 
 ## Belle AI: colorimetría gratis en 60 segundos
 
-Nuestra [herramienta de colorimetría con IA](/) ofrece todo lo anterior. Tu primer análisis es gratis como vista previa y sin registro, y la versión gratuita ya muestra tu estación, por qué te favorece y tu paleta completa. Una compra única desbloquea los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook completo y el informe en PDF, sin suscripción. Preferimos decirlo desde el principio antes que prometer un informe «completamente gratis».
+Nuestra [herramienta de colorimetría con IA](/) ofrece todo lo anterior. Tu primer análisis es gratis como vista previa y sin registro, y la versión gratuita muestra tu estación y los 3 primeros colores. Una compra única desbloquea los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook completo y el informe en PDF, sin suscripción. Preferimos decirlo desde el principio antes que prometer un informe «completamente gratis».
 
 ### Qué incluye el informe completo
 
@@ -143,7 +143,7 @@ Ten tu paleta de colores en el móvil. Al comprar, compara los artículos con tu
 
 [Obtener mi vista previa de colorimetría gratis →](/try)
 
-Sin registro ni tarjeta de crédito para la vista previa. La versión gratuita ya muestra tu estación y tu paleta completa; una compra única desbloquea los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook y el PDF.
+Sin registro ni tarjeta de crédito para la vista previa. La versión gratuita muestra tu estación y los 3 primeros colores; una compra única desbloquea la paleta completa, los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook y el PDF.
 
 ¿Prefieres no subir foto? [Haz nuestro test de color gratis →](/tools/color-quiz)
 

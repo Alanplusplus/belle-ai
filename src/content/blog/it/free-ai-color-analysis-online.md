@@ -3,7 +3,7 @@ title: "Armocromia gratis online: test armocromia AI in 60 secondi"
 seoTitle: "Armocromia gratis: test armocromia AI online"
 description: "Fai un test armocromia gratis online in circa 60 secondi: stagione, palette e consigli da un selfie, senza appuntamento. Prova l’armocromia AI ora."
 date: "2026-07-23"
-updated: "2026-10-17"
+updated: "2026-12-28"
 tags: ["armocromia gratis", "armocromia AI", "test armocromia", "armocromia online", "analisi colori"]
 image: "/images/blog/free-ai-color-analysis-online.webp"
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "Sì. Un quiz ti chiede di vene, preferenza tra gioielli e reazione al sole. È meno specifico dell’analisi da foto, ma utile per controllare un risultato AI o per iniziare senza caricare nulla."
 ---
 
-**Risposta rapida:** sì. Puoi caricare un selfie su un test armocromia gratis online con AI e vedere il risultato nelle 12 stagioni in circa 60 secondi, senza appuntamento e senza account. Su quasi tutti gli strumenti la parte gratis è l’anteprima e il report completo è a pagamento. Il nostro strumento, [Belle AI](/try), è simile ma più generoso: l’anteprima gratuita mostra già la tua stagione, il motivo per cui fa per te e la palette completa; con un acquisto una tantum (niente abbonamento) sblocchi capitoli su trucco, capelli e styling, le foto Lookbook complete e il PDF.
+**Risposta rapida:** sì. Puoi caricare un selfie su un test armocromia gratis online con AI e vedere il risultato nelle 12 stagioni in circa 60 secondi, senza appuntamento e senza account. Su quasi tutti gli strumenti la parte gratis è l’anteprima e il report completo è a pagamento. Il nostro strumento, [Belle AI](/try), funziona allo stesso modo: l’anteprima gratuita mostra la tua stagione e i primi 3 colori; con un acquisto una tantum (niente abbonamento) sblocchi il motivo per cui fa per te, la palette completa, capitoli su trucco, capelli e styling, le foto Lookbook complete e il PDF.
 
 ## Perché una consulenza di armocromia in studio costa 200–500 $
 
@@ -76,7 +76,7 @@ Il report completo include:
 
 ## Belle AI: armocromia gratis in 60 secondi
 
-Il nostro [strumento di armocromia AI](/) produce tutto quanto sopra. La prima analisi è in anteprima gratis senza registrazione: la versione gratuita mostra già stagione, motivazione e palette completa. Un acquisto una tantum sblocca i capitoli su make-up, capelli e styling, le foto Lookbook complete e il report PDF, senza abbonamento. Preferiamo dirlo subito invece di promettere un report «totalmente gratis».
+Il nostro [strumento di armocromia AI](/) produce tutto quanto sopra. La prima analisi è in anteprima gratis senza registrazione: la versione gratuita mostra stagione e primi 3 colori. Un acquisto una tantum sblocca i capitoli su make-up, capelli e styling, le foto Lookbook complete e il report PDF, senza abbonamento. Preferiamo dirlo subito invece di promettere un report «totalmente gratis».
 
 ### Cosa include il report completo
 
@@ -143,7 +143,7 @@ Vuoi scoprire i tuoi colori migliori? Carica un selfie e visualizza in anteprima
 
 [Prova l’anteprima armocromia gratis →](/try)
 
-Nessuna registrazione o carta per l’anteprima. La versione gratuita mostra già stagione e palette completa; l’acquisto una tantum sblocca trucco, capelli, styling, foto Lookbook e PDF.
+Nessuna registrazione o carta per l’anteprima. La versione gratuita mostra stagione e primi 3 colori; l’acquisto una tantum sblocca la palette completa, trucco, capelli, styling, foto Lookbook e PDF.
 
 Preferisci non caricare una foto? [Fai il nostro quiz armocromia gratis →](/tools/color-quiz)
 

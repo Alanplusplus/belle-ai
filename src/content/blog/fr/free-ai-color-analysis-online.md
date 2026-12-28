@@ -3,7 +3,7 @@ title: "Colorimétrie IA gratuite en ligne : trouvez vos couleurs sans payer 300
 seoTitle: "Colorimétrie IA gratuite en ligne : vos couleurs en 60 s"
 description: "Colorimétrie IA gratuite en ligne en environ 60 secondes. Découvrez votre saison, votre meilleure palette et des conseils de style à partir d'un selfie, sans rendez-vous."
 date: "2026-07-23"
-updated: "2026-10-17"
+updated: "2026-12-28"
 tags: ["colorimétrie gratuite", "colorimétrie IA", "colorimétrie en ligne", "outil de colorimétrie", "gratuit"]
 image: "/images/blog/free-ai-color-analysis-online.webp"
 faq:
@@ -17,7 +17,7 @@ faq:
     a: "Oui. Un outil en quiz pose des questions sur vos veines, vos préférences en bijoux et votre réaction au soleil. C'est moins précis qu'une analyse à partir d'une photo, mais c'est un bon moyen de vérifier un résultat IA ou de commencer sans rien téléverser."
 ---
 
-**Réponse courte :** oui. Vous pouvez téléverser un selfie dans un outil de colorimétrie IA gratuit et voir votre résultat en 12 saisons en environ 60 secondes, sans rendez-vous ni compte. Chez la plupart des outils, l'aperçu est gratuit et le rapport complet est payant. Notre outil, [Belle AI](/try), fonctionne de la même façon, mais plus généreusement : l'aperçu gratuit montre déjà votre saison, pourquoi elle vous convient et votre palette complète, et un achat unique (sans abonnement) ajoute les chapitres maquillage, cheveux et style, vos photos Lookbook complètes et le PDF.
+**Réponse courte :** oui. Vous pouvez téléverser un selfie dans un outil de colorimétrie IA gratuit et voir votre résultat en 12 saisons en environ 60 secondes, sans rendez-vous ni compte. Chez la plupart des outils, l'aperçu est gratuit et le rapport complet est payant. Notre outil, [Belle AI](/try), fonctionne de la même façon : l'aperçu gratuit montre votre saison et vos 3 premières couleurs, et un achat unique (sans abonnement) ajoute pourquoi elle vous convient, votre palette complète, les chapitres maquillage, cheveux et style, vos photos Lookbook complètes et le PDF.
 
 ## Pourquoi la colorimétrie professionnelle coûte entre 200 et 500 $
 
@@ -76,7 +76,7 @@ Le rapport complet comprend :
 
 ## Belle AI : colorimétrie gratuite en 60 secondes
 
-Notre [outil de colorimétrie par IA](/) produit tout ce qui précède. Votre première analyse est gratuite en aperçu, sans inscription, et la version gratuite montre déjà votre saison, pourquoi elle vous va et votre palette complète. Un achat unique débloque les chapitres maquillage, cheveux et style, les photos Lookbook complètes et le rapport PDF, sans abonnement. Nous préférons le dire d'emblée plutôt que de promettre un rapport « entièrement gratuit ».
+Notre [outil de colorimétrie par IA](/) produit tout ce qui précède. Votre première analyse est gratuite en aperçu, sans inscription, et la version gratuite montre votre saison et vos 3 premières couleurs. Un achat unique débloque les chapitres maquillage, cheveux et style, les photos Lookbook complètes et le rapport PDF, sans abonnement. Nous préférons le dire d'emblée plutôt que de promettre un rapport « entièrement gratuit ».
 
 ### Ce que comprend le rapport complet
 
@@ -143,7 +143,7 @@ Envie de trouver vos meilleures couleurs ? Téléversez un selfie et prévisuali
 
 [Obtenir mon aperçu de colorimétrie gratuit →](/try)
 
-Sans inscription ni carte bancaire pour l'aperçu. La version gratuite montre déjà votre saison et votre palette complète ; un achat unique débloque les chapitres maquillage, cheveux et style, les photos Lookbook et le PDF.
+Sans inscription ni carte bancaire pour l'aperçu. La version gratuite montre votre saison et vos 3 premières couleurs ; un achat unique débloque la palette complète, les chapitres maquillage, cheveux et style, les photos Lookbook et le PDF.
 
 Vous préférez ne pas envoyer de photo ? [Faites notre quiz couleur gratuit →](/tools/color-quiz)
 

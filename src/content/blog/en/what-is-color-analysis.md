@@ -22,7 +22,7 @@ faq:
   - q: "Can ChatGPT do your color analysis?"
     a: "Yes, you can upload a selfie to ChatGPT and ask it for a season. Treat the answer as a rough visual opinion, because it can change with the lighting, the camera and how you word the question. Try it twice or compare with a second tool, then check the colors near your face in daylight."
   - q: "Is there a free color analysis online?"
-    a: "Yes. Quizzes are free and need no photo, and some tools read a selfie at no cost. Our color quiz is free, and Belle AI also gives 3 free photo previews that show your season and full palette. A free result is a starting point, so confirm a borderline season with a drape test."
+    a: "Yes. Quizzes are free and need no photo, and some tools read a selfie at no cost. Our color quiz is free, and Belle AI also gives 3 free photo previews that show your season and first 3 colors. A free result is a starting point, so confirm a borderline season with a drape test."
 ---
 
 **In short:** A color analysis (also called personal color analysis or seasonal color analysis) finds out which colors suit your natural coloring. It assesses the undertone, depth, chroma and contrast of your skin, hair and eyes and assigns you to one of four seasons: Spring, Summer, Autumn or Winter. The finer 12-season system distinguishes three sub-seasons per season. To find yours, take the [free color quiz](/tools/color-quiz) or try a [free AI color analysis](/) from one selfie.
@@ -215,11 +215,11 @@ Yes, you can upload a selfie to ChatGPT and ask it for a season. Treat the answe
 
 ### Is there a free color analysis online?
 
-Yes. Quizzes are free and need no photo, and some tools read a selfie at no cost. Our color quiz is free, and Belle AI also gives 3 free photo previews that show your season and full palette. A free result is a starting point, so confirm a borderline season with a drape test.
+Yes. Quizzes are free and need no photo, and some tools read a selfie at no cost. Our color quiz is free, and Belle AI also gives 3 free photo previews that show your season and first 3 colors. A free result is a starting point, so confirm a borderline season with a drape test.
 
 ## Get Your Free Color Analysis
 
-Ready to discover your seasonal color type? Our AI-powered tool analyzes your photo and previews your color profile in about 60 seconds — free to try with no signup. The free version already shows your season and full palette; a one-time purchase unlocks the makeup, hair and styling chapters, your Lookbook photos and the PDF.
+Ready to discover your seasonal color type? Our AI-powered tool analyzes your photo and previews your color profile in about 60 seconds — free to try with no signup. The free version shows your season and first 3 colors; a one-time purchase unlocks the full palette, the makeup, hair and styling chapters, your Lookbook photos and the PDF.
 
 [Start Free AI Color Analysis Preview →](/try)
 

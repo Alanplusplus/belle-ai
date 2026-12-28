@@ -8,7 +8,7 @@ tags: ["yapay zeka renk analizi", "renk analizi uygulaması", "ücretsiz renk an
 image: "/images/blog/best-ai-color-analysis-apps.webp"
 faq:
   - q: "En iyi ücretsiz yapay zeka renk analizi hangisi?"
-    a: "Neye ihtiyacınız olduğuna bağlı. Hesap açmadan fotoğraftan ücretsiz sonuç için Colorwise veya MyColorAnalysis AI’ın ücretsiz analizini deneyin; ikisi de 12 mevsim kullanır. Belle AI mevsiminizi ve tam paleti içeren 3 ücretsiz önizleme verir, Dressika’nın temel özellikleri ücretsizdir. Ücretli seçenekler daha ayrıntılı raporlar, gardırop araçları veya daha fazla önizleme ekler."
+    a: "Neye ihtiyacınız olduğuna bağlı. Hesap açmadan fotoğraftan ücretsiz sonuç için Colorwise veya MyColorAnalysis AI’ın ücretsiz analizini deneyin; ikisi de 12 mevsim kullanır. Belle AI mevsiminizi ve ilk 3 rengi içeren 3 ücretsiz önizleme verir, Dressika’nın temel özellikleri ücretsizdir. Ücretli seçenekler daha ayrıntılı raporlar, gardırop araçları veya daha fazla önizleme ekler."
   - q: "Yapay zeka renk analizi uygulamaları doğru mu?"
     a: "İyi bir başlangıç noktasıdırlar, nihai hüküm değil. Sonuçlar ışık, kamera ve makyaja göre değişir; yapay zekanın profesyonel draping ile ne sıklıkla örtüştüğünü ölçen bağımsız bir test yoktur. İki veya üç fotoğraf çekin, iki aracı karşılaştırın ve sınırda kalan sonuçları basit bir draping testi veya bir uzmanla doğrulayın."
   - q: "Renk analizi için fotoğraf yüklemem gerekir mi?"
@@ -43,7 +43,7 @@ Belle AI’ı biz geliştiriyoruz; bu yüzden görüşümüzü buna göre değer
 
 | Araç | Yöntem | Renk sistemi | Ücretsiz katman | En uygun |
 |------|--------|--------------|-----------------|----------|
-| **Belle AI** | Fotoğraf yapay zekası + ücretsiz test | 12 mevsim | 3 ücretsiz önizleme (mevsim + tam palet) | Renk + makyaj + yüz şekli raporları |
+| **Belle AI** | Fotoğraf yapay zekası + ücretsiz test | 12 mevsim | 3 ücretsiz önizleme (mevsim + ilk 3 renk) | Renk + makyaj + yüz şekli raporları |
 | Dressika | Fotoğraf yapay zekası veya manuel anket | 12 mevsim | Temel özellikler ücretsiz; Premium ücretli | iOS ve Android’de gardırop planlama |
 | Colorwise | Fotoğraf yapay zekası + sanal draping | 12 mevsim | Yapay zeka analizi ücretsiz, hesap yok | Ücretsiz sonucu draping ile karşılaştırmak |
 | MyColorAnalysis AI | Fotoğraf yapay zekası | 12 mevsim | Sonuç ücretsiz, kayıt yok; tam rapor 29 $ | Sonucun arkasındaki renk karşılaştırmaları |
@@ -60,7 +60,7 @@ Diğer araçlara dair bilgiler kendi sitelerinden, mağaza sayfalarından veya k
 [Belle AI](/) özçekiminizi okur ve palet, kaçınılması gereken renkler, makyaj ve gardırop rehberi içeren görsel bir raporla 12 mevsim sonucu döndürür. Aynı hesap yüz şekli, saç rengi, gözlük ve diğer analiz türlerini de kapsar.
 
 - **İyi yanları:** 12 mevsim çıktısı, kaydedip paylaşabileceğiniz raporlar, kurulum yok (telefon veya masaüstü tarayıcıda çalışır) ve fotoğraf yüklemek istemiyorsanız ücretsiz bir test.
-- **Eksikleri:** Ücretsiz katman, mevsiminizi ve tam paletinizi gösteren 3 önizlemedir; makyaj, saç ve stil bölümleri ile Lookbook için tek seferlik satın alma gerekir (abonelik şart değil; güncel fiyat için [fiyatlandırma sayfasına](/pricing) bakın). Uzman incelemesi seçeneği yoktur.
+- **Eksikleri:** Ücretsiz katman, mevsiminizi ve ilk 3 rengi gösteren 3 önizlemedir; tam palet, makyaj, saç ve stil bölümleri ile Lookbook için tek seferlik satın alma gerekir (abonelik şart değil; güncel fiyat için [fiyatlandırma sayfasına](/pricing) bakın). Uzman incelemesi seçeneği yoktur.
 - **Gizlilik:** Fotoğraflar yalnızca raporunuzu oluşturmak için kullanılır ve isteğiniz üzerine silebileceğiniz özel geçmişinizde tutulur.
 
 Tam karşılaştırma sayfaları: [Belle AI vs Dressika](/vs/dressika), [vs Colorwise](/vs/colorwise), [vs MyColorAnalysis](/vs/mycoloranalysis), [vs Palette Hunt](/vs/palettehunt) ve [vs Color-Analysis.app](/vs/color-analysis-app).
@@ -113,7 +113,7 @@ Konuya yeni misiniz? [Eksiksiz renk analizi rehberimiz](/color-analysis) 12 mevs
 
 ### En iyi ücretsiz yapay zeka renk analizi hangisi?
 
-Neye ihtiyacınız olduğuna bağlı. Hesap açmadan fotoğraftan ücretsiz sonuç için Colorwise veya MyColorAnalysis AI’ın ücretsiz analizini deneyin; ikisi de 12 mevsim kullanır. Belle AI mevsiminizi ve tam paleti içeren 3 ücretsiz önizleme verir, Dressika’nın temel özellikleri ücretsizdir. Ücretli seçenekler daha ayrıntılı raporlar, gardırop araçları veya daha fazla önizleme ekler.
+Neye ihtiyacınız olduğuna bağlı. Hesap açmadan fotoğraftan ücretsiz sonuç için Colorwise veya MyColorAnalysis AI’ın ücretsiz analizini deneyin; ikisi de 12 mevsim kullanır. Belle AI mevsiminizi ve ilk 3 rengi içeren 3 ücretsiz önizleme verir, Dressika’nın temel özellikleri ücretsizdir. Ücretli seçenekler daha ayrıntılı raporlar, gardırop araçları veya daha fazla önizleme ekler.
 
 ### Yapay zeka renk analizi uygulamaları doğru mu?
 

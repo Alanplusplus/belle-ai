@@ -3,7 +3,7 @@ title: "Gioielli per pelle olivastra: oro, argento o oro rosa?"
 seoTitle: "Oro o argento con pelle olivastra? Tabella e gemme"
 description: "Oro e argento non sembrano giusti sulla pelle olivastra? Ecco perché, con tabella metalli per oliva calda, fredda e neutra e gemme che valorizzano."
 date: "2026-09-18"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["sottotono oliva", "gioielli", "accessori", "armocromia", "pelle olivastra"]
 image: "/images/blog/olive-skin-jewelry-metals.webp"
 ---
@@ -215,7 +215,7 @@ Indovinare tra oro e argento spreca tempo e denaro quando **sottotipo oliva** e 
 
 [Prova l'armocromia AI gratis →](/try)
 
-Circa 60 secondi, anteprima gratis, senza registrazione — indicazioni personalizzate su metalli, gemme e palette ampia.
+Circa 60 secondi, anteprima gratis, senza registrazione — scopri la tua stagione e i primi 3 colori.
 
 ## Articoli correlati
 

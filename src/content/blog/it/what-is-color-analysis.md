@@ -22,7 +22,7 @@ faq:
   - q: "ChatGPT può fare l’armocromia?"
     a: "Sì, puoi caricare un selfie su ChatGPT e chiedere la tua stagione. Prendi la risposta come un parere visivo approssimativo, perché può cambiare con la luce, la fotocamera e il modo in cui fai la domanda. Prova due volte o confronta con un altro strumento, poi verifica i colori vicino al viso alla luce naturale."
   - q: "Esiste un’armocromia online gratis?"
-    a: "Sì. I quiz sono gratuiti e non richiedono foto, e alcuni strumenti analizzano un selfie senza costi. Il nostro quiz colore è gratis e Belle AI offre anche 3 anteprime gratuite da foto con stagione e palette completa. Un risultato gratuito è un punto di partenza: se sei tra due stagioni, verifica con i tessuti."
+    a: "Sì. I quiz sono gratuiti e non richiedono foto, e alcuni strumenti analizzano un selfie senza costi. Il nostro quiz colore è gratis e Belle AI offre anche 3 anteprime gratuite da foto con stagione e primi 3 colori. Un risultato gratuito è un punto di partenza: se sei tra due stagioni, verifica con i tessuti."
 ---
 
 **In breve:** L'armocromia (detta anche analisi del colore personale o analisi stagionale dei colori) serve a capire quali tonalità valorizzano la tua colorazione naturale. Valuta sottotono, profondità, croma e contrasto di pelle, capelli e occhi e ti assegna a una delle quattro stagioni: Primavera, Estate, Autunno o Inverno. Il sistema più fine a 12 stagioni distingue tre sottostagioni per ogni stagione. Per trovare la tua, fai il [quiz colore gratuito](/tools/color-quiz) o prova un’[armocromia con AI gratis](/) da un selfie.
@@ -218,11 +218,11 @@ Sì, puoi caricare un selfie su ChatGPT e chiedere la tua stagione. Prendi la ri
 
 ### Esiste un’armocromia online gratis?
 
-Sì. I quiz sono gratuiti e non richiedono foto, e alcuni strumenti analizzano un selfie senza costi. Il nostro quiz colore è gratis e Belle AI offre anche 3 anteprime gratuite da foto con stagione e palette completa. Un risultato gratuito è un punto di partenza: se sei tra due stagioni, verifica con i tessuti.
+Sì. I quiz sono gratuiti e non richiedono foto, e alcuni strumenti analizzano un selfie senza costi. Il nostro quiz colore è gratis e Belle AI offre anche 3 anteprime gratuite da foto con stagione e primi 3 colori. Un risultato gratuito è un punto di partenza: se sei tra due stagioni, verifica con i tessuti.
 
 ## Ottieni la tua armocromia gratis
 
-Vuoi scoprire la tua stagione cromatica? Il nostro strumento AI analizza la foto e ti mostra il profilo colore in circa 60 secondi — gratis in prova, senza registrazione. La versione gratuita mostra già stagione e palette completa; con un acquisto una tantum sblocchi i capitoli trucco, capelli e styling, le foto Lookbook e il PDF.
+Vuoi scoprire la tua stagione cromatica? Il nostro strumento AI analizza la foto e ti mostra il profilo colore in circa 60 secondi — gratis in prova, senza registrazione. La versione gratuita mostra stagione e primi 3 colori; con un acquisto una tantum sblocchi la palette completa, i capitoli trucco, capelli e styling, le foto Lookbook e il PDF.
 
 [Inizia l'anteprima gratuita di armocromia AI →](/try)
 

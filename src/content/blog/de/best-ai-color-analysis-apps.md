@@ -8,7 +8,7 @@ tags: ["beste KI-Farbanalyse", "KI-Farbanalyse App", "Farbanalyse kostenlos", "F
 image: "/images/blog/best-ai-color-analysis-apps.webp"
 faq:
   - q: "Was ist die beste kostenlose KI-Farbanalyse?"
-    a: "Das hängt davon ab, was du brauchst. Für ein kostenloses Foto-Ergebnis ohne Konto probiere Colorwise oder die Gratis-Analyse von MyColorAnalysis AI; beide arbeiten mit 12 Farbtypen. Belle AI bietet 3 kostenlose Vorschauen mit Farbtyp und voller Palette, und Dressika hat kostenlose Basisfunktionen. Bezahlte Optionen bringen ausführlichere Berichte, Garderoben-Werkzeuge oder mehr Vorschauen."
+    a: "Das hängt davon ab, was du brauchst. Für ein kostenloses Foto-Ergebnis ohne Konto probiere Colorwise oder die Gratis-Analyse von MyColorAnalysis AI; beide arbeiten mit 12 Farbtypen. Belle AI bietet 3 kostenlose Vorschauen mit Farbtyp und den ersten 3 Farben, und Dressika hat kostenlose Basisfunktionen. Bezahlte Optionen bringen ausführlichere Berichte, Garderoben-Werkzeuge oder mehr Vorschauen."
   - q: "Sind KI-Farbanalyse-Apps genau?"
     a: "Gut als erster Schritt, kein endgültiges Urteil. Ergebnisse ändern sich mit Licht, Kamera und Make-up, und kein unabhängiger Test hat gemessen, wie oft KI mit professionellem Draping übereinstimmt. Mach zwei oder drei Fotos, vergleiche zwei Tools und bestätige Grenzfälle mit einem einfachen Draping-Test oder einer Beraterin."
   - q: "Muss ich für eine Farbanalyse ein Foto hochladen?"
@@ -43,7 +43,7 @@ Wir entwickeln Belle AI; bewerte unsere Einschätzung entsprechend. Damit der Ve
 
 | Tool | Methode | Farb-System | Gratis-Stufe | Am besten für |
 |------|--------|--------------|-----------|----------|
-| **Belle AI** | Foto-KI + kostenloses Quiz | 12 Saisons | 3 kostenlose Vorschauen (Farbtyp + volle Palette) | Farb-, Make-up- und Gesichtsform-Berichte |
+| **Belle AI** | Foto-KI + kostenloses Quiz | 12 Saisons | 3 kostenlose Vorschauen (Farbtyp + erste 3 Farben) | Farb-, Make-up- und Gesichtsform-Berichte |
 | Dressika | Foto-KI oder manuelles Quiz | 12 Saisons | Basisfunktionen gratis; Premium kostet | Garderobe planen auf iOS und Android |
 | Colorwise | Foto-KI + virtuelles Draping | 12 Saisons | KI-Analyse gratis, ohne Konto | Gratis-Ergebnis per Draping vergleichen |
 | MyColorAnalysis AI | Foto-KI | 12 Saisons | Ergebnis gratis ohne Anmeldung; Bericht 29 $ | Die Farbvergleiche hinter dem Ergebnis sehen |
@@ -60,7 +60,7 @@ Die Angaben zu anderen Anbietern stammen von deren Website, Store-Eintrag oder N
 [Belle AI](/) liest dein Selfie und liefert ein 12-Saisons-Ergebnis mit visuellem Bericht: Palette, Farben zum Meiden, Make-up- und Garderobe-Tipps. Mit demselben Konto sind auch Gesichtsform, Haarfarbe, Brille und weitere Analysetypen abgedeckt.
 
 - **Gut:** 12-Saisons-Ergebnis, speicher- und teilbare Berichte, keine Installation (läuft im Browser auf Handy oder Desktop) und ein kostenloses Quiz, wenn du kein Foto hochladen willst.
-- **Weniger gut:** Die Gratis-Stufe sind 3 Vorschauen mit Farbtyp und voller Palette; die Kapitel zu Make-up, Haaren und Styling sowie das Lookbook brauchen einen Einmalkauf (kein Abo nötig; aktueller Preis auf der [Preisseite](/pricing)). Es gibt keine Option für ein Experten-Review.
+- **Weniger gut:** Die Gratis-Stufe sind 3 Vorschauen mit Farbtyp und den ersten 3 Farben; die volle Palette, die Kapitel zu Make-up, Haaren und Styling sowie das Lookbook brauchen einen Einmalkauf (kein Abo nötig; aktueller Preis auf der [Preisseite](/pricing)). Es gibt keine Option für ein Experten-Review.
 - **Datenschutz:** Fotos werden nur für deinen Bericht genutzt und in deinem privaten Verlauf gespeichert; auf Anfrage kannst du sie löschen.
 
 Die vollständigen Direktvergleiche: [Belle AI vs Dressika](/vs/dressika), [vs Colorwise](/vs/colorwise), [vs MyColorAnalysis](/vs/mycoloranalysis), [vs Palette Hunt](/vs/palettehunt) und [vs Color-Analysis.app](/vs/color-analysis-app).
@@ -113,7 +113,7 @@ Neu beim Thema? Unser [Farbanalyse-Leitfaden](/color-analysis) erklärt das 12-S
 
 ### Was ist die beste kostenlose KI-Farbanalyse?
 
-Das hängt davon ab, was du brauchst. Für ein kostenloses Foto-Ergebnis ohne Konto probiere Colorwise oder die Gratis-Analyse von MyColorAnalysis AI; beide arbeiten mit 12 Farbtypen. Belle AI bietet 3 kostenlose Vorschauen mit Farbtyp und voller Palette, und Dressika hat kostenlose Basisfunktionen. Bezahlte Optionen bringen ausführlichere Berichte, Garderoben-Werkzeuge oder mehr Vorschauen.
+Das hängt davon ab, was du brauchst. Für ein kostenloses Foto-Ergebnis ohne Konto probiere Colorwise oder die Gratis-Analyse von MyColorAnalysis AI; beide arbeiten mit 12 Farbtypen. Belle AI bietet 3 kostenlose Vorschauen mit Farbtyp und den ersten 3 Farben, und Dressika hat kostenlose Basisfunktionen. Bezahlte Optionen bringen ausführlichere Berichte, Garderoben-Werkzeuge oder mehr Vorschauen.
 
 ### Sind KI-Farbanalyse-Apps genau?
 

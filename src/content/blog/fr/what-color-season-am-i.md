@@ -3,7 +3,7 @@ title: "Quelle saison suis-je ? Trouvez votre saison de couleur (Printemps, Ét�
 seoTitle: "Quelle saison suis-je ? Trouvez votre saison (quiz gratuit)"
 description: "Quelle saison suis-je ? Apprenez à distinguer Printemps, Été, Automne ou Hiver en colorimétrie, puis faites le quiz gratuit ou essayez la colorimétrie par IA."
 date: "2026-07-20"
-updated: "2026-10-17"
+updated: "2026-12-28"
 tags: ["quelle saison suis-je", "saison de couleur", "printemps été automne hiver", "type de couleur saisonnier", "quiz colorimétrie"]
 image: "/images/blog/what-color-season-am-i.webp"
 faq:
@@ -199,7 +199,7 @@ Pour un second avis rapide, téléchargez un selfie net et laissez l'IA suggére
 
 [Colorimétrie IA gratuite →](/try)
 
-Sans inscription pour l'aperçu. Votre saison apparaît en environ 60 secondes ; la version gratuite montre déjà votre palette complète, et un achat unique débloque les chapitres maquillage, cheveux et style, les photos du Lookbook et le PDF.
+Sans inscription pour l'aperçu. Votre saison apparaît en environ 60 secondes ; la version gratuite montre votre saison et vos 3 premières couleurs, et un achat unique débloque la palette complète, les chapitres maquillage, cheveux et style, les photos du Lookbook et le PDF.
 
 Le résultat est une estimation visuelle à partir de votre photo, pas une mesure, et ne remplace pas un drapage en personne. Pour prendre une photo qui donne un résultat fiable, voir [Trouver sa saison de couleur avec une photo : les règles du selfie qui fonctionnent vraiment](/blog/color-season-from-photo-guide).
 

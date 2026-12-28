@@ -3,7 +3,7 @@ title: "Evde Renk Analizi Nasıl Yapılır: DIY Rehber (Stilist Gerekmez)"
 seoTitle: "Evde Renk Analizi Nasıl Yapılır (DIY Rehber, Stilist Gerekmez)"
 description: "Basit testlerle evde renk analizi yapın. Alt tonunuzu bulun, mevsiminizi belirleyin; randevu olmadan en iyi renklerinizi keşfedin."
 date: "2026-07-21"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["evde renk analizi", "DIY renk analizi", "kendi kendine renk analizi", "renklerinizi bulun", "alt ton testi"]
 image: "/images/blog/color-analysis-at-home.webp"
 faq:
@@ -188,7 +188,7 @@ Yapay zekamız profesyonelin baktığı aynı renk sinyallerini (alt ton, derinl
 
 [Ücretsiz Yapay Zeka Renk Analizine Başlayın →](/try)
 
-Önizleme ücretsizdir ve hesap gerekmez. Ücretsiz sürüm mevsiminizi ve tam paletinizi gösterir; makyaj, saç ve stil bölümlerinin, Stil Lookbook fotoğraflarının ve PDF'in kilidini tek seferlik satın alma ile açabilirsiniz.
+Önizleme ücretsizdir ve hesap gerekmez. Ücretsiz sürüm mevsiminizi ve ilk 3 rengi gösterir; tam paletin, makyaj, saç ve stil bölümlerinin, Stil Lookbook fotoğraflarının ve PDF'in kilidini tek seferlik satın alma ile açabilirsiniz.
 
 ## Sıkça Sorulan Sorular
 

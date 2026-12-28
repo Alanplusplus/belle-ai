@@ -3,7 +3,7 @@ title: "Cómo hacer colorimetría en casa: guía DIY (sin estilista)"
 seoTitle: "Cómo hacer colorimetría en casa (guía DIY, sin estilista)"
 description: "Aprende a hacer tu propia colorimetría en casa con pruebas sencillas. Averigua tu subtono, tu estación y tus mejores colores sin acudir a un estilista."
 date: "2026-07-21"
-updated: "2026-11-12"
+updated: "2026-12-28"
 tags: ["colorimetría en casa", "colorimetría DIY", "autocolorimetría", "encontrar tus colores", "test de subtono"]
 image: "/images/blog/color-analysis-at-home.webp"
 faq:
@@ -188,7 +188,7 @@ Nuestra IA valora las mismas señales cromáticas que mira un profesional (subto
 
 [Empezar colorimetría con IA gratis →](/try)
 
-Vista previa gratis y sin cuenta. La versión gratuita ya muestra tu estación y tu paleta completa; una compra única desbloquea los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook y el PDF.
+Vista previa gratis y sin cuenta. La versión gratuita muestra tu estación y los 3 primeros colores; una compra única desbloquea la paleta completa, los capítulos de maquillaje, cabello y estilo, las fotos del Lookbook y el PDF.
 
 ## Preguntas frecuentes
 
