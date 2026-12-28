@@ -105,5 +105,5 @@ Sélectionnez votre occasion, téléchargez votre photo et obtenez un look maqui
 ## Articles connexes
 
 - [Les meilleures couleurs de maquillage pour chaque saison : guide complet avec tableau](/blog/best-makeup-colors-color-season) – Recommandations lèvre, yeux et blush par saison
-- [Comment trouver le rouge à lèvres parfait pour votre teint (guide 2026)](/blog/perfect-red-lipstick-skin-tone) – Associez les rouges à votre sous-ton pour les looks de soirée
+- [Comment trouver le rouge à lèvres parfait pour votre teint (guide 2027)](/blog/perfect-red-lipstick-skin-tone) – Associez les rouges à votre sous-ton pour les looks de soirée
 - [Pourquoi votre fond de teint ne correspond jamais : plongée dans les sous-tons](/blog/foundation-undertone-guide) – Construisez une base impeccable pour toute occasion

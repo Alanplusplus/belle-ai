@@ -228,6 +228,6 @@ faq:
 ## 相关文章
 
 - [色彩分析：完全指南](/color-analysis)——找到最适合你的颜色所需了解的一切
-- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)——含 7 种测试方法的完整底色指南
+- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)——含 7 种测试方法的完整底色指南
 - [冷皮暖皮怎么判断？5 个简单的在家自测方法](/blog/cool-tone-vs-warm-tone)——冷调与暖调基础对比
 - [冷调底色最适合的颜色：穿搭、妆容与发色](/blog/best-colors-for-cool-undertones)——专为冷调底色的指南

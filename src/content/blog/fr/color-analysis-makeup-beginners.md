@@ -44,7 +44,7 @@ La colorimétrie semble technique, mais pour le maquillage, vous n'avez besoin q
 
 Votre sous-ton est la nuance subtile qui se cache sous la couleur apparente de votre peau. Les sous-tons **chauds** tirent vers le doré, le pêche ou le jaune. Les sous-tons **froids** tirent vers le rose, le rosé ou le bleuté. Les sous-tons **neutres** sont un équilibre des deux.
 
-C'est le facteur le plus important pour le maquillage. Un fond de teint qui correspond à votre profondeur mais pas à votre sous-ton paraîtra gris, orangé ou cendré, quelle que soit la qualité de votre estompage. Si vous n'êtes pas sûre du vôtre, notre guide [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/blog/how-to-determine-skin-undertone) passe en revue des vérifications simples à faire chez soi.
+C'est le facteur le plus important pour le maquillage. Un fond de teint qui correspond à votre profondeur mais pas à votre sous-ton paraîtra gris, orangé ou cendré, quelle que soit la qualité de votre estompage. Si vous n'êtes pas sûre du vôtre, notre guide [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2027)](/blog/how-to-determine-skin-undertone) passe en revue des vérifications simples à faire chez soi.
 
 ### 2. La profondeur : claire, moyenne ou foncée
 
@@ -163,7 +163,7 @@ Le maquillage est censé être un plaisir, pas un examen que l'on peut rater. Qu
 
 - [Les meilleures couleurs de maquillage pour chaque saison : guide complet avec tableau](/blog/best-makeup-colors-color-season) – Le tableau complet des 12 saisons pour le teint, les lèvres, les yeux et le blush
 - [Pourquoi votre fond de teint ne correspond jamais : plongée dans les sous-tons](/blog/foundation-undertone-guide) – Corrigez les erreurs de sous-ton dans votre teint
-- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/blog/how-to-determine-skin-undertone) – Des tests simples à faire chez soi pour chaud, froid ou neutre
-- [Comment trouver le rouge à lèvres parfait pour votre teint (Guide 2026)](/blog/perfect-red-lipstick-skin-tone) – Passez des lèvres nude à votre rouge signature
+- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2027)](/blog/how-to-determine-skin-undertone) – Des tests simples à faire chez soi pour chaud, froid ou neutre
+- [Comment trouver le rouge à lèvres parfait pour votre teint (Guide 2027)](/blog/perfect-red-lipstick-skin-tone) – Passez des lèvres nude à votre rouge signature
 - [L'analyse colorimétrique pour débutantes](/color-analysis-for/beginners) – Un guide d'initiation sans jargon
 - [Analyse colorimétrique : le guide complet](/color-analysis) – Tout ce qu'il faut pour trouver vos meilleures couleurs

@@ -44,7 +44,7 @@ Renk analizi teknik gibi görünse de makyaj için yalnızca üç fikre ihtiyac�
 
 Alt tonunuz, yüzeydeki ten renginizin altındaki ince renk tonudur. **Sıcak** alt tonlar altın, şeftali veya sarımsı yöne eğilir. **Soğuk** alt tonlar pembe, gül rengi veya mavimsi yöne eğilir. **Nötr** alt tonlar ikisinin dengesidir.
 
-Bu, makyaj için tek başına en önemli etkendir. Koyuluğunuzla uyuşan ama alt tonunuzla uyuşmayan bir fondöten, ne kadar iyi yayarsanız yayın gri, turuncu veya küllü görünür. Kendi alt tonunuzdan emin değilseniz, [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2026)](/blog/how-to-determine-skin-undertone) rehberimiz evde yapabileceğiniz basit kontrolleri anlatıyor.
+Bu, makyaj için tek başına en önemli etkendir. Koyuluğunuzla uyuşan ama alt tonunuzla uyuşmayan bir fondöten, ne kadar iyi yayarsanız yayın gri, turuncu veya küllü görünür. Kendi alt tonunuzdan emin değilseniz, [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2027)](/blog/how-to-determine-skin-undertone) rehberimiz evde yapabileceğiniz basit kontrolleri anlatıyor.
 
 ### 2. Derinlik: açık, orta veya koyu
 
@@ -163,7 +163,7 @@ Makyaj eğlenceli olmalı, kalınabilecek bir sınav değil. Tonlarınız doğal
 
 - [Her Renk Sezonu İçin En İyi Makyaj Renkleri: Eksiksiz Tablo](/blog/best-makeup-colors-color-season) – Fondöten, dudak, göz ve allık için eksiksiz 12 mevsim tablosu
 - [Fondöteniniz Neden Asla Uymuyor: Alt Ton Derinlemesine İnceleme](/blog/foundation-undertone-guide) – Bazınızdaki alt ton hatalarını düzeltin
-- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2026)](/blog/how-to-determine-skin-undertone) – Sıcak, soğuk veya nötr için evde basit testler
-- [Cilt Tonunuza Uygun Mükemmel Kırmızı Ruju Nasıl Bulursunuz (2026 Rehberi)](/blog/perfect-red-lipstick-skin-tone) – Nude dudaklardan imza kırmızınıza geçin
+- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2027)](/blog/how-to-determine-skin-undertone) – Sıcak, soğuk veya nötr için evde basit testler
+- [Cilt Tonunuza Uygun Mükemmel Kırmızı Ruju Nasıl Bulursunuz (2027 Rehberi)](/blog/perfect-red-lipstick-skin-tone) – Nude dudaklardan imza kırmızınıza geçin
 - [Yeni Başlayanlar İçin Renk Analizi](/color-analysis-for/beginners) – Jargonsuz bir başlangıç rehberi
 - [Renk Analizi Rehberi: Mevsiminizi ve Renklerinizi Bulun](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey

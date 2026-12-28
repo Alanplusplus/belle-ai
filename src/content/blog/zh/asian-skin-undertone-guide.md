@@ -142,5 +142,5 @@ faq:
 - [12 季色彩分析：完整指南](/color-analysis)——12 季型如何运作，以及怎么找到属于自己的季型
 - [亚洲肤色的色彩分析](/color-analysis-for/asian-skin)——适合亚洲肤色的季型与用色建议
 - [亚洲肤色对照表：12 种深浅与底色，怎么找到自己的位置](/blog/asian-skin-tone-chart)——按深浅与底色排列的 12 个参考色
-- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)——在家自测暖调、冷调或中性
+- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)——在家自测暖调、冷调或中性
 - [橄榄调底色：最容易被误解的肤色底色全面解析](/blog/olive-undertone-guide)——识别橄榄调底色并选色的完整说明

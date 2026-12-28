@@ -160,7 +160,7 @@ Kannst du Tiefe und Unterton benennen, wird Foundation und Farbwahl weniger Rate
 
 - [Vollständige Farbanalyse-Anleitung](/color-analysis) – So funktionieren die 12 Saisons und wie du deine findest
 - [Farbanalyse für asiatische Hauttöne](/color-analysis-for/asian-skin) – Saisons und Farben, die asiatischen Hauttönen schmeicheln
-- [Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2026)](/blog/how-to-determine-skin-undertone) – Einfache Heimtests für warm, kühl oder neutral
+- [Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2027)](/blog/how-to-determine-skin-undertone) – Einfache Heimtests für warm, kühl oder neutral
 - [Koreanische Farbanalyse: Warum sie die Welt erobert](/blog/korean-personal-color-analysis) – Wie 퍼스널컬러 funktioniert und wie es sich zum 12-Saisons-System verhält
 - [Olivfarbene Haut nach Herkunft: Wie Oliv-Untertöne in verschiedenen Kulturen wirken](/blog/olive-skin-by-ethnicity) – Wie Oliv-Untertöne in verschiedenen Kulturen auftreten
 - [Oliv-Unterton: Der am häufigsten missverstandene Hautton einfach erklärt](/blog/olive-undertone-guide) – Oliv-Unterton erkennen und passend stylen

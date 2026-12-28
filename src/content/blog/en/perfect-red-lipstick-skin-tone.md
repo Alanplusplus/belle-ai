@@ -1,5 +1,5 @@
 ---
-title: "How to Find the Perfect Red Lipstick for Your Skin Tone (2026 Guide)"
+title: "How to Find the Perfect Red Lipstick for Your Skin Tone (2027 Guide)"
 description: "Stop guessing your red lipstick. Match red shades to warm, cool, or neutral undertones, with specific picks for every skin tone."
 date: "2026-07-29"
 tags: ["red lipstick", "skin undertone", "makeup tips", "color analysis", "beauty"]
@@ -169,6 +169,6 @@ Running a selfie through an AI color analysis tool can flag your undertone and a
 ## Related Articles
 
 - [The Best Makeup Colors for Every Color Season: A Complete Chart](/blog/best-makeup-colors-color-season) — Lip, eye, and blush shades matched to your seasonal type
-- [Am I Warm or Cool Toned? The Definitive Undertone Guide (2026)](/blog/how-to-determine-skin-undertone) — Confirm your undertone before choosing a red
-- [Best Colors for Warm Undertones: Your Complete Style Guide (2026)](/blog/best-colors-for-warm-undertones) — Full wardrobe palette for warm-toned skin
+- [Am I Warm or Cool Toned? The Definitive Undertone Guide (2027)](/blog/how-to-determine-skin-undertone) — Confirm your undertone before choosing a red
+- [Best Colors for Warm Undertones: Your Complete Style Guide (2027)](/blog/best-colors-for-warm-undertones) — Full wardrobe palette for warm-toned skin
 

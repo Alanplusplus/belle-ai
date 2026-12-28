@@ -228,6 +228,6 @@ faq:
 ## 관련 글
 
 - [퍼스널컬러 진단 가이드: 시즌과 베스트 컬러 찾기](/color-analysis) — 잘 어울리는 색을 찾기 위해 알아야 할 모든 것
-- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2026)](/blog/how-to-determine-skin-undertone) — 7가지 테스트 방법이 담긴 전체 언더톤 가이드
+- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2027)](/blog/how-to-determine-skin-undertone) — 7가지 테스트 방법이 담긴 전체 언더톤 가이드
 - [쿨톤 vs 웜톤: 언더톤 찾는 5가지 간단한 테스트(사진 예시 포함)](/blog/cool-tone-vs-warm-tone) — 쿨·웜 기초 비교
 - [쿨톤에 어울리는 색: 옷, 메이크업, 헤어](/blog/best-colors-for-cool-undertones) — 쿨톤 피부 전용 가이드

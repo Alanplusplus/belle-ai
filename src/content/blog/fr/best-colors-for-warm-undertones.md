@@ -1,5 +1,5 @@
 ---
-title: "Les meilleures couleurs pour les sous-tons chauds : votre guide de style complet (2026)"
+title: "Les meilleures couleurs pour les sous-tons chauds : votre guide de style complet (2027)"
 description: "Les 15 meilleures teintes pour les sous-tons chauds : vêtements, maquillage et cheveux. Sélection pour peaux dorées, pêche et olive. Outil IA gratuit inclus."
 date: "2026-07-28"
 updated: "2026-11-29"
@@ -366,5 +366,5 @@ Le test le plus rapide est celui des veines : regardez les veines à l'intérieu
 
 - [Colorimétrie en 12 saisons : le guide complet](/color-analysis) – Tout ce qu'il faut pour trouver vos meilleures couleurs
 - [Ton froid vs ton chaud : 5 tests faciles pour trouver votre sous-ton (avec photos)](/blog/cool-tone-vs-warm-tone) – Confirmez si vous êtes vraiment à sous-ton chaud
-- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/blog/how-to-determine-skin-undertone) – Le guide définitif du sous-ton
+- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2027)](/blog/how-to-determine-skin-undertone) – Le guide définitif du sous-ton
 - [Guide de colorimétrie personnelle : les 12 types saisonniers expliqués (avec test gratuit)](/blog/personal-color-analysis-guide) – Comprenez les 12 types saisonniers

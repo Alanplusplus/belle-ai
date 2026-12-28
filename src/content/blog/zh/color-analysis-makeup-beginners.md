@@ -44,7 +44,7 @@ image: "/images/blog/color-analysis-makeup-beginners.webp"
 
 底色是隐藏在你表层肤色之下的细微色相。**暖调**偏金黄、偏桃色或偏黄。**冷调**偏粉、偏玫瑰色或略带青蓝。**中性调**则是两者的平衡。
 
-这是化妆中最重要的单一因素。一款深浅与你匹配、底色却不对的粉底，无论你怎么推开，都会显得发灰、发橙或发白。如果你还不确定自己的底色，我们的[怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)里有简单的居家自测方法。
+这是化妆中最重要的单一因素。一款深浅与你匹配、底色却不对的粉底，无论你怎么推开，都会显得发灰、发橙或发白。如果你还不确定自己的底色，我们的[怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)里有简单的居家自测方法。
 
 ### 2. 深浅：浅、中还是深
 
@@ -163,7 +163,7 @@ image: "/images/blog/color-analysis-makeup-beginners.webp"
 
 - [各色彩季型最佳彩妆色号：完整对照表](/blog/best-makeup-colors-color-season)——粉底、唇色、眼影、腮红的完整 12 季型对照表
 - [为什么你的粉底永远不对色号：肤色底色深度解析](/blog/foundation-undertone-guide)——解决底妆里的底色失误
-- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)——判断暖调、冷调或中性调的简易居家测试
-- [如何找到最适合你肤色的红色口红（2026 指南）](/blog/perfect-red-lipstick-skin-tone)——从裸色唇进阶到属于你的标志性红唇
+- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)——判断暖调、冷调或中性调的简易居家测试
+- [如何找到最适合你肤色的红色口红（2027 指南）](/blog/perfect-red-lipstick-skin-tone)——从裸色唇进阶到属于你的标志性红唇
 - [新手色彩分析指南](/color-analysis-for/beginners)——不讲术语的入门指南
 - [色彩分析：完整指南](/color-analysis)——找到最适合你的颜色所需了解的一切

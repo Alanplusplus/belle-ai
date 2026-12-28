@@ -1,5 +1,5 @@
 ---
-title: "웜톤에 어울리는 색: 완벽 스타일 가이드 (2026)"
+title: "웜톤에 어울리는 색: 완벽 스타일 가이드 (2027)"
 description: "웜톤 피부를 위한 베스트 15색 — 의류, 메이크업, 헤어 컬러 추천. 골드, 피치, 올리브 톤별 맞춤 컬러. 무료 AI 퍼스널컬러 진단."
 date: "2026-07-28"
 updated: "2026-11-29"
@@ -366,5 +366,5 @@ image: "/images/blog/best-colors-for-warm-undertones.webp"
 
 - [퍼스널컬러 진단: 완벽 가이드](/color-analysis) — 베스트 컬러를 찾기 위해 알아야 할 모든 것
 - [쿨톤 vs 웜톤: 5가지 간단한 테스트](/blog/cool-tone-vs-warm-tone) — 정말 웜톤인지 확인하기
-- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2026)](/blog/how-to-determine-skin-undertone) — 결정판 언더톤 가이드
+- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2027)](/blog/how-to-determine-skin-undertone) — 결정판 언더톤 가이드
 - [퍼스널컬러 진단 완벽 가이드: 12가지 시즌 타입 해설](/blog/personal-color-analysis-guide) — 12시즌 타입 전체 이해하기

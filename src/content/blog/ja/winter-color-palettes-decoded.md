@@ -297,5 +297,5 @@ AIカラー診断ツールがこれをはるかに身近にしました。[AIカ
 - [秋カラーパレット解説：ディープオータム vs トゥルーオータム vs ソフトオータム](/blog/autumn-color-palettes-decoded) — このガイドのウォーム対応版
 - [夏カラーパレット完全解説：ライトサマー vs トゥルーサマー vs ソフトサマー](/blog/summer-color-palettes-decoded) — もうひとつのクールシーズンファミリーの解説
 - [スプリングカラーパレット完全解説：ブライトスプリング vs トゥルースプリング vs ライトスプリング](/blog/spring-color-palettes-decoded) — ブライトウィンターのウォームな隣人
-- [ディープウィンター カラーパレット：2026年完全スタイルガイド](/blog/deep-winter-color-palette-guide) — ディープウィンター専門の深掘りガイド
+- [ディープウィンター カラーパレット：2027年完全スタイルガイド](/blog/deep-winter-color-palette-guide) — ディープウィンター専門の深掘りガイド
 - [ブルベならサマー？ウィンター？見分け方（2分テスト）](/blog/cool-undertone-summer-or-winter) — クールシーズンの見分け方

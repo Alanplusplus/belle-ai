@@ -105,5 +105,5 @@ image: "/images/blog/occasion-makeup-guide-by-event.webp"
 ## 関連記事
 
 - [12シーズン別・ベストメイクカラー完全チャート](/blog/best-makeup-colors-color-season) — シーズン別のリップ・アイ・チークのおすすめ
-- [自分の肌色に合う完璧な赤リップの見つけ方（2026年版）](/blog/perfect-red-lipstick-skin-tone) — 夜のルック向けにアンダートーンに合わせた赤
+- [自分の肌色に合う完璧な赤リップの見つけ方（2027年版）](/blog/perfect-red-lipstick-skin-tone) — 夜のルック向けにアンダートーンに合わせた赤
 - [ファンデーションが合わない本当の理由：アンダートーン徹底解説](/blog/foundation-undertone-guide) — どんなシーンでも崩れにくいベース作り

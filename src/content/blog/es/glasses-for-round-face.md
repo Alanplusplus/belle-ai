@@ -117,4 +117,4 @@ Para una segunda opinión más rápida, la [recomendación de gafas con IA](/gla
 - [Las mejores gafas para tu forma de cara: guía completa](/blog/best-glasses-for-face-shape) — Monturas para las seis formas de cara, una al lado de la otra
 - [Cómo elegir gafas que favorezcan tu forma de cara Y tu estación de color](/blog/glasses-face-shape-color-season) — Combina la forma de montura con el color adecuado
 - [Los mejores pendientes para cada forma de rostro: guía visual](/blog/best-earring-styles-face-shape) — Equilibra una cara redonda con los pendientes adecuados
-- [El mejor peinado para tu forma de rostro: 7 tipos con ejemplos visuales (2026)](/blog/face-shape-hairstyle-guide) — Cortes que añaden longitud a una cara redonda
+- [El mejor peinado para tu forma de rostro: 7 tipos con ejemplos visuales (2027)](/blog/face-shape-hairstyle-guide) — Cortes que añaden longitud a una cara redonda

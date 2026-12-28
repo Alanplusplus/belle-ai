@@ -256,7 +256,7 @@ Pour le sous-ton, les outils de colorimétrie par IA peuvent constituer un secon
 ## Articles connexes
 
 - [Colorimétrie en 12 saisons : le guide complet](/color-analysis) – Tout ce qu'il faut pour trouver vos meilleures couleurs
-- [Palette Hiver profond : votre guide de style complet pour 2026](/blog/deep-winter-color-palette-guide) – Tout ce que les Hivers Profonds doivent savoir sur leurs couleurs signature
-- [Comment trouver le rouge à lèvres parfait pour votre teint (Guide 2026)](/blog/perfect-red-lipstick-skin-tone) – Un guide approfondi pour assortir les rouges à lèvres aux sous-tons chauds, froids et neutres
+- [Palette Hiver profond : votre guide de style complet pour 2027](/blog/deep-winter-color-palette-guide) – Tout ce que les Hivers Profonds doivent savoir sur leurs couleurs signature
+- [Comment trouver le rouge à lèvres parfait pour votre teint (Guide 2027)](/blog/perfect-red-lipstick-skin-tone) – Un guide approfondi pour assortir les rouges à lèvres aux sous-tons chauds, froids et neutres
 - [La Science Derrière l'Analyse des Couleurs Personnelles : Comment Ça Marche Vraiment](/blog/science-behind-personal-color-analysis) – Comprendre la science des couleurs qui rend la typologie saisonnière possible
 - [Guide maquillage par occasion : le bon look pour chaque événement](/blog/occasion-makeup-guide-by-event) – Comment adapter l'intensité de votre maquillage selon le contexte

@@ -177,4 +177,4 @@ Oliv oder neutral unsicher? Unsere KI-Farbanalyse kann dir eine Zweitmeinung zum
 - [Farbanalyse-Leitfaden: Saison finden und beste Farben wählen](/color-analysis) – Alles, was du wissen musst, um deine besten Farben zu finden
 - [Oliv-Unterton: Der am häufigsten missverstandene Hautton einfach erklärt](/blog/olive-undertone-guide) – Olivhaut erkennen und stylen
 - [Oliv vs warmer Unterton: Warum Olivhaut nicht einfach warm ist](/blog/olive-vs-warm-undertone) – Warum Olivhaut nicht einfach warm oder kühl ist
-- [Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2026)](/blog/how-to-determine-skin-undertone) – Sieben Testmethoden zur Unterton-Bestimmung
+- [Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2027)](/blog/how-to-determine-skin-undertone) – Sieben Testmethoden zur Unterton-Bestimmung

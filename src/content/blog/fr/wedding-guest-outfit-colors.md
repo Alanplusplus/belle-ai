@@ -125,7 +125,7 @@ Les demoiselles d'honneur portent souvent des pastels poussiéreux ou des couleu
 
 **3. Choisir selon la tendance plutôt que la saison**
 
-« Le jaune beurre est la couleur de 2026 » ne veut rien dire si vous êtes Hiver profond. Les tendances sont des suggestions, pas des obligations. Votre meilleure couleur à chaque mariage est celle qui fait briller votre peau, peu importe ce qui est à la mode.
+« Le jaune beurre est la couleur de l'année » ne veut rien dire si vous êtes Hiver profond. Les tendances sont des suggestions, pas des obligations. Votre meilleure couleur à chaque mariage est celle qui fait briller votre peau, peu importe ce qui est à la mode.
 
 **4. Ignorer l'éclairage du lieu**
 

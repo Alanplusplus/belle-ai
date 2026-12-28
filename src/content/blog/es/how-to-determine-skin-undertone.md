@@ -1,5 +1,5 @@
 ---
-title: "¿Tengo tono cálido o frío? La guía definitiva del subtono (2026)"
+title: "¿Tengo tono cálido o frío? La guía definitiva del subtono (2027)"
 description: "¿Tono cálido o frío? Siete métodos para determinar tu subtono en casa, con fotos de ejemplo y consejos de expertos."
 date: "2026-07-08"
 tags: ["subtono", "cálido o frío", "tono de piel", "colorimetría", "consejos de belleza"]

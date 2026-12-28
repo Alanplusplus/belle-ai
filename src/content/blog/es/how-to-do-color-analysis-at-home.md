@@ -211,7 +211,7 @@ Sí, ambos. La luz artificial añade dominante de color e incluso un maquillaje 
 ## Artículos relacionados
 
 - [Guía completa de colorimetría](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores
-- [¿Qué es el análisis de color? Guía completa para principiantes (2026)](/blog/what-is-color-analysis) – La guía para principiantes
+- [¿Qué es el análisis de color? Guía completa para principiantes (2027)](/blog/what-is-color-analysis) – La guía para principiantes
 - [¿Qué estación soy? Encuentra tu estación de color](/blog/what-color-season-am-i) – Encaja tus resultados con una estación
 - [Análisis de color AI gratis online: Cómo encontrar tus colores sin pagar $300](/blog/free-ai-color-analysis-online) – Contrasta tu resultado con IA
 - [Mejores apps y herramientas de colorimetría con IA (2026): comparativa honesta](/blog/best-ai-color-analysis-apps) – Comparativa honesta de las principales herramientas

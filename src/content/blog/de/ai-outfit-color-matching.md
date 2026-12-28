@@ -80,6 +80,6 @@ Sieh sofort den Unterschied zwischen deinen besten und schlechtesten Farben.
 
 ## Verwandte Artikel
 
-- [Was ist eine Farbanalyse? Farbtypen, Ablauf & Kosten erklärt (2026)](/blog/what-is-color-analysis) – Versteh die Grundlagen, bevor du KI-Farbanalyse ausprobierst
+- [Was ist eine Farbanalyse? Farbtypen, Ablauf & Kosten erklärt (2027)](/blog/what-is-color-analysis) – Versteh die Grundlagen, bevor du KI-Farbanalyse ausprobierst
 - [Capsule Wardrobe nach Farbtyp erstellen: Eine Schritt-für-Schritt-Anleitung](/blog/capsule-wardrobe-color-season) – Wende deine Palette beim täglichen Einkaufen an
 - [Online für deinen Farbtyp einkaufen (ohne Fehlkäufe)](/blog/online-shopping-color-season) – Kaufe schmeichelhafte Farben online mit Zuversicht

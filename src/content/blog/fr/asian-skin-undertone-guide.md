@@ -142,5 +142,5 @@ Commencez ce soir par le papier blanc et l'or face à l'argent, refaites-les dem
 - [Les 12 saisons colorimétriques : guide pour trouver la vôtre](/color-analysis) – Fonctionnement des 12 saisons et comment cerner la vôtre
 - [Colorimétrie pour peaux asiatiques](/color-analysis-for/asian-skin) – Saisons et couleurs adaptées aux teints d'origine asiatique
 - [Nuancier des teints asiatiques : tons, noms et comment trouver le vôtre](/blog/asian-skin-tone-chart) – 12 teintes de référence par profondeur et sous-ton
-- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/blog/how-to-determine-skin-undertone) – Tests simples à la maison pour chaud, froid ou neutre
+- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2027)](/blog/how-to-determine-skin-undertone) – Tests simples à la maison pour chaud, froid ou neutre
 - [Sous-ton olive : le teint le plus mal compris expliqué](/blog/olive-undertone-guide) – Guide complet pour repérer l'olive et choisir les bonnes couleurs

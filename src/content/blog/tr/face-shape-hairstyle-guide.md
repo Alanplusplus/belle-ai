@@ -1,5 +1,5 @@
 ---
-title: "Yüz Şeklinize En Uygun Saç Modeli: 7 Tip Görsel Örneklerle (2026)"
+title: "Yüz Şeklinize En Uygun Saç Modeli: 7 Tip Görsel Örneklerle (2027)"
 description: "Yüz şeklinize göre mükemmel saç modelinizi bulun. Oval, yuvarlak, kare, kalp, uzun, elmas ve üçgen yüzler için uzman önerileri; perde ve ayrım dahil."
 date: "2026-07-03"
 tags: ["yüz şekli", "saç modeli", "güzellik rehberi", "saç", "yüz şekline göre saç"]

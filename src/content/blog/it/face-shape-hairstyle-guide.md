@@ -1,5 +1,5 @@
 ---
-title: "Taglio capelli in base alla forma del viso: 7 tipi con esempi (2026)"
+title: "Taglio capelli in base alla forma del viso: 7 tipi con esempi (2027)"
 description: "Scopri i tagli giusti per la tua forma del viso: ovale, rotondo, quadrato, a cuore, allungato, a diamante e triangolare, con frangia e riga."
 date: "2026-07-03"
 tags: ["forma del viso", "taglio capelli", "guida beauty", "capelli", "taglio capelli forma del viso"]

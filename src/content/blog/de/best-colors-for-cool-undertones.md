@@ -160,5 +160,5 @@ Ja. Der Hautunterton ist unabhängig davon, wie hell oder dunkel deine Haut ist.
 - [Kühler Unterton: Sommer oder Winter? So erkennst du es](/blog/cool-undertone-summer-or-winter): Die kühlen Saisons auseinanderhalten
 - [Farbanalyse: Der komplette Guide](/color-analysis): Alles, was du wissen musst, um deine besten Farben zu finden
 - [Kühl vs. Warm: 5 einfache Tests](/blog/cool-tone-vs-warm-tone): Bestätigen, ob du wirklich kühl getönt bist
-- [Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2026)](/blog/how-to-determine-skin-undertone): Der definitive Unterton-Guide
+- [Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2027)](/blog/how-to-determine-skin-undertone): Der definitive Unterton-Guide
 - [Persönliche Farbanalyse: Alle 12 Saison-Typen erklärt (mit kostenlosem Quiz)](/blog/personal-color-analysis-guide): Alle 12 saisonalen Typen verstehen

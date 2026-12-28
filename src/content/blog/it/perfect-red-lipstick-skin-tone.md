@@ -169,5 +169,5 @@ Passare un selfie attraverso uno strumento di armocromia AI può segnalare sotto
 ## Articoli correlati
 
 - [Armocromia trucco: i migliori colori make-up per ogni stagione](/blog/best-makeup-colors-color-season) — Labbra, occhi e blush abbinati al tuo tipo stagionale
-- [Sottotono pelle: guida per capire se hai sottotono caldo o freddo (2026)](/blog/how-to-determine-skin-undertone) — Conferma il sottotono prima di scegliere un rosso
-- [Migliori colori per sottotono caldo: guida stile completa (2026)](/blog/best-colors-for-warm-undertones) — Palette guardaroba completa per pelle calda  
+- [Sottotono pelle: guida per capire se hai sottotono caldo o freddo (2027)](/blog/how-to-determine-skin-undertone) — Conferma il sottotono prima di scegliere un rosso
+- [Migliori colori per sottotono caldo: guida stile completa (2027)](/blog/best-colors-for-warm-undertones) — Palette guardaroba completa per pelle calda  

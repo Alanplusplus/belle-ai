@@ -202,7 +202,7 @@ AI 分析对中性底色的人特别实用，因为它不限于二元选择—�
 ## 相关文章
 
 - [12 季色彩分析：完全指南](/color-analysis)——找到最适合你的颜色所需的一切
-- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)——含 7 种测试方法的完整指南
+- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)——含 7 种测试方法的完整指南
 - [橄榄调底色：最容易被误解的肤色底色全面解析](/blog/olive-undertone-guide)——另一个常被误判的底色类型
 - [冷调底色最适合的颜色：穿搭、妆容与发色](/blog/best-colors-for-cool-undertones)——若你略偏冷中性
-- [暖底色最适合的颜色：完整穿搭指南（2026）](/blog/best-colors-for-warm-undertones)——若你略偏暖中性
+- [暖底色最适合的颜色：完整穿搭指南（2027）](/blog/best-colors-for-warm-undertones)——若你略偏暖中性

@@ -180,6 +180,6 @@ En tutarlı online alışveriş yapanların mükemmel renk görüşüne güvenme
 ## İlgili Makaleler
 
 - [Renk Mevsimize Göre Kapsül Gardırop Nasıl Oluşturulur (Adım Adım Rehber)](/blog/capsule-wardrobe-color-season) – Paletiniz içinde çok yönlü bir gardırop oluşturun
-- [Sıcak Alt Tonlar İçin En İyi Renkler: Kapsamlı Stil Rehberiniz (2026)](/blog/best-colors-for-warm-undertones) – Sıcak tonlu alışveriş yapanlar için renk önerileri
+- [Sıcak Alt Tonlar İçin En İyi Renkler: Kapsamlı Stil Rehberiniz (2027)](/blog/best-colors-for-warm-undertones) – Sıcak tonlu alışveriş yapanlar için renk önerileri
 - [Yumuşak Sonbahar vs Yumuşak Yaz: En Sık Karıştırılan Renk Mevsimleri](/blog/soft-autumn-vs-soft-summer) – Bu benzer mevsimleri ayırt edin
 - [Renk Analizi: Kapsamlı Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey

@@ -1,6 +1,6 @@
 ---
-title: "What Is Color Analysis? The Complete Beginner's Guide (2026)"
-seoTitle: "What Is Color Analysis? The Complete Guide (2026)"
+title: "What Is Color Analysis? The Complete Beginner's Guide (2027)"
+seoTitle: "What Is Color Analysis? The Complete Guide (2027)"
 description: "What is color analysis? Learn how it works, the 4-season vs 12-season systems, how to find your undertone and your best colors. Free quiz included."
 date: "2026-07-24"
 updated: "2026-10-17"

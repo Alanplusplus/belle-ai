@@ -298,5 +298,5 @@ Reichen Beschreibungen nicht? Unsere [kostenlose KI-Farbanalyse](/) schlägt anh
 - [Herbsttyp: Farben, Subtypen & Styling – Tiefer, Echter oder Sanfter Herbst?](/blog/autumn-color-palettes-decoded) – Das warme Gegenstück zu diesem Guide
 - [Sommertyp: Heller Sommer vs. Echter Sommer vs. Sanfter Sommer](/blog/summer-color-palettes-decoded) – Die andere kühle Farbfamilie, entschlüsselt
 - [Frühlingstyp: Farben, Subtypen & Styling – Leuchtender, Echter oder Heller Frühling?](/blog/spring-color-palettes-decoded) – Der warme Nachbar des Leuchtenden Winters
-- [Tiefer Winter Farbpalette: dein kompletter Styling-Ratgeber für 2026](/blog/deep-winter-color-palette-guide) – Ein noch tieferer Einblick speziell in Tiefer Winter
+- [Tiefer Winter Farbpalette: dein kompletter Styling-Ratgeber für 2027](/blog/deep-winter-color-palette-guide) – Ein noch tieferer Einblick speziell in Tiefer Winter
 - [Kühler Unterton: Sommer oder Winter? So erkennst du es](/blog/cool-undertone-summer-or-winter) – So trennst du die kühlen Saisons voneinander

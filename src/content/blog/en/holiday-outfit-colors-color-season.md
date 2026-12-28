@@ -1,6 +1,6 @@
 ---
 title: "Holiday Outfit Colors for Your Undertone: Christmas, New Year's Eve, Lunar New Year and Valentine's Day"
-seoTitle: "Holiday Outfit Colors for Your Undertone (2026 Guide)"
+seoTitle: "Holiday Outfit Colors for Your Undertone (2027 Guide)"
 description: "Which red, green, gold or pink suits you? Christmas, New Year's Eve, Lunar New Year and Valentine's colors for warm and cool undertones, with hair and makeup."
 date: "2026-12-07"
 tags: ["holiday outfits", "christmas outfit colors", "undertone", "color season", "party outfit"]

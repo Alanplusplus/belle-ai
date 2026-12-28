@@ -256,7 +256,7 @@ Alt ton için, sıcak, soğuk veya nötr-soğuk olduğunuzdan emin değilseniz y
 ## İlgili Makaleler
 
 - [Renk Analizi: Kapsamlı Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey
-- [Derin Kış Renk Paleti: 2026 İçin Kapsamlı Stil Rehberiniz](/blog/deep-winter-color-palette-guide) – Derin Kış'ların imza renkleri hakkında bilmesi gereken her şey
-- [Cilt Tonunuza Uygun Mükemmel Kırmızı Ruju Nasıl Bulursunuz (2026 Rehberi)](/blog/perfect-red-lipstick-skin-tone) – Kırmızı ruj tonlarını sıcak, soğuk ve nötr alt tonlarla eşleştirmeye derinlemesine bakış
+- [Derin Kış Renk Paleti: 2027 İçin Kapsamlı Stil Rehberiniz](/blog/deep-winter-color-palette-guide) – Derin Kış'ların imza renkleri hakkında bilmesi gereken her şey
+- [Cilt Tonunuza Uygun Mükemmel Kırmızı Ruju Nasıl Bulursunuz (2027 Rehberi)](/blog/perfect-red-lipstick-skin-tone) – Kırmızı ruj tonlarını sıcak, soğuk ve nötr alt tonlarla eşleştirmeye derinlemesine bakış
 - [Kişisel Renk Analizinin Arkasındaki Bilim: Gerçekte Nasıl Çalışır](/blog/science-behind-personal-color-analysis) – Mevsimsel tiplemeyi mümkün kılan renk bilimini anlama
 - [Etkinliğe Göre Makyaj Rehberi: Her Etkinlik İçin Doğru Görünüm](/blog/occasion-makeup-guide-by-event) – Farklı ortamlar için makyaj yoğunluğunuzu nasıl uyarlayacağınız

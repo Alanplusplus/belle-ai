@@ -1,6 +1,6 @@
 ---
 title: "Festtags-Outfit-Farben für deinen Unterton: Weihnachten, Silvester, Chinesisches Neujahr und Valentinstag"
-seoTitle: "Festtags-Outfit-Farben für deinen Unterton (Ratgeber 2026)"
+seoTitle: "Festtags-Outfit-Farben für deinen Unterton (Ratgeber 2027)"
 description: "Welches Rot, Grün, Gold oder Pink steht dir? Farben für Weihnachten, Silvester, Neujahr & Valentinstag für warme und kühle Untertöne mit Make-up."
 date: "2026-12-07"
 tags: ["Festtags-Outfits", "Weihnachtsoutfit Farben", "Unterton", "Farbtyp", "Party-Outfit"]

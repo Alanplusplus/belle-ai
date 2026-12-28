@@ -1,5 +1,5 @@
 ---
-title: "Comment trouver le rouge à lèvres parfait pour votre teint (guide 2026)"
+title: "Comment trouver le rouge à lèvres parfait pour votre teint (guide 2027)"
 description: "Quel rouge à lèvres pour vous ? Associez les rouges à votre sous-ton chaud, froid ou neutre, avec idées par type de peau."
 date: "2026-07-29"
 tags: ["rouge à lèvres", "sous-ton de peau", "conseils maquillage", "colorimétrie", "beauté"]
@@ -169,6 +169,6 @@ Faire analyser un selfie avec un outil de colorimétrie par IA peut indiquer vot
 ## Articles connexes
 
 - [Les meilleures couleurs de maquillage pour chaque saison : guide complet avec tableau](/blog/best-makeup-colors-color-season) – Teintes de lèvres, yeux et blush selon votre type saisonnier
-- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/blog/how-to-determine-skin-undertone) – Confirmez votre sous-ton avant de choisir un rouge
-- [Les meilleures couleurs pour les sous-tons chauds : votre guide de style complet (2026)](/blog/best-colors-for-warm-undertones) – Palette garde-robe complète pour les peaux à sous-ton chaud
+- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2027)](/blog/how-to-determine-skin-undertone) – Confirmez votre sous-ton avant de choisir un rouge
+- [Les meilleures couleurs pour les sous-tons chauds : votre guide de style complet (2027)](/blog/best-colors-for-warm-undertones) – Palette garde-robe complète pour les peaux à sous-ton chaud
 

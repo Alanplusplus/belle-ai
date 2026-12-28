@@ -180,6 +180,6 @@ JPEG 压缩——几乎所有网店都在用——会牺牲细微色阶来减小
 ## 相关文章
 
 - [如何根据你的色彩季节打造胶囊衣橱（分步指南）](/blog/capsule-wardrobe-color-season)——在色板范围内打造百搭衣橱
-- [暖底色最适合的颜色：完整穿搭指南（2026）](/blog/best-colors-for-warm-undertones)——暖色调肤色的配色推荐
+- [暖底色最适合的颜色：完整穿搭指南（2027）](/blog/best-colors-for-warm-undertones)——暖色调肤色的配色推荐
 - [柔秋 vs 柔夏：最容易混淆的两种色彩季型](/blog/soft-autumn-vs-soft-summer)——区分这两种相似季型
 - [色彩分析：完全指南](/color-analysis)——找到最适合你的颜色所需的一切

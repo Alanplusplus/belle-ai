@@ -1,5 +1,5 @@
 ---
-title: "暖底色最适合的颜色：完整穿搭指南（2026）"
+title: "暖底色最适合的颜色：完整穿搭指南（2027）"
 description: "暖色调肤色的15个最佳色系——服装、妆容与发色推荐。适合金色、蜜桃色和橄榄暖调肤色的精选色彩。免费AI配色工具。"
 date: "2026-07-28"
 updated: "2026-11-29"
@@ -364,5 +364,5 @@ image: "/images/blog/best-colors-for-warm-undertones.webp"
 
 - [完整色彩分析指南](/color-analysis)——找到最适合你的颜色所需的一切
 - [冷皮暖皮怎么判断？5 个简单的在家自测方法](/blog/cool-tone-vs-warm-tone)——确认你是否真的是暖底色
-- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)——权威底色指南
+- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)——权威底色指南
 - [个人色彩分析指南：12 季型全解析（内含免费测试）](/blog/personal-color-analysis-guide)——了解全部 12 种季型

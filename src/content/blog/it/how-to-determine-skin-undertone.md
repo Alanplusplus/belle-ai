@@ -1,6 +1,6 @@
 ---
-title: "Sottotono pelle: guida per capire se hai sottotono caldo o freddo (2026)"
-seoTitle: "Sottotono pelle: test caldo o freddo — guida 2026"
+title: "Sottotono pelle: guida per capire se hai sottotono caldo o freddo (2027)"
+seoTitle: "Sottotono pelle: test caldo o freddo — guida 2027"
 description: "Sottotono pelle caldo o freddo? 7 metodi per capire il sottotono a casa, con esempi fotografici e consigli da esperti. Fai il test del sottotono ora."
 date: "2026-07-08"
 tags: ["sottotono pelle", "sottotono caldo o freddo", "test del sottotono", "armocromia", "come capire il sottotono"]

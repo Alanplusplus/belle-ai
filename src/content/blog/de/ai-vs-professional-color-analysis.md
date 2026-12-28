@@ -207,6 +207,6 @@ Unsere [kostenlose KI-Farbanalyse](/try) liefert in weniger als einer Minute ein
 ## Verwandte Artikel
 
 - [Farbanalyse](/color-analysis): Alles für deine besten Farben
-- [Was ist eine Farbanalyse? Farbtypen, Ablauf & Kosten erklärt (2026)](/blog/what-is-color-analysis): Ablauf, Farbtypen und Kosten im Überblick
+- [Was ist eine Farbanalyse? Farbtypen, Ablauf & Kosten erklärt (2027)](/blog/what-is-color-analysis): Ablauf, Farbtypen und Kosten im Überblick
 - [Farbtyp bestimmen: Welcher Farbtyp bin ich? (Test & Anleitung)](/blog/what-color-season-am-i): Schnelltest für alle vier Farbtypen
 - [Farbanalyse kostenlos mit KI: Farbtyp online per Foto bestimmen](/blog/free-ai-color-analysis-online): So funktioniert die kostenlose Vorschau

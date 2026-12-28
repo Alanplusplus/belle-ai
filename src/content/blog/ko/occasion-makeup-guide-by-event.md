@@ -105,5 +105,5 @@ image: "/images/blog/occasion-makeup-guide-by-event.webp"
 ## 관련 기사
 
 - [12시즌별 최적의 메이크업 컬러: 완벽 차트](/blog/best-makeup-colors-color-season) — 시즌별 립, 아이, 블러셔 추천
-- [내 피부톤에 맞는 완벽한 레드 립스틱 찾는 법 (2026 가이드)](/blog/perfect-red-lipstick-skin-tone) — 이브닝 룩을 위한 언더톤에 맞는 레드 쉐이드
+- [내 피부톤에 맞는 완벽한 레드 립스틱 찾는 법 (2027 가이드)](/blog/perfect-red-lipstick-skin-tone) — 이브닝 룩을 위한 언더톤에 맞는 레드 쉐이드
 - [파운데이션이 왜 항상 안 맞을까: 언더톤 완벽 가이드](/blog/foundation-undertone-guide) — 어떤 상황에도 쓸 결점 없는 베이스 만들기

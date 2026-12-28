@@ -1,5 +1,5 @@
 ---
-title: "Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)"
+title: "Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2027)"
 description: "Sous-ton chaud ou froid ? Guide avec 7 méthodes pour mieux cerner votre sous-ton à domicile, exemples photo et conseils."
 date: "2026-07-08"
 tags: ["sous-ton", "chaud ou froid", "teint", "colorimétrie", "conseils beauté"]

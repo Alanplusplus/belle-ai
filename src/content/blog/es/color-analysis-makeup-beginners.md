@@ -44,7 +44,7 @@ La colorimetría suena técnica, pero para el maquillaje solo necesitas tres ide
 
 Tu subtono es el matiz sutil que hay bajo el color superficial de tu piel. Los subtonos **cálidos** tienden a lo dorado, melocotón o amarillento. Los subtonos **fríos** tienden a lo rosado, sonrosado o azulado. Los subtonos **neutros** son un equilibrio de ambos.
 
-Este es el factor más importante para el maquillaje. Una base que coincide con tu profundidad pero no con tu subtono se verá gris, naranja o ceniza por mucho que la difumines. Si no tienes claro el tuyo, nuestra guía [¿Tengo tono cálido o frío? La guía definitiva del subtono (2026)](/blog/how-to-determine-skin-undertone) repasa comprobaciones sencillas que puedes hacer en casa.
+Este es el factor más importante para el maquillaje. Una base que coincide con tu profundidad pero no con tu subtono se verá gris, naranja o ceniza por mucho que la difumines. Si no tienes claro el tuyo, nuestra guía [¿Tengo tono cálido o frío? La guía definitiva del subtono (2027)](/blog/how-to-determine-skin-undertone) repasa comprobaciones sencillas que puedes hacer en casa.
 
 ### 2. Profundidad: clara, media o profunda
 
@@ -163,7 +163,7 @@ El maquillaje debería ser divertido, no un examen que se pueda suspender. Cuand
 
 - [Los mejores colores de maquillaje para cada estación de color: guía completa con tabla](/blog/best-makeup-colors-color-season) – La tabla completa de las 12 estaciones para base, labios, ojos y rubor
 - [Por qué tu base nunca encaja: una inmersión profunda en el subtono](/blog/foundation-undertone-guide) – Corrige los errores de subtono en tu base
-- [¿Tengo tono cálido o frío? La guía definitiva del subtono (2026)](/blog/how-to-determine-skin-undertone) – Pruebas sencillas en casa para cálido, frío o neutro
-- [Cómo encontrar el lápiz labial rojo perfecto para tu tono de piel (Guía 2026)](/blog/perfect-red-lipstick-skin-tone) – Pasa de los labios nude a tu rojo de firma
+- [¿Tengo tono cálido o frío? La guía definitiva del subtono (2027)](/blog/how-to-determine-skin-undertone) – Pruebas sencillas en casa para cálido, frío o neutro
+- [Cómo encontrar el lápiz labial rojo perfecto para tu tono de piel (Guía 2027)](/blog/perfect-red-lipstick-skin-tone) – Pasa de los labios nude a tu rojo de firma
 - [Análisis de color para principiantes](/color-analysis-for/beginners) – Una guía de inicio sin jerga
 - [Colorimetría de 12 estaciones: la guía completa](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores

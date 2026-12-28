@@ -300,5 +300,5 @@ Sadece açıklamalardan hangi Sonbahar olduğunuzu ayırt edemiyor musunuz? [Üc
 - [Derin Sonbahar Renk Paleti](/color-palette/deep-autumn) – Tam palet, makyaj ve gardırop rehberi
 - [İlkbahar Renk Paletleri Çözümlendi: Parlak İlkbahar vs Gerçek İlkbahar vs Açık İlkbahar](/blog/spring-color-palettes-decoded) – Bu rehberin sıcak mevsim karşılığı
 - [Yaz Renk Paletleri Açıklanıyor: Açık Yaz vs Gerçek Yaz vs Yumuşak Yaz](/blog/summer-color-palettes-decoded) – Soğuk soluk mevsimlerin karşılaştırması
-- [Derin Kış Renk Paleti: 2026 İçin Kapsamlı Stil Rehberiniz](/blog/deep-winter-color-palette-guide) – Derin Sonbahar'ın soğuk tonlu komşusu
+- [Derin Kış Renk Paleti: 2027 İçin Kapsamlı Stil Rehberiniz](/blog/deep-winter-color-palette-guide) – Derin Sonbahar'ın soğuk tonlu komşusu
 - [Sıcak Alt Tonlar İçin En İyi Renkler](/blog/best-colors-for-warm-undertones) – Tüm Sonbahar tipleri için geniş sıcak ton rehberi

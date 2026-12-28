@@ -1,6 +1,6 @@
 ---
 title: "Les couleurs de tenues de fête selon votre sous-ton : Noël, Nouvel An, Nouvel An lunaire et Saint-Valentin"
-seoTitle: "Couleurs tenues de fête selon votre sous-ton (Guide 2026)"
+seoTitle: "Couleurs tenues de fête selon votre sous-ton (Guide 2027)"
 description: "Quel rouge, vert, or ou rose vous va ? Couleurs de Noël, Nouvel An, Nouvel An lunaire et Saint-Valentin pour sous-tons chauds et froids, avec coiffure et maquillage."
 date: "2026-12-07"
 tags: ["tenues de fête", "couleurs tenue noël", "sous-ton", "saison colorimétrique", "tenue de soirée"]

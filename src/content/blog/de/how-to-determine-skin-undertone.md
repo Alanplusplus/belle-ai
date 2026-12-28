@@ -1,5 +1,5 @@
 ---
-title: "Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2026)"
+title: "Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2027)"
 description: "Warm oder kühl getönt? Leitfaden mit 7 Methoden zur Bestimmung deines Hautuntertons zu Hause – mit Foto-Beispielen und Expertentipps."
 date: "2026-07-08"
 tags: ["Hautunterton", "warm oder kühl", "Hautton", "Farbanalyse", "Beauty-Tipps"]

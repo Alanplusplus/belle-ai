@@ -80,6 +80,6 @@ image: "/images/blog/ai-outfit-color-matching.webp"
 
 ## 相关文章
 
-- [什么是色彩分析？完整入门指南（2026）](/blog/what-is-color-analysis)——尝试 AI 配色前先了解基础
+- [什么是色彩分析？完整入门指南（2027）](/blog/what-is-color-analysis)——尝试 AI 配色前先了解基础
 - [如何根据你的色彩季节打造胶囊衣橱（分步指南）](/blog/capsule-wardrobe-color-season)——把色盘应用到日常购物
 - [如何网购你的色彩季型单品（不踩雷）](/blog/online-shopping-color-season)——自信网购衬肤色的颜色

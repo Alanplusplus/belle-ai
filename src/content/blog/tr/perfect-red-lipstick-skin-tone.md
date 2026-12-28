@@ -1,5 +1,5 @@
 ---
-title: "Cilt Tonunuza Uygun Mükemmel Kırmızı Ruju Nasıl Bulursunuz (2026 Rehberi)"
+title: "Cilt Tonunuza Uygun Mükemmel Kırmızı Ruju Nasıl Bulursunuz (2027 Rehberi)"
 description: "Tahmin etmeyi bırakın: sıcak, soğuk veya nötr alt tona göre kırmızı ruj eşleştirmesi ve her cilt tonu için özel renk önerileri."
 date: "2026-07-29"
 tags: ["kırmızı ruj", "cilt alt tonu", "makyaj ipuçları", "renk analizi", "güzellik"]
@@ -169,6 +169,6 @@ Bir selfie'yi yapay zeka renk analizi aracından geçirmek, profesyonellerin bak
 ## İlgili Makaleler
 
 - [Her Renk Sezonu İçin En İyi Makyaj Renkleri: Eksiksiz Tablo](/blog/best-makeup-colors-color-season) – Dudak, göz ve allık tonlarını mevsimsel tipinize göre eşleştirin
-- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2026)](/blog/how-to-determine-skin-undertone) – Kırmızı seçmeden önce alt tonunuzu doğrulayın
-- [Sıcak Alt Tonlar İçin En İyi Renkler: Kapsamlı Stil Rehberiniz (2026)](/blog/best-colors-for-warm-undertones) – Sıcak alt tonlu cilt için tam gardırop paleti
+- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2027)](/blog/how-to-determine-skin-undertone) – Kırmızı seçmeden önce alt tonunuzu doğrulayın
+- [Sıcak Alt Tonlar İçin En İyi Renkler: Kapsamlı Stil Rehberiniz (2027)](/blog/best-colors-for-warm-undertones) – Sıcak alt tonlu cilt için tam gardırop paleti
 

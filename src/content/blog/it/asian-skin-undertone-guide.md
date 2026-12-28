@@ -142,5 +142,5 @@ Parti stasera con il foglio bianco e oro vs argento, ripetili domani e tieni la 
 - [Guida completa all'armocromia](/color-analysis) — Come funzionano le 12 stagioni e come trovare la tua
 - [Armocromia per pelle asiatica](/color-analysis-for/asian-skin) — Stagioni e colori adatti alla carnagione asiatica
 - [Carnagione asiatica: tabella sottotoni e 12 sfumature](/blog/asian-skin-tone-chart) — 12 sfumature di riferimento per profondità e sottotono
-- [Sottotono pelle: guida per capire se hai sottotono caldo o freddo (2026)](/blog/how-to-determine-skin-undertone) — Test semplici a casa per caldo, freddo o neutro
+- [Sottotono pelle: guida per capire se hai sottotono caldo o freddo (2027)](/blog/how-to-determine-skin-undertone) — Test semplici a casa per caldo, freddo o neutro
 - [Sottotono oliva: guida completa al tono più frainteso](/blog/olive-undertone-guide) — Guida completa per riconoscere e valorizzare la pelle olivastra

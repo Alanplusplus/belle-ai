@@ -150,5 +150,5 @@ image: "/images/blog/science-of-color-analysis.webp"
 
 - [12シーズン・パーソナルカラー診断：完全ガイド](/color-analysis) — 似合う色を見つけるために知っておきたいことすべて
 - [パーソナルカラー診断完全ガイド：12タイプの特徴と似合う色](/blog/personal-color-analysis-guide) — 12シーズンシステムを完全理解
-- [イエベ？ブルベ？アンダートーン判別完全ガイド（2026年版）](/blog/how-to-determine-skin-undertone) — 実践的なアンダートーンテストで科学を応用
+- [イエベ？ブルベ？アンダートーン判別完全ガイド（2027年版）](/blog/how-to-determine-skin-undertone) — 実践的なアンダートーンテストで科学を応用
 - [オンラインのパーソナルカラー診断が当たらない理由（そして代わりにすべきこと）](/blog/why-color-analysis-quizzes-are-wrong) — 自己診断の限界を理解する

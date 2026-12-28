@@ -210,8 +210,8 @@ Ja, beides. Kunstlicht legt einen Farbstich auf die Haut, und schon leichtes Mak
 
 ## Weiterlesen
 
-- [Farbanalyse: So findest du deinen Farbtyp (Leitfaden 2026)](/color-analysis) – Alles, was du wissen musst, um deine besten Farben zu finden
-- [Was ist eine Farbanalyse? Farbtypen, Ablauf & Kosten erklärt (2026)](/blog/what-is-color-analysis) – Der Anfänger-Guide
+- [Farbanalyse: So findest du deinen Farbtyp (Leitfaden 2027)](/color-analysis) – Alles, was du wissen musst, um deine besten Farben zu finden
+- [Was ist eine Farbanalyse? Farbtypen, Ablauf & Kosten erklärt (2027)](/blog/what-is-color-analysis) – Der Anfänger-Guide
 - [Farbtyp bestimmen: Welcher Farbtyp bin ich? (Test & Anleitung)](/blog/what-color-season-am-i) – Ordne dein Ergebnis einer Saison zu
 - [Farbanalyse kostenlos mit KI: Farbtyp online per Foto bestimmen](/blog/free-ai-color-analysis-online) – Kontrolliere dein Ergebnis mit KI
 - [Beste KI-Farbanalyse-Apps & Tools (2026): Ein ehrlicher Vergleich](/blog/best-ai-color-analysis-apps) – Ehrlicher Vergleich der führenden Tools

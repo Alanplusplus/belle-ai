@@ -180,6 +180,6 @@ JPEG 압축 — 사실상 모든 온라인 스토어가 쓰는 형식 — 은 �
 ## 관련 글
 
 - [퍼스널컬러 시즌에 맞는 캡슐 옷장 만들기 (단계별 가이드)](/blog/capsule-wardrobe-color-season) — 팔레트 안에서 다용도 옷장 구성
-- [웜톤에 어울리는 색: 완벽 스타일 가이드 (2026)](/blog/best-colors-for-warm-undertones) — 웜톤 쇼퍼를 위한 색상 추천
+- [웜톤에 어울리는 색: 완벽 스타일 가이드 (2027)](/blog/best-colors-for-warm-undertones) — 웜톤 쇼퍼를 위한 색상 추천
 - [소프트 오텀 vs 소프트 썸머: 가장 헷갈리는 컬러 시즌](/blog/soft-autumn-vs-soft-summer) — 비슷한 시즌 구별하기
 - [퍼스널컬러 진단: 완벽 가이드](/color-analysis) — 베스트 컬러를 찾기 위해 알아야 할 모든 것

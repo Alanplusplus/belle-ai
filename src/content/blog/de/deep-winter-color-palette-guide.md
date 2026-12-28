@@ -1,5 +1,5 @@
 ---
-title: "Tiefer Winter Farbpalette: Dein kompletter Styling-Ratgeber für 2026"
+title: "Tiefer Winter Farbpalette: Dein kompletter Styling-Ratgeber für 2027"
 seoTitle: "Tiefer Winter Farbpalette: beste Farben, Make-up & Tabus"
 description: "Tiefer Winter? Hier sind deine 40+ besten Farben, ideale Make-up-Töne, Garderobe-Basics und Metalle, plus wie du Tiefer Winter von Tieferem Herbst unterscheidest."
 date: "2026-07-13"

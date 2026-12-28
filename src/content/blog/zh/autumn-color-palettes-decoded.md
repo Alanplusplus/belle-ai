@@ -300,5 +300,5 @@ faq:
 - [深秋型色板](/color-palette/deep-autumn)——完整配色、妆容与衣橱指南
 - [春季色彩盘详解：净春型 vs 暖春型 vs 浅春型](/blog/spring-color-palettes-decoded)——暖色季型的姊妹指南
 - [夏季色彩全解析：浅夏 vs 真夏 vs 柔夏，你属于哪一个？](/blog/summer-color-palettes-decoded)——冷调柔和季型的对比
-- [深冬型色彩指南：2026年完整穿搭攻略](/blog/deep-winter-color-palette-guide)——深秋的冷调邻居
-- [暖底色最适合的颜色：完整穿搭指南（2026）](/blog/best-colors-for-warm-undertones)——适用于所有秋季型的暖色调指南
+- [深冬型色彩指南：2027年完整穿搭攻略](/blog/deep-winter-color-palette-guide)——深秋的冷调邻居
+- [暖底色最适合的颜色：完整穿搭指南（2027）](/blog/best-colors-for-warm-undertones)——适用于所有秋季型的暖色调指南

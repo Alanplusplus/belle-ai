@@ -150,5 +150,5 @@ image: "/images/blog/science-of-color-analysis.webp"
 
 - [12 季色彩分析：完全指南](/color-analysis)——找到最适合你的颜色所需的一切
 - [个人色彩分析完全指南：12季型人详解](/blog/personal-color-analysis-guide)——全面了解12季型系统
-- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)——用实用底色测试应用这些科学原理
+- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)——用实用底色测试应用这些科学原理
 - [为什么网上的色彩测试总是测不准？（以及正确的做法）](/blog/why-color-analysis-quizzes-are-wrong)——了解自我评估的局限性

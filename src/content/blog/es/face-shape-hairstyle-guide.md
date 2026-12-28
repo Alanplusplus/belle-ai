@@ -1,5 +1,5 @@
 ---
-title: "El mejor peinado para tu forma de rostro: 7 tipos con ejemplos visuales (2026)"
+title: "El mejor peinado para tu forma de rostro: 7 tipos con ejemplos visuales (2027)"
 description: "Peinado según forma de rostro: ovalado, redondo, cuadrado, corazón, alargado, diamante y triangular, con flequillo y raya."
 date: "2026-07-03"
 tags: ["forma del rostro", "peinado", "guía de belleza", "cabello", "peinado según forma del rostro"]

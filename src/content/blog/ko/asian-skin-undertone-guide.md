@@ -142,5 +142,5 @@ faq:
 - [12시즌 퍼스널컬러 완벽 가이드](/color-analysis) — 12시즌 체계가 무엇이고 내 시즌을 어떻게 찾는지
 - [아시아인 피부톤 퍼스널컬러 진단](/color-analysis-for/asian-skin) — 아시아인 피부톤에 맞는 시즌과 컬러 제안
 - [아시아인 피부톤 차트: 12가지 톤·색 이름과 내 위치 찾기](/blog/asian-skin-tone-chart) — 깊이·언더톤별 12가지 기준색과 이름
-- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2026)](/blog/how-to-determine-skin-undertone) — 집에서 웜·쿨·뉴트럴을 가늠하는 방법
+- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2027)](/blog/how-to-determine-skin-undertone) — 집에서 웜·쿨·뉴트럴을 가늠하는 방법
 - [올리브톤 피부 완벽 가이드: 올리브색 피부 판별법과 퍼스널컬러](/blog/olive-undertone-guide) — 올리브톤 판별과 스타일링 요약

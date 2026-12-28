@@ -1,5 +1,5 @@
 ---
-title: "イエベに似合う色：完全スタイルガイド（2026年版）"
+title: "イエベに似合う色：完全スタイルガイド（2027年版）"
 description: "ウォームアンダートーンに似合う15の厳選カラー ー 服・メイク・ヘアカラーに。ゴールド・ピーチ・オリーブ肌向けの無料AIカラー診断。"
 date: "2026-07-28"
 updated: "2026-11-29"
@@ -366,5 +366,5 @@ image: "/images/blog/best-colors-for-warm-undertones.webp"
 
 - [12シーズン・パーソナルカラー診断：完全ガイド](/color-analysis) — ベストカラーを見つけるために知っておくべきすべて
 - [クールトーン vs ウォームトーン：5つの簡単テスト](/blog/cool-tone-vs-warm-tone) — 本当にイエベか確認する
-- [イエベ？ブルベ？アンダートーン判別完全ガイド（2026年版）](/blog/how-to-determine-skin-undertone) — 決定版アンダートーンガイド
+- [イエベ？ブルベ？アンダートーン判別完全ガイド（2027年版）](/blog/how-to-determine-skin-undertone) — 決定版アンダートーンガイド
 - [パーソナルカラー診断完全ガイド：12タイプの特徴と似合う色](/blog/personal-color-analysis-guide) — 12シーズンタイプを全て理解する

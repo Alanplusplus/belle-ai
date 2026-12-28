@@ -1,6 +1,6 @@
 ---
 title: "Colores de looks de fiesta según tu subtono: Navidad, Nochevieja, Año Nuevo Lunar y San Valentín"
-seoTitle: "Colores de looks de fiesta según tu subtono (Guía 2026)"
+seoTitle: "Colores de looks de fiesta según tu subtono (Guía 2027)"
 description: "¿Qué rojo, verde, dorado o rosa te favorece? Colores para Navidad, Nochevieja, Año Nuevo Lunar y San Valentín según tu subtono, con cabello y maquillaje."
 date: "2026-12-07"
 tags: ["looks de fiesta", "colores para navidad", "subtono", "estación de color", "look de fiesta"]

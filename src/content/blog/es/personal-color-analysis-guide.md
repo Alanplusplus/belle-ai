@@ -167,4 +167,4 @@ La teoría de la armonía cromática tiene raíces en la ciencia del color y se 
 - [Tono frío vs. tono cálido: 5 pruebas sencillas](/blog/cool-tone-vs-warm-tone) – Empieza por lo básico del subtono
 - [¿Tengo tono cálido o frío? 7 métodos](/blog/how-to-determine-skin-undertone) – Guía detallada para determinar el subtono
 - [Los mejores colores para subtonos fríos](/blog/best-colors-for-cool-undertones) – Guía de estilo para tipos fríos
-- [El mejor peinado para tu forma de rostro: 7 tipos con ejemplos visuales (2026)](/blog/face-shape-hairstyle-guide) – Combina tu colorimetría con consejos sobre la forma del rostro
+- [El mejor peinado para tu forma de rostro: 7 tipos con ejemplos visuales (2027)](/blog/face-shape-hairstyle-guide) – Combina tu colorimetría con consejos sobre la forma del rostro

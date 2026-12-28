@@ -117,4 +117,4 @@ Für eine schnellere Zweitmeinung liest Belle AIs [KI-Brillenempfehlung](/glasse
 - [Die besten Brillen für deine Gesichtsform: Der vollständige Guide](/blog/best-glasses-for-face-shape) — Fassungen für alle sechs Gesichtsformen im Vergleich
 - [So wählst du Brillen, die deiner Gesichtsform UND deinem Farbtyp schmeicheln](/blog/glasses-face-shape-color-season) — Die richtige Form mit der richtigen Rahmenfarbe kombinieren
 - [Die besten Ohrring-Stile für jede Gesichtsform: Ein visueller Ratgeber](/blog/best-earring-styles-face-shape) — Ein rundes Gesicht mit den passenden Ohrringen ausgleichen
-- [Die beste Frisur für deine Gesichtsform: 7 Typen mit visuellen Beispielen (2026)](/blog/face-shape-hairstyle-guide) — Schnitte, die ein rundes Gesicht optisch verlängern
+- [Die beste Frisur für deine Gesichtsform: 7 Typen mit visuellen Beispielen (2027)](/blog/face-shape-hairstyle-guide) — Schnitte, die ein rundes Gesicht optisch verlängern

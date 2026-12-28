@@ -297,5 +297,5 @@ AI 色彩分析工具让这一切更加便捷。像 [AI 色彩分析](/) 这样�
 - [秋季色彩解码：深秋 vs 真秋 vs 柔秋，你是哪一种？](/blog/autumn-color-palettes-decoded)——本篇指南的暖色对应篇
 - [夏季色彩全解析：浅夏 vs 真夏 vs 柔夏，你属于哪一个？](/blog/summer-color-palettes-decoded)——另一个冷色系家族的详解
 - [春季色彩盘详解：净春型 vs 暖春型 vs 浅春型](/blog/spring-color-palettes-decoded)——净冬型的暖色邻居
-- [深冬型色彩指南：2026年完整穿搭攻略](/blog/deep-winter-color-palette-guide)——专门针对深冬型的深度解读
+- [深冬型色彩指南：2027年完整穿搭攻略](/blog/deep-winter-color-palette-guide)——专门针对深冬型的深度解读
 - [冷调底色：你是夏季型还是冬季型？如何区分](/blog/cool-undertone-summer-or-winter)——如何区分冷色系季型

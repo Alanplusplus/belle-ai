@@ -1,5 +1,5 @@
 ---
-title: "Cómo encontrar el lápiz labial rojo perfecto para tu tono de piel (Guía 2026)"
+title: "Cómo encontrar el lápiz labial rojo perfecto para tu tono de piel (Guía 2027)"
 description: "Deja de adivinar qué rojo te favorece. Combínalo con subtono cálido, frío o neutro y recomendaciones por tono de piel."
 date: "2026-07-29"
 tags: ["lápiz labial rojo", "subtono de piel", "consejos de maquillaje", "colorimetría", "belleza"]
@@ -169,6 +169,6 @@ Pasar un selfie por una herramienta de colorimetría con IA puede señalar tu su
 ## Artículos relacionados
 
 - [Los mejores colores de maquillaje para cada estación de color: guía completa con tabla](/blog/best-makeup-colors-color-season) – Tonos de labio, ojos y rubor según tu tipo estacional
-- [¿Tengo tono cálido o frío? La guía definitiva del subtono (2026)](/blog/how-to-determine-skin-undertone) – Confirma tu subtono antes de elegir un rojo
-- [Los mejores colores para subtonos cálidos: tu guía de estilo completa (2026)](/blog/best-colors-for-warm-undertones) – Paleta de armario completa para piel de subtono cálido
+- [¿Tengo tono cálido o frío? La guía definitiva del subtono (2027)](/blog/how-to-determine-skin-undertone) – Confirma tu subtono antes de elegir un rojo
+- [Los mejores colores para subtonos cálidos: tu guía de estilo completa (2027)](/blog/best-colors-for-warm-undertones) – Paleta de armario completa para piel de subtono cálido
 

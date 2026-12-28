@@ -1,5 +1,5 @@
 ---
-title: "Paleta de colores Invierno profundo: tu guía de estilo completa para 2026"
+title: "Paleta de colores Invierno profundo: tu guía de estilo completa para 2027"
 seoTitle: "Paleta Invierno profundo: mejores colores, maquillaje y qué evitar"
 description: "¿Invierno profundo? Aquí tienes más de 40 colores ideales, tonos de maquillaje, básicos de armario y metales, además de cómo distinguirla de Otoño oscuro."
 date: "2026-07-13"

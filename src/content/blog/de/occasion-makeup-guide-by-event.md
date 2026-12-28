@@ -105,5 +105,5 @@ Wähl deinen Anlass, lade dein Foto hoch und erhalte einen vollständigen person
 ## Verwandte Artikel
 
 - [Die Besten Make-up-Farben für Jeden Farbtyp: Komplette Übersicht mit Tabelle](/blog/best-makeup-colors-color-season) – Saison-spezifische Lip-, Eye- und Blush-Empfehlungen
-- [So findest du den perfekten roten Lippenstift für deinen Hautton (Ratgeber 2026)](/blog/perfect-red-lipstick-skin-tone) – Rottöne an den Hautunterton für Abend-Looks anpassen
+- [So findest du den perfekten roten Lippenstift für deinen Hautton (Ratgeber 2027)](/blog/perfect-red-lipstick-skin-tone) – Rottöne an den Hautunterton für Abend-Looks anpassen
 - [Warum deine Foundation nie passt: Ein Hautunterton-Tiefeneinstieg](/blog/foundation-undertone-guide) – Makellose Base für jeden Anlass

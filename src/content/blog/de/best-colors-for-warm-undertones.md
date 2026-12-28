@@ -1,5 +1,5 @@
 ---
-title: "15 beste Farben für warme Untertöne (2026)"
+title: "15 beste Farben für warme Untertöne (2027)"
 description: "Die 15 besten Farben für warme Untertöne: Kleidung, Make-up und Haarfarbe. Empfehlungen für goldene, pfirsich- und olivfarbene Hauttöne. Kostenloses KI-Tool."
 date: "2026-07-28"
 updated: "2026-11-29"

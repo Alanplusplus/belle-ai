@@ -1,5 +1,5 @@
 ---
-title: "Was ist eine Farbanalyse? Farbtypen, Ablauf & Kosten erklärt (2026)"
+title: "Was ist eine Farbanalyse? Farbtypen, Ablauf & Kosten erklärt (2027)"
 seoTitle: "Was ist eine Farbanalyse? Ablauf, Farbtypen & Kosten"
 description: "Was ist eine Farbanalyse und wie läuft sie ab? Hautunterton, 4 und 12 Farbtypen, Kosten einer Farbberatung und die kostenlose KI-Option im Überblick."
 date: "2026-07-24"

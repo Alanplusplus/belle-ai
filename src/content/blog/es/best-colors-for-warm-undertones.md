@@ -1,5 +1,5 @@
 ---
-title: "Los mejores colores para subtonos cálidos: tu guía de estilo completa (2026)"
+title: "Los mejores colores para subtonos cálidos: tu guía de estilo completa (2027)"
 description: "Los 15 mejores tonos para subtonos cálidos: ropa, maquillaje y cabello. Pieles doradas y oliva. Herramienta de color con IA gratis."
 date: "2026-07-28"
 updated: "2026-11-29"

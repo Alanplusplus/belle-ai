@@ -80,6 +80,6 @@ Ve la diferencia entre tus mejores y peores colores al instante.
 
 ## Artículos relacionados
 
-- [¿Qué es la colorimetría? Guía completa para principiantes (2026)](/blog/what-is-color-analysis) – Entiende lo básico antes de probar la colorimetría de outfits con IA
+- [¿Qué es la colorimetría? Guía completa para principiantes (2027)](/blog/what-is-color-analysis) – Entiende lo básico antes de probar la colorimetría de outfits con IA
 - [Cómo crear un armario cápsula según tu estación de color (paso a paso)](/blog/capsule-wardrobe-color-season) – Aplica tu paleta a las compras diarias
 - [Cómo comprar online según tu estación de color (sin equivocarte)](/blog/online-shopping-color-season) – Compra colores favorecedores online con confianza

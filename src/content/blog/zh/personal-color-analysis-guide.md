@@ -235,6 +235,6 @@ Belle AI 的[免费色彩季型测试](/tools/color-quiz)通过 8 道自测题�
 
 - [12 季色彩分析：完全指南](/color-analysis)——找到最适合你的颜色所需的一切
 - [冷皮暖皮怎么判断？5 个简单的在家自测方法](/blog/cool-tone-vs-warm-tone)——从底色基础开始
-- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)——详细的底色判断指南
+- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)——详细的底色判断指南
 - [冷调底色最适合的颜色：穿搭、妆容与发色](/blog/best-colors-for-cool-undertones)——冷型穿搭指南
 - [7 种脸型适合的发型完整对照表](/blog/face-shape-hairstyle-guide)——将色彩分析与脸型建议结合

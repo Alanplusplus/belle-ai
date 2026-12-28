@@ -160,5 +160,5 @@ Belle AI는 셀카 한 장으로 컬러 시즌을 추정합니다. 이는 한 �
 - [쿨톤, 여름인가 겨울인가? 구별하는 방법](/blog/cool-undertone-summer-or-winter): 쿨 시즌을 구별하는 방법
 - [12시즌 퍼스널컬러 진단: 완벽 가이드](/color-analysis): 잘 어울리는 색을 찾기 위해 알아야 할 모든 것
 - [쿨톤 vs 웜톤: 언더톤 찾는 5가지 간단한 테스트(사진 예시 포함)](/blog/cool-tone-vs-warm-tone): 정말 쿨톤인지 확인하기
-- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2026)](/blog/how-to-determine-skin-undertone): 언더톤 확정 가이드
+- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2027)](/blog/how-to-determine-skin-undertone): 언더톤 확정 가이드
 - [퍼스널컬러 진단 완벽 가이드: 12가지 시즌 타입 해설](/blog/personal-color-analysis-guide): 12가지 시즌 타입 이해하기

@@ -144,7 +144,7 @@ Non pour le sous-ton, oui pour le teint de surface. Un bronzage ajoute de la mé
 ## Articles connexes
 
 - [Colorimétrie en 12 saisons : le guide complet](/color-analysis) – Tout ce qu'il faut pour trouver vos meilleures couleurs
-- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/blog/how-to-determine-skin-undertone) – Approfondissement sur la détermination du sous-ton
+- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2027)](/blog/how-to-determine-skin-undertone) – Approfondissement sur la détermination du sous-ton
 - [Meilleures couleurs pour les sous-tons froids : vêtements, maquillage et cheveux](/blog/best-colors-for-cool-undertones) – Guide de style complet pour les personnes à sous-ton froid
 - [Sous-ton froid : êtes-vous un Été ou un Hiver ? Comment le savoir](/blog/cool-undertone-summer-or-winter) – Le froid ne fait qu'à moitié la réponse : voici comment identifier votre saison
 - [Guide de colorimétrie personnelle : les 12 types saisonniers expliqués (avec test gratuit)](/blog/personal-color-analysis-guide) – Allez au-delà du sous-ton pour trouver votre type saisonnier complet

@@ -297,5 +297,5 @@ AI 퍼스널컬러 진단 도구가 이를 훨씬 접근하기 쉽게 만들었�
 - [가을 컬러 팔레트 해석: 딥 오텀 vs 트루 오텀 vs 소프트 오텀](/blog/autumn-color-palettes-decoded) — 이 가이드의 웜 시즌 대응편
 - [여름 컬러 팔레트 완전 해설: 라이트 서머 vs 트루 서머 vs 소프트 서머](/blog/summer-color-palettes-decoded) — 또 다른 쿨 시즌 패밀리 해설
 - [스프링 컬러 팔레트 완전 정복: 브라이트 스프링 vs 트루 스프링 vs 라이트 스프링](/blog/spring-color-palettes-decoded) — 브라이트 윈터의 웜 이웃
-- [딥 윈터 컬러 팔레트: 2026 완벽 스타일 가이드](/blog/deep-winter-color-palette-guide) — 딥 윈터 전문 심층 가이드
+- [딥 윈터 컬러 팔레트: 2027 완벽 스타일 가이드](/blog/deep-winter-color-palette-guide) — 딥 윈터 전문 심층 가이드
 - [쿨톤, 여름인가 겨울인가? 구별하는 방법](/blog/cool-undertone-summer-or-winter) — 쿨 시즌을 구분하는 법

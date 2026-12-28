@@ -125,7 +125,7 @@ Trauzeuginnen tragen oft staubige Pastelltöne oder spezifische Palettenfarben. 
 
 **3. Nach Trend statt nach Saison wählen**
 
-„Buttergelb ist die Farbe 2026" bedeutet nichts, wenn du Tiefer Winter bist. Trends sind Vorschläge, keine Vorgaben. Deine beste Farbe bei jeder Hochzeit ist die, die deine Haut zum Strahlen bringt, unabhängig vom Trend.
+„Buttergelb ist die Farbe des Jahres" bedeutet nichts, wenn du Tiefer Winter bist. Trends sind Vorschläge, keine Vorgaben. Deine beste Farbe bei jeder Hochzeit ist die, die deine Haut zum Strahlen bringt, unabhängig vom Trend.
 
 **4. Die Beleuchtung des Veranstaltungsorts ignorieren**
 

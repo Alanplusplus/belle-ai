@@ -125,7 +125,7 @@ Las damas de honor suelen llevar pasteles empolvados o colores específicos de l
 
 **3. Elegir según la tendencia en lugar de la estación**
 
-"El amarillo mantequilla es el color de 2026" no significa nada si eres Invierno profundo. Las tendencias son sugerencias, no mandatos. Tu mejor color en cada boda es el que hace brillar tu piel, sin importar lo que esté de moda.
+"El amarillo mantequilla es el color del año" no significa nada si eres Invierno profundo. Las tendencias son sugerencias, no mandatos. Tu mejor color en cada boda es el que hace brillar tu piel, sin importar lo que esté de moda.
 
 **4. Ignorar la iluminación del lugar**
 

@@ -1,5 +1,5 @@
 ---
-title: "La meilleure coiffure pour votre forme de visage : 7 types avec exemples visuels (2026)"
+title: "La meilleure coiffure pour votre forme de visage : 7 types avec exemples visuels (2027)"
 description: "Coiffure idéale par forme de visage : ovale, rond, carré, cœur, allongé, diamant et triangulaire, franges et raies comprises."
 date: "2026-07-03"
 tags: ["forme du visage", "coiffure", "guide beauté", "cheveux", "coiffure selon forme du visage"]

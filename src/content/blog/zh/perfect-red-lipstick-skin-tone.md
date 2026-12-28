@@ -1,5 +1,5 @@
 ---
-title: "如何找到最适合你肤色的红色口红（2026 指南）"
+title: "如何找到最适合你肤色的红色口红（2027 指南）"
 description: "别再凭感觉选红色口红了。学会根据暖皮、冷皮或中性皮匹配红色系色号，每种肤色都有具体推荐。"
 date: "2026-07-29"
 tags: ["红色口红", "肤色色调", "美妆技巧", "色彩分析", "美妆"]
@@ -169,6 +169,6 @@ image: "/images/blog/perfect-red-lipstick-skin-tone.webp"
 ## 相关文章
 
 - [各色彩季型最佳彩妆色号：完整对照表](/blog/best-makeup-colors-color-season) —— 按季型匹配的唇妆、眼妆与腮红色号
-- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone) —— 选红唇前先确认底色
-- [暖底色最适合的颜色：完整穿搭指南（2026）](/blog/best-colors-for-warm-undertones) —— 暖皮完整衣橱色盘
+- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone) —— 选红唇前先确认底色
+- [暖底色最适合的颜色：完整穿搭指南（2027）](/blog/best-colors-for-warm-undertones) —— 暖皮完整衣橱色盘
 

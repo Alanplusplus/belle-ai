@@ -1,5 +1,5 @@
 ---
-title: "Comment choisir des lunettes de soleil selon votre forme de visage et votre teint : guide 2026"
+title: "Comment choisir des lunettes de soleil selon votre forme de visage et votre teint : guide 2027"
 description: "Forme de visage, sous-ton et colorimétrie pour choisir des lunettes de soleil qui vous mettent vraiment en valeur."
 date: "2026-10-05"
 tags: ["lunettes", "forme de visage", "colorimétrie", "accessoires", "guide de style"]

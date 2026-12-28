@@ -1,5 +1,5 @@
 ---
-title: "Occhiali da sole: forma del viso e sottotono — guida 2026"
+title: "Occhiali da sole: forma del viso e sottotono — guida 2027"
 description: "Oltre i consigli generici: forma del viso, sottotono e stagione cromatica insieme per trovare occhiali che valorizzano viso e colori."
 date: "2026-10-05"
 tags: ["occhiali da sole", "forma del viso occhiali", "armocromia", "sottotono pelle", "accessori"]

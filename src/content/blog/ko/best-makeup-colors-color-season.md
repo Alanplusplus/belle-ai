@@ -256,7 +256,7 @@ image: "/images/blog/best-makeup-colors-color-season.webp"
 ## 관련 글
 
 - [퍼스널컬러 진단: 완벽 가이드](/color-analysis) — 베스트 컬러를 찾기 위해 알아야 할 모든 것
-- [딥 윈터 컬러 팔레트: 2026 완벽 스타일 가이드](/blog/deep-winter-color-palette-guide) — 딥 윈터 시그니처 컬러 완전 해설
-- [내 피부톤에 맞는 완벽한 레드 립스틱 찾는 법 (2026 가이드)](/blog/perfect-red-lipstick-skin-tone) — 웜·쿨·뉴트럴 언더톤별 레드 립 매칭
+- [딥 윈터 컬러 팔레트: 2027 완벽 스타일 가이드](/blog/deep-winter-color-palette-guide) — 딥 윈터 시그니처 컬러 완전 해설
+- [내 피부톤에 맞는 완벽한 레드 립스틱 찾는 법 (2027 가이드)](/blog/perfect-red-lipstick-skin-tone) — 웜·쿨·뉴트럴 언더톤별 레드 립 매칭
 - [퍼스널컬러 진단의 과학: 실제로 어떻게 작동하는가](/blog/science-behind-personal-color-analysis) — 시즌 분류를 뒷받침하는 색채 과학
 - [상황별 메이크업 가이드: 모든 이벤트에 맞는 룩](/blog/occasion-makeup-guide-by-event) — 상황에 따른 메이크업 강도 조절법

@@ -180,6 +180,6 @@ Les acheteuses les plus régulières n'ont pas une vision des couleurs parfaite.
 ## Articles connexes
 
 - [Comment Créer une Garde-Robe Capsule Selon Votre Saison de Couleurs (Guide Étape par Étape)](/blog/capsule-wardrobe-color-season) – Créez une garde-robe polyvalente dans votre palette
-- [Les meilleures couleurs pour les sous-tons chauds : votre guide de style complet (2026)](/blog/best-colors-for-warm-undertones) – Recommandations de couleurs pour les personnes à sous-ton chaud
+- [Les meilleures couleurs pour les sous-tons chauds : votre guide de style complet (2027)](/blog/best-colors-for-warm-undertones) – Recommandations de couleurs pour les personnes à sous-ton chaud
 - [Automne doux vs Été doux : les saisons de couleurs les plus souvent confondues](/blog/soft-autumn-vs-soft-summer) – Distinguez ces saisons similaires
 - [Colorimétrie : le guide complet](/color-analysis) – Tout ce qu'il faut savoir pour trouver vos meilleures couleurs

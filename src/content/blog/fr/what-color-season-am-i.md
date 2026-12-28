@@ -45,7 +45,7 @@ Votre saison est déterminée par trois facteurs : sous-ton (chaud ou froid), pr
 - Portez un haut blanc ou neutre.
 - Les cheveux colorés trompent : basez-vous sur votre couleur naturelle, vos racines ou vos sourcils.
 
-Aucun test ne suffit à lui seul. Ce qui compte, c'est que plusieurs indices pointent dans la même direction. Si vous avez la peau olive, le voile verdâtre peut induire en erreur ; le [guide du sous-ton olive](/blog/olive-undertone-guide) explique comment l'interpréter. Pour le sous-ton en général, voir [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/blog/how-to-determine-skin-undertone).
+Aucun test ne suffit à lui seul. Ce qui compte, c'est que plusieurs indices pointent dans la même direction. Si vous avez la peau olive, le voile verdâtre peut induire en erreur ; le [guide du sous-ton olive](/blog/olive-undertone-guide) explique comment l'interpréter. Pour le sous-ton en général, voir [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2027)](/blog/how-to-determine-skin-undertone).
 
 Répondez à ces trois questions pour une estimation rapide :
 
@@ -234,8 +234,8 @@ L'IA peut estimer le sous-ton, le contraste et la chroma à partir d'un selfie p
 ## Articles connexes
 
 - [Colorimétrie en 12 saisons : le guide complet](/color-analysis) – Tout ce qu'il faut pour trouver vos meilleures couleurs
-- [Qu'est-ce que l'analyse de couleur ? Guide complet pour débutants (2026)](/blog/what-is-color-analysis) – Le guide de la théorie des couleurs saisonnières pour débutantes
+- [Qu'est-ce que l'analyse de couleur ? Guide complet pour débutants (2027)](/blog/what-is-color-analysis) – Le guide de la théorie des couleurs saisonnières pour débutantes
 - [Analyse de couleur IA gratuite en ligne : Trouvez vos couleurs sans payer 300€](/blog/free-ai-color-analysis-online) – Trouvez votre saison à partir d'un selfie
 - [Comment faire sa colorimétrie à la maison : guide DIY (sans coloriste)](/blog/how-to-do-color-analysis-at-home) – Tests simples à faire vous-même
-- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/blog/how-to-determine-skin-undertone)
+- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2027)](/blog/how-to-determine-skin-undertone)
 - [Trouver sa saison de couleur avec une photo : les règles du selfie qui fonctionnent vraiment](/blog/color-season-from-photo-guide)

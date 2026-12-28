@@ -1,6 +1,6 @@
 ---
-title: "¿Qué es la colorimetría? Guía completa para principiantes (2026)"
-seoTitle: "¿Qué es la colorimetría? La guía completa (2026)"
+title: "¿Qué es la colorimetría? Guía completa para principiantes (2027)"
+seoTitle: "¿Qué es la colorimetría? La guía completa (2027)"
 description: "¿Qué es la colorimetría? Aprende cómo funciona, el sistema de 4 vs. 12 estaciones, cómo hallar tu subtono y tus mejores colores. Incluye test gratis."
 date: "2026-07-24"
 updated: "2026-10-17"

@@ -1,5 +1,5 @@
 ---
-title: "15 Best Colors for Warm Undertones (2026)"
+title: "15 Best Colors for Warm Undertones (2027)"
 description: "The best shades for warm undertones in clothing, makeup & hair. Curated picks for golden, peachy and olive skin. Free AI color tool included."
 date: "2026-07-28"
 updated: "2026-11-29"

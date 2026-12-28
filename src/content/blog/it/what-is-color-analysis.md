@@ -1,5 +1,5 @@
 ---
-title: "Cos'è l'armocromia? Guida completa per principianti (2026)"
+title: "Cos'è l'armocromia? Guida completa per principianti (2027)"
 seoTitle: "Armocromia significato: cos'è e come funziona"
 description: "Cos'è l'armocromia e che significato ha? Scopri come funziona, le 4 stagioni e le 12 sottostagioni, il sottotono e i colori che ti valorizzano. Prova gratis."
 date: "2026-07-24"

@@ -45,7 +45,7 @@ faq:
 - 穿白色或中性色上衣。
 - 染发容易误导判断：以天然发色、发根或眉毛颜色为准。
 
-任何单项测试都无法单独定论。关键是看多项迹象是否指向同一方向。如果你是橄榄肤色，偏绿的底色可能让人误判；可参阅[橄榄底色：最容易被误解的肤色底色全面解析](/blog/olive-undertone-guide)。底色判断的通用方法见[怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)。
+任何单项测试都无法单独定论。关键是看多项迹象是否指向同一方向。如果你是橄榄肤色，偏绿的底色可能让人误判；可参阅[橄榄底色：最容易被误解的肤色底色全面解析](/blog/olive-undertone-guide)。底色判断的通用方法见[怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)。
 
 回答下面三个问题，快速估算：
 
@@ -234,8 +234,8 @@ AI 可以从自然光自拍估算底色、对比度和彩度，并给出可能�
 ## 相关文章
 
 - [色彩分析：完全指南](/color-analysis)——找到最适合你的颜色所需的一切
-- [什么是色彩分析？完整入门指南（2026）](/blog/what-is-color-analysis)——季节色彩理论新手入门
+- [什么是色彩分析？完整入门指南（2027）](/blog/what-is-color-analysis)——季节色彩理论新手入门
 - [免费在线 AI 色彩分析：如何不花 $300 找到你的最佳颜色](/blog/free-ai-color-analysis-online)——用自拍找出你的季型
 - [如何在家做色彩分析：DIY 指南（无需造型师）](/blog/how-to-do-color-analysis-at-home)——可以自己做的简易测试
-- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)
+- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)
 - [用一张照片测出你的色彩季型：真正管用的自拍拍摄规则](/blog/color-season-from-photo-guide)

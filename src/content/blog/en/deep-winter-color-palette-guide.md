@@ -1,5 +1,5 @@
 ---
-title: "Deep Winter Color Palette: Your Complete Style Guide for 2026"
+title: "Deep Winter Color Palette: Your Complete Style Guide for 2027"
 seoTitle: "Deep Winter Color Palette — Best Colors, Makeup & What to Avoid"
 description: "A Deep Winter? Here are your 40+ best colors, ideal makeup shades, wardrobe staples, and metals — plus how to tell Deep Winter from Deep Autumn."
 date: "2026-07-13"

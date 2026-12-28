@@ -117,4 +117,4 @@ Per un secondo parere rapido, i [consigli occhiali con AI](/glasses-analysis) di
 - [Occhiali in base alla forma del viso: la guida completa](/blog/best-glasses-for-face-shape) — Montature per tutte e sei le forme del viso, affiancate
 - [Occhiali: forma del viso e stagione cromatica insieme](/blog/glasses-face-shape-color-season) — Abbinare la forma giusta al colore giusto della montatura
 - [Orecchini per forma del viso: guida visiva agli stili giusti](/blog/best-earring-styles-face-shape) — Bilanciare il viso rotondo con gli orecchini giusti
-- [Taglio capelli in base alla forma del viso: 7 tipi con esempi (2026)](/blog/face-shape-hairstyle-guide) — Tagli che aggiungono lunghezza al viso rotondo
+- [Taglio capelli in base alla forma del viso: 7 tipi con esempi (2027)](/blog/face-shape-hairstyle-guide) — Tagli che aggiungono lunghezza al viso rotondo

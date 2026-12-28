@@ -1,5 +1,5 @@
 ---
-title: "Best Hairstyle for Your Face Shape: 7 Types with Visual Examples (2026)"
+title: "Best Hairstyle for Your Face Shape: 7 Types with Visual Examples (2027)"
 description: "Find hairstyles for your face shape. Expert picks for oval, round, square, heart, oblong, diamond, and triangle faces, including bangs and partings."
 date: "2026-07-03"
 tags: ["face shape", "hairstyle", "beauty guide", "hair", "face shape hairstyle"]

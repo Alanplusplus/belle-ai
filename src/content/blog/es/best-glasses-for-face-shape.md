@@ -110,6 +110,6 @@ Sube tu foto y descubre tus monturas perfectas en segundos.
 
 ## Artículos relacionados
 
-- [El mejor peinado para tu forma de rostro: 7 tipos con ejemplos visuales (2026)](/blog/face-shape-hairstyle-guide) – Completa tu look con un corte favorecedor
+- [El mejor peinado para tu forma de rostro: 7 tipos con ejemplos visuales (2027)](/blog/face-shape-hairstyle-guide) – Completa tu look con un corte favorecedor
 - [Los mejores pendientes para cada forma de rostro: guía visual](/blog/best-earring-styles-face-shape) – Equilibra tu forma de rostro con los pendientes adecuados
 - [El glow-up completo con IA: cómo transformar tu estilo con tecnología](/blog/complete-ai-glow-up-guide) – Recomendaciones de gafas, cabello, color y maquillaje en un informe

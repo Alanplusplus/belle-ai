@@ -218,8 +218,8 @@ Eine KI kann aus einem Selfie bei Tageslicht Hautunterton, Kontrast und Intensit
 
 ## Weiterlesen
 
-- [Farbanalyse: So findest du deinen Farbtyp (Leitfaden 2026)](/color-analysis) – Alles, was du wissen musst, um deine besten Farben zu finden
-- [Was ist eine Farbanalyse? Farbtypen, Ablauf & Kosten erklärt (2026)](/blog/what-is-color-analysis) – Der Anfänger-Guide zur saisonalen Farbtheorie
+- [Farbanalyse: So findest du deinen Farbtyp (Leitfaden 2027)](/color-analysis) – Alles, was du wissen musst, um deine besten Farben zu finden
+- [Was ist eine Farbanalyse? Farbtypen, Ablauf & Kosten erklärt (2027)](/blog/what-is-color-analysis) – Der Anfänger-Guide zur saisonalen Farbtheorie
 - [Farbanalyse kostenlos mit KI: Farbtyp online per Foto bestimmen](/blog/free-ai-color-analysis-online) – Finde deinen Farbtyp per Selfie
 - [Farbanalyse zu Hause machen: DIY-Anleitung](/blog/how-to-do-color-analysis-at-home)
 - [Hautunterton bestimmen](/blog/how-to-determine-skin-undertone)

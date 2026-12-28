@@ -297,5 +297,5 @@ Ambos tienen subtono de piel frío. Un Invierno tiene alto contraste y coloraci�
 - [Paletas de colores de otoño decodificadas: Otoño profundo vs Otoño verdadero vs Otoño suave](/blog/autumn-color-palettes-decoded) – La contraparte cálida de esta guía
 - [Paletas de color de verano: Verano claro vs Verano verdadero vs Verano suave](/blog/summer-color-palettes-decoded) – La otra familia de estaciones frías decodificada
 - [Paletas de color de primavera descifradas: Primavera brillante vs Primavera verdadera vs Primavera clara](/blog/spring-color-palettes-decoded) – La vecina cálida de Invierno brillante
-- [Paleta de colores Invierno profundo: tu guía de estilo completa para 2026](/blog/deep-winter-color-palette-guide) – Una inmersión aún más profunda en Invierno profundo
+- [Paleta de colores Invierno profundo: tu guía de estilo completa para 2027](/blog/deep-winter-color-palette-guide) – Una inmersión aún más profunda en Invierno profundo
 - [Subtono frío: ¿eres Verano o Invierno? Cómo distinguirlos](/blog/cool-undertone-summer-or-winter) – Cómo distinguir las estaciones frías

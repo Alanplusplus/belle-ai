@@ -211,7 +211,7 @@ faq:
 ## 관련 글
 
 - [12시즌 퍼스널컬러 진단: 완벽 가이드](/color-analysis) — 나에게 맞는 베스트 컬러를 찾는 데 필요한 내용을 한곳에 정리했습니다
-- [퍼스널컬러 진단이란? 완벽 초보자 가이드 (2026)](/blog/what-is-color-analysis) — 입문자를 위한 가이드
+- [퍼스널컬러 진단이란? 완벽 초보자 가이드 (2027)](/blog/what-is-color-analysis) — 입문자를 위한 가이드
 - [나는 무슨 계절? 퍼스널컬러 시즌 찾기 (봄·여름·가을·겨울)](/blog/what-color-season-am-i) — 결과를 시즌과 맞춰 보기
 - [무료 AI 퍼스널컬러 진단: 30만원 들이지 않고 베스트 컬러 찾기](/blog/free-ai-color-analysis-online) — AI로 결과 다시 확인하기
 - [최고의 AI 퍼스널컬러 진단 앱·도구 (2026): 솔직 비교](/blog/best-ai-color-analysis-apps) — 주요 도구 솔직 비교

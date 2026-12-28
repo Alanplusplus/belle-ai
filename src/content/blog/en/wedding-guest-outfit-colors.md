@@ -125,7 +125,7 @@ Bridesmaids often wear dusty pastels or specific palette colors. Wearing the sam
 
 **3. Choosing based on trend instead of season**
 
-"Butter yellow is the color of 2026" means nothing if you're a Deep Winter. Trends are suggestions, not mandates. Your best color at every wedding is the one that makes your skin glow — regardless of what's trending.
+"Butter yellow is the color of the year" means nothing if you're a Deep Winter. Trends are suggestions, not mandates. Your best color at every wedding is the one that makes your skin glow — regardless of what's trending.
 
 **4. Ignoring the venue lighting**
 

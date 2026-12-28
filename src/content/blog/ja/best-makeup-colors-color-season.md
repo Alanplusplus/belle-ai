@@ -256,7 +256,7 @@ image: "/images/blog/best-makeup-colors-color-season.webp"
 ## 関連記事
 
 - [12シーズン・パーソナルカラー診断：完全ガイド](/color-analysis) — ベストカラーを見つけるために知っておくべきすべて
-- [ディープウィンター カラーパレット：2026年完全スタイルガイド](/blog/deep-winter-color-palette-guide) — ディープウィンターのシグネチャーカラー完全解説
-- [自分の肌色に合う完璧な赤リップの見つけ方（2026年版）](/blog/perfect-red-lipstick-skin-tone) — ウォーム・クール・ニュートラル別の赤リップマッチング
+- [ディープウィンター カラーパレット：2027年完全スタイルガイド](/blog/deep-winter-color-palette-guide) — ディープウィンターのシグネチャーカラー完全解説
+- [自分の肌色に合う完璧な赤リップの見つけ方（2027年版）](/blog/perfect-red-lipstick-skin-tone) — ウォーム・クール・ニュートラル別の赤リップマッチング
 - [パーソナルカラー診断の科学：実際にどう機能するのか](/blog/science-behind-personal-color-analysis) — シーズン分類を支える色彩科学
 - [シーン別メイクガイド：イベントに合ったルック](/blog/occasion-makeup-guide-by-event) — 場面に応じたメイク強度の調整法

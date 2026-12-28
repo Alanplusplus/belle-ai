@@ -142,5 +142,5 @@ Starte heute Abend mit Weißpapier-Test und Gold versus Silber, wiederhole beide
 - [12-Saisons-Farbanalyse: Der komplette Leitfaden](/color-analysis) – So funktionieren die 12 Saisons und wie du deine findest
 - [Farbanalyse für asiatische Hauttöne](/color-analysis-for/asian-skin) – Saisons und Farben, die asiatischen Hauttönen schmeicheln
 - [Asiatische Hauttöne: Tabelle mit 12 Nuancen nach Tiefe und Unterton](/blog/asian-skin-tone-chart) – 12 Referenznuancen nach Tiefe und Unterton
-- [Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2026)](/blog/how-to-determine-skin-undertone) – Einfache Heimtests für warm, kühl oder neutral
+- [Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2027)](/blog/how-to-determine-skin-undertone) – Einfache Heimtests für warm, kühl oder neutral
 - [Oliv-Unterton: Der am häufigsten missverstandene Hautton einfach erklärt](/blog/olive-undertone-guide) – Oliv-Unterton erkennen und passend stylen

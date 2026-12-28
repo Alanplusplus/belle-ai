@@ -301,4 +301,4 @@ image: "/images/blog/best-hair-color-for-color-season.webp"
 - [피부 언더톤 판별 완벽 가이드](/blog/how-to-determine-skin-undertone)
 - [쿨톤 vs 웜톤: 5가지 쉬운 테스트](/blog/cool-tone-vs-warm-tone)
 - [쿨톤에 가장 어울리는 컬러](/blog/best-colors-for-cool-undertones)
-- [딥 윈터 컬러 팔레트: 2026 완벽 스타일 가이드](/blog/deep-winter-color-palette-guide)
+- [딥 윈터 컬러 팔레트: 2027 완벽 스타일 가이드](/blog/deep-winter-color-palette-guide)

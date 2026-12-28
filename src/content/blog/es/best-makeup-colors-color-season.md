@@ -256,7 +256,7 @@ Para el subtono, las herramientas de colorimetría con IA pueden ser una segunda
 ## Artículos relacionados
 
 - [Colorimetría de 12 estaciones: la guía completa](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores
-- [Paleta de colores Invierno profundo: tu guía de estilo completa para 2026](/blog/deep-winter-color-palette-guide) – Todo lo que quienes son Invierno profundo necesitan saber sobre sus colores característicos
-- [Cómo encontrar el lápiz labial rojo perfecto para tu tono de piel (Guía 2026)](/blog/perfect-red-lipstick-skin-tone) – Una inmersión profunda en cómo combinar tonos de rojo con subtonos cálidos, fríos y neutros
+- [Paleta de colores Invierno profundo: tu guía de estilo completa para 2027](/blog/deep-winter-color-palette-guide) – Todo lo que quienes son Invierno profundo necesitan saber sobre sus colores característicos
+- [Cómo encontrar el lápiz labial rojo perfecto para tu tono de piel (Guía 2027)](/blog/perfect-red-lipstick-skin-tone) – Una inmersión profunda en cómo combinar tonos de rojo con subtonos cálidos, fríos y neutros
 - [La Ciencia Detrás del Análisis de Color Personal: Cómo Funciona Realmente](/blog/science-behind-personal-color-analysis) – Entender la ciencia del color que hace posible la tipificación estacional
 - [Guía de maquillaje por ocasión: el look adecuado para cada evento](/blog/occasion-makeup-guide-by-event) – Cómo adaptar la intensidad de tu maquillaje según el contexto

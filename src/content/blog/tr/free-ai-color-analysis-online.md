@@ -168,6 +168,6 @@ Evet. Quiz tabanlı bir araç bunun yerine damarlarınızı, takı tercihinizi v
 ## İlgili Makaleler
 
 - [Renk Analizi: Eksiksiz Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey
-- [Renk Analizi Nedir? Eksiksiz Başlangıç Rehberi (2026)](/blog/what-is-color-analysis) – 4 ve 12 mevsim sistemleri nasıl işler
+- [Renk Analizi Nedir? Eksiksiz Başlangıç Rehberi (2027)](/blog/what-is-color-analysis) – 4 ve 12 mevsim sistemleri nasıl işler
 - [Ben Hangi Mevsimim? Renk Mevsiminizi Bulun (İlkbahar, Yaz, Sonbahar, Kış)](/blog/what-color-season-am-i) – Ücretsiz quiz ile mevsiminizi bulun
 - [En İyi Yapay Zeka Renk Analizi Uygulamaları ve Araçları (2026): Dürüst Karşılaştırma](/blog/best-ai-color-analysis-apps) – Önde gelen araçların dürüst karşılaştırması

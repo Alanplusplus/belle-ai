@@ -1,5 +1,5 @@
 ---
-title: "내 피부톤에 맞는 완벽한 레드 립스틱 찾는 법 (2026 가이드)"
+title: "내 피부톤에 맞는 완벽한 레드 립스틱 찾는 법 (2027 가이드)"
 description: "어떤 레드 립스틱이 나에게 어울리는지 더 이상 추측하지 마세요. 웜, 쿨, 뉴트럴 언더톤에 맞는 레드 계열 색상을 찾는 방법과 피부톤별 추천 쉐이드를 알려드립니다."
 date: "2026-07-29"
 tags: ["레드 립스틱", "피부 언더톤", "메이크업 팁", "컬러 진단", "뷰티"]
@@ -169,6 +169,6 @@ image: "/images/blog/perfect-red-lipstick-skin-tone.webp"
 ## 관련 기사
 
 - [12시즌별 최적의 메이크업 컬러: 완벽 차트](/blog/best-makeup-colors-color-season) — 시즌 타입에 맞는 립, 아이, 블러셔 쉐이드
-- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2026)](/blog/how-to-determine-skin-undertone) — 레드를 고르기 전에 언더톤 확인하기
-- [웜톤에 어울리는 색: 완벽 스타일 가이드 (2026)](/blog/best-colors-for-warm-undertones) — 웜톤 피부를 위한 풀 옷장 팔레트
+- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2027)](/blog/how-to-determine-skin-undertone) — 레드를 고르기 전에 언더톤 확인하기
+- [웜톤에 어울리는 색: 완벽 스타일 가이드 (2027)](/blog/best-colors-for-warm-undertones) — 웜톤 피부를 위한 풀 옷장 팔레트
 

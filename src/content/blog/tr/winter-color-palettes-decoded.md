@@ -297,5 +297,5 @@ Açıklamalar yetmiyor mu? [Ücretsiz yapay zeka renk analizimiz](/) bir selfied
 - [Sonbahar Renk Paletleri Çözümlendi: Derin Sonbahar vs Gerçek Sonbahar vs Yumuşak Sonbahar](/blog/autumn-color-palettes-decoded) – Bu rehberin sıcak karşılığı
 - [Yaz Renk Paletleri Açıklanıyor: Açık Yaz vs Gerçek Yaz vs Yumuşak Yaz](/blog/summer-color-palettes-decoded) – Diğer soğuk mevsim ailesi açıklanıyor
 - [İlkbahar Renk Paletleri Çözümlendi: Parlak İlkbahar vs Gerçek İlkbahar vs Açık İlkbahar](/blog/spring-color-palettes-decoded) – Parlak Kış'ın sıcak komşusu
-- [Derin Kış Renk Paleti: 2026 İçin Kapsamlı Stil Rehberiniz](/blog/deep-winter-color-palette-guide) – Derin Kış'a daha derin bir bakış
+- [Derin Kış Renk Paleti: 2027 İçin Kapsamlı Stil Rehberiniz](/blog/deep-winter-color-palette-guide) – Derin Kış'a daha derin bir bakış
 - [Soğuk Alt Ton: Yaz mı Kış mısınız? Nasıl Anlaşılır](/blog/cool-undertone-summer-or-winter) – Soğuk mevsimleri birbirinden nasıl ayırırsınız

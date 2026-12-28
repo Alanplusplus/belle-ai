@@ -80,6 +80,6 @@ AI 컬러 미리보기는 색을 세 그룹으로 나눕니다:
 
 ## 관련 기사
 
-- [퍼스널컬러 진단이란? 완벽 초보자 가이드 (2026)](/blog/what-is-color-analysis) — AI 컬러 매칭 전 기초 이해
+- [퍼스널컬러 진단이란? 완벽 초보자 가이드 (2027)](/blog/what-is-color-analysis) — AI 컬러 매칭 전 기초 이해
 - [퍼스널컬러 시즌에 맞는 캡슐 옷장 만들기 (단계별 가이드)](/blog/capsule-wardrobe-color-season) — 팔레트를 일상 쇼핑에 적용
 - [컬러 시즌에 맞는 온라인 쇼핑법 (실패 없이)](/blog/online-shopping-color-season) — 자신 있게 어울리는 색 온라인 구매

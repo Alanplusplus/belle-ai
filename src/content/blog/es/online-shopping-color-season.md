@@ -180,6 +180,6 @@ Las compradoras online más constantes no dependen de una visión del color perf
 ## Artículos relacionados
 
 - [Cómo Crear un Armario Cápsula Según tu Estación de Color (Paso a Paso)](/blog/capsule-wardrobe-color-season) – Construye un armario versátil dentro de tu paleta
-- [Los mejores colores para subtonos cálidos: tu guía de estilo completa (2026)](/blog/best-colors-for-warm-undertones) – Recomendaciones de color para pieles cálidas
+- [Los mejores colores para subtonos cálidos: tu guía de estilo completa (2027)](/blog/best-colors-for-warm-undertones) – Recomendaciones de color para pieles cálidas
 - [Otoño suave vs Verano suave: las estaciones de color más fáciles de confundir](/blog/soft-autumn-vs-soft-summer) – Diferencia estas estaciones similares
 - [Colorimetría de 12 estaciones: la guía completa](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores

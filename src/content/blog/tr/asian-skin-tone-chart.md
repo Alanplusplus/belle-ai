@@ -160,7 +160,7 @@ Derinliğinize ve alt tonunuza isim verdiğinizde fondöten ve renk alışveriş
 
 - [Tam Renk Analizi Rehberi](/color-analysis) – 12 mevsimin nasıl çalıştığı ve kendi mevsiminizi nasıl bulacağınız
 - [Asya Ten Tonları](/color-analysis-for/asian-skin) – Asya cilt tonlarına uygun mevsimler ve renk önerileri
-- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2026)](/blog/how-to-determine-skin-undertone) – Evde sıcak, soğuk veya nötr alt tonu belirlemenin basit testleri
+- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2027)](/blog/how-to-determine-skin-undertone) – Evde sıcak, soğuk veya nötr alt tonu belirlemenin basit testleri
 - [Kore Kişisel Renk Analizi (퍼스널 컬러): Dünyayı Neden Kasıp Kavuruyor?](/blog/korean-personal-color-analysis) – 퍼스널컬러 nasıl işler ve 12 mevsimle nasıl karşılaştırılır
 - [Etnik kökene göre zeytin ten: Zeytin alt tonu kültürler arasında nasıl görünür?](/blog/olive-skin-by-ethnicity) – Zeytin alt tonunun kültürler arası görünümü
 - [Zeytin Alt Tonu: En Yanlış Anlaşılan Cilt Tonu Açıklanıyor](/blog/olive-undertone-guide) – Zeytin cildi tanıma ve stil rehberi

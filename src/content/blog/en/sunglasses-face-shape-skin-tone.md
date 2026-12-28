@@ -1,5 +1,5 @@
 ---
-title: "How to Choose Sunglasses for Your Face Shape and Skin Tone: The 2026 Guide"
+title: "How to Choose Sunglasses for Your Face Shape and Skin Tone: The 2027 Guide"
 description: "Beyond generic sunglasses tips: face shape, undertone, and color season together to find shades that flatter your face in shape and color."
 date: "2026-10-05"
 tags: ["glasses", "face shape", "color analysis", "accessories", "style guide"]

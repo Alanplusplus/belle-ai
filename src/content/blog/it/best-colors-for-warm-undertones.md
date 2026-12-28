@@ -1,5 +1,5 @@
 ---
-title: "15 colori migliori per sottotono caldo (2026)"
+title: "15 colori migliori per sottotono caldo (2027)"
 description: "Le tonalità migliori per sottotono caldo in abbigliamento, trucco e capelli. Scelte per pelle dorata, pesca e olivastra. Prova gratis l’armocromia AI."
 date: "2026-07-28"
 updated: "2026-11-29"

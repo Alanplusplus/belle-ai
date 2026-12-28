@@ -224,7 +224,7 @@ image: "/images/blog/best-hair-color-for-color-season.webp"
 - 手腕血管呈蓝/紫色 → 冷调底色（夏季型或冬季型）
 - 手腕血管呈绿色/橄榄色 → 暖调底色（春季型或秋季型）
 
-更详细的底色判断方法，可参考[怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)和[冷皮暖皮怎么判断？5 个简单的在家自测方法](/blog/cool-tone-vs-warm-tone)。
+更详细的底色判断方法，可参考[怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)和[冷皮暖皮怎么判断？5 个简单的在家自测方法](/blog/cool-tone-vs-warm-tone)。
 
 **检查对比度：**
 - 肌肤、发色、瞳色之间差异明显 → 高对比（冬季型或净春型）
@@ -295,5 +295,5 @@ image: "/images/blog/best-hair-color-for-color-season.webp"
 **延伸阅读：**
 
 - [个人色彩分析指南：12 季型全解析（内含免费测试）](/blog/personal-color-analysis-guide)
-- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)
+- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)
 - [冷皮暖皮怎么判断？5 个简单的在家自测方法](/blog/cool-tone-vs-warm-tone)

@@ -45,7 +45,7 @@ Mevsiminiz üç faktörle belirlenir: alt tonunuz (sıcak veya soğuk), derinli�
 - Beyaz veya nötr bir üst giyin.
 - Boyalı saç yanıltır: doğal saç renginize, köklerinize veya kaşlarınıza bakın.
 
-Tek bir test tek başına kesin sonuç vermez. Önemli olan birkaçının aynı yöne işaret etmesidir. Zeytin teniniz varsa yeşilimsi ton yanıltıcı olabilir; nasıl okunacağını [zeytin alt tonu rehberi](/blog/olive-undertone-guide) açıklıyor. Alt tonun genel olarak nasıl belirleneceği için [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2026)](/blog/how-to-determine-skin-undertone) sayfasına bakın.
+Tek bir test tek başına kesin sonuç vermez. Önemli olan birkaçının aynı yöne işaret etmesidir. Zeytin teniniz varsa yeşilimsi ton yanıltıcı olabilir; nasıl okunacağını [zeytin alt tonu rehberi](/blog/olive-undertone-guide) açıklıyor. Alt tonun genel olarak nasıl belirleneceği için [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2027)](/blog/how-to-determine-skin-undertone) sayfasına bakın.
 
 Hızlı bir tahmin için şu üç soruyu yanıtlayın:
 
@@ -236,8 +236,8 @@ Yapay zeka gün ışığında çekilmiş bir selfie'den alt ton, kontrast ve kro
 ## İlgili Makaleler
 
 - [Renk Analizi: Eksiksiz Rehber](/color-analysis) – En iyi renklerinizi bulmak için bilmeniz gereken her şey
-- [Renk Analizi Nedir? Eksiksiz Başlangıç Rehberi (2026)](/blog/what-is-color-analysis) – Mevsimsel renk kuramına yeni başlayanlar için rehber
+- [Renk Analizi Nedir? Eksiksiz Başlangıç Rehberi (2027)](/blog/what-is-color-analysis) – Mevsimsel renk kuramına yeni başlayanlar için rehber
 - [Ücretsiz Yapay Zeka Renk Analizi Online: 300 $ Ödemeden Renklerinizi Bulun](/blog/free-ai-color-analysis-online) – Selfienizden mevsiminizi bulun
 - [Evde Renk Analizi Nasıl Yapılır: DIY Rehber (Stilist Gerekmez)](/blog/how-to-do-color-analysis-at-home) – Kendiniz yapabileceğiniz basit testler
-- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2026)](/blog/how-to-determine-skin-undertone)
+- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2027)](/blog/how-to-determine-skin-undertone)
 - [Fotoğraftan renk mevsimini bulma: gerçekten işe yarayan selfie kuralları](/blog/color-season-from-photo-guide)

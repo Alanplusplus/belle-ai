@@ -110,6 +110,6 @@ Carica la tua foto e scopri le montature perfette in pochi secondi.
 
 ## Articoli correlati
 
-- [Taglio capelli in base alla forma del viso: 7 tipi con esempi (2026)](/blog/face-shape-hairstyle-guide) — Completa il look con un taglio lusinghiero
+- [Taglio capelli in base alla forma del viso: 7 tipi con esempi (2027)](/blog/face-shape-hairstyle-guide) — Completa il look con un taglio lusinghiero
 - [Orecchini per forma del viso: guida visiva agli stili giusti](/blog/best-earring-styles-face-shape) — Bilancia la forma del viso con gli orecchini giusti
 - [Glow Up completo con AI: trasforma il tuo stile con la tecnologia](/blog/complete-ai-glow-up-guide) — Occhiali, capelli, colori e make-up in un unico report  

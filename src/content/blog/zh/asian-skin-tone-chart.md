@@ -160,7 +160,7 @@ faq:
 
 - [完整色彩分析指南](/color-analysis)——12 季型如何运作，以及怎么找到属于自己的季型
 - [亚洲肤色的色彩分析](/color-analysis-for/asian-skin)——适合亚洲肤色的季型与用色建议
-- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2026）](/blog/how-to-determine-skin-undertone)——在家自测暖调、冷调或中性
+- [怎么判断自己是冷皮还是暖皮？7种最准确的方法（2027）](/blog/how-to-determine-skin-undertone)——在家自测暖调、冷调或中性
 - [韩国个人色彩分析（퍼스널 컬러）：为什么它风靡全球](/blog/korean-personal-color-analysis)——퍼스널컬러 怎么做，以及与 12 季的异同
 - [不同族裔的橄榄肤：橄榄底色在全球文化中的呈现](/blog/olive-skin-by-ethnicity)——橄榄调底色在不同文化背景下的呈现方式
 - [橄榄调底色：最容易被误解的肤色底色全面解析](/blog/olive-undertone-guide)——识别橄榄调底色并选色的完整说明

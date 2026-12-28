@@ -1,5 +1,5 @@
 ---
-title: "Cómo elegir gafas de sol según tu forma de rostro y tono de piel: guía 2026"
+title: "Cómo elegir gafas de sol según tu forma de rostro y tono de piel: guía 2027"
 description: "Forma facial, subtono y colorimetría: guía para gafas de sol que te favorecen de verdad, más allá de consejos genéricos."
 date: "2026-10-05"
 tags: ["gafas", "forma de rostro", "colorimetría", "accesorios", "guía de estilo"]

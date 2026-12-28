@@ -80,6 +80,6 @@ En iyi ve en kötü renkleriniz arasındaki farkı anında görün.
 
 ## İlgili Makaleler
 
-- [Renk Analizi Nedir? Eksiksiz Başlangıç Rehberi (2026)](/blog/what-is-color-analysis) – Yapay zeka renk eşleştirmeyi denemeden önce temelleri anlayın
+- [Renk Analizi Nedir? Eksiksiz Başlangıç Rehberi (2027)](/blog/what-is-color-analysis) – Yapay zeka renk eşleştirmeyi denemeden önce temelleri anlayın
 - [Renk Mevsimize Göre Kapsül Gardırop Nasıl Oluşturulur (Adım Adım Rehber)](/blog/capsule-wardrobe-color-season) – Paletinizi günlük alışverişe uygulayın
 - [Renk Mevsiminize Göre Online Alışveriş Nasıl Yapılır (Yanlış Seçmeden)](/blog/online-shopping-color-season) – Yakışan renkleri online güvenle satın alın

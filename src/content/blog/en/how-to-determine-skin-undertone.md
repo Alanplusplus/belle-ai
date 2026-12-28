@@ -1,5 +1,5 @@
 ---
-title: "Am I Warm or Cool Toned? The Definitive Undertone Guide (2026)"
+title: "Am I Warm or Cool Toned? The Definitive Undertone Guide (2027)"
 description: "Warm or cool toned? A complete guide with 7 methods to determine your skin undertone at home, with photo examples and expert tips."
 date: "2026-07-08"
 tags: ["undertone", "warm or cool", "skin tone", "color analysis", "beauty tips"]

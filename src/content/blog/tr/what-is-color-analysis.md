@@ -1,6 +1,6 @@
 ---
-title: "Renk Analizi Nedir? Eksiksiz Başlangıç Rehberi (2026)"
-seoTitle: "Renk Analizi Nedir? Eksiksiz Rehber (2026)"
+title: "Renk Analizi Nedir? Eksiksiz Başlangıç Rehberi (2027)"
+seoTitle: "Renk Analizi Nedir? Eksiksiz Rehber (2027)"
 description: "Renk analizi ne işe yarar, nasıl çalışır? 4 ve 12 mevsim sistemleri, alt tonunuz ve ücretsiz yapay zeka aracıyla en iyi renklerinizi keşfedin."
 date: "2026-07-24"
 updated: "2026-10-17"

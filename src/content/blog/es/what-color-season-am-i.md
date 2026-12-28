@@ -45,7 +45,7 @@ Tu estación se determina por tres factores: subtono (cálido o frío), profundi
 - Lleva una prenda blanca o de tono neutro.
 - El cabello teñido engaña: fíjate en tu color natural, las raíces o las cejas.
 
-Ninguna prueba por sí sola es concluyente. Lo importante es si varias apuntan en la misma dirección. Si tienes piel oliva, el velo verdoso puede confundir; la [guía de subtono oliva](/blog/olive-undertone-guide) explica cómo leerlo. Para el subtono en general, consulta [¿Tengo tono cálido o frío? La guía definitiva del subtono (2026)](/blog/how-to-determine-skin-undertone).
+Ninguna prueba por sí sola es concluyente. Lo importante es si varias apuntan en la misma dirección. Si tienes piel oliva, el velo verdoso puede confundir; la [guía de subtono oliva](/blog/olive-undertone-guide) explica cómo leerlo. Para el subtono en general, consulta [¿Tengo tono cálido o frío? La guía definitiva del subtono (2027)](/blog/how-to-determine-skin-undertone).
 
 Responde estas tres preguntas para una estimación rápida:
 
@@ -234,8 +234,8 @@ La IA puede estimar subtono, contraste y croma a partir de un selfie tomado con 
 ## Artículos relacionados
 
 - [Guía completa de colorimetría](/color-analysis) – Todo lo que necesitas saber para encontrar tus mejores colores
-- [¿Qué es el análisis de color? Guía completa para principiantes (2026)](/blog/what-is-color-analysis) – La guía para principiantes sobre la teoría del color estacional
+- [¿Qué es el análisis de color? Guía completa para principiantes (2027)](/blog/what-is-color-analysis) – La guía para principiantes sobre la teoría del color estacional
 - [Análisis de color AI gratis online: Cómo encontrar tus colores sin pagar $300](/blog/free-ai-color-analysis-online) – Encuentra tu estación a partir de una selfie
 - [Cómo hacer colorimetría en casa: guía DIY (sin estilista)](/blog/how-to-do-color-analysis-at-home) – Pruebas sencillas que puedes hacer tú mismo
-- [¿Tengo tono cálido o frío? La guía definitiva del subtono (2026)](/blog/how-to-determine-skin-undertone)
+- [¿Tengo tono cálido o frío? La guía definitiva del subtono (2027)](/blog/how-to-determine-skin-undertone)
 - [Descubre tu estación de color con una foto: las reglas del selfie que sí funcionan](/blog/color-season-from-photo-guide)

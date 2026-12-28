@@ -1,5 +1,5 @@
 ---
-title: "So wählst du die perfekte Sonnenbrille für deine Gesichtsform und deinen Hautton: Der Guide für 2026"
+title: "So wählst du die perfekte Sonnenbrille für deine Gesichtsform und deinen Hautton: Der Guide für 2027"
 description: "Sonnenbrille nach Gesichtsform und Hautunterton: Form und Farbtyp verbinden, damit du ein Modell findest, das wirklich zu dir passt."
 date: "2026-10-05"
 tags: ["Brille", "Gesichtsform", "Farbanalyse", "Accessoires", "Style-Guide"]

@@ -150,5 +150,5 @@ image: "/images/blog/science-of-color-analysis.webp"
 
 - [12시즌 퍼스널컬러 진단: 완벽 가이드](/color-analysis) — 잘 어울리는 색을 찾기 위해 알아야 할 모든 것
 - [퍼스널컬러 진단 완벽 가이드: 12가지 시즌 타입 해설](/blog/personal-color-analysis-guide) — 12시즌 시스템 완전 이해
-- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2026)](/blog/how-to-determine-skin-undertone) — 실용적 언더톤 테스트로 과학 적용하기
+- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2027)](/blog/how-to-determine-skin-undertone) — 실용적 언더톤 테스트로 과학 적용하기
 - [온라인 퍼스널컬러 테스트가 정확하지 않은 이유 (그리고 대신 할 수 있는 것)](/blog/why-color-analysis-quizzes-are-wrong) — 자가 진단의 한계 이해하기

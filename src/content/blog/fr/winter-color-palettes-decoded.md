@@ -297,5 +297,5 @@ Les descriptions ne suffisent pas ? Notre [colorimétrie par IA gratuite](/) sug
 - [Palettes de couleurs d'automne décodées : Automne profond vs Automne vrai vs Automne doux](/blog/autumn-color-palettes-decoded) – Le pendant chaud de ce guide
 - [Palettes d'été décryptées : Été clair vs Été vrai vs Été doux](/blog/summer-color-palettes-decoded) – L'autre famille de saisons froides décryptée
 - [Palettes printemps décryptées : Printemps vif vs Printemps chaud vs Printemps clair](/blog/spring-color-palettes-decoded) – Le voisin chaud de l'Hiver vif
-- [Palette Hiver profond : votre guide de style complet pour 2026](/blog/deep-winter-color-palette-guide) – Un approfondissement encore plus détaillé sur l'Hiver profond
+- [Palette Hiver profond : votre guide de style complet pour 2027](/blog/deep-winter-color-palette-guide) – Un approfondissement encore plus détaillé sur l'Hiver profond
 - [Sous-ton froid : êtes-vous un Été ou un Hiver ? Comment le savoir](/blog/cool-undertone-summer-or-winter) – Comment distinguer les saisons froides

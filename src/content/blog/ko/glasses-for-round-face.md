@@ -113,7 +113,7 @@ faq:
 
 ## 관련 글
 
-- [퍼스널컬러 진단 가이드: 내 시즌 찾는 법 (2026)](/color-analysis) — 12시즌이 어떻게 나뉘는지, 내 시즌을 찾는 방법
+- [퍼스널컬러 진단 가이드: 내 시즌 찾는 법 (2027)](/color-analysis) — 12시즌이 어떻게 나뉘는지, 내 시즌을 찾는 방법
 - [얼굴형에 맞는 최고의 안경: 완벽 가이드](/blog/best-glasses-for-face-shape) — 여섯 가지 얼굴형별 테를 한눈에 비교
 - [얼굴형과 퍼스널컬러로 고르는, 진짜 잘 어울리는 안경 선택법](/blog/glasses-face-shape-color-season) — 맞는 테 모양과 맞는 테 색을 함께 고르기
 - [얼굴형별 어울리는 귀걸이 스타일 완벽 가이드](/blog/best-earring-styles-face-shape) — 둥근 얼굴 균형에 맞는 귀걸이

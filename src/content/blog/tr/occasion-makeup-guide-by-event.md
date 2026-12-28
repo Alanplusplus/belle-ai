@@ -105,5 +105,5 @@ Etkinliğinizi seçin, fotoğrafınızı yükleyin; özelliklerinize ve renklend
 ## İlgili Makaleler
 
 - [Her Renk Sezonu İçin En İyi Makyaj Renkleri: Eksiksiz Tablo](/blog/best-makeup-colors-color-season) – Mevsime özel dudak, göz ve allık önerileri
-- [Cilt Tonunuza Uygun Mükemmel Kırmızı Ruju Nasıl Bulursunuz (2026 Rehberi)](/blog/perfect-red-lipstick-skin-tone) – Akşam görünümleri için kırmızı tonları alt tonunuza eşleştirin
+- [Cilt Tonunuza Uygun Mükemmel Kırmızı Ruju Nasıl Bulursunuz (2027 Rehberi)](/blog/perfect-red-lipstick-skin-tone) – Akşam görünümleri için kırmızı tonları alt tonunuza eşleştirin
 - [Fondöteniniz Neden Asla Uymuyor: Alt Ton Derinlemesine İnceleme](/blog/foundation-undertone-guide) – Her etkinlik için kusursuz bir baz oluşturun

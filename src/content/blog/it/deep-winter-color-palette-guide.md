@@ -1,5 +1,5 @@
 ---
-title: "Armocromia inverno profondo: palette colori e guida 2026"
+title: "Armocromia inverno profondo: palette colori e guida 2027"
 seoTitle: "Inverno profondo: palette, trucco e da evitare"
 description: "Sei un Inverno profondo? Oltre 40 colori migliori, make-up, capi del guardaroba e metalli — e come distinguerlo dall’Autunno profondo."
 date: "2026-07-13"

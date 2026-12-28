@@ -1,5 +1,5 @@
 ---
-title: "Sıcak Alt Tonlar İçin En İyi Renkler: Kapsamlı Stil Rehberiniz (2026)"
+title: "Sıcak Alt Tonlar İçin En İyi Renkler: Kapsamlı Stil Rehberiniz (2027)"
 description: "Sıcak alt ton için en iyi 15 renk: giyim, makyaj ve saç rengi. Altın, şeftali ve zeytin tonlu ciltler için özel seçim. Ücretsiz AI renk aracı."
 date: "2026-07-28"
 updated: "2026-11-29"

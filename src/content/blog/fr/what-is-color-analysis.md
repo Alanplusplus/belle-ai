@@ -1,6 +1,6 @@
 ---
-title: "Qu'est-ce que la colorimétrie ? Guide complet pour débutants (2026)"
-seoTitle: "Qu'est-ce que la colorimétrie ? Le guide complet (2026)"
+title: "Qu'est-ce que la colorimétrie ? Guide complet pour débutants (2027)"
+seoTitle: "Qu'est-ce que la colorimétrie ? Le guide complet (2027)"
 description: "Qu'est-ce que la colorimétrie ? Fonctionnement, systèmes 4 et 12 saisons, sous-ton et meilleures couleurs. Quiz gratuit inclus."
 date: "2026-07-24"
 updated: "2026-10-17"

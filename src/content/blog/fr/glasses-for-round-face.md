@@ -117,4 +117,4 @@ Pour un second avis rapide, la [recommandation de lunettes par IA](/glasses-anal
 - [Les meilleures lunettes pour votre forme de visage : guide complet](/blog/best-glasses-for-face-shape) — Montures pour les six formes de visage, côte à côte
 - [Comment choisir des lunettes qui flattent votre forme de visage ET votre saison de couleurs](/blog/glasses-face-shape-color-season) — Associer la bonne forme de monture à la bonne couleur
 - [Les meilleures boucles d'oreilles pour chaque forme de visage : guide visuel](/blog/best-earring-styles-face-shape) — Équilibrer un visage rond avec les bonnes boucles d'oreilles
-- [La meilleure coiffure pour votre forme de visage : 7 types avec exemples visuels (2026)](/blog/face-shape-hairstyle-guide) — Coupes qui allongent un visage rond
+- [La meilleure coiffure pour votre forme de visage : 7 types avec exemples visuels (2027)](/blog/face-shape-hairstyle-guide) — Coupes qui allongent un visage rond

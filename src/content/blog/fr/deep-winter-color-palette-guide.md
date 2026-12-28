@@ -1,5 +1,5 @@
 ---
-title: "Palette Hiver profond : votre guide de style complet pour 2026"
+title: "Palette Hiver profond : votre guide de style complet pour 2027"
 seoTitle: "Palette Hiver profond : couleurs, maquillage et pièges"
 description: "Hiver profond : couleurs signature, maquillage, garde-robe, bijoux et comment le distinguer des saisons proches."
 date: "2026-07-13"

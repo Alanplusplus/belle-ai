@@ -177,4 +177,4 @@ Olive ou neutre ? Notre colorimétrie par IA peut vous donner un second avis sur
 - [Colorimétrie en 12 saisons : le guide complet](/color-analysis) – Tout ce qu'il faut savoir pour trouver vos meilleures couleurs
 - [Sous-ton olive : le teint le plus mal compris expliqué](/blog/olive-undertone-guide) – Le guide complet pour identifier et styliser la peau olive
 - [Olive vs sous-ton chaud : pourquoi la peau olive n'est pas simplement chaude](/blog/olive-vs-warm-undertone) – Pourquoi la peau olive n'est pas simplement chaude ou froide
-- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2026)](/blog/how-to-determine-skin-undertone) – Sept méthodes de test pour identifier le sous-ton
+- [Suis-je à sous-ton chaud ou froid ? Le guide définitif du sous-ton (2027)](/blog/how-to-determine-skin-undertone) – Sept méthodes de test pour identifier le sous-ton

@@ -1,6 +1,6 @@
 ---
 title: "Alt Tonunuza Göre Özel Gün Kombin Renkleri: Noel, Yılbaşı Gecesi, Ay Yeni Yılı ve Sevgililer Günü"
-seoTitle: "Alt Tonunuza Göre Özel Gün Kombin Renkleri (2026)"
+seoTitle: "Alt Tonunuza Göre Özel Gün Kombin Renkleri (2027)"
 description: "Size hangi kırmızı, yeşil, altın veya pembe yakışır? Sıcak ve soğuk alt tonlar için Noel, Yılbaşı, Ay Yeni Yılı ve Sevgililer Günü renkleri, saç ve makyaj."
 date: "2026-12-07"
 tags: ["özel gün kombinleri", "yılbaşı kombin renkleri", "alt ton", "renk mevsimi", "parti kombini"]

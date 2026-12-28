@@ -44,7 +44,7 @@ Farbanalyse klingt technisch, aber für Make-up brauchst du nur drei Ideen. Alle
 
 Dein Hautunterton ist der feine Farbton unter deiner sichtbaren Hautfarbe. **Warme** Untertöne neigen zu Goldenem, Pfirsichfarbenem oder Gelblichem. **Kühle** Untertöne neigen zu Rosa, Rosigem oder Bläulichem. **Neutrale** Untertöne sind eine Mischung aus beidem.
 
-Das ist der wichtigste Einzelfaktor beim Make-up. Eine Foundation, die zu deiner Helligkeit passt, aber nicht zu deinem Unterton, wirkt grau, orange oder aschig, egal wie gut du sie verblenden. Wenn du bei deinem nicht sicher bist, führt dich unser Ratgeber [Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2026)](/blog/how-to-determine-skin-undertone) durch einfache Tests für zu Hause.
+Das ist der wichtigste Einzelfaktor beim Make-up. Eine Foundation, die zu deiner Helligkeit passt, aber nicht zu deinem Unterton, wirkt grau, orange oder aschig, egal wie gut du sie verblenden. Wenn du bei deinem nicht sicher bist, führt dich unser Ratgeber [Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2027)](/blog/how-to-determine-skin-undertone) durch einfache Tests für zu Hause.
 
 ### 2. Tiefe: hell, mittel oder dunkel
 
@@ -163,7 +163,7 @@ Make-up soll Spaß machen und keine Prüfung sein, die man nicht bestehen kann. 
 
 - [Die Besten Make-up-Farben für Jeden Farbtyp: Komplette Übersicht mit Tabelle](/blog/best-makeup-colors-color-season) – Die komplette 12-Saison-Tabelle für Foundation, Lippen, Augen und Rouge
 - [Warum deine Foundation nie passt: Ein Hautunterton-Tiefeneinstieg](/blog/foundation-undertone-guide) – Behebe Unterton-Fehler in deinem Teint
-- [Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2026)](/blog/how-to-determine-skin-undertone) – Einfache Tests für zu Hause: warm, kühl oder neutral
-- [So findest du den perfekten roten Lippenstift für deinen Hautton (Ratgeber 2026)](/blog/perfect-red-lipstick-skin-tone) – Von Nude-Lippen zu deinem Lieblingsrot
+- [Bin ich warm oder kühl getönt? Der definitive Unterton-Ratgeber (2027)](/blog/how-to-determine-skin-undertone) – Einfache Tests für zu Hause: warm, kühl oder neutral
+- [So findest du den perfekten roten Lippenstift für deinen Hautton (Ratgeber 2027)](/blog/perfect-red-lipstick-skin-tone) – Von Nude-Lippen zu deinem Lieblingsrot
 - [Farbanalyse für Einsteigerinnen](/color-analysis-for/beginners) – Ein Einstiegsratgeber ohne Fachjargon
 - [Farbanalyse: Der vollständige Leitfaden](/color-analysis) – Alles, was du wissen musst, um deine besten Farben zu finden

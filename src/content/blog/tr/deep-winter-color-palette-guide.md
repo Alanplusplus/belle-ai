@@ -1,5 +1,5 @@
 ---
-title: "Derin Kış Renk Paleti: 2026 İçin Kapsamlı Stil Rehberiniz"
+title: "Derin Kış Renk Paleti: 2027 İçin Kapsamlı Stil Rehberiniz"
 seoTitle: "Derin Kış renk paleti: en iyi renkler, makyaj ve kaçınılacaklar"
 description: "Derin Kış mevsimi: imza renkler, makyaj, gardırop, takı metalleri ve benzer mevsimlerden ayırt etmek için bilmeniz gereken her şey."
 date: "2026-07-13"

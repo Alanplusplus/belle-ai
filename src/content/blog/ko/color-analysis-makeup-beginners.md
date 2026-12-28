@@ -44,7 +44,7 @@ image: "/images/blog/color-analysis-makeup-beginners.webp"
 
 언더톤(웜톤·쿨톤)은 겉으로 보이는 피부색 아래에 깔린 은은한 색감입니다. **웜톤**은 황금빛, 복숭아빛, 노란기가 도는 쪽입니다. **쿨톤**은 핑크빛, 장밋빛, 푸른기가 도는 쪽이고요. **뉴트럴**은 두 가지가 균형을 이룹니다.
 
-메이크업에서 가장 중요한 단일 요소입니다. 밝기는 맞지만 언더톤이 다른 파운데이션은 아무리 잘 블렌딩해도 회색빛, 주황빛, 또는 칙칙한 느낌이 납니다. 내 언더톤을 잘 모르겠다면 당사의 [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2026)](/blog/how-to-determine-skin-undertone)에서 집에서 할 수 있는 간단한 확인법을 알려드립니다.
+메이크업에서 가장 중요한 단일 요소입니다. 밝기는 맞지만 언더톤이 다른 파운데이션은 아무리 잘 블렌딩해도 회색빛, 주황빛, 또는 칙칙한 느낌이 납니다. 내 언더톤을 잘 모르겠다면 당사의 [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2027)](/blog/how-to-determine-skin-undertone)에서 집에서 할 수 있는 간단한 확인법을 알려드립니다.
 
 ### 2. 명도: 밝음, 중간, 어두움
 
@@ -163,7 +163,7 @@ image: "/images/blog/color-analysis-makeup-beginners.webp"
 
 - [12시즌별 최적의 메이크업 컬러: 완벽 차트](/blog/best-makeup-colors-color-season) — 파운데이션, 립, 아이, 블러셔를 위한 12시즌 전체 차트
 - [파운데이션이 왜 항상 안 맞을까: 언더톤 완벽 가이드](/blog/foundation-undertone-guide) — 베이스 메이크업의 언더톤 실수 바로잡기
-- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2026)](/blog/how-to-determine-skin-undertone) — 웜, 쿨, 뉴트럴을 가려내는 간단한 셀프 테스트
-- [내 피부톤에 맞는 완벽한 레드 립스틱 찾는 법 (2026 가이드)](/blog/perfect-red-lipstick-skin-tone) — 누드 립에서 나만의 시그니처 레드로
+- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2027)](/blog/how-to-determine-skin-undertone) — 웜, 쿨, 뉴트럴을 가려내는 간단한 셀프 테스트
+- [내 피부톤에 맞는 완벽한 레드 립스틱 찾는 법 (2027 가이드)](/blog/perfect-red-lipstick-skin-tone) — 누드 립에서 나만의 시그니처 레드로
 - [초보자를 위한 퍼스널컬러 진단](/color-analysis-for/beginners) — 용어 걱정 없는 입문 가이드
 - [12시즌 퍼스널컬러 진단: 완벽 가이드](/color-analysis) — 나에게 어울리는 색을 찾기 위해 알아야 할 모든 것

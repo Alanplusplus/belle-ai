@@ -142,5 +142,5 @@ Bu akşam beyaz kağıt ve altın–gümüş ile başlayın, yarın tekrarlayın
 - [12 Mevsim Renk Analizi: Kapsamlı Rehber](/color-analysis) – 12 mevsimin nasıl çalıştığı ve kendi mevsiminizi nasıl bulacağınız
 - [Asya Ten Tonları](/color-analysis-for/asian-skin) – Asya cilt tonlarına uygun mevsimler ve renk önerileri
 - [Asya Cilt Tonu Tablosu: Tonlar, İsimler ve Kendinizi Nasıl Bulursunuz?](/blog/asian-skin-tone-chart) – Derinlik ve alt tona göre 12 referans ton
-- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2026)](/blog/how-to-determine-skin-undertone) – Evde sıcak, soğuk veya nötr alt tonu belirlemenin basit testleri
+- [Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2027)](/blog/how-to-determine-skin-undertone) – Evde sıcak, soğuk veya nötr alt tonu belirlemenin basit testleri
 - [Zeytin Alt Tonu: En Yanlış Anlaşılan Cilt Tonu Açıklanıyor](/blog/olive-undertone-guide) – Zeytin cildi tanıma ve stil rehberi

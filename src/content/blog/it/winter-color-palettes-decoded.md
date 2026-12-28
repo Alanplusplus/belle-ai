@@ -337,5 +337,5 @@ L’Inverno brillante è la più rara delle 12 sottostagioni, circa il 5,4% dell
 - [Armocromia Autunno: palette e sottostagioni (morbido, caldo, profondo?)](/blog/autumn-color-palettes-decoded) — La controparte calda di questa guida
 - [Armocromia Estate: colori e palette (chiara, fredda o morbida?)](/blog/summer-color-palettes-decoded) — L’altra famiglia di stagioni fredde spiegata
 - [Armocromia Primavera: palette chiara, calda o brillante](/blog/spring-color-palettes-decoded) — Vicina all’Inverno brillante
-- [Armocromia inverno profondo: palette colori e guida 2026](/blog/deep-winter-color-palette-guide) — Approfondimento dedicato all’Inverno profondo
+- [Armocromia inverno profondo: palette colori e guida 2027](/blog/deep-winter-color-palette-guide) — Approfondimento dedicato all’Inverno profondo
 - [Sottotono freddo: Estate o Inverno?](/blog/cool-undertone-summer-or-winter) — Distinguere le stagioni fredde

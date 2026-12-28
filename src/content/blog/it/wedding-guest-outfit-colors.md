@@ -125,7 +125,7 @@ Le damigelle spesso indossano pastelli polverosi o palette specifiche. Indossare
 
 **3. Scegliere in base al trend invece che alla stagione**
 
-«Il giallo burro è il colore del 2026» non significa nulla se sei Inverno profondo. I trend sono suggerimenti, non obblighi. Il tuo miglior colore a ogni matrimonio è quello che fa brillare la pelle — indipendentemente dalla moda.
+«Il giallo burro è il colore dell'anno» non significa nulla se sei Inverno profondo. I trend sono suggerimenti, non obblighi. Il tuo miglior colore a ogni matrimonio è quello che fa brillare la pelle — indipendentemente dalla moda.
 
 **4. Ignorare l'illuminazione della location**
 

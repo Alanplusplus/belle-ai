@@ -144,7 +144,7 @@ image: "/images/blog/cool-tone-vs-warm-tone.webp"
 ## 관련 글
 
 - [12시즌 퍼스널컬러 진단: 완벽 가이드](/color-analysis) — 나에게 맞는 베스트 컬러를 찾는 데 필요한 내용을 한곳에 정리했습니다
-- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2026)](/blog/how-to-determine-skin-undertone) — 언더톤 판별을 더 깊이 다룬 글
+- [나는 웜톤일까 쿨톤일까? 언더톤 판별 완벽 가이드 (2027)](/blog/how-to-determine-skin-undertone) — 언더톤 판별을 더 깊이 다룬 글
 - [쿨톤에 어울리는 색: 옷, 메이크업, 헤어](/blog/best-colors-for-cool-undertones) — 쿨톤을 위한 스타일 가이드 전체
 - [쿨톤, 여름인가 겨울인가? 구별하는 방법](/blog/cool-undertone-summer-or-winter) — 쿨톤만으로는 부족할 때, 시즌을 가르는 방법
 - [퍼스널컬러 진단 완벽 가이드: 12시즌 타입 해설 (무료 퀴즈 포함)](/blog/personal-color-analysis-guide) — 언더톤을 넘어 전체 시즌 타입 찾기

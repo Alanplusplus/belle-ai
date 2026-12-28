@@ -1,5 +1,5 @@
 ---
-title: "Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2026)"
+title: "Sıcak mı Soğuk mu Tonluyum? Kesin Alt Ton Rehberi (2027)"
 description: "Sıcak mı soğuk mu tonlusunuz? Evde alt tonunuzu belirlemek için 7 kanıtlanmış yöntem, fotoğraf örnekleri ve uzman ipuçlarıyla kapsamlı rehber."
 date: "2026-07-08"
 tags: ["alt ton", "sıcak veya soğuk", "cilt tonu", "renk analizi", "güzellik ipuçları"]

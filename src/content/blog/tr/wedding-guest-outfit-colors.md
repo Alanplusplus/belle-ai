@@ -125,7 +125,7 @@ Nedimeler genelde tozlu pastel veya belirli palet renkleri giyer. Aynı tonu giy
 
 **3. Mevsim yerine trende göre seçmek**
 
-"2026'nın rengi tereyağı sarısı" Derin Kış iseniz hiçbir şey ifade etmez. Trendler öneridir, zorunluluk değil. Her düğündeki en iyi renginiz, teninizi parlatandır; trend ne olursa olsun.
+"Yılın rengi tereyağı sarısı" Derin Kış iseniz hiçbir şey ifade etmez. Trendler öneridir, zorunluluk değil. Her düğündeki en iyi renginiz, teninizi parlatandır; trend ne olursa olsun.
 
 **4. Mekân aydınlatmasını görmezden gelmek**
 

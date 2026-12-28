@@ -1,5 +1,5 @@
 ---
-title: "Yüz Şeklinize ve Cilt Tonunuza Göre Güneş Gözlüğü Nasıl Seçilir: 2026 Rehberi"
+title: "Yüz Şeklinize ve Cilt Tonunuza Göre Güneş Gözlüğü Nasıl Seçilir: 2027 Rehberi"
 description: "Genel güneş gözlüğü tavsiyelerini bırakın. Yüz şekli, alt ton ve kişisel renk analizini birleştirerek size yakışan güneş gözlüğünü bulun."
 date: "2026-10-05"
 tags: ["gözlük", "yüz şekli", "renk analizi", "aksesuar", "stil rehberi"]

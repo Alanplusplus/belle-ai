@@ -256,7 +256,7 @@ image: "/images/blog/best-makeup-colors-color-season.webp"
 ## 相关文章
 
 - [12 季色彩分析：完全指南](/color-analysis)——找到最适合你的颜色所需的一切
-- [深冬型色彩指南：2026年完整穿搭攻略](/blog/deep-winter-color-palette-guide)——深冬型需要了解的标志性色彩全解
-- [如何找到最适合你肤色的红色口红（2026 指南）](/blog/perfect-red-lipstick-skin-tone)——暖、冷、中性底色如何匹配红色口红
+- [深冬型色彩指南：2027年完整穿搭攻略](/blog/deep-winter-color-palette-guide)——深冬型需要了解的标志性色彩全解
+- [如何找到最适合你肤色的红色口红（2027 指南）](/blog/perfect-red-lipstick-skin-tone)——暖、冷、中性底色如何匹配红色口红
 - [个人色彩分析背后的科学：它究竟是如何运作的](/blog/science-behind-personal-color-analysis)——理解让四季分型成立的色彩科学
 - [场合妆容指南：每种场合的合适妆容](/blog/occasion-makeup-guide-by-event)——如何按场合调整彩妆强度

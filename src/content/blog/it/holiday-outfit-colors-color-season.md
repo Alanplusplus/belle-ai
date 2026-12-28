@@ -1,6 +1,6 @@
 ---
 title: "Colori per gli outfit delle feste in base al tuo sottotono: Natale, Capodanno, Capodanno Lunare e San Valentino"
-seoTitle: "Colori outfit per le feste secondo il tuo sottotono (2026)"
+seoTitle: "Colori outfit per le feste secondo il tuo sottotono (2027)"
 description: "Quale rosso, verde, oro o rosa ti dona? Colori di Natale, Capodanno, Capodanno Lunare e San Valentino per sottotono caldo e freddo, con trucco e capelli."
 date: "2026-12-07"
 tags: ["outfit per le feste", "colori outfit natale", "sottotono", "armocromia", "outfit da festa"]

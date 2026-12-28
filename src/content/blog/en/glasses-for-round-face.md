@@ -117,4 +117,4 @@ For a quicker second opinion, Belle AI's [AI glasses recommendation](/glasses-an
 - [Best Glasses for Your Face Shape: The Complete Guide](/blog/best-glasses-for-face-shape) — Frames for all six face shapes side by side
 - [How to Choose Glasses That Flatter Your Face Shape AND Your Color Season](/blog/glasses-face-shape-color-season) — Pair the right frame shape with the right frame color
 - [Best Earring Styles for Every Face Shape — A Visual Guide](/blog/best-earring-styles-face-shape) — Balance a round face with the right earrings
-- [Best Hairstyle for Your Face Shape: 7 Types with Visual Examples (2026)](/blog/face-shape-hairstyle-guide) — Cuts that add length to a round face
+- [Best Hairstyle for Your Face Shape: 7 Types with Visual Examples (2027)](/blog/face-shape-hairstyle-guide) — Cuts that add length to a round face

@@ -1,5 +1,5 @@
 ---
-title: "Die beste Frisur für deine Gesichtsform: 7 Typen mit visuellen Beispielen (2026)"
+title: "Die beste Frisur für deine Gesichtsform: 7 Typen mit visuellen Beispielen (2027)"
 description: "Frisur nach Gesichtsform: Empfehlungen für Oval, Rund, Eckig, Herz, Lang, Diamant und Dreieck, inklusive Pony und Scheitel."
 date: "2026-07-03"
 tags: ["Gesichtsform", "Frisur", "Beauty-Ratgeber", "Haare", "Gesichtsform Frisur"]

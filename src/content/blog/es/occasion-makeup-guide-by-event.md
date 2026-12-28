@@ -105,5 +105,5 @@ Selecciona tu ocasión, sube tu foto y obtén un look de maquillaje personalizad
 ## Artículos relacionados
 
 - [Los mejores colores de maquillaje para cada estación de color: guía completa con tabla](/blog/best-makeup-colors-color-season) – Recomendaciones de labio, ojos y rubor por estación
-- [Cómo encontrar el lápiz labial rojo perfecto para tu tono de piel (Guía 2026)](/blog/perfect-red-lipstick-skin-tone) – Combina rojos con tu subtono para looks nocturnos
+- [Cómo encontrar el lápiz labial rojo perfecto para tu tono de piel (Guía 2027)](/blog/perfect-red-lipstick-skin-tone) – Combina rojos con tu subtono para looks nocturnos
 - [Por qué tu base nunca encaja: una inmersión profunda en el subtono](/blog/foundation-undertone-guide) – Construye una base impecable para cualquier ocasión

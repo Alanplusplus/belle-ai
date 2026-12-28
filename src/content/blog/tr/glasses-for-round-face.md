@@ -117,4 +117,4 @@ Daha hızlı bir ikinci görüş için Belle AI [yapay zeka gözlük önerisi](/
 - [Yüz şeklinize en uygun gözlükler: eksiksiz rehber](/blog/best-glasses-for-face-shape) — Altı yüz şekli için çerçeveler yan yana
 - [Yüz Şeklinize VE Renk Mevsiminize Uygun Gözlük Nasıl Seçilir](/blog/glasses-face-shape-color-season) — Doğru çerçeve şeklini doğru çerçeve rengiyle eşleştirin
 - [Her Yüz Şekli İçin En İyi Küpe Modelleri: Görsel Rehber](/blog/best-earring-styles-face-shape) — Yuvarlak yüzü doğru küpelerle dengeleyin
-- [Yüz Şeklinize En Uygun Saç Modeli: 7 Tip Görsel Örneklerle (2026)](/blog/face-shape-hairstyle-guide) — Yuvarlak yüze uzunluk katan kesimler
+- [Yüz Şeklinize En Uygun Saç Modeli: 7 Tip Görsel Örneklerle (2027)](/blog/face-shape-hairstyle-guide) — Yuvarlak yüze uzunluk katan kesimler
