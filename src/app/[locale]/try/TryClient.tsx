@@ -2997,7 +2997,8 @@ export function TryClient({
 
         // 示例体验的结果页（用示例照片「体验」出来的那一份）同样很长，底部也放回去试自己的入口
         const inExample = (phase === "idle" || phase === "no_quota") && exampleBlock !== null && !busy;
-        const showBackPill = pastStart && !atExampleEnd && !previewUrl && (inExample || (finished && demoMode));
+        // 示例体验里 previewUrl 放的是示例照片（见 startDemo），所以「已选照片就隐藏」只对开始前的示例生效
+        const showBackPill = pastStart && !atExampleEnd && ((inExample && !previewUrl) || (finished && demoMode));
 
         return (
           <div className="mx-auto mt-4 max-w-2xl sm:mt-6">
