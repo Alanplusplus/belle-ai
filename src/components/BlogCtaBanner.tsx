@@ -249,48 +249,6 @@ export function AnswerCta({
 }
 
 /**
- * 相关文章列表里夹的一张工具卡：Organic 博客读者离开文章后，约 40% 的跳转是去另一篇博客文章，只有约 41% 去 /try，
- * 所以在读者浏览「相关文章」的地方放一个和卡片同等大小的工具入口。放在列表中间（第二篇之后），不是列表上方的标题旁边。
- */
-export function RelatedToolCard({
-  title,
-  button,
-  image,
-  target,
-}: {
-  title: string;
-  button: string;
-  image: string;
-  target: CtaTarget;
-}) {
-  const track = () => trackEvent("blog_cta_click", { cta_location: "related", post: target.postSlug, tool: target.toolType });
-  return (
-    <div className="flex items-center gap-3 rounded-xl border border-primary/30 bg-primary/5 p-3 sm:gap-4 sm:p-4">
-      <Link href={target.href} onClick={track} tabIndex={-1} aria-hidden="true" className="shrink-0">
-        <Image
-          src={image}
-          alt=""
-          width={240}
-          height={320}
-          sizes="56px"
-          className="h-[4.5rem] w-14 rounded-md border border-border/60 object-cover object-top shadow-sm"
-        />
-      </Link>
-      <div className="flex min-w-0 flex-1 flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
-        <p className="text-sm font-semibold leading-snug sm:flex-1">{title}</p>
-        <Link
-          href={target.href}
-          onClick={track}
-          className="inline-flex min-h-10 shrink-0 items-center justify-center rounded-full bg-primary px-5 py-2 text-center text-sm font-semibold leading-tight text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark"
-        >
-          {button} →
-        </Link>
-      </div>
-    </div>
-  );
-}
-
-/**
  * 相关文章卡片的链接：只比普通链接多记一条 blog_related_click（来源文章 + 目标文章）。
  * 之前博客 → 博客的跳转无法拆开看是来自相关文章、正文内链还是 OliveHub，加上这条之后才能算出相关文章模块到底分走了多少流量。
  */

@@ -1,4 +1,4 @@
-import { Fragment, isValidElement, type ReactNode } from "react";
+import { isValidElement, type ReactNode } from "react";
 import { notFound } from "next/navigation";
 import {
   getPostBySlug,
@@ -36,7 +36,7 @@ import type { Metadata } from "next";
 import ReactMarkdown from "react-markdown";
 import Image from "@/components/SiteImage";
 import remarkGfm from "remark-gfm";
-import { AnswerCta, BottomCta, RelatedPostLink, RelatedToolCard, StickyBottomCta, TopCta } from "@/components/BlogCtaBanner";
+import { AnswerCta, BottomCta, RelatedPostLink, StickyBottomCta, TopCta } from "@/components/BlogCtaBanner";
 import { AuthorAvatar } from "@/components/AuthorAvatar";
 import { AUTHOR, AUTHOR_PATH, authorArticleJsonLd } from "@/lib/author";
 import { VideoSection } from "@/components/VideoEmbed";
@@ -468,31 +468,18 @@ function BlogPostContent({
           <section className="mt-14">
             <h2 className="text-lg font-bold">{t("relatedPosts")}</h2>
             <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-              {related.map((item, index) => (
-                <Fragment key={item.slug}>
-                  <li>
-                    <RelatedPostLink
-                      href={`/blog/${item.slug}`}
-                      from={slug}
-                      to={item.slug}
-                      className="block h-full rounded-xl border border-border bg-card p-4 transition hover:border-primary/40 hover:shadow-sm"
-                    >
-                      <p className="text-sm font-semibold leading-snug">{item.title}</p>
-                      <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">{item.description}</p>
-                    </RelatedPostLink>
-                  </li>
-                  {/* 在读者浏览相关文章的地方夹一张整行的工具卡（第二篇之后）；相关文章不足两篇时放在列表末尾 */}
-                  {(index === 1 || (index === related.length - 1 && related.length < 2)) && (
-                    <li className="sm:col-span-2">
-                      <RelatedToolCard
-                        title={cta.title}
-                        button={cta.button}
-                        image={exampleReportImage(toolType, ctaVariant)}
-                        target={target}
-                      />
-                    </li>
-                  )}
-                </Fragment>
+              {related.map((item) => (
+                <li key={item.slug}>
+                  <RelatedPostLink
+                    href={`/blog/${item.slug}`}
+                    from={slug}
+                    to={item.slug}
+                    className="block h-full rounded-xl border border-border bg-card p-4 transition hover:border-primary/40 hover:shadow-sm"
+                  >
+                    <p className="text-sm font-semibold leading-snug">{item.title}</p>
+                    <p className="mt-1 line-clamp-2 text-xs text-muted-foreground">{item.description}</p>
+                  </RelatedPostLink>
+                </li>
               ))}
             </ul>
           </section>
