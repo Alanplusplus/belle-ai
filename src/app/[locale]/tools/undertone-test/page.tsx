@@ -172,6 +172,7 @@ export default async function UndertoneTestPage({
     { href: "/tools/image-color-picker", label: nav("imageColorPicker") },
     { href: "/color-analysis", label: nav("colorAnalysisGuide") },
     { href: "/personal-color-analysis", label: nav("colorAnalysis") },
+    { href: "/hair-color-analysis", label: nav("hairPreview") },
     // 写真・カメラ診断の専用ページ（只有日语版有，哪个语种写了链接文案就显示）
     ...(t.has("relatedCamera") ? [{ href: "/personal-color-camera", label: t("relatedCamera") }] : []),
     { href: "/try?type=color_analysis", label: bt("cta.color_analysis.button") },

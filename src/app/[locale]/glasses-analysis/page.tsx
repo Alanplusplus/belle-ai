@@ -55,7 +55,6 @@ export default async function GlassesAnalysisPage({
   const t = await getTranslations({ locale, namespace: "glassesPage" });
   const ft = await getTranslations({ locale, namespace: "features" });
   const tp = await getTranslations({ locale, namespace: "tryPage" });
-  const w = await getTranslations({ locale, namespace: "featureWhy" });
   const nt = await getTranslations({ locale, namespace: "nav" });
 
   // 前 4 条所有语种都有；第 5 条起是按搜索问句补的问答，哪个语种写了就显示哪条
@@ -108,7 +107,7 @@ export default async function GlassesAnalysisPage({
   };
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(locale, [
-    { name: "Glasses Analysis", path: "/glasses-analysis" },
+    { name: t("title"), path: "/glasses-analysis" },
   ]);
 
   return (
@@ -123,7 +122,7 @@ export default async function GlassesAnalysisPage({
       />
       <FeatureHero
         title={t("title")}
-        description={w("glasses.hero")}
+        description={t("description")}
         image="/images/examples/report_glasses_match.webp"
         sampleLabel={tp("demoBadge")}
         actions={<FeatureHeroActions tool="glasses_match" copy={cta} />}

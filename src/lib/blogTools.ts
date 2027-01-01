@@ -154,6 +154,7 @@ export const BLOG_CTA_VARIANTS: Record<string, BlogCtaVariant> = {
   "asian-skin-tone-chart": { copy: "skin", persona: "p1" },
   // 各民族的橄榄肤色：示例用 p6（中东 / 南亚，报告里写着 golden-olive undertone）；缩略图是 p6 的封面（深森林绿 vs 浅粉的披布对比）
   "olive-skin-by-ethnicity": { copy: "skin", persona: "p6", thumb: "color_thumb_p6_v2" },
+  "olive-skin-tone-chart": { copy: "skin", persona: "p6", thumb: "color_thumb_p6_v2" },
 };
 
 export function blogCtaVariant(slug: string): BlogCtaVariant | null {
@@ -168,12 +169,14 @@ export function blogCtaVariant(slug: string): BlogCtaVariant | null {
  */
 export interface BlogAnswerSlot {
   beforeH2: number;
-  copy: "chart";
+  copy: "chart" | "lip";
 }
 
 export const BLOG_ANSWER_SLOTS: Record<string, BlogAnswerSlot> = {
   // 第 3 节是 12 色色卡表，第 4 节「How to Find Your Depth」之前就是表刚看完的地方
   "asian-skin-tone-chart": { beforeH2: 4, copy: "chart" },
+  "olive-skin-tone-chart": { beforeH2: 4, copy: "chart" },
+  "olive-skin-lip-color-guide": { beforeH2: 5, copy: "lip" },
 };
 
 export function blogAnswerSlot(slug: string): BlogAnswerSlot | null {
@@ -202,4 +205,14 @@ const EXAMPLE_REPORT_FILE: Record<ToolType, string> = {
 /** 该工具的示例报告缩略图（OSS 上 images/examples 下，每个 ToolType 一张）；返回 CDN 绝对地址 */
 export function exampleReportImage(type: ToolType, variant?: BlogCtaVariant | null): string {
   return cdn(`/images/examples/${variant?.thumb ?? EXAMPLE_REPORT_FILE[type]}.webp`);
+}
+
+/**
+ * 很多文章正文里已经把 frontmatter 的问题写成小标题或加粗行（自带 FAQ 小节），文末再列一遍就成了两套 FAQ。
+ * 只返回正文里没出现过的问题；结构化数据仍用全部问答（其余的在正文里可见）。
+ */
+export function faqNotInBody<T extends { q: string }>(content: string, faq: T[]): T[] {
+  const norm = (text: string) => text.toLowerCase().replace(/[\p{P}\p{S}\s]+/gu, "");
+  const asked = [...content.matchAll(/^#{2,4}\s+(.+)$|\*\*([^*\n]+?)\*\*/gm)].map((m) => norm(m[1] ?? m[2]));
+  return faq.filter(({ q }) => !asked.some((line) => line.includes(norm(q))));
 }

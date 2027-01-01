@@ -74,7 +74,7 @@ export default async function FaceShapePage({
   const messages = (await import(`@/messages/${locale}.json`)).default;
   const shapeName = messages.face?.[`shape${data.name}`] ?? data.name;
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(locale, [
-    { name: "Face Shape", path: "/face-shape-analysis" },
+    { name: messages.face.title, path: "/face-shape-analysis" },
     { name: shapeName, path: `/face-shape/${shape}` },
   ]);
 
@@ -260,6 +260,12 @@ function FaceShapeContent({ slug }: { slug: string }) {
               </ul>
             </div>
           </div>
+          <Link
+            href="/glasses-analysis"
+            className="mt-5 inline-block font-medium text-primary underline underline-offset-4"
+          >
+            {t("glassesAnalysisLink")} <span aria-hidden="true">→</span>
+          </Link>
         </section>
 
         {/* Makeup Tips */}

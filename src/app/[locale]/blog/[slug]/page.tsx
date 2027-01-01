@@ -17,6 +17,7 @@ import {
   hasUndertoneQuiz,
   sampleHref,
   toolHref,
+  faqNotInBody,
 } from "@/lib/blogTools";
 import { Link, getPathname } from "@/i18n/navigation";
 import { SITE_URL } from "@/lib/constants";
@@ -160,7 +161,8 @@ export default async function BlogPostPage({
             name: item.q,
             acceptedAnswer: {
               "@type": "Answer",
-              text: item.a,
+              // FAQ 中少量站内链接在正文可点击，结构化数据保留同样的可见文字。
+              text: item.a.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1"),
             },
           })),
         }
@@ -179,7 +181,7 @@ export default async function BlogPostPage({
       {faqJsonLd && (
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }}
         />
       )}
       {quizMessages ? (
@@ -207,7 +209,7 @@ function BlogPostContent({
   related,
   miniQuiz = false,
 }: {
-  post: { date: string; updated: string; readingTime: string; title: string; tags: string[]; image: string; content: string };
+  post: BlogPost;
   slug: string;
   related: BlogPost[];
   /** 底调 / 肤色类文章：在「答案刚给完」的入口后面留一个内嵌小测的位置（是否显示由实验 blog_quiz 决定，见 BlogMiniQuiz） */
@@ -217,6 +219,8 @@ function BlogPostContent({
   const t = useTranslations("blog");
   const at = useTranslations("author");
   const tt = useTranslations("tryPage");
+  const extraFaq = faqNotInBody(post.content, post.faq);
+  const faqTitle = useTranslations("accuracy")("faqTitle");
 
   // CTA 按文章主题直达对应工具（/try?type=...），而不是一律落到默认工具
   const toolType = detectToolType(slug);
@@ -234,7 +238,9 @@ function BlogPostContent({
   // （点了 CTA 的人到 /try 后有 78% 会选照片，流失主要发生在「没点」这一步）；上传这个动作交给 /try 页自己说明。
   // 所以博客用 blog.ctaTitle.<类型>，而不是 blog.cta.<类型>.title——后者还被 /try 的副标题和功能页的 FeatureCta 共用，那里写「上传」是准确的。
   const ctaKey = ctaVariant ? ctaVariant.copy : toolType;
-  const cta = { title: t(`ctaTitle.${ctaKey}`), button: t(`cta.${ctaKey}.button`) };
+  const cta = slug === "olive-skin-lip-color-guide"
+    ? { title: t("lipMatch.title"), button: t("lipMatch.button") }
+    : { title: t(`ctaTitle.${ctaKey}`), button: t(`cta.${ctaKey}.button`) };
   // 桌面读者的「用手机试」二维码（只在鼠标设备上显示，见 PhoneQr）：扫码是手机上的新会话，带 utm_source=blog_qr 才能在 GA4 里拆出来
   const phoneQr = {
     path: getPathname({
@@ -255,7 +261,7 @@ function BlogPostContent({
   const oliveHub = isOliveClusterPost(slug);
   const hasAnswerSlot = oliveHub || headings.length >= 4;
   // 读者是来看表的文章（色卡 / 色值）：卡片放在表之后，别挡在表之前（见 blogTools.BLOG_ANSWER_SLOTS）
-  const answerSlot = !oliveHub && hasAnswerSlot ? blogAnswerSlot(slug) : null;
+  const answerSlot = hasAnswerSlot ? blogAnswerSlot(slug) : null;
   const quickAnswerSplit = hasAnswerSlot && !answerSlot ? splitAfterQuickAnswer(post.content) : null;
   const [bodyBefore, bodyAfter] = !hasAnswerSlot
     ? [post.content, ""]
@@ -266,6 +272,10 @@ function BlogPostContent({
   const bodyAfterStartH2 = answerSlot ? answerSlot.beforeH2 - 1 : 1;
   // 底调 / 肤色类文章多给一条不用照片的低门槛入口（免费底调测试）
   const answerQuizLabel = hasUndertoneQuiz(slug) ? t("answerCta.quiz") : undefined;
+  // 色卡文章使用正文的色值和译名做首屏预览，避免另维护一套与表格不一致的样本。
+  const shades = slug === "olive-skin-tone-chart" || slug === "asian-skin-tone-chart"
+    ? [...post.content.matchAll(/^\|[^|\n]+\|([^|\n]+)\|\s*(#[0-9a-f]{6})\s*\|/gim)]
+    : [];
 
   return (
     <article className="py-10 pb-28 sm:py-16 sm:pb-16">
@@ -305,6 +315,16 @@ function BlogPostContent({
               <p className="mt-0.5 text-xs text-muted-foreground">{at("role")}</p>
             </div>
           </div>
+          {shades.length > 0 && headings[2] && (
+            <a href={`#${headingId(2)}`} className="mt-5 block rounded-xl border border-border p-3 hover:border-primary">
+              <span className="flex overflow-hidden rounded-lg" aria-hidden="true">
+                {shades.map(([, name, hex]) => (
+                  <span key={hex} title={`${name.trim()} ${hex}`} className="h-12 flex-1" style={{ backgroundColor: hex }} />
+                ))}
+              </span>
+              <span className="mt-2 block text-sm font-medium text-primary">{headings[2]} ↓</span>
+            </a>
+          )}
           {/* 顶部 CTA：直接搜索 / 社媒进来的读者首屏就能看到入口 */}
           <TopCta
             title={cta.title}
@@ -385,7 +405,8 @@ function BlogPostContent({
           {oliveHub && (
             <OliveHub
               slug={slug}
-              placement={quickAnswerSplit ? "after_quick_answer" : "after_first_section"}
+              placement={answerSlot ? "after_chart" : quickAnswerSplit ? "after_quick_answer" : "after_first_section"}
+              intro={answerSlot ? { title: t(`answerCta.${answerSlot.copy}.title`), desc: t(`answerCta.${answerSlot.copy}.desc`) } : undefined}
               selfie={{ label: cta.button, href: target.href, tool: toolType }}
               phoneQr={phoneQr}
             />
@@ -410,6 +431,28 @@ function BlogPostContent({
             <MarkdownContent content={bodyAfter} toolType={toolType} locale={locale} startH2Index={bodyAfterStartH2} />
           )}
         </div>
+
+        {extraFaq.length > 0 && (
+          <section id="faq" className="mt-12 scroll-mt-24" aria-labelledby="faq-title">
+            <h2 id="faq-title" className="text-xl font-semibold">
+              {extraFaq.length < post.faq.length ? t("moreQuestions") : faqTitle}
+            </h2>
+            <div className="mt-3 divide-y divide-border border-y border-border">
+              {extraFaq.map(({ q, a }) => (
+                <details key={q} className="py-4">
+                  <summary className="cursor-pointer font-medium">{q}</summary>
+                  <div className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                    <ReactMarkdown components={{
+                      a: ({ href, children }) => (
+                        <a href={localizeHref(href, locale, toolType)} className="text-primary underline underline-offset-4">{children}</a>
+                      ),
+                    }}>{a}</ReactMarkdown>
+                  </div>
+                </details>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Bottom CTA card */}
         <BottomCta

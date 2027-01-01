@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
+import { PricingSummary } from "@/components/PricingFacts";
 import { ResultCta } from "@/components/ResultCta";
 import { buildAlternates, buildBreadcrumbJsonLd, ogLocale, OG_IMAGES, TWITTER_IMAGES } from "@/lib/seo";
 import { VS_SLUGS } from "@/lib/vs";
@@ -56,19 +57,24 @@ export default async function VsIndexPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
-      <VsIndexContent />
+      <VsIndexContent locale={locale} />
     </>
   );
 }
 
-function VsIndexContent() {
+function VsIndexContent({ locale }: { locale: string }) {
   const t = useTranslations("vsPage");
   const v = useTranslations("vs");
+  const nav = useTranslations("nav");
 
   return (
     <section className="py-20">
       <div className="mx-auto max-w-4xl px-4">
         <h1 className="text-3xl font-bold sm:text-4xl">{t("indexTitle")}</h1>
+        <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
+          <PricingSummary locale={locale} />{" "}
+          <Link href="/pricing" className="font-medium text-primary hover:underline">{nav("pricing")} →</Link>
+        </p>
 
         <ul className="mt-10 grid gap-4 sm:grid-cols-2">
           {VS_SLUGS.map((slug) => (

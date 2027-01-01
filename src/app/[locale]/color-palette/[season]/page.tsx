@@ -14,6 +14,9 @@ import { SectionNav } from "@/components/SectionNav";
 import { ParentArchTrio, SeasonPhotoCollage } from "@/components/SeasonHeroVisuals";
 import { ColorTextList } from "@/components/ColorTextList";
 import { paletteImageJsonLd } from "@/lib/palette-card";
+import { wardrobeGroups } from "@/lib/season-wardrobe";
+import { wardrobeSvgUri } from "@/lib/wardrobe-svg";
+import { WardrobeSwatches } from "./WardrobeSwatches";
 import {
   SEASON_PALETTES,
   SEASON_SLUGS,
@@ -169,12 +172,12 @@ export default async function SeasonPalettePage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(imageJsonLd) }}
       />
-      <SeasonPaletteContent slug={season} />
+      <SeasonPaletteContent slug={season} locale={locale} />
     </>
   );
 }
 
-function SeasonPaletteContent({ slug }: { slug: string }) {
+function SeasonPaletteContent({ slug, locale }: { slug: string; locale: string }) {
   const cta = useFeatureCtaCopy("color_analysis");
   const tp = useTranslations("tryPage");
   const t = useTranslations("seasonPalette");
@@ -195,6 +198,16 @@ function SeasonPaletteContent({ slug }: { slug: string }) {
   const bestColors = data.bestColors.map((c, i) => ({ name: sd(`bc${i}`), hex: c.hex }));
   const avoidColors = data.avoidColors.map((c, i) => ({ name: sd(`ac${i}`), hex: c.hex }));
   const neutrals = data.neutrals.map((c, i) => ({ name: sd(`nc${i}`), hex: c.hex }));
+  const wardrobe = wardrobeGroups(data);
+  const groups = Object.entries(wardrobe).map(([key, hexes]) => ({ label: t(`wardrobe.${key}`), hexes }));
+  const title = t("wardrobe.title", { season: displayName });
+  const note = t("wardrobe.note");
+  const look = t("wardrobe.look", {
+    top: wardrobe.tops[0], layer: wardrobe.layers[0], accent: wardrobe.accents[0],
+  });
+  const download = wardrobeSvgUri({
+    title, note, look, groups, source: canonicalUrl(locale, `/color-palette/${slug}`),
+  });
   const hairColors = data.hairColors.map((_, i) => sd(`hr${i}`));
   const hairColorsAvoid = data.hairColorsAvoid.map((_, i) => sd(`ha${i}`));
   const fashionTips = data.fashionTips.map((_, i) => sd(`ft${i}`));
@@ -217,7 +230,7 @@ function SeasonPaletteContent({ slug }: { slug: string }) {
     { q: t("faqWhatIs", { season: displayName }), a: sd("desc") },
     {
       q: t("faqBestColors", { season: displayName }),
-      a: `${bestColors.slice(0, 5).map((c) => c.name).join(", ")}`,
+      a: `${bestColors.slice(0, 5).map((c) => `${c.name} (${c.hex})`).join(", ")} · ${look}`,
     },
     {
       q: t("faqAvoidColors", { season: displayName }),
@@ -257,7 +270,14 @@ function SeasonPaletteContent({ slug }: { slug: string }) {
         }
         title={heroTitle}
         subtitle={sd("tagline")}
-        description={sd("desc")}
+        description={
+          <>
+            {sd("desc")}{" "}
+            <a href="#wardrobe" className="font-medium text-primary-dark underline underline-offset-4">
+              {t("wardrobe.jump")} ↓
+            </a>
+          </>
+        }
         actions={<FeatureHeroActions tool="color_analysis" copy={cta} season={slug} from="palette" />}
         visual={<SeasonPhotoCollage slug={slug} faceAlt={ph("photoAlt", { season: displayName })} />}
       />
@@ -277,15 +297,49 @@ function SeasonPaletteContent({ slug }: { slug: string }) {
           </div>
         </section>
 
-        {/* 色板：用 PNG 卡片展示，不再由浏览器用 CSS 画色块。颜色名和色值保留为纯文本（可复制、可被搜索引擎读到） */}
+        {/* The full palette and SVG share the same 45 recommendations. The
+            original PNG below also shows what to avoid, outside this count. */}
         <section className="border-t border-border py-12">
-          <h2 className="text-2xl font-bold">{t("bestColors", { season: displayName })}</h2>
+          <h2 id="wardrobe" className="scroll-mt-32 text-2xl font-bold">{title}</h2>
+          <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{t("wardrobe.method")} {note}</p>
+          <div className="mt-4 flex flex-wrap items-center gap-3">
+            <a
+              href={download}
+              download={`belle-ai-${slug}-45-${locale}.svg`}
+              className="rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-white hover:bg-primary-dark"
+            >
+              ↓ {t("wardrobe.download")}
+            </a>
+            <Link href="/color-palette#license" className="text-xs underline underline-offset-2">
+              {ph("licenseTitle")}
+            </Link>
+          </div>
+          <div className="mt-6 flex flex-wrap items-center gap-3">
+            <span className="flex -space-x-1" aria-hidden="true">
+              {[wardrobe.tops[0], wardrobe.layers[0], wardrobe.accents[0]].map((hex) => (
+                <span key={hex} className="size-8 rounded-full border-2 border-white shadow-sm" style={{ backgroundColor: hex }} />
+              ))}
+            </span>
+            <p className="text-sm font-medium">{look}</p>
+          </div>
+          <WardrobeSwatches
+            key={slug}
+            groups={groups}
+            initialPair={[wardrobe.tops[0], wardrobe.layers[0]]}
+            hint={t("wardrobe.hint")}
+            copy={t("wardrobe.copy")}
+            copied={t("creditCopied")}
+            manual={t("wardrobe.manual")}
+          />
 
-          <div className="mt-8 grid items-start gap-8 md:grid-cols-[minmax(0,26rem)_1fr]">
-            <PaletteCardLarge slug={slug} alt={ph("cardAlt", { season: displayName })} priority />
+          <div className="mt-10 grid items-start gap-8 md:grid-cols-[minmax(0,26rem)_minmax(0,1fr)]">
+            <PaletteCardLarge slug={slug} alt={ph("cardAlt", { season: displayName })} />
 
             <div className="space-y-8">
-              <ColorTextList colors={bestColors} />
+              <div>
+                <h3 className="text-lg font-semibold">{t("bestColors", { season: displayName })}</h3>
+                <ColorTextList colors={bestColors} />
+              </div>
 
               <div>
                 <h3 className="text-lg font-semibold">{t("neutrals", { season: displayName })}</h3>
@@ -300,7 +354,7 @@ function SeasonPaletteContent({ slug }: { slug: string }) {
               <PaletteCardDownload
                 slug={slug}
                 pagePath={`/color-palette/${slug}`}
-                label={t("downloadPalette")}
+                label={t("wardrobe.coreDownload")}
                 termsLabel={t("downloadTerms")}
               />
             </div>

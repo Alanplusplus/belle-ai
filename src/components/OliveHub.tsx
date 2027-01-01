@@ -43,11 +43,13 @@ const UNDERTONE_TEST_HREF = "/tools/undertone-test";
 export function OliveHub({
   slug,
   placement,
+  intro,
   selfie,
   phoneQr,
 }: {
   slug: string;
-  placement: "after_quick_answer" | "after_first_section";
+  placement: "after_quick_answer" | "after_first_section" | "after_chart";
+  intro?: { title: string; desc: string };
   selfie?: { label: string; href: string; tool: string };
   /** 桌面（鼠标设备）读者的「用手机试」二维码，见 PhoneQr */
   phoneQr?: { path: string; label: string };
@@ -58,12 +60,21 @@ export function OliveHub({
   const inlineQuiz = useExperiment("blog_quiz") === "test" && hasUndertoneQuiz(slug);
 
   return (
-    <aside aria-label={t("title")} className="not-prose card-tint my-10 p-5 sm:p-6">
+    <aside aria-label={intro?.title ?? t("title")} className="not-prose card-tint my-10 p-5 sm:p-6">
       <div className="sm:flex sm:items-center sm:gap-6">
         <div className="min-w-0 flex-1">
-          <p className="text-base font-bold leading-snug sm:text-lg">{t("title")}</p>
-          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{t("desc")}</p>
+          <p className="text-base font-bold leading-snug sm:text-lg">{intro?.title ?? t("title")}</p>
+          <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{intro?.desc ?? t("desc")}</p>
           <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+            {selfie && (
+              <Link
+                href={selfie.href}
+                onClick={() => trackEvent("blog_cta_click", { cta_location: placement === "after_chart" ? "after_chart" : "olive_hub", post: slug, tool: selfie.tool })}
+                className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-2.5 text-center text-sm font-semibold leading-tight text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark"
+              >
+                {selfie.label} →
+              </Link>
+            )}
             {!inlineQuiz && (
               <Link
                 href={UNDERTONE_TEST_HREF}
@@ -71,15 +82,6 @@ export function OliveHub({
                 className="inline-flex min-h-11 items-center justify-center rounded-full border border-primary bg-white px-6 py-2.5 text-center text-sm font-semibold leading-tight text-primary transition hover:bg-primary/5 sm:whitespace-nowrap"
               >
                 {t("cta")} →
-              </Link>
-            )}
-            {selfie && (
-              <Link
-                href={selfie.href}
-                onClick={() => trackEvent("blog_cta_click", { cta_location: "olive_hub", post: slug, tool: selfie.tool })}
-                className="inline-flex min-h-11 items-center justify-center rounded-full bg-primary px-6 py-2.5 text-center text-sm font-semibold leading-tight text-white shadow-md shadow-primary/25 transition hover:bg-primary-dark sm:whitespace-nowrap"
-              >
-                {selfie.label} →
               </Link>
             )}
           </div>

@@ -119,7 +119,7 @@ export default async function PersonalColorCameraPage({
   const cg = await getTranslations({ locale, namespace: "colorGuide" });
   const cq = await getTranslations({ locale, namespace: "colorQuiz" });
 
-  const faqs = [1, 2, 3, 4, 5, 6, 7, 8].map((n) => ({ q: t(`faq${n}Q`), a: t(`faq${n}A`) }));
+  const faqs = [5, 2, 1, 3, 4, 6, 7, 8].map((n) => ({ q: t(`faq${n}Q`), a: t(`faq${n}A`) }));
   const steps = [1, 2, 3, 4].map((n) => ({ name: t(`step${n}Name`), text: t(`step${n}`) }));
 
   // 结果怎么看：イエベ / ブルベ → 春夏秋冬 → 12 タイプ。季型名、印象文案都直接读已有文案，色块取各大类的代表色
@@ -221,7 +221,6 @@ export default async function PersonalColorCameraPage({
     "@type": "HowTo",
     name: t("stepsTitle"),
     description: t("description"),
-    totalTime: "PT1M",
     step: steps.map((s, i) => ({
       "@type": "HowToStep",
       position: i + 1,
@@ -240,7 +239,7 @@ export default async function PersonalColorCameraPage({
     applicationCategory: "LifestyleApplication",
     operatingSystem: "Any (web browser)",
     inLanguage: locale,
-    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    offers: { "@type": "Offer", name: t("previewName"), price: "0", priceCurrency: "USD" },
   };
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(locale, [{ name: t("breadcrumb"), path: PAGE_PATH }]);

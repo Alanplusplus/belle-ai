@@ -1,8 +1,9 @@
 ---
 title: "Olive Skin Tone Chart: Light, Medium and Deep Olive Shades"
-seoTitle: "Olive Skin Tone Chart: 9 Shades, Names & Hex Codes"
-description: "Find yourself on an olive skin tone chart: 9 shades from light to deep with names, hex codes and season tendencies, plus a daylight test to match yours."
+seoTitle: "Olive Skin Tone Chart: 9 Shades & How to Find Yours"
+description: "What does olive skin look like? Compare 9 light, medium and deep shades with HEX codes. Try a daylight test to tell warm, cool and neutral olive apart."
 date: "2026-11-29"
+updated: "2027-01-01"
 tags: ["olive undertone", "skin tone chart", "skin undertone", "skin tone", "personal color analysis"]
 image: "/images/blog/olive-skin-tone-chart.webp"
 faq:
@@ -22,11 +23,9 @@ faq:
 
 **Quick answer:** An olive skin tone is skin with a muted green or gray-green cast sitting over a warm, cool or neutral base. The chart below lists 9 reference shades, three depths (light, medium, deep) in three bases, with names, hex codes and season tendencies. Find your depth first, then check the cast in daylight.
 
-Searches like "olive skin tone," "olive skinned" and "olive skin color" usually come from the same frustration. You've been told you have olive skin, or you suspect it, but the pictures you find show one narrow look: a light-to-medium Mediterranean complexion with a golden tan. Your own skin may be paler, deeper, cooler or grayer than that, and nothing on the page matches it.
+If two foundations are equally light but one leaves a peach stripe and the other looks pink, try a muted olive shade at the same depth. Let all three dry on your jawline, then check where they meet your neck in indirect daylight. If every stripe looks pale, change the depth before changing the undertone.
 
-Olive isn't one shade. It spans every depth and can sit on top of a warm, cool or neutral base, so a single photo or label can't describe it. A chart can: a grid where you find your depth, find your base, and learn what to call the result.
-
-That is what the chart below is. It is a reference grid for describing skin, not a classification of people, and "olive" says nothing about where you or your family are from.
+These swatches are illustrations, not a way to identify someone’s ethnicity or match a foundation from a screen. For clothing rather than makeup, start with the [best colors for olive skin](/color-analysis-for/olive-skin).
 
 ---
 

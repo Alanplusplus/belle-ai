@@ -6,7 +6,7 @@ import { ResultCta } from "@/components/ResultCta";
 import { routing } from "@/i18n/routing";
 import { buildBreadcrumbJsonLd, ogLocale } from "@/lib/seo";
 import { localizedPageSeo } from "@/lib/untranslated";
-import { CREDIT_PACKS } from "@/lib/constants";
+import { pricingFacts } from "@/components/PricingFacts";
 import { VS_SLUGS } from "@/lib/vs";
 import type { Metadata } from "next";
 
@@ -92,21 +92,28 @@ export default async function ComparisonPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
-      <VsContent slug={competitor} />
+      <VsContent slug={competitor} locale={locale} />
     </>
   );
 }
 
-function VsContent({ slug }: { slug: string }) {
+function VsContent({ slug, locale }: { slug: string; locale: string }) {
   const t = useTranslations("vsPage");
   const v = useTranslations(`vs.${slug}`);
   const vAll = useTranslations("vs");
+  const guide = useTranslations("pricingGuide");
+  const kit = useTranslations("kit");
+  const color = useTranslations("color");
+  const pricing = pricingFacts(locale, guide, kit);
   const counts = VS_COUNTS[slug];
   const name = v("name");
 
-  // 提到 Belle 价格的几条文案里有 {price} 占位符，填套装价；没有占位符的文案会忽略这个值
-  const kitPrice = `$${CREDIT_PACKS.kit.price}`;
-  const pick = (key: string) => v(key, { price: kitPrice });
+  // 只替换 Belle 自己的报价；竞品价格保留原始币种和核实日期。
+  const pick = (key: string) => v(key, {
+    reportPrices: `${pricing.free} ${pricing.compact}`,
+    payment: kit("billingNote"),
+    bellePricing: pricing.summary,
+  });
 
   const comparison = Array.from({ length: counts.features }, (_, i) => ({
     feature: v(`feat${i}`),
@@ -127,6 +134,7 @@ function VsContent({ slug }: { slug: string }) {
     { q: v("faq2Q"), a: pick("faq2A") },
     { q: v("faq3Q"), a: pick("faq3A") },
   ];
+  if (slug === "professional-stylist") faqItems.push({ q: guide("faq1Q"), a: pricing.summary });
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -134,7 +142,7 @@ function VsContent({ slug }: { slug: string }) {
     mainEntity: faqItems.map((f) => ({
       "@type": "Question",
       name: f.q,
-      acceptedAnswer: { "@type": "Answer", text: f.a },
+      acceptedAnswer: { "@type": "Answer", text: pricing.plain(f.a) },
     })),
   };
 
@@ -142,7 +150,7 @@ function VsContent({ slug }: { slug: string }) {
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }}
       />
       <section className="py-20">
         <div className="mx-auto max-w-4xl px-4">
@@ -170,7 +178,7 @@ function VsContent({ slug }: { slug: string }) {
                 {comparison.map((row) => (
                   <tr key={row.feature} className="border-b border-border/50">
                     <td className="py-3 font-medium">{row.feature}</td>
-                    <td className="py-3">{row.belle}</td>
+                    <td className="py-3">{pricing.render(row.belle)}</td>
                     <td className="py-3 text-muted-foreground">
                       {row.competitor}
                     </td>
@@ -238,6 +246,18 @@ function VsContent({ slug }: { slug: string }) {
               {v("verdict")}
             </p>
           </div>
+
+          <section className="mt-10">
+            <h2 className="text-xl font-semibold">{color("faqTitle")}</h2>
+            <div className="mt-3 divide-y divide-border">
+              {faqItems.map(({ q, a }) => (
+                <details key={q} className="py-4">
+                  <summary className="cursor-pointer font-medium">{q}</summary>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{pricing.render(a)}</p>
+                </details>
+              ))}
+            </div>
+          </section>
 
           {/* 其余对比页互链：让 /vs/* 之间形成内链网，不再只有两个入口 */}
           <nav className="mt-10" aria-label={t("moreComparisons")}>

@@ -3,6 +3,7 @@ title: "Rossetto per pelle olivastra: le tinte che valorizzano il sottotono oliv
 seoTitle: "Rossetto pelle olivastra: perché molti rossi non funzionano"
 description: "Sulla pelle olivastra i rossi classici spengono e i nude sembrano grigi. Bacche, malva, mattone e nude caldi che si abbinano davvero al sottotono oliva."
 date: "2026-09-18"
+updated: "2027-01-01"
 tags: ["sottotono oliva", "trucco", "colore labbra", "consigli beauty", "armocromia"]
 image: "/images/blog/olive-skin-lip-color-guide.webp"
 ---
@@ -99,6 +100,38 @@ Il nude ideale è spesso uno o due toni più scuro di quanto pensi. Un colore ch
 | Malva | Neutro grigio-rosa | Incontra il modificatore verde |
 | Mattone | Calore rosso-marrone | Rosso armonico, non contrastante |
 | Nude caldo | Profondità beige-marrone | Visibile sull’oliva, non «labbra correttore» |
+
+---
+
+## Campioni di rossetto per la pelle olivastra
+
+Usa questi codici HEX per confrontare i colori sullo schermo. Non corrispondono a prodotti specifici: il pigmento naturale delle labbra e la coprenza del rossetto cambiano l’effetto. Scegli due tonalità vicine e provale alla luce del giorno.
+
+### Colori da provare
+
+| Famiglia | Tonalità | HEX |
+| --- | --- | --- |
+| Frutti di bosco | Lampone intenso | #A3214B |
+| Frutti di bosco | Mirtillo rosso | #8F1D3F |
+| Frutti di bosco | Mora | #63213F |
+| Malva | Rosa antico | #B07583 |
+| Malva | Malva marrone | #8A5A5C |
+| Malva | Palissandro | #7A444A |
+| Mattone | Terracotta | #BB5C3E |
+| Mattone | Rosso ruggine | #A5402A |
+| Mattone | Mattone caldo | #8E3B2F |
+| Nude caldo | Caramello | #B98768 |
+| Nude caldo | Mandorla tostata | #9D6E54 |
+| Nude caldo | Cannella | #A9715B |
+
+### Colori da confrontare prima dell’acquisto
+
+| Tonalità | HEX | Cosa osservare |
+| --- | --- | --- |
+| Rosso cremisi | #C8102E | Può virare al viola spento |
+| Rosso pomodoro | #E23D28 | Può risultare troppo aranciato |
+| Rosa acceso | #F27DAE | Può sembrare grigiastro |
+| Nude pesca chiaro | #F1C7B0 | Può cancellare il contorno delle labbra |
 
 ---
 

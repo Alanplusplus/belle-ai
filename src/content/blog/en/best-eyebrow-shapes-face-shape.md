@@ -1,8 +1,9 @@
 ---
 title: "The Best Eyebrow Shapes for Every Face Shape: A Complete Guide"
-description: "Discover which eyebrow shapes flatter oval, round, square, heart, and oblong faces. Learn how face shape determines your most flattering brows."
+seoTitle: "Best Eyebrow Shapes by Face Shape: 6 Brow Styles"
+description: "High arch or straight brows? Compare eyebrow shapes for round, oval, square, heart, diamond and oblong faces, with a simple pencil test before you tweeze."
 date: "2026-09-17"
-updated: "2026-11-12"
+updated: "2027-01-01"
 category: face_shape
 tags: ["Face Shape", "Eyebrow", "Beauty", "Style Guide", "Makeup"]
 image: "/images/blog/best-eyebrow-shapes-face-shape.webp"
@@ -30,6 +31,17 @@ Think of your brows as horizontal lines across the top of your face. Their angle
 ---
 
 ## The 6 Face Shapes and Their Best Brow Shapes
+
+Try the shape before you tweeze. Use a washable brow pencil to sketch the suggested arch on one side, leave the other brow as it is, and step back from the mirror. Switch sides before deciding: your two brows may naturally sit at different heights.
+
+| Face shape | Brow to try | Where to put the pencil |
+| --- | --- | --- |
+| Oval | Soft angle | Just above the natural peak |
+| Round | Higher arch | Above the outer third, keeping the tail lifted |
+| Square | Rounded curve | Across the top of a sharp peak to soften it |
+| Heart | Low arch | Under the peak, easing into the tail |
+| Oblong | Straighter brow | Along the lower edge toward the temple |
+| Diamond | Gentle curve | Through the middle, rounding the bend |
 
 Before we dive in, remember that these are guidelines, not rigid rules. Face shapes exist on a spectrum, and many people blend characteristics from two categories. Use this eyebrow shape guide as a starting point, then adjust based on what you see in the mirror.
 

@@ -114,6 +114,8 @@ function ColorAnalysisForContent({ slug }: { slug: string }) {
   const t = useTranslations("colorFor");
   const ad = useTranslations(`ad.${slug}`);
   const bt = useTranslations("blogTitles");
+  const nav = useTranslations("nav");
+  const accuracy = useTranslations("accuracy");
   const ph = useTranslations("paletteHub");
   const st = useTranslations("seasonPalette");
   const sd = useTranslations("sd");
@@ -231,6 +233,18 @@ function ColorAnalysisForContent({ slug }: { slug: string }) {
         <section className="border-t border-border py-12">
           <h2 className="text-2xl font-bold">{t("findUndertone")}</h2>
           <p className="mt-6 text-sm leading-relaxed text-muted-foreground">{ad("undertone")}</p>
+          {slug === "olive-skin" && (
+            <div className="mt-5 flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium text-primary">
+              <Link href="/tools/undertone-test" className="underline-offset-4 hover:underline">
+                {nav("undertoneTest")} →
+              </Link>
+              {["olive-skin-tone-chart", "olive-vs-neutral-undertone"].map((article) => (
+                <Link key={article} href={`/blog/${article}`} className="underline-offset-4 hover:underline">
+                  {bt(article)} →
+                </Link>
+              ))}
+            </div>
+          )}
         </section>
 
         {/* Common Seasons */}
@@ -256,6 +270,9 @@ function ColorAnalysisForContent({ slug }: { slug: string }) {
             })}
           </div>
           <p className="mt-4 text-xs text-muted-foreground italic">{t("commonSeasonsNote")}</p>
+          <Link href="/ai-color-analysis-accuracy#repeat-test" className="mt-3 inline-block text-sm font-medium text-primary hover:underline">
+            {accuracy("testTitle")} →
+          </Link>
         </section>
 
         {/* 色板：用 PNG 卡片展示，不再由浏览器用 CSS 画色块。颜色名和色值保留为纯文本（可复制、可被搜索引擎读到） */}
@@ -294,6 +311,11 @@ function ColorAnalysisForContent({ slug }: { slug: string }) {
               </li>
             ))}
           </ul>
+          {slug === "olive-skin" && (
+            <Link href="/blog/olive-skin-lip-color-guide" className="mt-5 inline-block text-sm font-medium text-primary hover:underline">
+              {bt("olive-skin-lip-color-guide")} →
+            </Link>
+          )}
         </section>
 
         {/* Wardrobe */}

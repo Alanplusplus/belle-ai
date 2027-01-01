@@ -3,14 +3,14 @@ title: "Olive Skin Jewelry Guide: Gold, Silver, or Rose Gold?"
 seoTitle: "Gold or Silver for Olive Skin? Chart by Subtype + Gems"
 description: "Neither gold nor silver looks right on olive skin? Here's why, plus a one-glance metal chart for warm, cool and neutral olive and the gemstones that flatter."
 date: "2026-09-18"
-updated: "2026-12-28"
+updated: "2027-01-01"
 tags: ["olive undertone", "jewelry", "accessories", "personal color analysis", "style guide"]
 image: "/images/blog/olive-skin-jewelry-metals.webp"
 ---
 
 ## Why Olive Skin Breaks the Gold-vs-Silver Rules
 
-**Quick answer:** Rose gold is the most reliable metal for olive skin, because it bridges warm and cool without clashing with a green-grey undertone. Gold and silver both look “okay” on many olive faces, so gemstone color matters as much as the metal: teal, burgundy, amethyst, garnet and smoky quartz are strong starting points.
+**Quick answer:** Try brushed yellow gold if your olive skin leans warm, silver if it leans cool, and rose gold if both feel too stark. Compare pieces of similar size and finish in indirect daylight. Olive alone doesn't determine your best metal, and a high shine can change the result.
 
 If you've ever held gold and silver to your neck in a department-store mirror waiting for that obvious “yes, this is mine” moment — and walked away with neither — you're not alone. Standard advice sounds simple: warm people glow in gold, cool people shine in silver. On many olive complexions, both metals look acceptable and neither looks unmistakably *right*.
 
@@ -44,7 +44,7 @@ If you have ever been told you can “wear anything,” that flexibility is real
 
 ## Why Rose Gold Is Often the Best Metal for Olive Skin
 
-Rose gold has become the quiet favorite in olive-skin communities, and color theory backs it up.
+Compare two small hoops with no gemstones, one rose gold and one yellow gold. Try them on opposite ears, then swap sides to rule out uneven window light. If the same hoop wins on both sides, repeat with silver. If you keep preferring the same ear, move away from the side light and try again.
 
 Rose gold sits between yellow gold and copper with a soft pink cast. That middle position matters because olive undertones also live in between warm and cool:
 

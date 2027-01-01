@@ -7,9 +7,7 @@ import {
   OG_IMAGES,
   TWITTER_IMAGES,
 } from "@/lib/seo";
-import { ADDON_CREDITS, CREDIT_PACKS, KIT_CREDITS, KIT_RETEST_DAYS } from "@/lib/constants";
-import { fillTemplate } from "@/lib/fill-template";
-import { resolvePrice } from "@/lib/currency";
+import { ADDON_CREDITS, CREDIT_PACKS, SCAN_FREE_DAILY } from "@/lib/constants";
 import { KIT_PERKS_BY_PRIORITY, KIT_PERK_VALUES } from "@/lib/kit";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
@@ -19,7 +17,7 @@ import { ExtraMessages } from "@/components/ExtraMessages";
 import { InAppBrowserNotice } from "@/components/InAppBrowserNotice";
 import { RestorePurchaseHint } from "@/components/RestorePurchaseHint";
 import { LocalPrice, PricedText } from "@/components/LocalPrice";
-import { PricedFill } from "@/components/PricedFill";
+import { pricingFacts } from "@/components/PricingFacts";
 import { PaymentTrust } from "@/components/PaymentTrust";
 
 export async function generateMetadata({
@@ -91,74 +89,46 @@ export default async function PricingPage({
   // 页面里的客户端组件（PricedText、RestorePurchaseHint）要在客户端取 kit 文案，这里按页面注入
   const kitMessages = (await import(`@/messages/${locale}.json`)).default.kit;
 
-  const breadcrumbJsonLd = buildBreadcrumbJsonLd(locale, [{ name: "Pricing", path: "/pricing" }]);
+  const breadcrumbJsonLd = buildBreadcrumbJsonLd(locale, [{ name: tNav("pricing"), path: "/pricing" }]);
 
-  // 「适合谁 / 不适合谁 / 价格与限制」和价格问答。文案放在只在服务端用的 pricingGuide 命名空间里，
-  // 价格、天数、积分数一律取自 constants / currency，不在文案里写死。
-  // 页面上的价格交给 PricedFill 按访客币种渲染；JSON-LD 和静态 HTML 里是 USD（搜索引擎看到的也是它）。
   const tg = await getTranslations({ locale, namespace: "pricingGuide" });
-  // 这几条说的是色彩套装里的积分，其余说的是积分包里的积分（现在都是 10，但是两个独立的常量）
-  const KIT_CREDIT_KEYS = new Set(["bad3", "limit1", "faq4A"]);
-  const guideValues = (key: string) => ({ days: KIT_RETEST_DAYS, credits: KIT_CREDIT_KEYS.has(key) ? KIT_CREDITS : ADDON_CREDITS });
-  const usdPrices = { kit: resolvePrice("USD", "kit"), addon: resolvePrice("USD", "addon") };
+  const pricing = pricingFacts(locale, tg, t);
   const guideRaw = (key: string) => tg.raw(key) as string;
-  const guidePlain = (key: string) => fillTemplate(guideRaw(key), { ...guideValues(key), ...usdPrices });
-  const guidePriced = (key: string) => (
-    <PricedFill template={guideRaw(key)} prices={{ kit: "kit", addon: "addon" }} values={guideValues(key)} />
-  );
-  const guideFaqs = [1, 2, 3, 4, 5].map((n) => ({ q: tg(`faq${n}Q`), aKey: `faq${n}A` }));
+  const guidePriced = (key: string) => pricing.render(guideRaw(key));
+  const guideFaqs = [1, 2, 3, 4, 5].map((n) => ({
+    q: tg(`faq${n}Q`),
+    a: n === 1 ? pricing.summary : guideRaw(`faq${n}A`),
+  }));
   const guideFaqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: guideFaqs.map((f) => ({
       "@type": "Question",
       name: f.q,
-      acceptedAnswer: { "@type": "Answer", text: guidePlain(f.aKey) },
+      acceptedAnswer: { "@type": "Answer", text: pricing.plain(f.a) },
     })),
   };
 
-  const validUntil = new Date(new Date().getFullYear() + 1, 0, 1).toISOString().split("T")[0];
+  // 免费预览、积分包和报告内的首次购买选项都不是套装的其他售价。
   const productJsonLd = {
     "@context": "https://schema.org",
     "@type": "Product",
-    name: "Belle AI - Color Kit",
-    description:
-      "AI personal color analysis: your season, undertone, best colors, makeup, hair and jewelry picks, PDF report, try-on board and a free re-test. One-time payment, no subscription.",
+    name: `Belle AI – ${t("cardName")}`,
+    description: pricing.plain(guideRaw("kitOption")),
     brand: { "@type": "Brand", name: "Belle AI" },
-    offers: [
-      {
-        "@type": "Offer",
-        name: "Free preview",
-        price: "0",
-        priceCurrency: "USD",
-        description: "Free color report preview, a written result from every tool and your first result photo",
-        availability: "https://schema.org/InStock",
-      },
-      {
-        "@type": "Offer",
-        name: `Credit Pack (${ADDON_CREDITS} credits)`,
-        price: CREDIT_PACKS.addon.price,
-        priceCurrency: "USD",
-        description: "Credits for result photos of any analysis: hair, makeup, glasses, jewelry and more. One-time purchase, credits never expire.",
-        availability: "https://schema.org/InStock",
-        priceValidUntil: validUntil,
-      },
-      {
-        "@type": "Offer",
-        name: "Color Kit",
-        price: CREDIT_PACKS.kit.price,
-        priceCurrency: "USD",
-        description: "Full color report, PDF and poster, try-on board, free re-test for 14 days and extra credits. One-time purchase.",
-        availability: "https://schema.org/InStock",
-        priceValidUntil: validUntil,
-      },
-    ],
+    offers: {
+      "@type": "Offer",
+      name: t("cardName"),
+      price: CREDIT_PACKS.kit.price,
+      priceCurrency: "USD",
+      availability: "https://schema.org/InStock",
+    },
   };
 
   return (
     <ExtraMessages messages={{ kit: kitMessages }}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productJsonLd).replace(/</g, "\\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(guideFaqJsonLd).replace(/</g, "\\u003c") }} />
       <section className="py-8 sm:py-12">
         {/* 容器放宽到 6xl、套装卡略宽：每条权益少折一行，价格和购买按钮才进得了桌面首屏 */}
@@ -179,9 +149,9 @@ export default async function PricingPage({
                 <span className="text-4xl font-bold"><LocalPrice spec="free" /></span>
               </div>
               <ul className="mt-6 flex-1 space-y-3">
-                <Feature text={t("freeItem1")} />
+                <Feature text={pricing.free} />
                 <Feature text={t("freeItem2")} />
-                <Feature text={t("freeItem3")} />
+                <Feature text={t("freeItem3", { freeScans: SCAN_FREE_DAILY })} />
               </ul>
               <Link
                 href="/try"
@@ -245,6 +215,12 @@ export default async function PricingPage({
             </div>
           </div>
 
+          {pricing.single && (
+            <p className="mx-auto mt-6 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">
+              {pricing.render(pricing.single)}
+            </p>
+          )}
+
           {/* 想先看看某个功能做什么：按「套装里的」和「用积分生成效果图的」分两组，点进对应的功能介绍页 */}
           <div id="pricing-tools" className="mt-14 scroll-mt-24">
             <h2 className="text-center font-serif text-2xl font-bold">{t("toolsTitle")}</h2>
@@ -287,9 +263,9 @@ export default async function PricingPage({
             <h2 className="mt-10 text-center font-serif text-2xl font-bold">{tg("faqTitle")}</h2>
             <div className="mt-6 grid gap-4 md:grid-cols-2">
               {guideFaqs.map((faq) => (
-                <div key={faq.aKey} className="rounded-2xl border border-border bg-card p-5">
+                <div key={faq.q} className="rounded-2xl border border-border bg-card p-5">
                   <h3 className="text-base font-semibold">{faq.q}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{guidePriced(faq.aKey)}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{pricing.render(faq.a)}</p>
                 </div>
               ))}
             </div>

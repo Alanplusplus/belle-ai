@@ -3,12 +3,12 @@ title: "Peau olive selon l'origine : comment le sous-ton olive se manifeste à t
 seoTitle: "Peau olive selon les origines : asiatique, méditerranéenne"
 description: "Le sous-ton olive existe dans toutes les origines et varie selon la profondeur de peau. À quoi il ressemble, et pourquoi les tests classiques le ratent."
 date: "2026-09-18"
-updated: "2026-12-09"
+updated: "2027-01-01"
 tags: ["sous-ton olive", "teint", "colorimétrie", "beauté", "diversité"]
 image: "/images/blog/olive-skin-by-ethnicity.webp"
 faq:
   - q: "Quelles origines ont la peau olive ?"
-    a: "La peau olive apparaît chez de nombreuses populations : méditerranéennes (grecque, italienne, turque), d'Asie de l'Est (coréenne, japonaise, chinoise), d'Asie du Sud (indienne), du Moyen-Orient (libanaise, iranienne) et latino-américaines (mexicaine, brésilienne). Le sous-ton olive relève de la composition des pigments, pas de l'origine raciale."
+    a: "La peau olive apparaît chez de nombreuses populations : méditerranéennes (grecque, italienne, turque), d'Asie de l'Est (coréenne, japonaise, chinoise), d'Asie du Sud (indienne), du Moyen-Orient (libanaise, iranienne) et latino-américaines (mexicaine, brésilienne). « Olive » décrit un sous-ton, pas une origine raciale."
   - q: "Une peau foncée peut-elle avoir un sous-ton olive ?"
     a: "Oui. Le sous-ton olive existe à toute profondeur de mélanine. Sur les peaux plus profondes, la nuance verte est moins visible mais influence toujours les couleurs flatteuses. La peau olive profonde est souvent mal typée neutre ou chaude."
   - q: "En quoi la peau olive diffère-t-elle selon les origines ?"
@@ -29,11 +29,13 @@ Ce guide explore la peau olive en Méditerranée, en Asie de l'Est, en Asie du S
 
 ## Ce qu'est vraiment le sous-ton olive
 
-Avant les variations ethniques, la science de base est la même partout :
+Avant les variations ethniques, le principe de base est le même partout :
 
-Le sous-ton olive est un **modificateur vert-gris** dû à des concentrations plus élevées de mélanine interagissant avec des pigments chauds (carotène) et froids (hémoglobine). Cela crée une nuance qui fait paraître la peau ni purement chaude ni purement froide.
+Le sous-ton olive est un **modificateur vert-gris**. La mélanine, l'hémoglobine et le carotène contribuent à la couleur de la peau, mais on ne sait pas précisément comment leur mélange produit ce reflet olive. La peau ne paraît alors ni purement chaude ni purement froide.
 
 Ce modificateur peut se superposer à tout sous-ton de base (chaud, froid ou neutre) à toute profondeur, de claire à foncée. Ce qui change selon les origines, ce n'est pas l'existence de l'olive, mais sa visibilité et la façon dont la culture beauté le reconnaît. C'est aussi pourquoi l'olive échappe si souvent à une [colorimétrie en 12 saisons](/color-analysis) standard, pensée pour une peau qui se lit clairement chaude ou clairement froide.
+
+**Comment lire ce guide :** les tendances par région et les saisons proposées sont des observations de la rédaction pour choisir des produits et essayer des couleurs, et non des résultats de recherche ni des statistiques de population. Les chiffres de Fitzpatrick n'indiquent ici la profondeur que de façon approximative : l'[échelle de Fitzpatrick](https://dermnetnz.org/topics/skin-phototype) classe en réalité la réaction de la peau au soleil, pas sa couleur.
 
 ---
 
@@ -109,7 +111,7 @@ Automne doux et Été doux sont les plus fréquents. Olive froide possible en É
 
 ### Contexte culturel
 
-Les marques beauté coréennes et japonaises étiquettent de plus en plus des produits pour sous-ton olive. Les gammes de fond de teint d'Etude House, Laneige et SUQQU incluent des teintes codées olive. La communauté beauté d'Asie de l'Est reconnaît l'olive comme distinct du chaud ou du froid depuis plus longtemps que de nombreuses marques occidentales.
+Les communautés beauté coréennes et japonaises parlent souvent des tons olive en détail, et certaines marques proposent désormais des teintes à tendance olive. Les gammes évoluent : vérifiez l'offre actuelle et testez sur la mâchoire avant d'acheter.
 
 ---
 
@@ -219,7 +221,7 @@ Le même modificateur olive se comporte différemment selon la profondeur :
 
 ## Pourquoi les tests traditionnels échouent selon les origines
 
-Le test des veines, des bijoux et du papier blanc visent surtout les peaux claires. Ils échouent car :
+Le test des veines, des bijoux et du papier blanc sont des vérifications informelles, qui donnent souvent des résultats flous sur peau olive :
 
 - **La couleur des veines** est plus difficile à lire sur peau foncée et peut tromper sur olive à toute profondeur
 - **Or vs argent** est inconclusif sur olive car aucun métal n'est clairement meilleur (l'or rose gagne souvent)
@@ -234,14 +236,14 @@ La [colorimétrie par IA](/) peut aider ici. Un modèle d'image observe l'ensemb
 - **Le sous-ton olive existe dans toutes les origines :** Méditerranée, Asie de l'Est, Asie du Sud, Moyen-Orient, Latino-américains et au-delà
 - **La profondeur de mélanine affecte la visibilité :** la nuance verte est la plus visible sur olive claire, la moins sur olive profonde, mais présente à toutes les profondeurs
 - **Les standards beauté culturels manquent souvent l'olive**, en retombant sur « chaud » ou « neutre »
-- **Les communautés beauté d'Asie de l'Est mènent la reconnaissance de l'olive**, avec terminologie dédiée et gammes produits
+- **Les communautés beauté d'Asie de l'Est parlent de l'olive en détail**, avec leur propre vocabulaire
 - **L'analyse IA examine votre photo individuelle** plutôt qu'une description populationnelle, ce qui peut constituer un second avis utile quelle que soit votre origine, mais confirmez-le avec un test au drapé
 
 Votre origine influence comment l'olive se présente sur votre peau, mais ne détermine pas si vous avez un sous-ton olive. Si chaud et froid vous déçoivent, si votre peau a une nuance verdâtre à la lumière du jour, si les tons terre atténués vous illuminent, vous êtes probablement olive, quelle que soit votre origine.
 
 ## Découvrez votre sous-ton olive
 
-Notre analyse colorimétrique par IA couvre tous les teints et origines et détecte les sous-tons olive que les tests standard manquent.
+Notre analyse colorimétrique par IA est une lecture visuelle d'une seule photo, qui peut servir de second avis sur un sous-ton olive. L'éclairage et l'appareil influencent le résultat : confirmez-le avec de vrais tissus ou du maquillage à la lumière du jour.
 
 [Essayer l'analyse colorimétrique gratuite →](/try)
 

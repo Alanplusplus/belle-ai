@@ -6,7 +6,7 @@ import { routing } from "@/i18n/routing";
 import Image from "@/components/SiteImage";
 import type { Metadata } from "next";
 import { buildAlternates } from "@/lib/seo";
-import { SINGLE_UNLOCK_ENABLED, SITE_URL } from "@/lib/constants";
+import { SITE_URL } from "@/lib/constants";
 import { PARENT_SEASON_ORDER, getSeasonsByParent } from "@/lib/color-palette-data";
 import { PaletteCardImage } from "@/components/PaletteCardImage";
 import { VideoCard } from "@/components/VideoEmbed";
@@ -15,7 +15,7 @@ import { FunnelLink } from "@/components/FunnelLink";
 import { sampleHref } from "@/lib/blogTools";
 import { cdn } from "@/lib/cdn";
 import { showcaseFor } from "@/lib/demo-personas";
-import { PricedFill } from "@/components/PricedFill";
+import { pricingFacts } from "@/components/PricingFacts";
 
 export async function generateMetadata({
   params,
@@ -58,10 +58,11 @@ function HomeContent() {
   const vt = useTranslations("video");
   const tp = useTranslations("tryPage");
   const cp = useTranslations("colorPage");
+  const guide = useTranslations("pricingGuide");
+  const kit = useTranslations("kit");
+  const pricing = pricingFacts(locale, guide, kit);
   const videos = getPublishedVideos();
   const showcase = showcaseFor(locale);
-  // 首屏的「免费范围 + 价格」一行：只有打开了单份报告入口、且这个语言写了 heroPriceNote 才显示（价格按访客币种渲染）
-  const showHeroPrice = SINGLE_UNLOCK_ENABLED && t.has("heroPriceNote");
 
   const allSeasons = PARENT_SEASON_ORDER.flatMap((parent) => getSeasonsByParent(parent));
   // 首页正文向下链接的站内页面：专题页（color analysis）、落地页（personal color analysis）、测验、免费在线分析指南
@@ -79,6 +80,7 @@ function HomeContent() {
   const faqs = [10, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     .filter((n) => t.has(`faq${n}Q`))
     .map((n) => ({ q: t(`faq${n}Q`), a: t(`faq${n}A`) }));
+  faqs.push({ q: guide("faq1Q"), a: pricing.summary });
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -88,7 +90,7 @@ function HomeContent() {
       name: faq.q,
       acceptedAnswer: {
         "@type": "Answer",
-        text: faq.a,
+        text: pricing.plain(faq.a),
       },
     })),
   };
@@ -117,7 +119,7 @@ function HomeContent() {
     inLanguage: locale,
     applicationCategory: "LifestyleApplication",
     operatingSystem: "Any (web browser)",
-    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    offers: { "@type": "Offer", name: kit("freeName"), description: pricing.free, price: "0", priceCurrency: "USD" },
   };
 
   // 告诉 Google 搜索结果缩略图优先用哪张（og:image 是纯文字卡片，Google 不建议拿它当缩略图）
@@ -136,7 +138,7 @@ function HomeContent() {
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd).replace(/</g, "\\u003c") }}
       />
       <script
         type="application/ld+json"
@@ -161,10 +163,8 @@ function HomeContent() {
                 {t("heroTitleAccent")}
               </span>
             </h1>
-            {/* 一句话说清「传什么 → 得到什么 → 多久」；原来的三句描述和下面的 heroNote 在重复「免费 / 无需注册」。
-                直接复用 /try 页的价值主张，两处说法一致（结构化数据里的 description 仍用完整的 heroDescription） */}
             <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-muted-foreground lg:mx-0">
-              {tp("valueProp")}
+              {t("heroDescription")}
             </p>
             <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center lg:justify-start">
               <Link
@@ -185,11 +185,9 @@ function HomeContent() {
               </FunnelLink>
             </div>
             <p className="mt-3 text-sm text-muted-foreground">{t("heroNote")}</p>
-            {showHeroPrice && (
-              <p className="mt-1.5 text-sm font-medium text-foreground/80">
-                <PricedFill template={t.raw("heroPriceNote") as string} prices={{ price: "single" }} />
-              </p>
-            )}
+            <Link href="/pricing" className="mt-1.5 inline-block text-sm font-medium text-foreground/80 underline-offset-4 hover:underline">
+              {pricing.render(pricing.compact)}
+            </Link>
           </div>
 
           <HeroPreview
@@ -438,7 +436,7 @@ function HomeContent() {
                   <span className="ml-4 shrink-0 text-muted-foreground transition group-open:rotate-45">+</span>
                 </summary>
                 <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  {faq.a}
+                  {pricing.render(faq.a)}
                 </p>
               </details>
             ))}

@@ -5,6 +5,9 @@ import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { SITE_URL } from "@/lib/constants";
+import { SEASON_PALETTES, SEASON_SLUGS } from "@/lib/color-palette-data";
+import { wardrobeGroups } from "@/lib/season-wardrobe";
+import SeasonComparison from "./SeasonComparison";
 import {
   buildAlternates,
   buildBreadcrumbJsonLd,
@@ -21,9 +24,14 @@ const CONTACT_EMAIL = "support@aicoloranalysis.io";
  * 这一页描述的是 Belle AI「截至此日」的做法。改了分析方式、换了模型供应商，或页面内容有变动，
  * 都要同步更新这个日期（页面上显示的「最后更新」和结构化数据里的 dateModified 都读它）。
  */
-const LAST_UPDATED = "2026-10-23";
+const LAST_UPDATED = "2027-01-01";
 
 const range = (n: number) => Array.from({ length: n }, (_, i) => i + 1);
+
+const palettes = SEASON_SLUGS.map((slug) => ({
+  slug,
+  colors: Object.values(wardrobeGroups(SEASON_PALETTES[slug])).flat(),
+}));
 
 export async function generateMetadata({
   params,
@@ -83,6 +91,7 @@ export default async function AccuracyPage({
   const nav = await getTranslations({ locale, namespace: "nav" });
   const footer = await getTranslations({ locale, namespace: "footer" });
   const bt = await getTranslations({ locale, namespace: "blog" });
+  const sd = await getTranslations({ locale, namespace: "sd" });
   const format = await getFormatter({ locale });
 
   const glance = range(5).map((n) => t(`glance${n}` as "glance1"));
@@ -104,7 +113,7 @@ export default async function AccuracyPage({
     "@type": "Article",
     headline: t("title"),
     description: t("metaDescription"),
-    datePublished: LAST_UPDATED,
+    datePublished: "2026-10-23",
     dateModified: LAST_UPDATED,
     inLanguage: locale,
     mainEntityOfPage: url,
@@ -184,6 +193,21 @@ export default async function AccuracyPage({
           <section className="mt-12">
             <h2 className={h2}>{t("factorsTitle")}</h2>
             <BulletList items={factors} />
+          </section>
+
+          <section id="repeat-test" className="mt-12 scroll-mt-24">
+            <h2 className={h2}>{t("testTitle")}</h2>
+            <BulletList items={[t("testA"), t("testB")]} />
+            <SeasonComparison
+              seasons={palettes.map(({ slug, colors }) => ({
+                slug,
+                name: sd(`${slug}.name`),
+                colors: colors.slice(0, 5),
+              }))}
+              label={t("selectSeason")}
+              same={t("same")}
+              different={t("different")}
+            />
           </section>
 
           <section className="mt-12">

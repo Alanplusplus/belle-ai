@@ -90,6 +90,7 @@ export default async function FaceShapeAnalysisPage({
             cells: [t(`shape${shape.key}`), t(`shape${shape.key}Desc`)],
             href: `/face-shape/${shape.key.toLowerCase()}`,
           })),
+          note: t("shapesNote"),
         },
       ],
     });
@@ -106,7 +107,7 @@ export default async function FaceShapeAnalysisPage({
   };
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(locale, [
-    { name: "Face Shape Analysis", path: "/face-shape-analysis" },
+    { name: t("title"), path: "/face-shape-analysis" },
   ]);
 
   return (

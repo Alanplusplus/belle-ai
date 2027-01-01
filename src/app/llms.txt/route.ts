@@ -1,5 +1,6 @@
 import { getAllPosts } from "@/lib/blog";
-import { ADDON_CREDITS, CREDIT_PACKS, KIT_RETEST_DAYS, SITE_URL } from "@/lib/constants";
+import { SITE_URL } from "@/lib/constants";
+import { getPricingFacts } from "@/components/PricingFacts";
 import { SEASON_PALETTES, SEASON_SLUGS } from "@/lib/color-palette-data";
 import { VS_SLUGS } from "@/lib/vs";
 import { routing } from "@/i18n/routing";
@@ -23,13 +24,14 @@ function oneLine(text: string): string {
   return text.replace(/\s+/g, " ").trim();
 }
 
-export function GET() {
+export async function GET() {
   const lines: string[] = [];
+  const pricing = await getPricingFacts(routing.defaultLocale);
 
   lines.push("# Belle AI");
   lines.push("");
   lines.push(
-    "> Belle AI (aicoloranalysis.io) is an AI personal color analysis service. From one selfie it estimates your skin undertone and your 12-season color palette, and also offers makeup, face shape, hair color, outfit color and glasses recommendations. It is free to try in the browser, and the site is published in 9 languages.",
+    `> Belle AI (aicoloranalysis.io) is an AI personal color analysis service. From one selfie it estimates your skin undertone and your 12-season color palette, and also offers makeup, face shape, hair color, outfit color and glasses recommendations. It is free to try in the browser, and the site is published in ${routing.locales.length} languages.`,
   );
   lines.push("");
   lines.push(
@@ -39,7 +41,7 @@ export function GET() {
 
   lines.push("## Core pages");
   lines.push("");
-  lines.push(`- [Try the free AI color analysis](${SITE_URL}/try): upload a selfie and get a 12-season palette in about 60 seconds`);
+  lines.push(`- [Try AI color analysis](${SITE_URL}/try): ${pricing.free}`);
   lines.push(`- [Personal color analysis](${SITE_URL}/personal-color-analysis): what the analysis covers and how it works`);
   lines.push(`- [Makeup analysis](${SITE_URL}/makeup-analysis): lip, blush, eyeshadow and foundation recommendations`);
   lines.push(`- [Face shape analysis](${SITE_URL}/face-shape-analysis): face shape with hairstyle and glasses guidance`);
@@ -47,9 +49,7 @@ export function GET() {
   lines.push(`- [Lydia He, Co-Founder of Belle AI](${SITE_URL}/author/lydia-he): author of the guides on this site; background and how to reach her`);
   lines.push(`- [Press kit](${SITE_URL}/press): boilerplate, key facts, logos and contact`);
   lines.push(`- [How accurate is AI color analysis?](${SITE_URL}/ai-color-analysis-accuracy): how Belle AI works, why we publish no accuracy percentage, what changes the result and when to see a human analyst`);
-  lines.push(
-    `- [Pricing](${SITE_URL}/pricing): the AI preview and the small tools are free; the full report, PDF/poster export, try-on board and a free ${KIT_RETEST_DAYS}-day re-test come in one Color Kit for a one-time $${CREDIT_PACKS.kit.price} (no subscription, no auto-renewal). A $${CREDIT_PACKS.addon.price} credit pack (${ADDON_CREDITS} credits) pays for result photos of the other analyses and cannot unlock a color report. The page also says who the Kit is and is not for, lists the limits and answers common pricing questions`,
-  );
+  lines.push(`- [Pricing](${SITE_URL}/pricing): ${pricing.plain(pricing.summary)}`);
   lines.push("");
 
   lines.push("## Other analyses and tools");
@@ -77,12 +77,12 @@ export function GET() {
   lines.push(`- [Undertone test](${SITE_URL}/tools/undertone-test): warm, cool, neutral or olive undertone`);
   lines.push(`- [Image color picker](${SITE_URL}/tools/image-color-picker): pick colors from any photo and check each one against your 12-season palette, in the browser with no upload`);
   lines.push(`- [Face shape quiz](${SITE_URL}/tools/face-shape-quiz)`);
-  lines.push(`- [Embed the quizzes on your site](${SITE_URL}/tools/embed): free iframe embeds of the three quizzes in 9 languages, no signup`);
+  lines.push(`- [Embed the quizzes on your site](${SITE_URL}/tools/embed): free iframe embeds of the three quizzes in ${routing.locales.length} languages, no signup`);
   lines.push("");
 
   lines.push("## 12-season color palettes");
   lines.push("");
-  lines.push("Each page lists the best colors with hex codes, colors to avoid, neutrals, makeup, hair and jewelry guidance.");
+  lines.push("Each page includes 45 recommended colors with HEX codes, a two-swatch comparison and a full SVG download. Colors to avoid are listed separately.");
   lines.push(`Free downloadable palette cards (PNG, free to use with credit to Belle AI) for all 12 seasons: ${SITE_URL}/color-palette`);
   lines.push("");
   for (const slug of SEASON_SLUGS) {

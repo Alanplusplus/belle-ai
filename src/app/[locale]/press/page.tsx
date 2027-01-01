@@ -12,7 +12,8 @@ import {
   OG_IMAGES,
   TWITTER_IMAGES,
 } from "@/lib/seo";
-import { CREDIT_PACKS, LOCALE_NAMES, SITE_URL } from "@/lib/constants";
+import { LOCALE_NAMES, SITE_URL } from "@/lib/constants";
+import { PricingSummary } from "@/components/PricingFacts";
 import { EXTERNAL_PAGES } from "@/lib/external-pages";
 
 const CONTACT_EMAIL = "support@aicoloranalysis.io";
@@ -91,7 +92,7 @@ export default async function PressPage({
     { label: t("factTechnology"), value: t("valueTechnology") },
     {
       label: t("factPricing"),
-      value: t("valuePricing", { price: `$${CREDIT_PACKS.kit.price}` }),
+      value: <PricingSummary locale={locale} />,
     },
     {
       label: t("factContact"),

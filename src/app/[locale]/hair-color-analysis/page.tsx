@@ -1,10 +1,9 @@
-import { getTranslations } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { FeatureCta, FeatureHeroActions, getFeatureCtaCopy } from "@/components/FeatureCta";
 import { FeatureHero } from "@/components/FeatureHero";
 import { FeatureWhy } from "@/components/FeatureWhy";
 import { QuickAnswerSection } from "@/components/QuickAnswer";
-import { ClampedIntro } from "@/components/ClampedIntro";
-import { ToolFaq } from "@/components/ToolPageSections";
+import { ToolFaq, ToolGuide } from "@/components/ToolPageSections";
 import {
   buildAlternates,
   buildBreadcrumbJsonLd,
@@ -49,11 +48,11 @@ export default async function HairColorAnalysisPage({
   params: Promise<{ locale: string }>;
 }) {
   const { locale } = await params;
+  setRequestLocale(locale);
   const cta = await getFeatureCtaCopy(locale, "hair_preview");
   const t = await getTranslations({ locale, namespace: "hairPage" });
   const tp = await getTranslations({ locale, namespace: "tryPage" });
-  const w = await getTranslations({ locale, namespace: "featureWhy" });
-  const bt = await getTranslations({ locale, namespace: "blog" });
+  const nav = await getTranslations({ locale, namespace: "nav" });
 
   const faqCount = 5;
   const faqs = Array.from({ length: faqCount }, (_, i) => ({
@@ -72,7 +71,7 @@ export default async function HairColorAnalysisPage({
   };
 
   const breadcrumbJsonLd = buildBreadcrumbJsonLd(locale, [
-    { name: "Hair Color Analysis", path: "/hair-color-analysis" },
+    { name: t("title"), path: "/hair-color-analysis" },
   ]);
 
   return (
@@ -87,7 +86,7 @@ export default async function HairColorAnalysisPage({
       />
       <FeatureHero
         title={t("title")}
-        description={w("hair.hero")}
+        description={t("description")}
         image="/images/examples/report_hair_preview.webp"
         sampleLabel={tp("demoBadge")}
         actions={<FeatureHeroActions tool="hair_preview" copy={cta} />}
@@ -104,7 +103,20 @@ export default async function HairColorAnalysisPage({
         </div>
       </section>
 
-      <ClampedIntro text={t("seoIntro")} moreLabel={bt("readMore")} />
+      <ToolGuide
+        sections={[
+          {
+            title: t("guideTitle"),
+            blocks: [
+              {
+                type: "text",
+                paragraphs: [t("seoIntro")],
+                link: { href: "/tools/undertone-test", label: nav("undertoneTest") },
+              },
+            ],
+          },
+        ]}
+      />
 
       <ToolFaq title={t("faqTitle")} faqs={faqs} />
 
